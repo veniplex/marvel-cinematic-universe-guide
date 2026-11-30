@@ -353,7 +353,7 @@
     "releaseDate": "2011-04-27",
     "runtime": 115,
     "poster": "/wtHxoL3zFjIrjZBCGlRTb8ao1IW.jpg",
-    "backdrop": "/cDJ61O1STtbWNBwefuqVrRe3d7l.jpg",
+    "backdrop": "/1wOu8rdvPxU1ObHi20VcRhfNpbo.jpg",
     "providers": [
       {
         "name": "Disney Plus",
@@ -483,7 +483,7 @@
     "releaseDate": "2014-03-20",
     "runtime": 128,
     "poster": "/14vWmCoZHXajYmtqSsswWpSOdrd.jpg",
-    "backdrop": "/aZBZtLCM90QHDCuZFR6oc4NXCWu.jpg",
+    "backdrop": "/5YAssBZnyFJ8uAUf6iWNH1o0MjO.jpg",
     "providers": [
       {
         "name": "Disney Plus",
@@ -1426,7 +1426,7 @@
     "overview": "Der mächtige Titan Thanos  hat es sich zur Aufgabe gemacht das halbe Universum auszulöschen. Um diesen perfiden Plan Realität werden zu lassen, benötigt er allerdings zuerst alle sechs Infinity-Steine, die ihm in Verbindung mit einem speziell gefertigten Handschuh, gottgleiche Kräfte verleihen. Da sich unglücklicherweise auch auf der Erde zwei dieser Steine befinden, betraut er seine treu ergebene Black Order mit deren Beschaffung. Sowohl die Avengers, als auch die Guardians of the Galaxy und Thor erfahren jedoch von Thanos' Plänen und stellen sich dem Schurken entgegen. Doch mit einen derart mächtigen Gegner hatte es bisher keiner von ihnen zu tun...",
     "releaseDate": "2018-04-25",
     "runtime": 150,
-    "poster": "/2hj7diAFcApL2YfWwjiYCuRI4WW.jpg",
+    "poster": "/lJGZlz0lGzd8nuplkkiLXG9yCbr.jpg",
     "backdrop": "/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
     "providers": [
       {
@@ -5855,8 +5855,17 @@
     "releaseDate": "2026-07-29",
     "runtime": 150,
     "poster": "/h2R2dPbIyjxXorGL6V8Mau01hJy.jpg",
-    "backdrop": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-    "providers": [],
+    "backdrop": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+      },
+      {
+        "name": "Netflix Standard with Ads",
+        "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+      }
+    ],
     "watchLink": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=DE"
   },
   "avengers-doomsday": {
@@ -5868,7 +5877,7 @@
     "overview": "Geliebte Helden aus drei unterschiedlichen Universen befinden sich auf einem tödlichen Kollisionskurs und sehen sich einer existenziellen Bedrohung gegenüber, wie sie sie noch nie zuvor erlebt haben.",
     "releaseDate": "2026-12-16",
     "runtime": 150,
-    "poster": "/cWXtJhrlruF8CeYuaBGE8vdj3Q9.jpg",
+    "poster": "/1zqWkLwC1zLBBBtIWzmkmWeMWnT.jpg",
     "backdrop": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
     "providers": [],
     "watchLink": null
