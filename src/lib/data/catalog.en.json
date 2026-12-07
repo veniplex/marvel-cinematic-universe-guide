@@ -225,8 +225,8 @@
         "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
       },
       {
-        "name": "Joyn",
-        "logo": "/fXtgvU410LTT6NjQ4ERdUzoUHQC.png"
+        "name": "Joyn Plus",
+        "logo": "/mjkfHoWsOku18fGjmYF5O1VXUrm.png"
       },
       {
         "name": "Kabel Eins Classics Amazon Channel",
@@ -301,6 +301,10 @@
       {
         "name": "Filmtastic",
         "logo": "/2yW0yfLSrWLaEMhE1kfHHq7OAbn.png"
+      },
+      {
+        "name": "CineMix+ Amazon Channel",
+        "logo": "/v4zffp54VJxTKLaL8bXJvG7DaBl.png"
       }
     ],
     "watchLink": "https://www.themoviedb.org/movie/1724-the-incredible-hulk/watch?locale=DE"
@@ -1237,7 +1241,7 @@
     "releaseDate": "2016-04-27",
     "runtime": 147,
     "poster": "/rAGiXaUfPzY7CDEyNKUofk3Kw2e.jpg",
-    "backdrop": "/7FWlcZq3r6525LWOcvO9kNWurN1.jpg",
+    "backdrop": "/wdwcOBMkt3zmPQuEMxB3FUtMio2.jpg",
     "providers": [
       {
         "name": "Disney Plus",
@@ -1643,6 +1647,10 @@
       {
         "name": "Disney Plus",
         "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+      },
+      {
+        "name": "NFL Game Pass Amazon Channel",
+        "logo": "/edA4NPGh1PLygKK6AEzBMGFxv1d.png"
       }
     ],
     "watchLink": "https://www.themoviedb.org/tv/91363-what-if/watch?locale=DE"
@@ -2401,7 +2409,7 @@
     "overview": "Super-Hero partners Scott Lang and Hope van Dyne, along with with Hope's parents Janet van Dyne and Hank Pym, and Scott's daughter Cassie Lang, find themselves exploring the Quantum Realm, interacting with strange new creatures and embarking on an adventure that will push them beyond the limits of what they thought possible.",
     "releaseDate": "2023-02-15",
     "runtime": 125,
-    "poster": "/qnqGbB22YJ7dSs4o6M7exTpNxPz.jpg",
+    "poster": "/14SLpyaZRyld83ERrxbjvD73D6Q.jpg",
     "backdrop": "/m8JTwHFwX7I7JY5fPe4SjqejWag.jpg",
     "providers": [
       {
@@ -5277,6 +5285,10 @@
       {
         "name": "Disney Plus",
         "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+      },
+      {
+        "name": "NFL Game Pass Amazon Channel",
+        "logo": "/edA4NPGh1PLygKK6AEzBMGFxv1d.png"
       }
     ],
     "watchLink": "https://www.themoviedb.org/tv/91363-what-if/watch?locale=DE"
@@ -5347,6 +5359,10 @@
       {
         "name": "Disney Plus",
         "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+      },
+      {
+        "name": "NFL Game Pass Amazon Channel",
+        "logo": "/edA4NPGh1PLygKK6AEzBMGFxv1d.png"
       }
     ],
     "watchLink": "https://www.themoviedb.org/tv/91363-what-if/watch?locale=DE"
@@ -5754,16 +5770,8 @@
         "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
       },
       {
-        "name": "WOW",
-        "logo": "/2o26YwA7tXQ7I6CSrMvO9Rj4oNi.png"
-      },
-      {
         "name": "Magenta TV+",
         "logo": "/2HcyGXRwSTh3DkgDwaF59AzACHu.png"
-      },
-      {
-        "name": "Wow Fiction Amazon Channel",
-        "logo": "/mIR4wc2DLEIbn9TbtemvoX4zb26.png"
       }
     ],
     "watchLink": "https://www.themoviedb.org/movie/526896-morbius/watch?locale=DE"
@@ -5876,8 +5884,8 @@
     "title": "Avengers: Doomsday",
     "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "releaseDate": "2026-12-16",
-    "runtime": 151,
-    "poster": "/1zqWkLwC1zLBBBtIWzmkmWeMWnT.jpg",
+    "runtime": 152,
+    "poster": "/zHTxblqPcqRpA93ex2Hj0RdpVBs.jpg",
     "backdrop": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
     "providers": [],
     "watchLink": null

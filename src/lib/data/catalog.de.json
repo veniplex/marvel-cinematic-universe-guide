@@ -225,8 +225,8 @@
         "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
       },
       {
-        "name": "Joyn",
-        "logo": "/fXtgvU410LTT6NjQ4ERdUzoUHQC.png"
+        "name": "Joyn Plus",
+        "logo": "/mjkfHoWsOku18fGjmYF5O1VXUrm.png"
       },
       {
         "name": "Kabel Eins Classics Amazon Channel",
@@ -301,6 +301,10 @@
       {
         "name": "Filmtastic",
         "logo": "/2yW0yfLSrWLaEMhE1kfHHq7OAbn.png"
+      },
+      {
+        "name": "CineMix+ Amazon Channel",
+        "logo": "/v4zffp54VJxTKLaL8bXJvG7DaBl.png"
       }
     ],
     "watchLink": "https://www.themoviedb.org/movie/1724-the-incredible-hulk/watch?locale=DE"
@@ -1237,7 +1241,7 @@
     "releaseDate": "2016-04-27",
     "runtime": 147,
     "poster": "/7iB1ow4vPLRJ9UOnIwvEFQwRHHr.jpg",
-    "backdrop": "/7FWlcZq3r6525LWOcvO9kNWurN1.jpg",
+    "backdrop": "/wdwcOBMkt3zmPQuEMxB3FUtMio2.jpg",
     "providers": [
       {
         "name": "Disney Plus",
@@ -1445,7 +1449,7 @@
     "overview": "Thanos hat also tatsächlich Wort gehalten, seinen Plan in die Tat umgesetzt und die Hälfte allen Lebens im Universum ausgelöscht. Die Avengers? Machtlos. Iron Man und Nebula sitzen auf dem Planeten Titan fest, während auf der Erde absolutes Chaos herrscht. Doch dann finden Captain America und die anderen überlebenden Helden auf der Erde heraus, dass Nick Fury vor den verheerenden Ereignissen gerade noch ein Notsignal absetzen konnte, um Verstärkung auf den Plan zu rufen. Die Superhelden-Gemeinschaft bekommt mit Captain Marvel kurzerhand tatkräftige Unterstützung im Kampf gegen ihren vermeintlich übermächtigen Widersacher. Und dann ist da auch noch Ant-Man, der wie aus dem Nichts auftaucht und sich der Truppe erneut anschließt, um die ganze Sache womöglich doch noch zu einem guten Ende zu bringen …",
     "releaseDate": "2019-04-24",
     "runtime": 181,
-    "poster": "/kXsysJ7PcKL64YcnEm5bQJhuwDt.jpg",
+    "poster": "/ibO8Pj0aA1nwj3Q9FMpMcYZkdCA.jpg",
     "backdrop": "/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
     "providers": [
       {
@@ -1643,6 +1647,10 @@
       {
         "name": "Disney Plus",
         "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+      },
+      {
+        "name": "NFL Game Pass Amazon Channel",
+        "logo": "/edA4NPGh1PLygKK6AEzBMGFxv1d.png"
       }
     ],
     "watchLink": "https://www.themoviedb.org/tv/91363-what-if/watch?locale=DE"
@@ -5277,6 +5285,10 @@
       {
         "name": "Disney Plus",
         "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+      },
+      {
+        "name": "NFL Game Pass Amazon Channel",
+        "logo": "/edA4NPGh1PLygKK6AEzBMGFxv1d.png"
       }
     ],
     "watchLink": "https://www.themoviedb.org/tv/91363-what-if/watch?locale=DE"
@@ -5347,6 +5359,10 @@
       {
         "name": "Disney Plus",
         "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+      },
+      {
+        "name": "NFL Game Pass Amazon Channel",
+        "logo": "/edA4NPGh1PLygKK6AEzBMGFxv1d.png"
       }
     ],
     "watchLink": "https://www.themoviedb.org/tv/91363-what-if/watch?locale=DE"
@@ -5754,16 +5770,8 @@
         "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
       },
       {
-        "name": "WOW",
-        "logo": "/2o26YwA7tXQ7I6CSrMvO9Rj4oNi.png"
-      },
-      {
         "name": "Magenta TV+",
         "logo": "/2HcyGXRwSTh3DkgDwaF59AzACHu.png"
-      },
-      {
-        "name": "Wow Fiction Amazon Channel",
-        "logo": "/mIR4wc2DLEIbn9TbtemvoX4zb26.png"
       }
     ],
     "watchLink": "https://www.themoviedb.org/movie/526896-morbius/watch?locale=DE"
@@ -5877,7 +5885,7 @@
     "overview": "Geliebte Helden aus drei unterschiedlichen Universen befinden sich auf einem tödlichen Kollisionskurs und sehen sich einer existenziellen Bedrohung gegenüber, wie sie sie noch nie zuvor erlebt haben.",
     "releaseDate": "2026-12-16",
     "runtime": 150,
-    "poster": "/1zqWkLwC1zLBBBtIWzmkmWeMWnT.jpg",
+    "poster": "/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
     "backdrop": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
     "providers": [],
     "watchLink": null
