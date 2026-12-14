@@ -229,16 +229,12 @@
         "logo": "/mjkfHoWsOku18fGjmYF5O1VXUrm.png"
       },
       {
-        "name": "Kabel Eins Classics Amazon Channel",
-        "logo": "/hrvDaV3Si6T5bCIlvL8GSJTcziw.png"
+        "name": "ProSieben Fun Amazon Channel",
+        "logo": "/krt5kSjG8y1xgZ1Usy9w8mUmaLq.png"
       },
       {
         "name": "Seven Entertainment Amazon Channel",
         "logo": "/iI1WY8inWiaUinlobTBnTKTcShC.png"
-      },
-      {
-        "name": "Magenta TV+",
-        "logo": "/2HcyGXRwSTh3DkgDwaF59AzACHu.png"
       }
     ],
     "watchLink": "https://www.themoviedb.org/movie/1726-iron-man/watch?locale=DE"
@@ -264,16 +260,12 @@
         "logo": "/mjkfHoWsOku18fGjmYF5O1VXUrm.png"
       },
       {
-        "name": "Kabel Eins Classics Amazon Channel",
-        "logo": "/hrvDaV3Si6T5bCIlvL8GSJTcziw.png"
+        "name": "ProSieben Fun Amazon Channel",
+        "logo": "/krt5kSjG8y1xgZ1Usy9w8mUmaLq.png"
       },
       {
         "name": "Seven Entertainment Amazon Channel",
         "logo": "/iI1WY8inWiaUinlobTBnTKTcShC.png"
-      },
-      {
-        "name": "Magenta TV+",
-        "logo": "/2HcyGXRwSTh3DkgDwaF59AzACHu.png"
       }
     ],
     "watchLink": "https://www.themoviedb.org/movie/10138-iron-man-2/watch?locale=DE"
@@ -425,16 +417,12 @@
         "logo": "/mjkfHoWsOku18fGjmYF5O1VXUrm.png"
       },
       {
-        "name": "Kabel Eins Classics Amazon Channel",
-        "logo": "/hrvDaV3Si6T5bCIlvL8GSJTcziw.png"
+        "name": "ProSieben Fun Amazon Channel",
+        "logo": "/krt5kSjG8y1xgZ1Usy9w8mUmaLq.png"
       },
       {
         "name": "Seven Entertainment Amazon Channel",
         "logo": "/iI1WY8inWiaUinlobTBnTKTcShC.png"
-      },
-      {
-        "name": "Magenta TV+",
-        "logo": "/2HcyGXRwSTh3DkgDwaF59AzACHu.png"
       }
     ],
     "watchLink": "https://www.themoviedb.org/movie/68721-iron-man-3/watch?locale=DE"
@@ -1799,7 +1787,7 @@
     "releaseDate": "2021-09-01",
     "runtime": 132,
     "poster": "/9f2Q0U3IOsLgrI2HkvldwSABZy5.jpg",
-    "backdrop": "/r7K6Xt0RX4Mw0cAbZVw5cyb1Tux.jpg",
+    "backdrop": "/zxWAv1A34kdYslBi4ekMDtgIGUt.jpg",
     "providers": [
       {
         "name": "Disney Plus",
@@ -1837,7 +1825,7 @@
     "releaseDate": "2019-06-28",
     "runtime": 129,
     "poster": "/4q2NNj4S5dG2RLF9CpXsej7yXl.jpg",
-    "backdrop": "/vamhMTvh9m9zFHDoR0v1nRtf6T4.jpg",
+    "backdrop": "/34jW8LvjRplM8Pv06cBFDpLlenR.jpg",
     "providers": [
       {
         "name": "Apple TV",
@@ -2206,7 +2194,7 @@
     "tmdbType": "movie",
     "title": "The Guardians of the Galaxy Holiday Special",
     "overview": "On a mission to make Christmas unforgettable for Quill, the Guardians head to Earth in search of the perfect present.",
-    "releaseDate": "2022-11-24",
+    "releaseDate": "2022-11-18",
     "runtime": 45,
     "poster": "/8dqXyslZ2hv49Oiob9UjlGSHSTR.jpg",
     "backdrop": "/rfnmMYuZ6EKOBvQLp2wqP21v7sI.jpg",
@@ -3003,7 +2991,7 @@
     "releaseDate": "2026-10-13",
     "runtime": null,
     "poster": "/xK27l5uwaVyZSlENWnmLlWwDQNS.jpg",
-    "backdrop": "/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
+    "backdrop": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
     "season": 1,
     "episodes": [
       {
@@ -3634,7 +3622,7 @@
     "releaseDate": "2017-03-17",
     "runtime": null,
     "poster": "/usGfoL4RfX15f1sQcX3Sgw4YRf4.jpg",
-    "backdrop": "/cuckn6IFp9OKu9H8AgD0iEANxhc.jpg",
+    "backdrop": "/s7yeIYeMhqaUy7zp4VgYPoEWZsU.jpg",
     "season": 1,
     "episodes": [
       {
@@ -4487,7 +4475,7 @@
     "releaseDate": "2018-09-07",
     "runtime": null,
     "poster": "/vXYvfCWvz5W0rErCpNIq09urhzW.jpg",
-    "backdrop": "/cuckn6IFp9OKu9H8AgD0iEANxhc.jpg",
+    "backdrop": "/s7yeIYeMhqaUy7zp4VgYPoEWZsU.jpg",
     "season": 2,
     "episodes": [
       {
@@ -5718,10 +5706,6 @@
       {
         "name": "RTL+ Max Amazon Channel",
         "logo": "/4a1AfcgwF3QeEmRkgbpFj3QZdJn.png"
-      },
-      {
-        "name": "Magenta TV+",
-        "logo": "/2HcyGXRwSTh3DkgDwaF59AzACHu.png"
       }
     ],
     "watchLink": "https://www.themoviedb.org/movie/335983-venom/watch?locale=DE"
@@ -5768,10 +5752,6 @@
       {
         "name": "Disney Plus",
         "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
-      },
-      {
-        "name": "Magenta TV+",
-        "logo": "/2HcyGXRwSTh3DkgDwaF59AzACHu.png"
       }
     ],
     "watchLink": "https://www.themoviedb.org/movie/526896-morbius/watch?locale=DE"
@@ -5788,14 +5768,6 @@
     "poster": "/rULWuutDcN5NvtiZi4FRPzRYWSh.jpg",
     "backdrop": "/pwGmXVKUgKN13psUjlhC9zBcq1o.jpg",
     "providers": [
-      {
-        "name": "Amazon Prime Video",
-        "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-      },
-      {
-        "name": "Amazon Prime Video with Ads",
-        "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
-      },
       {
         "name": "RTL+",
         "logo": "/er0P3HwuVruKgnOqF8CoNdAAPPD.png"
@@ -5863,7 +5835,7 @@
     "releaseDate": "2026-07-29",
     "runtime": 145,
     "poster": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-    "backdrop": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+    "backdrop": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
     "providers": [
       {
         "name": "Netflix",
@@ -5883,10 +5855,10 @@
     "tmdbType": "movie",
     "title": "Avengers: Doomsday",
     "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-    "releaseDate": "2026-12-16",
+    "releaseDate": "2026-12-15",
     "runtime": 152,
-    "poster": "/zHTxblqPcqRpA93ex2Hj0RdpVBs.jpg",
-    "backdrop": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+    "poster": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+    "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
     "providers": [],
     "watchLink": null
   },
