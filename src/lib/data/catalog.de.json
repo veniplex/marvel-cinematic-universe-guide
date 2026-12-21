@@ -456,7 +456,7 @@
     "releaseDate": "2013-10-30",
     "runtime": 112,
     "poster": "/7a3za75dP6UPviHXNKIxzZNEwyx.jpg",
-    "backdrop": "/5o88bbqcV5STn56jqOeovaaWbAE.jpg",
+    "backdrop": "/5QEOy0QEpad9QsXeMxuGHPXMale.jpg",
     "providers": [
       {
         "name": "Disney Plus",
@@ -1248,7 +1248,7 @@
     "releaseDate": "2018-02-13",
     "runtime": 134,
     "poster": "/l6y476RPWK35Y7zmiMPcih4uU7A.jpg",
-    "backdrop": "/b6ZJZHUdMEFECvGiDpJjlfUWela.jpg",
+    "backdrop": "/19Ed4XgjahPm4U8JT7SnntERIlt.jpg",
     "providers": [
       {
         "name": "Disney Plus",
@@ -1572,7 +1572,7 @@
     "overview": "„What If…?“ stellt das MCU auf den Kopf und lenkt die Handlung der Filme in eine ganz neue Richtung.",
     "releaseDate": "2021-08-11",
     "runtime": null,
-    "poster": "/lztz5XBMG1x6Y5ubz7CxfPFsAcW.jpg",
+    "poster": "/tOpGZLH334to80RVGB4H6Xu0X43.jpg",
     "backdrop": "/jnzoh5qoxRLFRIQAxnl6D3RStPC.jpg",
     "season": 1,
     "episodes": [
@@ -5290,7 +5290,7 @@
     "overview": "„What If…?“ stellt das MCU auf den Kopf und lenkt die Handlung der Filme in eine ganz neue Richtung.",
     "releaseDate": "2024-12-22",
     "runtime": null,
-    "poster": "/bbGeKXKoualYRYqvFYiv8fPZK0d.jpg",
+    "poster": "/fxeYn4Vvo5AZHkotzjQucF4gY2T.jpg",
     "backdrop": "/jnzoh5qoxRLFRIQAxnl6D3RStPC.jpg",
     "season": 3,
     "episodes": [
@@ -5723,10 +5723,6 @@
     "backdrop": "/eENEf62tMXbhyVvdcXlnQz2wcuT.jpg",
     "providers": [
       {
-        "name": "Disney Plus",
-        "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
-      },
-      {
         "name": "RTL+",
         "logo": "/er0P3HwuVruKgnOqF8CoNdAAPPD.png"
       },
@@ -5748,12 +5744,7 @@
     "runtime": 105,
     "poster": "/bSV2fyGY9ce6OfUV47xEJdNsQNY.jpg",
     "backdrop": "/jzWT0zd8U77fqWg5WgUfYaMzSFz.jpg",
-    "providers": [
-      {
-        "name": "Disney Plus",
-        "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
-      }
-    ],
+    "providers": [],
     "watchLink": "https://www.themoviedb.org/movie/526896-morbius/watch?locale=DE"
   },
   "madame-web": {
@@ -5835,7 +5826,7 @@
     "releaseDate": "2026-07-29",
     "runtime": 150,
     "poster": "/h2R2dPbIyjxXorGL6V8Mau01hJy.jpg",
-    "backdrop": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+    "backdrop": "/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg",
     "providers": [
       {
         "name": "Netflix",
@@ -5868,7 +5859,7 @@
     "imdbId": "tt21361444",
     "tmdbType": "movie",
     "title": "Avengers: Secret Wars",
-    "overview": "An upcoming film in Phase Six of the Marvel Cinematic Universe (MCU) and the finale of The Multiverse Saga.",
+    "overview": "An upcoming film in Phase Six of the Marvel Cinematic Universe (MCU) and the finale of The Multiverse Saga. TBA.",
     "releaseDate": "2027-12-15",
     "runtime": 0,
     "poster": "/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
