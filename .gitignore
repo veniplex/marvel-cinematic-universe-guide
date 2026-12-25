@@ -1,0 +1,12 @@
+node_modules
+.svelte-kit
+.vercel
+build
+dist
+.cache
+.env
+.env.*
+!.env.example
+# frühere Entwürfe
+strand
+ideen

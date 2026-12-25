@@ -1,0 +1,117 @@
+{
+ "overview": "Scientist Bruce Banner scours the planet for an antidote to the unbridled force of rage within him: the Hulk. But when the military masterminds who dream of exploiting his powers force him back to civilization, he finds himself coming face to face with a new, deadly foe.",
+ "imdb": "tt0800080",
+ "home": "https://www.marvel.com/movies/the-incredible-hulk",
+ "ratings": {
+  "imdb": "6.6",
+  "rt": "68",
+  "mc": "61"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Edward Norton",
+   "role": "Bruce Banner",
+   "pic": "8nytsqL59SFJTVYVrN72k6qkGgJ",
+   "who": "hulk"
+  },
+  {
+   "name": "Liv Tyler",
+   "role": "Betty Ross",
+   "pic": "hXFKqlOPVjtfBSPlmQwFnJvhvmU"
+  },
+  {
+   "name": "Tim Roth",
+   "role": "Emil Blonsky",
+   "pic": "qSizF2i9gz6c6DbAC5RoIq8sVqX"
+  },
+  {
+   "name": "William Hurt",
+   "role": "General 'Thunderbolt' Ross",
+   "pic": "j3mjmuHLBW4XQSw53C8Sh0Lh3ZQ"
+  },
+  {
+   "name": "Tim Blake Nelson",
+   "role": "Samuel Sterns",
+   "pic": "rWuTGiAMaaHIJ30eRkQS23LbRSW"
+  },
+  {
+   "name": "Ty Burrell",
+   "role": "Leonard",
+   "pic": "4dwlnG1dcEPAf2cjNsYbYJn5E8Y"
+  },
+  {
+   "name": "Christina Cabot",
+   "role": "Major Kathleen Sparr",
+   "pic": "h1vwbOfITSvDvDq8E9MVvWqMYSr"
+  },
+  {
+   "name": "Peter Mensah",
+   "role": "General Joe Greller",
+   "pic": "2MIJcPMn5JgtMKYaXmvxanoKAmD"
+  },
+  {
+   "name": "Lou Ferrigno",
+   "role": "Voice of The Incredible Hulk / Security Guard",
+   "pic": "obTtRrm8EbDzuiKpLjAd9s1i9v5"
+  },
+  {
+   "name": "Paul Soles",
+   "role": "Stanley",
+   "pic": "96fdxpuz3gUUMWhvpPQXrsiUGmh"
+  },
+  {
+   "name": "Débora Nascimento",
+   "role": "Martina",
+   "pic": "W0chjQKQbMRBe3WQTfPWUS6D4g"
+  },
+  {
+   "name": "Greg Bryk",
+   "role": "Commando",
+   "pic": "1I3SxKFvQSam6KOMT4j5f0nFxRg"
+  },
+  {
+   "name": "Chris Owens",
+   "role": "Commando",
+   "pic": "hT55s8UvUyzqzaf4Y7bXQgbjiY7"
+  },
+  {
+   "name": "Al Vrkljan",
+   "role": "Commando",
+   "pic": "xDIZmQ1FfHQKhXbXkV87coOOfy6"
+  }
+ ],
+ "by": [
+  "Louis Leterrier"
+ ],
+ "tagline": "You'll like him when he's angry.",
+ "genres": [
+  "Science Fiction",
+  "Action",
+  "Adventure"
+ ],
+ "trailer": "dz6eBeW19Lg",
+ "age": {
+  "DE": "16",
+  "US": "PG-13"
+ },
+ "mc": "movie/the-incredible-hulk",
+ "where": {
+  "DE": {
+   "on": [
+    "Filmtastic Amazon Channel",
+    "Joyn Plus",
+    "Filmtastic",
+    "CineMix+ Amazon Channel"
+   ],
+   "link": "https://www.themoviedb.org/movie/1724-the-incredible-hulk/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/1724-the-incredible-hulk/watch?locale=US"
+  }
+ },
+ "rt": "m/the_incredible_hulk"
+}

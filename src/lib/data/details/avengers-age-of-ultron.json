@@ -1,0 +1,143 @@
+{
+ "overview": "When Tony Stark tries to jumpstart a dormant peacekeeping program, things go awry and Earth’s Mightiest Heroes are put to the ultimate test as the fate of the planet hangs in the balance. As the villainous Ultron emerges, it is up to The Avengers to stop him from enacting his terrible plans, and soon uneasy alliances and unexpected action pave the way for an epic and unique global adventure.",
+ "imdb": "tt2395427",
+ "rt": "m/avengers_age_of_ultron",
+ "home": "https://www.marvel.com/movies/avengers-age-of-ultron",
+ "ratings": {
+  "imdb": "7.3",
+  "rt": "75",
+  "mc": "66"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Robert Downey Jr.",
+   "role": "Tony Stark / Iron Man",
+   "pic": "5qHNjhtjMD4YWH3UP0rm4tKwxCL",
+   "who": "iron-man",
+   "hero": "iron-man"
+  },
+  {
+   "name": "Chris Hemsworth",
+   "role": "Thor",
+   "pic": "piQGdoIQOF3C1EI5cbYZLAW1gfj",
+   "who": "thor",
+   "hero": "thor"
+  },
+  {
+   "name": "Mark Ruffalo",
+   "role": "Bruce Banner / Hulk",
+   "pic": "iYzEb3Aaz294F9QwXjqwNfXjLiG",
+   "who": "hulk",
+   "hero": "hulk"
+  },
+  {
+   "name": "Chris Evans",
+   "role": "Steve Rogers / Captain America",
+   "pic": "3bOGNsHlrswhyW79uvIHH1V43JI",
+   "who": "captain-america",
+   "hero": "captain-america"
+  },
+  {
+   "name": "Scarlett Johansson",
+   "role": "Natasha Romanoff / Black Widow",
+   "pic": "mjReG6rR7NPMEIWb1T4YWtV11ty",
+   "who": "black-widow",
+   "hero": "black-widow"
+  },
+  {
+   "name": "Jeremy Renner",
+   "role": "Clint Barton / Hawkeye",
+   "pic": "yB84D1neTYXfWBaV0QOE9RF2VCu",
+   "who": "hawkeye",
+   "hero": "hawkeye"
+  },
+  {
+   "name": "James Spader",
+   "role": "Ultron",
+   "pic": "3gurW3OgDOD4hcqDfgcqUnoNg34",
+   "who": "ultron",
+   "hero": "ultron"
+  },
+  {
+   "name": "Samuel L. Jackson",
+   "role": "Nick Fury",
+   "pic": "qdfRtvPCj51C9Uy5VEgjgj69JyV",
+   "who": "nick-fury",
+   "hero": "nick-fury"
+  },
+  {
+   "name": "Don Cheadle",
+   "role": "James Rhodes / War Machine",
+   "pic": "umhTmcVF26qZKEpSfG1ZNpcbs9D",
+   "who": "war-machine",
+   "hero": "war-machine"
+  },
+  {
+   "name": "Aaron Taylor-Johnson",
+   "role": "Pietro Maximoff / Quicksilver",
+   "pic": "pFtHhih2XEaFaD3qOFyQW6q83br"
+  },
+  {
+   "name": "Elizabeth Olsen",
+   "role": "Wanda Maximoff / Scarlet Witch",
+   "pic": "vXz0E5lQKZS1RnlmcHSGbdR0CzG",
+   "who": "scarlet-witch",
+   "hero": "scarlet-witch"
+  },
+  {
+   "name": "Paul Bettany",
+   "role": "Jarvis / Vision",
+   "pic": "awlH20l93cgHOIDPNP6FCnGuIJy",
+   "who": "vision",
+   "hero": "vision"
+  },
+  {
+   "name": "Cobie Smulders",
+   "role": "Maria Hill",
+   "pic": "klOl0L9mSV74DRgVRgaY7pUnVXm",
+   "who": "maria-hill"
+  },
+  {
+   "name": "Anthony Mackie",
+   "role": "Sam Wilson / The Falcon",
+   "pic": "vecvTm7SimizluJkyIwBxeLbvRm",
+   "who": "sam-wilson",
+   "hero": "sam-wilson"
+  }
+ ],
+ "by": [
+  "Joss Whedon"
+ ],
+ "tagline": "A new age has come.",
+ "genres": [
+  "Action",
+  "Adventure",
+  "Science Fiction"
+ ],
+ "trailer": "JAUoeqvedMo",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/avengers-age-of-ultron",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/99861-avengers-age-of-ultron/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus",
+    "Philo",
+    "Starz Amazon Channel",
+    "Starz",
+    "Starz Apple TV channel",
+    "Starz Roku Premium Channel"
+   ],
+   "link": "https://www.themoviedb.org/movie/99861-avengers-age-of-ultron/watch?locale=US"
+  }
+ }
+}

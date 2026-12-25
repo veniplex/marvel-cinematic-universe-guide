@@ -1,0 +1,152 @@
+{
+ "overview": "Follow the adventures of brave Wakandan warriors throughout history in this globe-trotting adventure, where they must carry out dangerous missions to retrieve Vibranium artifacts from the enemies of Wakanda. They are the Hatut Zaraze and this is their story.",
+ "imdb": "tt13968252",
+ "rt": "tv/eyes_of_wakanda",
+ "home": "https://www.disneyplus.com/browse/entity-8d16eb3d-b7e5-4c43-abda-a281be4d284a",
+ "ratings": {
+  "imdb": "6.2",
+  "rt": "92",
+  "mc": "71"
+ },
+ "episodes": [
+  {
+   "season": 1,
+   "number": 1,
+   "title": "Into the Lion's Den",
+   "date": "2025-08-01",
+   "min": 32,
+   "rating": "6.4",
+   "imdb": "tt14749248",
+   "about": "A former member of the Dora Milaje is sent to take down a rogue Wakandan known as The Lion.",
+   "still": "7Ex7F84z8fiJKC8X1juNYX3z1oM"
+  },
+  {
+   "season": 1,
+   "number": 2,
+   "title": "Legends and Lies",
+   "date": "2025-08-01",
+   "min": 32,
+   "rating": "6.6",
+   "imdb": "tt34376528",
+   "about": "Amidst the Trojan War, a soldier attempts to breach the city's defenses to retrieve an artifact.",
+   "still": "wjA5EoEmEfacfzrdcJ6JoyNqPFo"
+  },
+  {
+   "season": 1,
+   "number": 3,
+   "title": "Lost and Found",
+   "date": "2025-08-01",
+   "min": 31,
+   "rating": "6.6",
+   "imdb": "tt34376527",
+   "about": "A powerful stowaway infiltrates the Golden City and threatens the secrets kept within.",
+   "still": "lRKiS5NhEqquh19eySRWgaZU3Oe"
+  },
+  {
+   "season": 1,
+   "number": 4,
+   "title": "The Last Panther",
+   "date": "2025-08-01",
+   "min": 30,
+   "rating": "6.9",
+   "imdb": "tt34376529",
+   "about": "Two Wakandans must choose to complete their mission or defy their homeland and save their world.",
+   "still": "p7o7jgI2CVKnTS7DMKJ9vmFbzJw"
+  }
+ ],
+ "cast": [
+  {
+   "name": "Henri Lubatti",
+   "role": "Lion Guard 1",
+   "pic": "ufSV247nC0JOrGmOzIbqsLwUqbO"
+  },
+  {
+   "name": "Pej Vahdat",
+   "role": "Lion Guard 2",
+   "pic": "aFxI4rU0m2XuLHp9ZqAzuYMLIRQ"
+  },
+  {
+   "name": "Wally Hammond",
+   "role": "Lion Guard 3 / Guardian 1"
+  },
+  {
+   "name": "Charles Fathy",
+   "role": "Lion Guard 4 / Guardian 2",
+   "pic": "9Xj8isssKGMoMLtfVcaNXeiO6Q4"
+  },
+  {
+   "name": "Christie Bahna",
+   "role": "Lio Guard 5 / Young Woman"
+  },
+  {
+   "name": "Stephanie Hayes",
+   "role": "Shieldmaiden"
+  },
+  {
+   "name": "Shadon Meredith",
+   "role": "Samoan Warrior",
+   "pic": "8GBtVDUy2Uo8GvbAOkDs3HxTOuI"
+  },
+  {
+   "name": "Brent Mukai",
+   "role": "Ronin Swordsman",
+   "pic": "2i4RPM659pvrhtYG9Wr30OcEDqX"
+  },
+  {
+   "name": "Aidan Bristow",
+   "role": "Defender / Prisoner",
+   "pic": "ilCwCIuN3EDXn2UQYioa1oOpYlN"
+  },
+  {
+   "name": "Adam Michael Gold",
+   "role": "Achilles",
+   "pic": "8MNqU2IeoSojqrgVHPqLPf6LSxS"
+  },
+  {
+   "name": "Lynn Whitfield",
+   "role": "Older Noni",
+   "pic": "eZEXQw3N6bNYx5vJRUayhkTibjj"
+  },
+  {
+   "name": "Jason Konopisos-Alvarez",
+   "role": "Ferro",
+   "pic": "vWunN0rdthwvaX3FOj1tmQIMylD"
+  },
+  {
+   "name": "Kiff VandenHeuvel",
+   "role": "Odysseus / Nicos",
+   "pic": "5vf1cIWjqH3xgbHWPhyIIEKDgdN"
+  },
+  {
+   "name": "Yerman Gur",
+   "role": "Paris / Guard 2 / Trojan Watchman",
+   "pic": "bw6RWOCTVnkXVTBd09qyrn9Akrz"
+  }
+ ],
+ "tagline": "Every mission shapes a legacy.",
+ "genres": [
+  "Animation",
+  "Sci-Fi & Fantasy",
+  "Action & Adventure"
+ ],
+ "trailer": "ODHh6oe4MlE",
+ "age": {
+  "DE": "12",
+  "US": "TV-14"
+ },
+ "mc": "tv/eyes-of-wakanda",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/241388-eyes-of-wakanda/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/241388-eyes-of-wakanda/watch?locale=US"
+  }
+ }
+}

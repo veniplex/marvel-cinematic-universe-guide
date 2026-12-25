@@ -1,0 +1,133 @@
+{
+ "overview": "Peter Parker is unmasked and no longer able to separate his normal life from the high-stakes of being a super-hero. When he asks for help from Doctor Strange the stakes become even more dangerous, forcing him to discover what it truly means to be Spider-Man.",
+ "imdb": "tt10872600",
+ "rt": "m/spider_man_no_way_home",
+ "home": "https://www.sonypictures.com/movies/spidermannowayhome",
+ "ratings": {
+  "imdb": "8.1",
+  "rt": "93",
+  "mc": "71"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Tom Holland",
+   "role": "Peter Parker / Spider-Man",
+   "pic": "5OK84Wn1bIEIThFKcVoaN087mLj",
+   "who": "spider-man",
+   "hero": "spider-man"
+  },
+  {
+   "name": "Zendaya",
+   "role": "MJ",
+   "pic": "3WdOloHpjtjL96uVOhFRRCcYSwq"
+  },
+  {
+   "name": "Benedict Cumberbatch",
+   "role": "Doctor Strange",
+   "pic": "wz3MRiMmoz6b5X3oSzMRC9nLxY1",
+   "who": "doctor-strange",
+   "hero": "doctor-strange"
+  },
+  {
+   "name": "Jacob Batalon",
+   "role": "Ned Leeds",
+   "pic": "53YhaL4xw4Sb1ssoHkeSSBaO29c"
+  },
+  {
+   "name": "Jon Favreau",
+   "role": "Happy Hogan",
+   "pic": "8MtRRnEHaBSw8Ztdl8saXiw1egP",
+   "who": "happy-hogan",
+   "hero": "happy-hogan"
+  },
+  {
+   "name": "Jamie Foxx",
+   "role": "Max Dillon / Electro",
+   "pic": "zD8Nsy4Xrghp7WunwpCj5JKBPeU"
+  },
+  {
+   "name": "Willem Dafoe",
+   "role": "Norman Osborn / Green Goblin",
+   "pic": "ui8e4sgZAwMPi3hzEO53jyBJF9B",
+   "who": "green-goblin",
+   "hero": "green-goblin"
+  },
+  {
+   "name": "Alfred Molina",
+   "role": "Dr. Otto Octavius / Doc Ock",
+   "pic": "nJo91Czesn6z0d0pkfbDoVZY3sg",
+   "who": "doctor-octopus",
+   "hero": "doctor-octopus"
+  },
+  {
+   "name": "Benedict Wong",
+   "role": "Wong",
+   "pic": "yYfLyrC2CE6vBWSJfkpuVKL2POM",
+   "who": "wong",
+   "hero": "wong"
+  },
+  {
+   "name": "Tony Revolori",
+   "role": "Flash Thompson",
+   "pic": "tSF6XmXDikrKZbFUeoDnafXxKjT"
+  },
+  {
+   "name": "Marisa Tomei",
+   "role": "May Parker",
+   "pic": "fj6t3XEXFTfA3mxicQAK3uZDdow"
+  },
+  {
+   "name": "Andrew Garfield",
+   "role": "Peter Parker / Spider-Man",
+   "pic": "beO5YvbTjrr5yy8hW26KVDMSr35",
+   "who": "spider-man",
+   "hero": "spider-man"
+  },
+  {
+   "name": "Tobey Maguire",
+   "role": "Peter Parker / Spider-Man",
+   "pic": "s6PwSvq6gC7PGEjIku69tPbvR8M",
+   "who": "spider-man",
+   "hero": "spider-man"
+  },
+  {
+   "name": "Angourie Rice",
+   "role": "Betty Brant",
+   "pic": "iHZzyhvIYW9CSsMSLnxm9FsJohL"
+  }
+ ],
+ "by": [
+  "Jon Watts"
+ ],
+ "tagline": "Enter the Multiverse.",
+ "genres": [
+  "Action",
+  "Adventure",
+  "Science Fiction"
+ ],
+ "trailer": "1mTjfMFyPi8",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/spider-man-no-way-home",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/634649-spider-man-no-way-home/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus",
+    "fuboTV",
+    "YouTube TV",
+    "FXNow",
+    "Starz Apple TV channel"
+   ],
+   "link": "https://www.themoviedb.org/movie/634649-spider-man-no-way-home/watch?locale=US"
+  }
+ }
+}

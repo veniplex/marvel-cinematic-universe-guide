@@ -1,0 +1,108 @@
+{
+ "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+ "imdb": "tt21357150",
+ "home": "https://movies.disney.com/avengers-doomsday",
+ "ratings": {
+  "imdb": "6.7",
+  "mc": "38",
+  "rt": "39"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Robert Downey Jr.",
+   "role": "Victor von Doom",
+   "pic": "5qHNjhtjMD4YWH3UP0rm4tKwxCL",
+   "who": "doctor-doom",
+   "hero": "doctor-doom"
+  },
+  {
+   "name": "Chris Evans",
+   "role": "Steve Rogers",
+   "pic": "3bOGNsHlrswhyW79uvIHH1V43JI",
+   "who": "captain-america",
+   "hero": "captain-america"
+  },
+  {
+   "name": "Chris Hemsworth",
+   "role": "Thor",
+   "pic": "piQGdoIQOF3C1EI5cbYZLAW1gfj",
+   "who": "thor",
+   "hero": "thor"
+  },
+  {
+   "name": "Pedro Pascal",
+   "role": "Reed Richards / Mr. Fantastic",
+   "pic": "oKcMbVn0NJTNzQt0ClKKvVXkm60",
+   "who": "mister-fantastic",
+   "hero": "mister-fantastic"
+  },
+  {
+   "name": "Paul Rudd",
+   "role": "Scott Lang / Ant-Man",
+   "pic": "6jtwNOLKy0LdsRAKwZqgYMAfd5n",
+   "who": "ant-man",
+   "hero": "ant-man"
+  },
+  {
+   "name": "Anthony Mackie",
+   "role": "Sam Wilson / Captain America",
+   "pic": "vecvTm7SimizluJkyIwBxeLbvRm",
+   "who": "sam-wilson",
+   "hero": "sam-wilson"
+  },
+  {
+   "name": "Florence Pugh",
+   "role": "Yelena Belova",
+   "pic": "qqDsryavx9rwSMhDAxW6OC7oNQg",
+   "who": "yelena-belova",
+   "hero": "yelena-belova"
+  },
+  {
+   "name": "Vanessa Kirby",
+   "role": "Sue Storm / Invisible Woman",
+   "pic": "a8a9U00KL2JJkkekzhNnueIGKKF",
+   "who": "invisible-woman",
+   "hero": "invisible-woman"
+  },
+  {
+   "name": "Ebon Moss-Bachrach",
+   "role": "Ben Grimm / The Thing",
+   "pic": "bpynXAyo75U5c3nkPHAEGv37OXK",
+   "who": "the-thing",
+   "hero": "the-thing"
+  },
+  {
+   "name": "Wyatt Russell",
+   "role": "John Walker",
+   "pic": "zIldBzXdBWskPZB7x35G2hYEVDo",
+   "who": "john-walker",
+   "hero": "john-walker"
+  }
+ ],
+ "by": [
+  "Joe Russo",
+  "Anthony Russo"
+ ],
+ "tagline": "Meet your doom.",
+ "genres": [
+  "Science Fiction",
+  "Action",
+  "Adventure"
+ ],
+ "trailer": "Wb8Tq_HD4E8",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "rt": "m/avengers_doomsday",
+ "mc": "movie/avengers-doomsday",
+ "where": {
+  "DE": {
+   "on": []
+  },
+  "US": {
+   "on": []
+  }
+ }
+}

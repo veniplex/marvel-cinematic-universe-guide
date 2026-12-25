@@ -1,0 +1,125 @@
+{
+ "overview": "On a mission to make Christmas unforgettable for Quill, the Guardians head to Earth in search of the perfect present.",
+ "imdb": "tt13623136",
+ "rt": "m/the_guardians_of_the_galaxy_holiday_special",
+ "home": "https://www.disneyplus.com/browse/entity-1a15fe60-3236-4242-a699-a4e3392cf112",
+ "ratings": {
+  "imdb": "6.9",
+  "rt": "95",
+  "mc": "80"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Chris Pratt",
+   "role": "Peter Quill / Star-Lord",
+   "pic": "cRH6HPAQ98PlOwwEvhYO4CM9lwu",
+   "who": "star-lord",
+   "hero": "star-lord"
+  },
+  {
+   "name": "Dave Bautista",
+   "role": "Drax",
+   "pic": "snk6JiXOOoRjPtHU5VMoy6qbd32",
+   "who": "drax",
+   "hero": "drax"
+  },
+  {
+   "name": "Karen Gillan",
+   "role": "Nebula",
+   "pic": "qYx8CflXVq48nGKX1IJsDrAj0sT",
+   "who": "nebula",
+   "hero": "nebula"
+  },
+  {
+   "name": "Pom Klementieff",
+   "role": "Mantis",
+   "pic": "6Jih1fz178231Ne1eg3WNBQ9vnJ",
+   "who": "mantis",
+   "hero": "mantis"
+  },
+  {
+   "name": "Vin Diesel",
+   "role": "Groot",
+   "pic": "nZdVry7lnUkE24PnXakok9okvL4",
+   "who": "groot",
+   "hero": "groot"
+  },
+  {
+   "name": "Bradley Cooper",
+   "role": "Rocket",
+   "pic": "vRjKkbaH5ZARDnflEyVLY966J5I",
+   "who": "rocket",
+   "hero": "rocket"
+  },
+  {
+   "name": "Sean Gunn",
+   "role": "Kraglin",
+   "pic": "tiolBlPytndQVGHO9vLnBKWWenq"
+  },
+  {
+   "name": "Rhett Miller",
+   "role": "Bzermikitokolok",
+   "pic": "pu1pcZBbkq43qxECHi3YzbZfLnn"
+  },
+  {
+   "name": "Murry Hammond",
+   "role": "Alien Band (Kortolbookalia)",
+   "pic": "taacX0E5NrvN2aB9jM3934KdnMP"
+  },
+  {
+   "name": "Ken Bethea",
+   "role": "Alien Band (Sliyavastojoo)"
+  },
+  {
+   "name": "Philip Peeples",
+   "role": "Alien Band (Phloko)"
+  },
+  {
+   "name": "Michael Rooker",
+   "role": "Yondu",
+   "pic": "ngOuHNIAGrKyY1O7F0f9C5Q9ONg",
+   "who": "yondu",
+   "hero": "yondu"
+  },
+  {
+   "name": "Kevin Bacon",
+   "role": "Kevin Bacon",
+   "pic": "rjX2Oz3tCZMfSwOoIAyEhdtXnTE"
+  },
+  {
+   "name": "Luke Klein",
+   "role": "Young Peter Quill",
+   "pic": "t8EcepzLZIRkGsdZKTKelwtWkgr",
+   "who": "star-lord"
+  }
+ ],
+ "by": [
+  "James Gunn"
+ ],
+ "tagline": "The perfect present is a galaxy away.",
+ "genres": [
+  "Comedy",
+  "Science Fiction",
+  "Adventure"
+ ],
+ "trailer": "OYhFFQl4fLs",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/774752-the-guardians-of-the-galaxy-holiday-special/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/774752-the-guardians-of-the-galaxy-holiday-special/watch?locale=US"
+  }
+ }
+}

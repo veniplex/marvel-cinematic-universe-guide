@@ -1,0 +1,117 @@
+{
+ "overview": "Super-Hero partners Scott Lang and Hope van Dyne, along with with Hope's parents Janet van Dyne and Hank Pym, and Scott's daughter Cassie Lang, find themselves exploring the Quantum Realm, interacting with strange new creatures and embarking on an adventure that will push them beyond the limits of what they thought possible.",
+ "imdb": "tt10954600",
+ "rt": "m/ant_man_and_the_wasp_quantumania",
+ "home": "https://www.marvel.com/movies/ant-man-and-the-wasp-quantumania",
+ "ratings": {
+  "imdb": "6.0",
+  "rt": "46",
+  "mc": "48"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Paul Rudd",
+   "role": "Scott Lang / Ant-Man",
+   "pic": "6jtwNOLKy0LdsRAKwZqgYMAfd5n",
+   "who": "ant-man",
+   "hero": "ant-man"
+  },
+  {
+   "name": "Evangeline Lilly",
+   "role": "Hope Van Dyne / The Wasp",
+   "pic": "pJHX2jd7ytre3NQbF9nlyWUqxH3",
+   "who": "wasp",
+   "hero": "wasp"
+  },
+  {
+   "name": "Michael Douglas",
+   "role": "Dr. Hank Pym",
+   "pic": "kVYGPIZowzXLEQfAGUNOqKjAbBb"
+  },
+  {
+   "name": "Michelle Pfeiffer",
+   "role": "Janet Van Dyne",
+   "pic": "8qwNMFzmM3BxGKIj1iIqiHHBpx3"
+  },
+  {
+   "name": "Jonathan Majors",
+   "role": "Kang the Conqueror",
+   "pic": "nsxnMbkl9Lpc12AmYwKi9SmsJ7e"
+  },
+  {
+   "name": "Kathryn Newton",
+   "role": "Cassie Lang",
+   "pic": "3mos4oK6bps0uhQzW1L7nj5O0Gd"
+  },
+  {
+   "name": "Corey Stoll",
+   "role": "M.O.D.O.K.",
+   "pic": "2eMxKecTZBiS60gPUVWcimYgGDp"
+  },
+  {
+   "name": "Bill Murray",
+   "role": "Lord Krylar",
+   "pic": "nnCsJc9x3ZiG3AFyiyc3FPehppy"
+  },
+  {
+   "name": "Katy O'Brian",
+   "role": "Jentorra",
+   "pic": "b7i6dQrHhCYu4Z9bgaXO5U2hrgP"
+  },
+  {
+   "name": "William Jackson Harper",
+   "role": "Quaz",
+   "pic": "5Oy037YttIweiqNGaErkalNmH0G"
+  },
+  {
+   "name": "Jamie Andrew Cutler",
+   "role": "Xolum",
+   "pic": "xQnGZh5WGiD3LRAM47tMpU6eRZr"
+  },
+  {
+   "name": "David Dastmalchian",
+   "role": "Veb",
+   "pic": "eLafwcpL64CqzwjjSgKpO7Rv4ae"
+  },
+  {
+   "name": "Randall Park",
+   "role": "Jimmy Woo",
+   "pic": "u1QpbjVIKegk79DJG9HFmg9Ljv4"
+  },
+  {
+   "name": "Ross Mullan",
+   "role": "Axia Restaurant Maitre D'",
+   "pic": "zGMN6r58cOZMef3vLk8onxlOHwj"
+  }
+ ],
+ "by": [
+  "Peyton Reed"
+ ],
+ "tagline": "Witness the beginning of a new dynasty.",
+ "genres": [
+  "Action",
+  "Adventure",
+  "Science Fiction"
+ ],
+ "trailer": "5WfTEZJnv_8",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/ant-man-and-the-wasp-quantumania",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/640146-ant-man-and-the-wasp-quantumania/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/640146-ant-man-and-the-wasp-quantumania/watch?locale=US"
+  }
+ }
+}

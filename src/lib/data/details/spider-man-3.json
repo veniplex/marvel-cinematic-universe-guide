@@ -1,0 +1,127 @@
+{
+ "overview": "Peter Parker finally has the girl of his dreams, Mary Jane Watson, and New York City is in the throes of Spider-mania! But when a strange alien symbiote turns Spider-Man's suit black, his darkest demons come to light changing Spider-Man inside as well as out. Spider-Man is in for the fight of his life against a lethal mix of villains - the deadly Sandman, Venom, and the New Goblin - as well as the enemy within himself.",
+ "imdb": "tt0413300",
+ "home": "https://www.sonypictures.com/movies/spiderman3",
+ "ratings": {
+  "imdb": "6.3",
+  "rt": "62",
+  "mc": "59"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Tobey Maguire",
+   "role": "Spider-Man / Peter Parker",
+   "pic": "s6PwSvq6gC7PGEjIku69tPbvR8M",
+   "who": "spider-man",
+   "hero": "spider-man"
+  },
+  {
+   "name": "Kirsten Dunst",
+   "role": "Mary Jane Watson",
+   "pic": "yhLKGjuiMMdbGnFrR8AREkCZcVF"
+  },
+  {
+   "name": "James Franco",
+   "role": "New Goblin / Harry Osborn",
+   "pic": "bjmAntHGiibLZixH8nTNVBzaFQn"
+  },
+  {
+   "name": "Thomas Haden Church",
+   "role": "Sandman / Flint Marko",
+   "pic": "74NK9HCYvNafMggSp1PAK5Nwkpe"
+  },
+  {
+   "name": "Topher Grace",
+   "role": "Venom / Eddie Brock",
+   "pic": "89sF57Br5lq8nrepS7HLzJ41QD1",
+   "who": "venom",
+   "hero": "venom"
+  },
+  {
+   "name": "Bryce Dallas Howard",
+   "role": "Gwen Stacy",
+   "pic": "6yhDkPXythZavS6Wk57XQ2sg5AW"
+  },
+  {
+   "name": "Rosemary Harris",
+   "role": "May Parker",
+   "pic": "3Mu02enwaF8dFuT195f7esILXns"
+  },
+  {
+   "name": "J.K. Simmons",
+   "role": "J. Jonah Jameson",
+   "pic": "ScmKoJ9eiSUOthAt1PDNLi8Fkw",
+   "who": "j-jonah-jameson"
+  },
+  {
+   "name": "James Cromwell",
+   "role": "Captain Stacy",
+   "pic": "vpNQQbM5PtxsYmVm4oh79SGFyUK"
+  },
+  {
+   "name": "Dylan Baker",
+   "role": "Dr. Curt Connors",
+   "pic": "4mw6xj8Aj3ixjjeUj9pZdZPTbvz"
+  },
+  {
+   "name": "Theresa Russell",
+   "role": "Emma Marko",
+   "pic": "v0s86Nh5IMqYk5oazosuAwXAiO5"
+  },
+  {
+   "name": "Bill Nunn",
+   "role": "Joseph 'Robbie' Robertson",
+   "pic": "trxNvS6g5yvwbXzx2LK6JqutE5z"
+  },
+  {
+   "name": "Bruce Campbell",
+   "role": "Maître D'",
+   "pic": "p9335ljr7luOWsfwZSOlsIzFJKE"
+  },
+  {
+   "name": "Elizabeth Banks",
+   "role": "Miss Brant",
+   "pic": "wMDFt9PUdxJWBzTwixiBfNpeN89"
+  }
+ ],
+ "by": [
+  "Sam Raimi"
+ ],
+ "tagline": "The greatest battle lies within.",
+ "genres": [
+  "Action",
+  "Adventure",
+  "Science Fiction"
+ ],
+ "trailer": "e5wUilOeOmg",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "rt": "m/spiderman_3",
+ "mc": "movie/spider-man-3",
+ "where": {
+  "DE": {
+   "on": [],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store"
+   ],
+   "link": "https://www.themoviedb.org/movie/559-spider-man-3/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus",
+    "fuboTV",
+    "YouTube TV",
+    "FXNow"
+   ],
+   "link": "https://www.themoviedb.org/movie/559-spider-man-3/watch?locale=US"
+  }
+ }
+}

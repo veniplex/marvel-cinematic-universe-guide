@@ -1,0 +1,117 @@
+{
+ "overview": "Shang-Chi must confront the past he thought he left behind when he is drawn into the web of the mysterious Ten Rings organization.",
+ "imdb": "tt9376612",
+ "rt": "m/shang_chi_and_the_legend_of_the_ten_rings",
+ "home": "https://www.marvel.com/movies/shang-chi-and-the-legend-of-the-ten-rings",
+ "ratings": {
+  "imdb": "7.3",
+  "rt": "92",
+  "mc": "71"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Simu Liu",
+   "role": "Shaun / Shang-Chi",
+   "pic": "cCx2OghLj9KN73oyRZe92i2p3Ih",
+   "who": "shang-chi",
+   "hero": "shang-chi"
+  },
+  {
+   "name": "Tony Leung Chiu-wai",
+   "role": "Xu Wenwu",
+   "pic": "idGzkwbm0BiLdrrKfcXecFNXbDu"
+  },
+  {
+   "name": "Awkwafina",
+   "role": "Katy",
+   "pic": "l5AKkg3H1QhMuXmTTmq1EyjyiRb"
+  },
+  {
+   "name": "Ben Kingsley",
+   "role": "Trevor Slattery",
+   "pic": "vQtBqpF2HDdzbfXHDzR4u37i1Ac"
+  },
+  {
+   "name": "Zhang Meng'er",
+   "role": "Xialing",
+   "pic": "lOJ0EIjNybCDT6J3ZLMDnqpoDXD"
+  },
+  {
+   "name": "Fala Chen",
+   "role": "Li",
+   "pic": "nsucfzPlPHeYVXhIS2b8ZtKr4wJ"
+  },
+  {
+   "name": "Michelle Yeoh",
+   "role": "Ying Nan",
+   "pic": "klATAW2KEfV2Glm5uhWAhJWt2ip"
+  },
+  {
+   "name": "Yuen Wah",
+   "role": "Master Guang Bo",
+   "pic": "yMkMgs0tWlJXdTjYkiMcjvhYnRw"
+  },
+  {
+   "name": "Florian Munteanu",
+   "role": "Razor Fist",
+   "pic": "lE26A169mjuwW5x0zx2wW9Q9o2w"
+  },
+  {
+   "name": "Andy Le",
+   "role": "Death Dealer",
+   "pic": "46hI8q3ufjUsYZ3rSTYP8AnOvRc"
+  },
+  {
+   "name": "Paul He",
+   "role": "Chancellor Hui",
+   "pic": "uTFu9bgW3Q8XcgII2iXoAgRXovY"
+  },
+  {
+   "name": "Jayden Tianyi Zhang",
+   "role": "Young Shang-Chi",
+   "pic": "sn7aVeh4Av1ETcVvy9hLOlvpP0",
+   "who": "shang-chi"
+  },
+  {
+   "name": "Elodie Fong",
+   "role": "Young Xialing",
+   "pic": "hSVUbKxEGPdA7ZjGXyTbScJgtSW"
+  },
+  {
+   "name": "Arnold Sun",
+   "role": "Teen Shang-Chi",
+   "pic": "eGiLC3QRUJTuemp3ziG9EPHe623",
+   "who": "shang-chi"
+  }
+ ],
+ "by": [
+  "Destin Daniel Cretton"
+ ],
+ "tagline": "You can't outrun your destiny.",
+ "genres": [
+  "Action",
+  "Adventure",
+  "Fantasy"
+ ],
+ "trailer": "8YjFbMbfXaQ",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/shang-chi-and-the-legend-of-the-ten-rings",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/566525-shang-chi-and-the-legend-of-the-ten-rings/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/566525-shang-chi-and-the-legend-of-the-ten-rings/watch?locale=US"
+  }
+ }
+}

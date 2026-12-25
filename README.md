@@ -1,0 +1,63 @@
+# MCU Timeline
+
+All 149 Marvel films, series, specials and shorts on one timeline, in story order or release order, with watch tracking. 15 of them are announced and still to come.
+
+Built with SvelteKit 3, Svelte 5, Vite 8, TypeScript 7 and Firebase 13. Every page is prerendered.
+
+```
+npm install
+npm run dev       # http://localhost:4190
+npm run check     # types
+npm test          # data, progress and account sync
+npm run build
+```
+
+## Going online
+
+1. Fill in `.env` from `.env.example` (on Vercel: project settings, Environment Variables). The operator's name, address and email appear in the legal notice and the privacy policy.
+2. `npm run release:check` says what is still missing.
+3. Add the TMDB and OMDb keys as GitHub secrets `TMDB_API_KEY` and `OMDB_API_KEY` for the automatic updates.
+4. Firebase console: the address must be under Authentication > Settings > Authorized domains.
+
+Put it online under the address of the earlier version and nobody notices the change: accounts, sign-ins and the chosen order carry over, and the new service worker replaces the old one.
+
+## Data
+
+`.github/workflows/update-data.yml` refreshes ratings every day and everything else on Mondays, runs the tests and commits. By hand:
+
+```
+npm run update:ratings   # IMDb, Rotten Tomatoes, Metacritic
+npm run update:data      # dates, episodes, running times, age ratings, streaming services, trailers
+npm run check:links      # opens every link and checks that it leads to the right title
+```
+
+A failed answer never removes a known value, and a finished season never changes its number of episodes. Countries with streaming links are listed in `src/lib/region.ts`.
+
+New title: add a line to `titles.json` in story order, its universe and arcs to `universes.ts`, its poster to `.cache/posters/<id>.jpg`, then `npm run update:data`, `npm run add -- <id>`, `node scripts/characters.ts`, `node scripts/cards.ts`, `python scripts/images.py`, `python scripts/people.py`. A date may be a day, a month (`2027-10`) or a year (`2028`).
+
+## Accounts
+
+Copy `.env.example` to `.env` and fill in the Firebase web config. Without it the app works fully, but only saves on the device.
+
+- Sign-in: Google and GitHub. New hosts must be added in the Firebase console under Authentication > Settings > Authorized domains.
+- `users/{uid}/watched/{unit}`: one document per watched title or episode, same keys as mcu.guide.
+- `users/{uid}`: `sortMode`, `ratings`, `skipped`; accounts of the earlier version also hold `locale`, `theme` and `filters`, which stay untouched. Rules: `firestore.rules`.
+
+`SITE_URL` sets the address used in share images (on Vercel the production address is used).
+
+## Where things are
+
+- `src/lib/titles.ts`: data, both orders, phases, search
+- `src/lib/universes.ts`: universes and story arcs
+- `src/lib/strands.ts`: placement of the titles and drawing of the strands
+- `src/lib/view.svelte.ts`: filters and settings, saved on this device only
+- `src/lib/stats.ts`: time left, badges, what a title builds on
+- `src/lib/progress.svelte.ts`, `sync.ts`, `account.svelte.ts`: progress on the device and in the account
+- `src/lib/data/`: titles and one file of details per title
+- `scripts/images.py`: builds pictures and icons
+- `scripts/tmdb.ts`, then `characters.ts`, then `people.py`: cast, credits, episode texts, characters and their pictures (needs a TMDB key: `npm run add`)
+- `scripts/heroes.json`: which poster each character picture is cut from, picked by hand. `heroes.py` builds the pictures, `cards.ts` links them to the cast and collects what cards and search need (`scripts/heroes.ts` fetches small posters to pick from)
+
+## License
+
+Non-commercial, attribution required, see `LICENSE`. Unofficial fan project. Images and data from TMDB, not endorsed or certified by TMDB.

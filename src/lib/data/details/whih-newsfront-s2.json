@@ -1,0 +1,119 @@
+{
+ "overview": "WHIH Newsfront is a television program presented by Christine Everhart in the WHIH World News network, informing about major events from political, scientific, and entertainment news, in the Marvel Cinematic Universe.",
+ "ratings": {
+  "imdb": "6.4"
+ },
+ "episodes": [
+  {
+   "season": 2,
+   "number": 1,
+   "title": "AVENGERS IMPACT: A WHIH Newsfront Special Report",
+   "date": "2016-04-22",
+   "min": 3,
+   "about": "The Avengers have saved our world… but at what cost? WHIH Newsfront returns with a special report. Join Christine Everhart and political correspondent Will Adams as they investigate “The World the Hero Leaves Behind.”",
+   "imdb": "tt5657054",
+   "still": "xGKvlBgcz2z9B0NZW5dl57CobCu",
+   "rating": "6.2"
+  },
+  {
+   "season": 2,
+   "number": 2,
+   "title": "WHIH Newsfront: The Cost of Saving The World",
+   "date": "2016-04-26",
+   "min": 2,
+   "about": "Join Christine Everhart and political correspondent Will Adams as they ask viewers who should be responsible for all of the cost associated with the clean up and rebuilding process. WHIH Newsfront: Who Should Pay for Avengers Damage?",
+   "imdb": "tt5666168",
+   "still": "8YvyP8d7iUqfMpQVpazcVg8TWRL",
+   "rating": "6.1"
+  },
+  {
+   "season": 2,
+   "number": 3,
+   "title": "WHIH Newsfront: The Avengers and The White House",
+   "date": "2016-04-28",
+   "min": 3,
+   "about": "Join WHIH Newsfront as host Christine Everhart and political correspondent Will Adams debate the Avengers and the role that the White House and President Ellis should play.",
+   "imdb": "tt5673162",
+   "still": "tr0xgog8nFUyXSHcvJdxqD76XfF",
+   "rating": "6.2"
+  },
+  {
+   "season": 2,
+   "number": 4,
+   "title": "WHIH Newsfront Exclusive: President Ellis Discusses the Avengers",
+   "date": "2016-05-03",
+   "min": 3,
+   "about": "WHIH Newsfront lands an exclusive interview with President Ellis. Join as Christine Everhart and political correspondent Will Adams ask him about nominating Thaddeus Ross as Secretary of State plus his thoughts on regulating the Avengers.",
+   "imdb": "tt5688614",
+   "still": "6T9A5kSnj6W95ukAKuz3Bi8cuRZ",
+   "rating": "6.3"
+  },
+  {
+   "season": 2,
+   "number": 5,
+   "title": "WHIH Breaking News: Attack In Lagos",
+   "date": "2016-05-03",
+   "min": 3,
+   "about": "WHIH Newsfront goes live with breaking news of an attack in Lagos, Nigeria. Reports of Avengers on the scene are among other details explored by Christine Everhart, political correspondent Will Adams, and field reporter Jackson Norris.",
+   "imdb": "tt5688622",
+   "still": "uQwWjfj1RT6Ukqap59tHKbGhnJW",
+   "rating": "6.3"
+  }
+ ],
+ "imdb": "tt5296048",
+ "cast": [
+  {
+   "name": "Leslie Bibb",
+   "role": "Christine Everhart",
+   "pic": "g3a1O9lOTZvrwQupUtg4Fc3CdTd"
+  },
+  {
+   "name": "Al Madrigal",
+   "role": "Will Adams",
+   "pic": "p4vN80EGGlzLb5J7G8Ss3n9K2pc"
+  },
+  {
+   "name": "Chris Evans",
+   "role": "Steve Rogers / Captain America",
+   "pic": "3bOGNsHlrswhyW79uvIHH1V43JI"
+  },
+  {
+   "name": "Scarlett Johansson",
+   "role": "Natasha Romanoff / Black Widow",
+   "pic": "mjReG6rR7NPMEIWb1T4YWtV11ty"
+  },
+  {
+   "name": "William Sadler",
+   "role": "President Ellis",
+   "pic": "rWeb2kjYCA7V9MC9kRwRpm57YoY"
+  },
+  {
+   "name": "Jeremy Renner",
+   "role": "Clint Barton / Hawkeye",
+   "pic": "yB84D1neTYXfWBaV0QOE9RF2VCu"
+  },
+  {
+   "name": "AJ Bowen",
+   "role": "Jackson Norris",
+   "pic": "fGSSDkxLOkaUNj1VLHEg6ZPi3Jw"
+  },
+  {
+   "name": "Frank Grillo",
+   "role": "Brock Rumlow / Crossbones",
+   "pic": "kuEco4vo1xrsM8DyrNSZUEi593P"
+  }
+ ],
+ "genres": [
+  "Sci-Fi & Fantasy",
+  "Drama",
+  "News"
+ ],
+ "where": {
+  "DE": {
+   "on": []
+  },
+  "US": {
+   "on": []
+  }
+ }
+}

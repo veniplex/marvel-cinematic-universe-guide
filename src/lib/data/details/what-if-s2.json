@@ -1,0 +1,230 @@
+{
+ "overview": "Season two continues the journey as The Watcher guides viewers through the vast multiverse, introducing brand new and familiar faces throughout the MCU.",
+ "imdb": "tt10168312",
+ "home": "https://www.disneyplus.com/series/what-if/7672ZVj1ZxU9",
+ "ratings": {
+  "imdb": "7.3",
+  "rt": "88",
+  "mc": "79"
+ },
+ "episodes": [
+  {
+   "season": 2,
+   "number": 1,
+   "title": "What If... Nebula Joined the Nova Corps?",
+   "date": "2023-12-22",
+   "min": 31,
+   "rating": "6.9",
+   "imdb": "tt14169970",
+   "about": "When Nebula is recruited to join the Nova Corps, she sets out to prove her detective skills.",
+   "still": "pHHiyoMJ4IVDc5yaXZqncHYXEPS"
+  },
+  {
+   "season": 2,
+   "number": 2,
+   "title": "What If... Peter Quill Attacked Earth's Mightiest Heroes?",
+   "date": "2023-12-23",
+   "min": 32,
+   "rating": "7.2",
+   "imdb": "tt15090982",
+   "about": "When Ego and a young Peter Quill threaten Earth in 1988, Howard Stark and Peggy Carter form a team.",
+   "still": "tz2oyQYhK0R7cqmKaoq13yF0RYV"
+  },
+  {
+   "season": 2,
+   "number": 3,
+   "title": "What If... Happy Hogan Saved Christmas?",
+   "date": "2023-12-24",
+   "min": 29,
+   "rating": "6.6",
+   "imdb": "tt15167138",
+   "about": "When Avengers Tower is attacked during the holiday party, Happy Hogan must prove his hero chops.",
+   "still": "s17s4ZOi2apvDSKKiCbcGvzNANe"
+  },
+  {
+   "season": 2,
+   "number": 4,
+   "title": "What If... Iron Man Crashed Into the Grandmaster?",
+   "date": "2023-12-25",
+   "min": 34,
+   "rating": "7.1",
+   "imdb": "tt15167142",
+   "about": "Tony Stark challenges The Grandmaster, leading to a grand prix-turned-demolition-derby death match.",
+   "still": "pMCetlIB9hU6KxQEqgWIllgtFIG"
+  },
+  {
+   "season": 2,
+   "number": 5,
+   "title": "What If... Captain Carter Fought the Hydra Stomper?",
+   "date": "2023-12-26",
+   "min": 33,
+   "rating": "7.1",
+   "imdb": "tt15167144",
+   "about": "Captain Carter's mission to save Steve Rogers sets her on a collision course with new enemies.",
+   "still": "1mD443vygJASVG4AgLYR9hWdydQ"
+  },
+  {
+   "season": 2,
+   "number": 6,
+   "title": "What If... Kahhori Reshaped the World?",
+   "date": "2023-12-27",
+   "min": 34,
+   "rating": "7.4",
+   "imdb": "tt15167146",
+   "about": "A Mohawk woman ventures into the waters of the Forbidden Lake to help save her people.",
+   "still": "iEhmff3xSEPvIXxfLXSEYDBwCpP"
+  },
+  {
+   "season": 2,
+   "number": 7,
+   "title": "What If... Hela Found the Ten Rings?",
+   "date": "2023-12-28",
+   "min": 31,
+   "rating": "7.7",
+   "imdb": "tt15167148",
+   "about": "Hela—stripped of her powers and banished to Earth—comes across a new source of power: the Ten Rings.",
+   "still": "eoEIhRYK4uMHHvtJZgxfDc4dxwO"
+  },
+  {
+   "season": 2,
+   "number": 8,
+   "title": "What If... The Avengers Assembled in 1602?",
+   "date": "2023-12-29",
+   "min": 32,
+   "rating": "7.7",
+   "imdb": "tt15167150",
+   "about": "Captain Carter tries to undo the anomaly that strands familiar heroes and villains in the year 1602.",
+   "still": "p7LKWkMmZ66dlmJZ3Vl0gXGN2tE"
+  },
+  {
+   "season": 2,
+   "number": 9,
+   "title": "What If... Strange Supreme Intervened?",
+   "date": "2023-12-30",
+   "min": 33,
+   "rating": "7.3",
+   "imdb": "tt15167152",
+   "about": "Captain Carter discovers the greatest threat to all existence may be closer than she realizes.",
+   "still": "j5ZvdoMGyrYOun2UJ959b8JnZiK"
+  }
+ ],
+ "cast": [
+  {
+   "name": "Jeffrey Wright",
+   "role": "The Watcher",
+   "pic": "yGcuHGW4glqRpOPxgiCvjcren7F"
+  },
+  {
+   "name": "Hayley Atwell",
+   "role": "Peggy Carter / Captain Carter / Peggy Carter",
+   "pic": "nFgUcsA4j2NnMRLLtOLPahSXtPo",
+   "who": "peggy-carter",
+   "hero": "peggy-carter"
+  },
+  {
+   "name": "Josh Keaton",
+   "role": "Steve Rogers / Captain America / Steve Rogers / The Hydra Stomper",
+   "pic": "9ss2EXbN0VarF1tM2Qotwxy6fJs",
+   "who": "captain-america",
+   "hero": "captain-america"
+  },
+  {
+   "name": "Sebastian Stan",
+   "role": "Bucky Barnes / Bucky Barnes / The Winter Soldier",
+   "pic": "v20RLWst39klatsqUgSrwHxhwee",
+   "who": "bucky-barnes",
+   "hero": "bucky-barnes"
+  },
+  {
+   "name": "Benedict Cumberbatch",
+   "role": "Doctor Strange / Strange Supreme / Demon Strange",
+   "pic": "wz3MRiMmoz6b5X3oSzMRC9nLxY1",
+   "who": "doctor-strange",
+   "hero": "doctor-strange"
+  },
+  {
+   "name": "Lake Bell",
+   "role": "Natasha Romanoff / Black Widow / Natasha Romanoff",
+   "pic": "sITVdq39jtR1l3VohWYDyxorx1v",
+   "who": "black-widow",
+   "hero": "black-widow"
+  },
+  {
+   "name": "Mick Wingert",
+   "role": "Tony Stark / Iron Man / Tony Stark",
+   "pic": "2Apga68BihekhCSPHNk5pXqC5Gq",
+   "who": "iron-man",
+   "hero": "iron-man"
+  },
+  {
+   "name": "Chris Hemsworth",
+   "role": "Thor / King Thor Odinson",
+   "pic": "piQGdoIQOF3C1EI5cbYZLAW1gfj",
+   "who": "thor",
+   "hero": "thor"
+  },
+  {
+   "name": "Taika Waititi",
+   "role": "Korg",
+   "pic": "ww6L2ksfJNMbuiIdDuvVKndUHsv"
+  },
+  {
+   "name": "Clancy Brown",
+   "role": "Surtur",
+   "pic": "1JeBRNG7VS7r64V9lOvej9bZXW5"
+  },
+  {
+   "name": "Mark Ruffalo",
+   "role": "Bruce Banner / Hulk / Bruce Banner",
+   "pic": "iYzEb3Aaz294F9QwXjqwNfXjLiG",
+   "who": "hulk",
+   "hero": "hulk"
+  },
+  {
+   "name": "Samuel L. Jackson",
+   "role": "Nick Fury / Sir Fury",
+   "pic": "qdfRtvPCj51C9Uy5VEgjgj69JyV",
+   "who": "nick-fury",
+   "hero": "nick-fury"
+  },
+  {
+   "name": "Elizabeth Olsen",
+   "role": "Wanda-Merlin",
+   "pic": "vXz0E5lQKZS1RnlmcHSGbdR0CzG"
+  },
+  {
+   "name": "Devery Jacobs",
+   "role": "Kahhori",
+   "pic": "74QH7KCW6ZI2ekIYYCV4NyGet4X"
+  }
+ ],
+ "tagline": "One question changes everything.",
+ "genres": [
+  "Animation",
+  "Action & Adventure",
+  "Sci-Fi & Fantasy"
+ ],
+ "trailer": "TiEVqZ2Bc_c",
+ "age": {
+  "DE": "12",
+  "US": "TV-14"
+ },
+ "mc": "tv/marvels-what-if",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus",
+    "NFL Game Pass Amazon Channel"
+   ],
+   "link": "https://www.themoviedb.org/tv/91363-what-if/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus",
+    "PBS"
+   ],
+   "link": "https://www.themoviedb.org/tv/91363-what-if/watch?locale=US"
+  }
+ },
+ "rt": "tv/what_if_"
+}

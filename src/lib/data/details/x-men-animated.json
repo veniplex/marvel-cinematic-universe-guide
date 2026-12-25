@@ -1,0 +1,963 @@
+{
+ "overview": "The X-Men are an elite team of mutants, genetically gifted human beings with superpowers, sworn to fight for mutant rights against hostile Government agencies, whilst at the same time protecting mankind from mutant supremacist Magneto who seeks to destroy the human race in return for the atrocities committed against mutant kind.",
+ "imdb": "tt0103584",
+ "home": "https://www.disneyplus.com/browse/entity-e9f59c82-de76-4a18-a849-192532ff9b2d",
+ "ratings": {
+  "imdb": "8.4"
+ },
+ "episodes": [
+  {
+   "season": 1,
+   "number": 1,
+   "title": "Night of the Sentinels (1)",
+   "date": "1992-10-31",
+   "min": 21,
+   "about": "A young teenager has been rejecting her mutant powers ever since she discovered them. But when giant robots track her down, it's up to the X-Men to save her.",
+   "still": "oEJsoVud4VR9nJoKZkrZJqKoHRz",
+   "imdb": "tt0751323",
+   "rating": "7.4"
+  },
+  {
+   "season": 1,
+   "number": 2,
+   "title": "Night of the Sentinels (2)",
+   "date": "1992-11-07",
+   "min": 20,
+   "about": "Breaking into the Mutant Control Agency's headquarters to destroy the registration files on mutants, the X-Men lose two of their members against the Sentinels, but eventually gain another.",
+   "still": "4fjFVPi2oNeqHRHfHePgXGxAxQq",
+   "imdb": "tt0751324",
+   "rating": "7.6"
+  },
+  {
+   "season": 1,
+   "number": 3,
+   "title": "Enter Magneto",
+   "date": "1992-11-27",
+   "min": 20,
+   "about": "As the Beast faces an arraignment in court before a mutant-hating public, the X-Men unwillingly take in an old enemy of Wolverine's. Magneto, an old friend turned enemy of Professor Xavier's, attacks a military base in an attempt to unite mutants against humanity.",
+   "still": "kGMbi3bYyHWwDEnXoH5cWt7ttEl",
+   "imdb": "tt0751315",
+   "rating": "7.6"
+  },
+  {
+   "season": 1,
+   "number": 4,
+   "title": "Deadly Reunions",
+   "date": "1993-01-23",
+   "min": 20,
+   "about": "Magneto & Professor Xavier come face to face for the first time in years amid an exploding factory, while Sabretooth & Wolverine face off in the mansion.",
+   "still": "bPl92ahFSGyM5Yo9tmEJGu4JUKt",
+   "imdb": "tt0751313",
+   "rating": "7.5"
+  },
+  {
+   "season": 1,
+   "number": 5,
+   "title": "Captive Hearts",
+   "date": "1993-01-30",
+   "min": 20,
+   "about": "Wolverine must overcome his feelings for Jean, and Storm must overcome her crippling claustrophobia, when the team journeys into the sewer to rescue Jean Grey & Cyclops from a race of hideously deformed mutants known as Morlocks, and their leader Callisto, who wants to make Scott her king.",
+   "still": "aW6wHZvi0XbKlUOgEpsyWCGFu2x",
+   "imdb": "tt0751306",
+   "rating": "7.1"
+  },
+  {
+   "season": 1,
+   "number": 6,
+   "title": "Cold Vengeance",
+   "date": "1993-02-06",
+   "min": 20,
+   "about": "Having left the X-Men to seek peace in the arctic, Wolverine instead finds himself battling Sabretooth for the safety of an Inuit tribe. Storm, Gambit, and Jubilee investigate an island resort which welcomes mutants, and might be too good to be true.",
+   "still": "2ljC1ocgvI24QZSf5K70RF5BPZ3",
+   "imdb": "tt0751308",
+   "rating": "7.5"
+  },
+  {
+   "season": 1,
+   "number": 7,
+   "title": "Slave Island",
+   "date": "1993-02-13",
+   "min": 20,
+   "about": "Gambit, Storm, and Jubilee become slave labor on the island resort of Genosha, along with other mutants, forced to help build the new power source for a Sentinel factory. They're given aide in escaping by a mysterious mercenary named Cable.",
+   "still": "cFOfTd4p5u8pGYbKSkp1czQOD05",
+   "imdb": "tt0751340",
+   "rating": "7.5"
+  },
+  {
+   "season": 1,
+   "number": 8,
+   "title": "The Unstoppable Juggernaut",
+   "date": "1993-02-20",
+   "min": 20,
+   "about": "The X-Men return from Genosha, finding the home destroyed, and Professor Xavier missing. They suspect a super-strong Russian mutant named Colossus, but the real culprit turns out to be someone more human, far tougher, and with deeper ties to the Professor.",
+   "still": "cr7rMrs9EDmit7E9PpQ4tOkT392",
+   "imdb": "tt0751347",
+   "rating": "7.6"
+  },
+  {
+   "season": 1,
+   "number": 9,
+   "title": "The Cure",
+   "date": "1993-02-27",
+   "min": 20,
+   "about": "Rogue seeks a scientist who claims to be able to \"cure\" any mutant of their powers, unaware that neither he, nor his process, are what they appear to be.",
+   "still": "aZBWfr3CDSOat28fFuKeYD3HtDo",
+   "imdb": "tt0751343",
+   "rating": "7.5"
+  },
+  {
+   "season": 1,
+   "number": 10,
+   "title": "Come the Apocalypse",
+   "date": "1993-03-06",
+   "min": 20,
+   "about": "An ancient and immensely powerful mutant, known as Apocalypse, creates four Horsemen to help usher in a new world where survival of the fittest reigns.",
+   "still": "cFQiax6CSCOT6FsPwlE8PsCI7cO",
+   "imdb": "tt0751309",
+   "rating": "7.8"
+  },
+  {
+   "season": 1,
+   "number": 11,
+   "title": "Days of Future Past (1)",
+   "date": "1993-03-13",
+   "min": 20,
+   "about": "A mutant from more than half a century into the future, named Bishop, arrives in the present, attempting to change history for the better, by stopping an X-Man from committing an assassination. But between being chased by a future breed of Sentinel, and the details of his mission being fuzzy, he's got his work cut out for him.",
+   "still": "411rrtnR9VXrYWGHRphoBN4znY4",
+   "imdb": "tt0751311",
+   "rating": "8.4"
+  },
+  {
+   "season": 1,
+   "number": 12,
+   "title": "Days of Future Past (2)",
+   "date": "1993-03-20",
+   "min": 20,
+   "about": "Aware of an impending assassination which will create a catastrophic future, the X-Men must deal with threats both outside and within their team.",
+   "still": "aOlA78k8H5azG2krvRIR8OEHfa5",
+   "imdb": "tt0751312",
+   "rating": "8.4"
+  },
+  {
+   "season": 1,
+   "number": 13,
+   "title": "The Final Decision",
+   "date": "1993-03-27",
+   "min": 20,
+   "about": "Prominent anti-mutant and presidential hopeful Senator Kelly is caught in a tug-of-war between Magneto's goal of mutant superiority, the X-Men's dream of peaceful co-existance between mutants and humans, and the mutant-hunting Sentinel robots' goals of global domination.",
+   "still": "7mvLXIzknl5kDR6pbZySjQYhjSa",
+   "imdb": "tt0751344",
+   "rating": "8.2"
+  },
+  {
+   "season": 2,
+   "number": 1,
+   "title": "Till Death Do Us Part (1)",
+   "date": "1993-10-23",
+   "min": 21,
+   "about": "The X-Men are divided and conquered, by none other than a friend they had thought dead.",
+   "still": "9c7eZJpH54eJUbKYGbulNpCq8i2",
+   "imdb": "tt0751296",
+   "rating": "7.8"
+  },
+  {
+   "season": 2,
+   "number": 2,
+   "title": "Till Death Do Us Part (2)",
+   "date": "1993-10-30",
+   "min": 21,
+   "about": "As Morph's seeking of revenge on the X-Men begins to run into some snags, Cyclops & Jean Grey get their Honeymoon cut short by the machinations of Mister Sinister and the Nasty Boys.",
+   "still": "2IAFgP98eNZqURweNMqbZjSFub1",
+   "imdb": "tt0751297",
+   "rating": "7.9"
+  },
+  {
+   "season": 2,
+   "number": 3,
+   "title": "Whatever It Takes",
+   "date": "1993-11-06",
+   "min": 21,
+   "about": "Storm returns to her village in Africa, and must choose between her life and that of her godson when a powerful evil overtakes him. Meanwhile, Wolverine tracks down Morph in the Amazon, and Professor Xavier & Magneto find their situation going from bad to worse as they end up in a hidden land.",
+   "still": "4E4OIG916Wb9sCsexOUx7L7r4pd",
+   "imdb": "tt0751350",
+   "rating": "7.0"
+  },
+  {
+   "season": 2,
+   "number": 4,
+   "title": "Red Dawn",
+   "date": "1993-11-13",
+   "min": 21,
+   "about": "Jubilee joins Colossus as he returns to his homeland of Russia, and helps him face an unbeatable menace from the Cold War, who wishes to restore the former Soviet Union, and has a history with Wolverine.",
+   "still": "u4diJGQcUvyRYqKwUvcxAKvVbJG",
+   "imdb": "tt0751334",
+   "rating": "7.2"
+  },
+  {
+   "season": 2,
+   "number": 5,
+   "title": "Repo Man",
+   "date": "1993-11-20",
+   "min": 21,
+   "about": "Wolverine is led back to his homeland of Canada, and is attacked by his former teammates from the supergroup Alpha Flight. The government wants the secrets of his adamantium skeleton back, and are willing to take him apart to get it.",
+   "still": "uOjggkH7VBEugB1R0HxfSNscOhp",
+   "imdb": "tt0751335",
+   "rating": "7.5"
+  },
+  {
+   "season": 2,
+   "number": 6,
+   "title": "X-Ternally Yours",
+   "date": "1993-12-04",
+   "min": 21,
+   "about": "Gambit must come face to face with the past he's been running from for years, as he returns to Louisiana to save his brother from the woman he left at the altar.",
+   "still": "A20psPLS1u2dv0XOox1Rw9uxmPj",
+   "imdb": "tt0792903",
+   "rating": "6.7"
+  },
+  {
+   "season": 2,
+   "number": 7,
+   "title": "Time Fugitives (1)",
+   "date": "1993-12-11",
+   "min": 21,
+   "about": "Bishop returns from the future to again attempt to fix his world, this time trying to stop a plague from infecting mutants. But his noble actions lead to a far greater tragedy.",
+   "still": "bYC4xRrB96OpxmXyTZLg3HfWIBa",
+   "imdb": "tt0751348",
+   "rating": "8.1"
+  },
+  {
+   "season": 2,
+   "number": 8,
+   "title": "Time Fugitives (2)",
+   "date": "1993-12-18",
+   "min": 21,
+   "about": "To stablize his own timeline, Cable comes to the present to prevent Bishop from saving mutant-kind from Apocalypse's plague.",
+   "still": "f9bZAkxHuRcHt3dWCuPogk1zTSK",
+   "imdb": "tt0751349",
+   "rating": "8.3"
+  },
+  {
+   "season": 2,
+   "number": 9,
+   "title": "A Rogue's Tale",
+   "date": "1994-01-08",
+   "min": 21,
+   "about": "Haunted by visions of a strange woman, Rogue must come to grips with the dark secrets of her past prior to joining the X-Men.",
+   "still": "hRZrLXSQXtdFKjPPX1EnHeUc7rI",
+   "imdb": "tt0751299",
+   "rating": "7.9"
+  },
+  {
+   "season": 2,
+   "number": 10,
+   "title": "Beauty & the Beast",
+   "date": "1994-01-15",
+   "min": 21,
+   "about": "Beast falls in love with his patient, a blind woman named Carly, and though the feelings are mutual, her mutant-hating father and anti-mutant sentiment drive a split between the pair. Meanwhile, Wolverine seeks to take down the Friends of Humanity from the inside out.",
+   "still": "m6xxF7YPzHbyiKV5zKhoPqra9VD",
+   "imdb": "tt0751300",
+   "rating": "7.9"
+  },
+  {
+   "season": 2,
+   "number": 11,
+   "title": "Mojovision",
+   "date": "1994-02-05",
+   "min": 21,
+   "about": "An alien being named Mojo abducts the X-Men to use as forced action stars of television programming.",
+   "still": "q9uV9f3N0Vx0RpUbclMG35vbuRk",
+   "imdb": "tt0751322",
+   "rating": "5.9"
+  },
+  {
+   "season": 2,
+   "number": 12,
+   "title": "Reunion (1)",
+   "date": "1994-02-12",
+   "min": 21,
+   "about": "Professor Xavier and Magneto gain a native ally, as they finally come face to face with the new ruler of the Savage Land. A lead from Morph sets up a rematch between Wolverine, Cyclops, Jean Grey and Mister Sinister & his Nasty Boys.",
+   "still": "fDYY14IoMtO1bhQBoDkKtO5ychE",
+   "imdb": "tt0751336",
+   "rating": "7.5"
+  },
+  {
+   "season": 2,
+   "number": 13,
+   "title": "Reunion (2)",
+   "date": "1994-02-19",
+   "min": 21,
+   "about": "The X-Men find themselves powerless in the Savage Land, and become fodder for Mr. Sinister's experiments. It's up to Wolverine and Ka-Zar to initiate a rescue.",
+   "still": "m0AqfFmul3KuJZhSPhqlqJOXlu5",
+   "imdb": "tt0751337",
+   "rating": "7.8"
+  },
+  {
+   "season": 3,
+   "number": 1,
+   "title": "Out of the Past (1)",
+   "date": "1994-07-29",
+   "min": 21,
+   "about": "A group of cyborg mercenaries, led by a woman from Wolverine's past, seek his forced help in unlocking the secrets of a long buried alien spacecraft.",
+   "still": "qt3kXHcnpnq7RcpRS2TCv1YAquT",
+   "imdb": "tt0751328",
+   "rating": "7.3"
+  },
+  {
+   "season": 3,
+   "number": 2,
+   "title": "Out of the Past (2)",
+   "date": "1994-08-05",
+   "min": 21,
+   "about": "An alien being called the Spirit Drinker drains the life-force of Jubilee and the Reavers, making strained allies of Wolverine and Lady Deathstrike.",
+   "still": "xR6QdSJgxv2I6v0RWEXR57ikvig",
+   "imdb": "tt0751329",
+   "rating": "7.2"
+  },
+  {
+   "season": 3,
+   "number": 3,
+   "title": "The Phoenix Saga: Sacrifice (1)",
+   "date": "1994-09-05",
+   "min": 21,
+   "about": "Following visions from recent dreams, Professor Xavier sends his X-Men on a mission to the Eagle One Space-Station, putting them in the middle of an interstellar conflict.",
+   "still": "myNza8Ps3OJF64YPepVuoYkJL0I",
+   "imdb": "tt0751330",
+   "rating": "7.6"
+  },
+  {
+   "season": 3,
+   "number": 4,
+   "title": "The Phoenix Saga: The Dark Shroud (2)",
+   "date": "1994-09-06",
+   "min": 22,
+   "about": "The X-Men barely survive their return trip from space, Jean Grey discovering herself changed by the experience. Professor Xavier's dark half is given form, and proceeds to attack his students.",
+   "still": "zR8n0ns5VjtZZhekcvr3X8rKCMH",
+   "imdb": "tt0751331",
+   "rating": "7.6"
+  },
+  {
+   "season": 3,
+   "number": 5,
+   "title": "The Phoenix Saga: Cry of the Banshee (3)",
+   "date": "1994-09-07",
+   "min": 21,
+   "about": "Professor Xavier's claims of the capture of his alien soulmate Lilandra by Juggernaut and Black Tom Cassidy are met with skepticism.",
+   "still": "tHYUbJ1txorOiKLWEoyDyafqaGD",
+   "imdb": "tt0751332",
+   "rating": "7.9"
+  },
+  {
+   "season": 3,
+   "number": 6,
+   "title": "The Phoenix Saga: The Starjammers (4)",
+   "date": "1994-09-08",
+   "min": 21,
+   "about": "Lilandra seeks to protect the M'Kraan Crystal from her wicked brother, the Emperor D'Ken. But the interstellar pirates known as the Starjammers capture it, and Cyclops, in an effort to enact their own revenge scheme on the emperor.",
+   "still": "i3rev32XLYRuQmvw2N1zfbEKJgR",
+   "imdb": "tt0772686",
+   "rating": "7.8"
+  },
+  {
+   "season": 3,
+   "number": 7,
+   "title": "The Phoenix Saga: Child of Light (5)",
+   "date": "1994-09-09",
+   "min": 21,
+   "about": "Shi'ar Emperor D'Ken's rise to power via the M'Kraan Crystal is causing a universal implosion. The X-Men, Imperial Guard, and Starjammers find themselves overpowered and unable to stop it. Jean Grey must unleash her destiny as the host of the Phoenix, even at a most personal cost.",
+   "still": "zY5jlOHec7B3t2lZRs8Dx8xVSWI",
+   "imdb": "tt0751333",
+   "rating": "8.2"
+  },
+  {
+   "season": 3,
+   "number": 8,
+   "title": "Savage Land, Strange Heart (1)",
+   "date": "1994-09-10",
+   "min": 21,
+   "about": "Mutant-draining, pterodactyl-man Sauron is persuaded into capturing Storm by Zaladane, the high priestess of Savage Land Sun God Garokk, unaware of her ulterior motives for unleashing the mutant's full potential.",
+   "still": "bOPw1agxGhSh9r3aO6hjqA21ZYq",
+   "imdb": "tt0751338",
+   "rating": "6.8"
+  },
+  {
+   "season": 3,
+   "number": 9,
+   "title": "Savage Land, Strange Heart (2)",
+   "date": "1994-09-17",
+   "min": 21,
+   "about": "Storm's unfettered weather-fury continues setting the stage for the rise of Garokk. Even if Storm can be brought back under control, the Sun God's geothermal rejuvenation will spell an end to the Antarctic paradise known as the Savage Land.",
+   "still": "mOkOhWO7ypEkJWpb1nMS5RAWthJ",
+   "imdb": "tt0751339",
+   "rating": "6.9"
+  },
+  {
+   "season": 3,
+   "number": 10,
+   "title": "Obsession",
+   "date": "1994-09-24",
+   "min": 21,
+   "about": "Fueled on by his desire to seek vengeance against the immortal mutant that changed him into a weapon of evil, Archangel persaudes Rogue into helping him hunt down and destroy Apocalypse.",
+   "still": "jMASQ3AH7zs0Rfm9yZ2ZhLD0wjb",
+   "imdb": "tt0751326",
+   "rating": "7.6"
+  },
+  {
+   "season": 3,
+   "number": 11,
+   "title": "The Dark Phoenix: Dazzled (1)",
+   "date": "1994-11-12",
+   "min": 21,
+   "about": "The flirtation between Cyclops and a mutant singer named Dazzler exacerbates the Phoenix-controlled side of Jean Grey, leaving her open for manipulation by a secret sect of mutants coveting her immense powers for their own evil designs.",
+   "still": "taGjsfpX9Idb5bYY6n82zAHvso4",
+   "imdb": "tt0793297",
+   "rating": "7.6"
+  },
+  {
+   "season": 3,
+   "number": 12,
+   "title": "The Dark Phoenix: The Inner Circle (2)",
+   "date": "1994-11-12",
+   "min": 21,
+   "about": "The Circle Club makes the Phoenix-controlled Jean Grey their new Queen, but finds two factors opposing it: her mental bond with Cyclops, and the presumed-dead Wolverine stalking after them.",
+   "still": "xA6xbIjmfDBR6WnYBs6ZvwKRSqm",
+   "imdb": "tt0793298",
+   "rating": "7.8"
+  },
+  {
+   "season": 3,
+   "number": 13,
+   "title": "The Dark Phoenix: The Dark Phoenix (3)",
+   "date": "1994-11-19",
+   "min": 20,
+   "about": "As the Dark Phoenix grows increasingly hostile, even destroying an entire star system, the X-Men struggle to figure out a way to stop her without harming their teammate Jean Grey.",
+   "still": "qTMjdCJfNqON5C9vN4VQxAqQgQn",
+   "imdb": "tt0793299",
+   "rating": "8.2"
+  },
+  {
+   "season": 3,
+   "number": 14,
+   "title": "The Dark Phoenix: The Fate of the Phoenix (4)",
+   "date": "1994-11-26",
+   "min": 21,
+   "about": "The X-Men face the Shi'ar Imperial Guard in a trial by combat to spare the life of Jean Grey, though even they begin to question the safety of the universe as long as the Dark Phoenix remains alive inside her.",
+   "still": "pFAphiIemfKPHECE8Ttc7paMiya",
+   "imdb": "tt0793300",
+   "rating": "8.2"
+  },
+  {
+   "season": 3,
+   "number": 15,
+   "title": "Cold Comfort",
+   "date": "1995-02-04",
+   "min": 21,
+   "about": "A founding member of the X-Men, named Iceman, breaks into a government facility. He refuses to trust his former teammates about his reasons for doing so, but when Jubilee aids him in his quest, it leads to the team going up against another group of mutants, known as X-Factor.",
+   "still": "s5hqniOQbYdoZ3HpUqrIo6XPT3m",
+   "imdb": "tt0751307",
+   "rating": "7.6"
+  },
+  {
+   "season": 3,
+   "number": 16,
+   "title": "Orphan's End",
+   "date": "1995-02-25",
+   "min": 20,
+   "about": "Cyclops discovers that Corsair, the leader of the interstellar band of pirates known as the Starjammers, is his father. He's a fugitive on the run from the Shi'ar empire, and seeks his help in proving his innocence. But can the man who abandoned him as a child truly be trusted?",
+   "still": "7JY96M1aNzgXgydJbalROfVFFls",
+   "imdb": "tt0792902",
+   "rating": "7.1"
+  },
+  {
+   "season": 3,
+   "number": 17,
+   "title": "The Juggernaut Returns",
+   "date": "1995-05-06",
+   "min": 21,
+   "about": "Professor Xavier's step-brother, and sworn enemy, the Juggernaut loses his powers to a bumbling archeologist. He must overcome the pain of their childhood together, and have the powers restored to him to save his life.",
+   "still": "pGaLCO2sZOMJUSPOYC8081gy8W6",
+   "imdb": "tt0793296",
+   "rating": "7.0"
+  },
+  {
+   "season": 3,
+   "number": 18,
+   "title": "Nightcrawler",
+   "date": "1995-05-13",
+   "min": 21,
+   "about": "Gambit, Rogue, and Wolverine take a ski trip in Germany. While Gambit and Rogue seem to be enjoying themselves, Wolverine is restless, and longs for some action. When he hears reports of a demon hiding in a local monastery, his investigation reveals not a demon, but a mutant, Nightcrawler, whose devilish appearance is in stark contrast to his peaceful and deeply philosophical nature.",
+   "still": "5WGnb1wrNx6C4HZPRGur96aILu6",
+   "imdb": "tt0761580",
+   "rating": "8.0"
+  },
+  {
+   "season": 3,
+   "number": 19,
+   "title": "Weapon X, Lies, and Video Tape",
+   "date": "1995-06-11",
+   "min": 21,
+   "about": "A cryptic postcard unleashes a flood of maddening and painful memories in Wolverine that threaten to drive him insane. To keep his mind from being torn apart, Wolverine and Beast travel to the one location that may hold the answers to his hidden past: the ruins of the top-secret Weapon X lab where Wolverine's bones were laced with adamantium. There he encounters other former 'test subjects'—Sabretooth, Maverick and Silver Fox—who are suffering similar mental breakdowns.",
+   "still": "ijKoX9H5uRduLBOMqXLnraInJ1N",
+   "imdb": "tt0793301",
+   "rating": "8.0"
+  },
+  {
+   "season": 4,
+   "number": 1,
+   "title": "One Man's Worth (1)",
+   "date": "1995-09-09",
+   "min": 21,
+   "about": "Bishop & Shard recruit Wolverine & Storm for a time travel mission to save Professor Xavier's life. Except they're from the parallel timeline where he died before founding the X-Men, a world where humans and mutants are in a constant war with one another. Not only do they pair lack a connection to him, but correcting history may put an end to their marriage.",
+   "still": "qD6a9Jatv6fzPSV7KiE6k3dhN82",
+   "imdb": "tt0898109",
+   "rating": "8.0"
+  },
+  {
+   "season": 4,
+   "number": 2,
+   "title": "One Man's Worth (2)",
+   "date": "1995-09-16",
+   "min": 21,
+   "about": "Bishop, Shard, and the alternate-present versions of Wolverine & Storm, will have one more chance to save Xavier from being killed before he founded the X-Men... if they can survive the alternate-future ruled entirely unopposed by Mastermold.",
+   "still": "k7VJ0pI2UTHznIhL9KDU00v1NyS",
+   "imdb": "tt0898110",
+   "rating": "8.1"
+  },
+  {
+   "season": 4,
+   "number": 3,
+   "title": "Courage",
+   "date": "1995-09-23",
+   "min": 21,
+   "about": "Morph feels he's finally ready to return to the X-Men. But his homecoming is interrupted by the return of the Sentinels, the robotic mutant-hunters who nearly killed him the last time he faced them. Will history repeat itself?",
+   "still": "49zs3dL4gZy5HXnHXWoxdmAmGkm",
+   "imdb": "tt0751310",
+   "rating": "7.4"
+  },
+  {
+   "season": 4,
+   "number": 4,
+   "title": "Proteus (1)",
+   "date": "1995-09-30",
+   "min": 21,
+   "about": "The long hidden secret patient of Muir Island, a reality-warping mutant teen known as Proteus, escapes from his 15 year long captivity, and wreaks havoc across Scotland searching out his father.",
+   "still": "qSjggU951xvg3g0cnb27V6l2pXU",
+   "imdb": "tt0822780",
+   "rating": "7.2"
+  },
+  {
+   "season": 4,
+   "number": 5,
+   "title": "Proteus (2)",
+   "date": "1995-10-07",
+   "min": 21,
+   "about": "Tracking down his father, who is now a candidate for Secretary of State, Proteus continues threatening lives with his uncontrolable powers. It's up to Professor X alone to try to stop the boy who brought even Wolverine to his knees.",
+   "still": "5ISH7dTykVDNHlrbB3EgUaJA4I3",
+   "imdb": "tt0898111",
+   "rating": "7.2"
+  },
+  {
+   "season": 4,
+   "number": 6,
+   "title": "Sanctuary (1)",
+   "date": "1995-10-21",
+   "min": 21,
+   "about": "Magneto builds a home strictly for mutants on the orbiting base known as Asteroid M. The message goes out worldwide of initial exodus, and he finds just as many eager to join him, as those anxious to destroy him.",
+   "still": "jQHwhMRkIseWRZFP88zbgKzTGuF",
+   "imdb": "tt1095163",
+   "rating": "7.8"
+  },
+  {
+   "season": 4,
+   "number": 7,
+   "title": "Sanctuary (2)",
+   "date": "1995-10-28",
+   "min": 20,
+   "about": "With Magneto seemingly dead, Fabian Cortez takes over Asteroid M, and initiates a nuclear war with Earth. The X-Men attempt to sabotage his warhead stockpile, and rescue Gambit, finding assistance in the most unlikely of places.",
+   "still": "lpXpuiDnGghW4e87Lv9He6hAEI7",
+   "imdb": "tt1095164",
+   "rating": "7.8"
+  },
+  {
+   "season": 4,
+   "number": 8,
+   "title": "Beyond Good and Evil (1)",
+   "date": "1995-11-04",
+   "min": 21,
+   "about": "Apocalypse steals Cable's computer in the year 3999, allowing him to time travel to the past, where he schemes to bring an end to his struggle against inferior mutants once and for all. This leads to Bishop becoming trapped amid the timestream, and brings",
+   "still": "1Kp4p0cv3PsUAX833CV9N6WR2jk",
+   "imdb": "tt0751301",
+   "rating": "7.9"
+  },
+  {
+   "season": 4,
+   "number": 9,
+   "title": "Beyond Good and Evil (2)",
+   "date": "1995-11-11",
+   "min": 21,
+   "about": "When Oracle, the psychic member of the Imperial Guard is kidnapped by Apocalypse, Professor Xavier deduces his scheme involves capturing mutants with telepathic abilities. The X-Men are split up to track them down before the villains can, which puts Wolverine & Shard in the middle of a scuffle between Archangel and a ninja named Psylocke.",
+   "still": "2tFiwVg0uATHJJjawDo5FhDcgjr",
+   "imdb": "tt0751302",
+   "rating": "8.0"
+  },
+  {
+   "season": 4,
+   "number": 10,
+   "title": "Beyond Good and Evil (3)",
+   "date": "1995-11-18",
+   "min": 21,
+   "about": "After swiping the government's own time machine, Cable ends up recruiting the X-Men on his mission to destroy Apocalypse's source of immortality at its creation.",
+   "still": "nL7RZ8tCBfVp4J91TiCIIG3x9us",
+   "imdb": "tt0751303",
+   "rating": "8.0"
+  },
+  {
+   "season": 4,
+   "number": 11,
+   "title": "Beyond Good and Evil (4)",
+   "date": "1995-11-25",
+   "min": 21,
+   "about": "Two of Apocalypse's former evil allies, the captive Wolverine, the loose cannon Cable, and the exiled Bishop, come together to free the kidnapped psychics and save reality from being rewritten.",
+   "still": "wKKyDQGuSZWZwJtgxNYqMqw5V7T",
+   "imdb": "tt0751304",
+   "rating": "8.3"
+  },
+  {
+   "season": 4,
+   "number": 12,
+   "title": "Have Yourself a Morlock Little X-Mas",
+   "date": "1995-12-23",
+   "min": 20,
+   "about": "Jubilee's first Christmas with the X-Men doesn't go exactly as she expected, when she, Storm, and Wolverine become involved with a mission to save the Morlock child known as Leech.",
+   "still": "6QPcS9gDTyyap6rkVIc8bBUgyNo",
+   "imdb": "tt0813972",
+   "rating": "6.3"
+  },
+  {
+   "season": 4,
+   "number": 13,
+   "title": "The Lotus and the Steel",
+   "date": "1996-02-03",
+   "min": 20,
+   "about": "Finding himself continually losing control, Wolverine takes a sabbatical to Japan, in an effort to find inner peace in temple-building. Instead, he faces a village under siege by a group of bandits, and struggles to help them without compromising his search for his true nature.",
+   "still": "rCivfsUxxFgipEK2asu9smigE2i",
+   "imdb": "tt0902941",
+   "rating": "7.3"
+  },
+  {
+   "season": 4,
+   "number": 14,
+   "title": "Love in Vain",
+   "date": "1996-02-10",
+   "min": 20,
+   "about": "In a New Mexico desert, Wolverine witnesses the crash of a spaceship carrying horrific, alien bug-like creatures—the Family—which overwhelm him. Rogue reunites with her first boyfriend, Cody, who ends up being a part of the Family's plot to have Rogue become their new leader.",
+   "still": "n8cScU760jOAoETBnMDaJ4NtwQ2",
+   "imdb": "tt0813973",
+   "rating": "6.5"
+  },
+  {
+   "season": 4,
+   "number": 15,
+   "title": "Secrets, Not Long Buried",
+   "date": "1996-02-17",
+   "min": 20,
+   "about": "Cyclops heads solo to the desert town of Skull Mesa, where humans and mutants live in harmony, to visit an old mentor from his youth. But he not only finds himself powerless when he arrives, but discovers the place under the rule of a maniacal mutant, with none of the citizens willing to take a stand.",
+   "still": "jJJWJWmBQReTy85QATUliRvjXAr",
+   "imdb": "tt0813974",
+   "rating": "6.6"
+  },
+  {
+   "season": 4,
+   "number": 16,
+   "title": "Xavier Remembers",
+   "date": "1996-04-27",
+   "min": 20,
+   "about": "Trapped on the astral plane after suffering a concussion, Professor Xavier is at the mercy of the Shadow King, and in desperate need of help from his X-Men, who are unable to hear him.",
+   "still": "h12YcSKWZlQeCnd8m2g7a5tr0jB",
+   "imdb": "tt0751351",
+   "rating": "6.8"
+  },
+  {
+   "season": 4,
+   "number": 17,
+   "title": "Family Ties",
+   "date": "1996-05-04",
+   "min": 21,
+   "about": "X-Factor's Quicksilver, and his sister, the Avenger called Scarlet Witch, seek revenge against Magneto when they learn that he was responsible for their birth mother's death. But the trio is unaware of the common bond between them, nor the true purposes of the mysterious man who brought them all together.",
+   "still": "bljJ7cEnB7akHPTbktc8cLMcgLq",
+   "imdb": "tt0751316",
+   "rating": "7.4"
+  },
+  {
+   "season": 5,
+   "number": 1,
+   "title": "The Phalanx Covenant (1)",
+   "date": "1996-09-07",
+   "min": 20,
+   "about": "Rushing to investigate a disturbance downtown, the X-Men find Sabretooth on the rampage again, but realize too late that it isn't really Sabretooth at all. It is the Phalanx, a voracious alien life-form that can assume the guise of anything or anyone. Before long, the X-Men are all captured, except for Beast, who must find a way to stop the alien horror from devouring the entire Earth.",
+   "still": "hEque1KdYvAj44WiXAuUdIDWiC8",
+   "imdb": "tt0751345",
+   "rating": "7.6"
+  },
+  {
+   "season": 5,
+   "number": 2,
+   "title": "The Phalanx Covenant (2)",
+   "date": "1996-09-07",
+   "min": 20,
+   "about": "Snatched from the jaws of the Phalanx by the villainous Mr. Sinister, Beast and Forge search for allies to help them battle the alien threat. Gathering assistance from such unlikely sources as Magneto and Sinister himself, they embark upon a daring and risky plan to free the planet from the clutches of the Phalanx by traveling straight into the belly of the beast.",
+   "still": "kiozOFY4EF3JjpbqT9H4aYHKVWR",
+   "imdb": "tt0751346",
+   "rating": "7.6"
+  },
+  {
+   "season": 5,
+   "number": 3,
+   "title": "A Deal with the Devil",
+   "date": "1996-09-14",
+   "min": 20,
+   "about": "The former Soviet Union's living weapon, Omega Red, is thawed out by the US Military to deal with an abandoned Soviet nuclear submarine near Hawaii. He asks for his old enemy, Wolverine, and the woman responsible for freezing him most recently, Storm, to accompany him on the mission. Omega Red is offered restored humanity, but once aboard the warhead-filled sub, he reveals his true, deadly intentions.",
+   "still": "6R9amTQxw47ZaoTxrPr68Jz5AM7",
+   "imdb": "tt0751298",
+   "rating": "7.0"
+  },
+  {
+   "season": 5,
+   "number": 4,
+   "title": "No Mutant Is an Island",
+   "date": "1996-09-21",
+   "min": 20,
+   "about": "Cyclops, still in mourning after Jean Grey's \"death\", quits the X-men and returns to his orphanage home and encounters his friend Sarah. She tells him that a wealthy man has decided to adopt all the mutant children, especially Rusty, but his intentions are to make them his army to destroy all humans in the world so that mutants are accepted. It's up to Cyclops to stop him and save the mutant children.",
+   "still": "31v3T1EisbJYodQdsMJLBVsRezb",
+   "imdb": "tt0751325",
+   "rating": "6.9"
+  },
+  {
+   "season": 5,
+   "number": 5,
+   "title": "Longshot",
+   "date": "1996-10-05",
+   "min": 20,
+   "about": "Longshot, a rebel from another world, tumbles into this world with no memory and a murderous gang led by the six-armed woman warrior Spiral hot on his trail. It turns out that Longshot is on the run from Mojo, maniacal inter-dimensional TV executive. Using Jubilee as the 'prize', Mojo and his minions lure Longshot and the X-Men into a deadly contest which Mojo broadcasts 'live' to up his ratings.",
+   "still": "wkGSkB6nfiX37xvp6Z4SBzEx2cT",
+   "imdb": "tt0751321",
+   "rating": "6.1"
+  },
+  {
+   "season": 5,
+   "number": 6,
+   "title": "Bloodlines",
+   "date": "1996-10-26",
+   "min": 20,
+   "about": "Nightcrawler gets a mysterious message. He is informed that his birth mother (whom he never knew) is in trouble. He turns to the X-Men for assistance. Jubilee is baffled that Nightcrawler wants to help the mother who abandoned him -- she has never known her birth parents and feels pretty hostile toward them, whoever they are. Nightcrawler admits there has been pain, but his faith in God has helped him overcome her rejection. The plot thickens when one of the team members recognizes Nightcrawler's mother's voice.",
+   "still": "5qvQS9LOYiJ48hafmQA3uK7PXuJ",
+   "imdb": "tt0751305",
+   "rating": "7.7"
+  },
+  {
+   "season": 5,
+   "number": 7,
+   "title": "Storm Front (1)",
+   "date": "1996-11-02",
+   "min": 20,
+   "about": "The dashing alien, Arkon, unleashes terrible weather conditions over Washington D.C. to get Storm's attention. It works, he begs her to return with him to his planet, Corsus, to save it from meteorological chaos which threatens his people.",
+   "still": "BeK6PoayBdfSa3CrKIimnzx5M2",
+   "imdb": "tt0751341",
+   "rating": "6.5"
+  },
+  {
+   "season": 5,
+   "number": 8,
+   "title": "Storm Front (2)",
+   "date": "1996-11-09",
+   "min": 21,
+   "about": "Spectacular preparations for Storm's wedding to Arkon proceed quickly. But as Jubilee helps Storm, the new queen, prepare for the wedding, Jubilee can't help notice how badly the palace workers are treated. Meanwhile, Wolverine, Cyclops and Beast discover there are fleet ships bringing slaves from the neighboring planet.",
+   "still": "6CTPj3zk7B6jd3qrOOuYB1twpKy",
+   "imdb": "tt0751342",
+   "rating": "6.8"
+  },
+  {
+   "season": 5,
+   "number": 9,
+   "title": "Jubilee's Fairytale Theatre",
+   "date": "1996-11-16",
+   "min": 20,
+   "about": "Jubilee tells children her own fairy tale having herself, her fellow X-Men and their greatest enemies be the characters in it.",
+   "still": "PBeuRnkEBhbbP7VhToZP9EO3BY",
+   "imdb": "tt0751320",
+   "rating": "5.3"
+  },
+  {
+   "season": 5,
+   "number": 10,
+   "title": "The Fifth Horseman",
+   "date": "1997-02-08",
+   "min": 20,
+   "about": "Fabian Cortez helps Apocalypse escape from the astral plane.",
+   "still": "2UEVXOpSG5hE9ESD9MKoNOlhUD7",
+   "imdb": "tt0751317",
+   "rating": "6.8"
+  },
+  {
+   "season": 5,
+   "number": 11,
+   "title": "Old Soldiers",
+   "date": "1997-02-22",
+   "min": 20,
+   "about": "Wolverine thinks back to the time when he fought during World War II and teamed up with Captain America.",
+   "still": "gPSujHEdtw5N8bGfRxuVCGQS3Qe",
+   "imdb": "tt0751327",
+   "rating": "7.7"
+  },
+  {
+   "season": 5,
+   "number": 12,
+   "title": "Descent",
+   "date": "1997-09-06",
+   "min": 20,
+   "about": "The origin of Mr. Sinister is revealed.",
+   "still": "eME59e1dQnwiPPRUSDm3Xt87Teh",
+   "imdb": "tt0751314",
+   "rating": "7.4"
+  },
+  {
+   "season": 5,
+   "number": 13,
+   "title": "Hidden Agendas",
+   "date": "1997-09-13",
+   "min": 20,
+   "about": "When the army learns of Sam Guthrie's cannonball power, they try to enlist him in their ranks.",
+   "still": "pZ2LSenW3HxoyOkIKp5loqDztxR",
+   "imdb": "tt0751319",
+   "rating": "6.4"
+  },
+  {
+   "season": 5,
+   "number": 14,
+   "title": "Graduation Day",
+   "date": "1997-09-20",
+   "min": 20,
+   "about": "At a Mutant/Human Relations Summit, Henry Peter Gyrich attacks.",
+   "still": "tn3YAq1BO9l1NfkEO4AqekCfSJ4",
+   "imdb": "tt0751318",
+   "rating": "8.2"
+  }
+ ],
+ "cast": [
+  {
+   "name": "Tony Daniels",
+   "role": "Gambit",
+   "pic": "4gfMyePGYM1D4AuoMPPd7zbKbhE",
+   "who": "gambit"
+  },
+  {
+   "name": "Cedric Smith",
+   "role": "Professor X",
+   "pic": "wW6TtXWBChAD4ANSxVV8r6g8aw5",
+   "who": "professor-x",
+   "hero": "professor-x"
+  },
+  {
+   "name": "Norm Spencer",
+   "role": "Cyclops",
+   "pic": "2UgkhRFpZtGhEdbCkkeBfuwujTk",
+   "who": "cyclops",
+   "hero": "cyclops"
+  },
+  {
+   "name": "Catherine Disher",
+   "role": "Jean Grey",
+   "pic": "4KQR1ke8UdW4y0HMUCARIAG4Dwk",
+   "who": "jean-grey",
+   "hero": "jean-grey"
+  },
+  {
+   "name": "Alison Sealy-Smith",
+   "role": "Storm",
+   "pic": "w4TSJBggA4c1YnXenKIOHYwuLla",
+   "who": "storm",
+   "hero": "storm"
+  },
+  {
+   "name": "Lenore Zann",
+   "role": "Rogue",
+   "pic": "qOuxxt2zybggVDl1NiQloVIVFNU",
+   "who": "rogue",
+   "hero": "rogue"
+  },
+  {
+   "name": "Chris Potter",
+   "role": "Gambit",
+   "pic": "buOqRGFZH26b3E9UnxFBphRg9ON",
+   "who": "gambit"
+  },
+  {
+   "name": "Cal Dodd",
+   "role": "Wolverine",
+   "pic": "lnBlxGfIGnXxKkULmQ2bJYYbFNf",
+   "who": "wolverine",
+   "hero": "wolverine"
+  },
+  {
+   "name": "Alyson Court",
+   "role": "Jubilee",
+   "pic": "kPeTYEV6vyyAJEsUlomVpiLcd6v"
+  },
+  {
+   "name": "George Buza",
+   "role": "Beast",
+   "pic": "dQ3auD3785T0o5kJK67HmocMQR2",
+   "who": "beast",
+   "hero": "beast"
+  },
+  {
+   "name": "Iona Morris",
+   "role": "Storm",
+   "pic": "4Ij1bKHykl7w61Vqnygz17djyPp",
+   "who": "storm",
+   "hero": "storm"
+  },
+  {
+   "name": "Don Francks",
+   "role": "Sabretooth",
+   "pic": "q1bvy838NZCLDxWLpwhJYC5FsDA"
+  },
+  {
+   "name": "Barry Flatman",
+   "role": "Henry Gyrich",
+   "pic": "jFilSZK7Th9qTQFQ3ZToU53ieAY"
+  },
+  {
+   "name": "Stephen Ouimette",
+   "role": "Cameron Hodge / Archangel",
+   "pic": "kk7rbjYnNNgLN1f853vRepd3GcA"
+  }
+ ],
+ "by": [
+  "Eric Lewald"
+ ],
+ "genres": [
+  "Kids",
+  "Sci-Fi & Fantasy",
+  "Animation"
+ ],
+ "trailer": "gh0KJImjkqc",
+ "age": {
+  "DE": "12",
+  "US": "TV-Y7"
+ },
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/4574-x-men/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/4574-x-men/watch?locale=US"
+  }
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "overview": "After meeting with newly elected U.S. President Thaddeus Ross, Sam finds himself in the middle of an international incident. He must discover the reason behind a nefarious global plot before the true mastermind has the entire world seeing red.",
+ "imdb": "tt14513804",
+ "rt": "m/captain_america_brave_new_world",
+ "home": "https://www.marvel.com/movies/captain-america-brave-new-world",
+ "ratings": {
+  "imdb": "5.6",
+  "rt": "47",
+  "mc": "42"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Anthony Mackie",
+   "role": "Sam Wilson / Captain America",
+   "pic": "vecvTm7SimizluJkyIwBxeLbvRm",
+   "who": "sam-wilson",
+   "hero": "sam-wilson"
+  },
+  {
+   "name": "Harrison Ford",
+   "role": "President Thaddeus Ross",
+   "pic": "pjBMJVPpcZK23Vt1nzr1zEBTWrP"
+  },
+  {
+   "name": "Danny Ramirez",
+   "role": "Joaquin Torres",
+   "pic": "7ZvcfWA5O5ULiupbHZtGGEPwnpI"
+  },
+  {
+   "name": "Shira Haas",
+   "role": "Ruth Bat-Seraph",
+   "pic": "dGOZBEYxZZwxDLbkQY76FvwBdWg"
+  },
+  {
+   "name": "Tim Blake Nelson",
+   "role": "Samuel Sterns",
+   "pic": "rWuTGiAMaaHIJ30eRkQS23LbRSW"
+  },
+  {
+   "name": "Carl Lumbly",
+   "role": "Isaiah Bradley",
+   "pic": "ew1URcenWNl1Uclsz9ADiRb0uBD"
+  },
+  {
+   "name": "Giancarlo Esposito",
+   "role": "Sidewinder",
+   "pic": "MJOo4QZgMAb3y8QzOUDVFQusQZ"
+  },
+  {
+   "name": "Liv Tyler",
+   "role": "Betty Ross",
+   "pic": "hXFKqlOPVjtfBSPlmQwFnJvhvmU"
+  },
+  {
+   "name": "Xosha Roquemore",
+   "role": "Leila Taylor",
+   "pic": "k596seeX26xKN8bZ3Uir9zFJ2gS"
+  },
+  {
+   "name": "Jóhannes Haukur Jóhannesson",
+   "role": "Copperhead",
+   "pic": "oqZftP0WS1rD5NFpR7vLp6JU52I"
+  },
+  {
+   "name": "William Mark McCullough",
+   "role": "Commander Dennis Dunphy",
+   "pic": "b2CnmaX93IViBDbducz8eLzQClU"
+  },
+  {
+   "name": "Takehiro Hira",
+   "role": "Prime Minister Ozaki",
+   "pic": "f8UK7xqwkfpIZiECcDgc0AErkj6"
+  },
+  {
+   "name": "Harsh Nayyar",
+   "role": "Prime Minister Kapur",
+   "pic": "1ThQ7mfGUC7zpFswuZ5JXA89NnQ"
+  },
+  {
+   "name": "Rick Espaillat",
+   "role": "French President",
+   "pic": "rYdiMdBg7HDpr6RWRUIMWqlDuXz"
+  }
+ ],
+ "by": [
+  "Julius Onah"
+ ],
+ "tagline": "The future favors the brave.",
+ "genres": [
+  "Action",
+  "Thriller",
+  "Science Fiction"
+ ],
+ "trailer": "5PSzFLV-EyQ",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/captain-america-brave-new-world",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/822119-captain-america-brave-new-world/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/822119-captain-america-brave-new-world/watch?locale=US"
+  }
+ }
+}

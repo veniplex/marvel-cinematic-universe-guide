@@ -1,0 +1,260 @@
+{
+ "overview": "As the bulletproof defender of Harlem, Luke Cage battles corrupt politicians, ruthless gangsters and demons from his own past.",
+ "imdb": "tt3322314",
+ "rt": "tv/luke_cage",
+ "home": "https://www.disneyplus.com/series/luke-cage/1L458elR85KN",
+ "ratings": {
+  "imdb": "7.2",
+  "rt": "90",
+  "mc": "79"
+ },
+ "episodes": [
+  {
+   "season": 1,
+   "number": 1,
+   "title": "Moment of Truth",
+   "date": "2016-09-30",
+   "min": 55,
+   "rating": "7.5",
+   "imdb": "tt4179626",
+   "about": "With tension building in the streets of Harlem thanks to ruthless club owner Cottonmouth, Luke finds it increasingly difficult to live a quiet life.",
+   "still": "hiGvMTr8CwAsiVEgO7vvvty6djs"
+  },
+  {
+   "season": 1,
+   "number": 2,
+   "title": "Code of the Streets",
+   "date": "2016-09-30",
+   "min": 59,
+   "rating": "8.0",
+   "imdb": "tt4179628",
+   "about": "Luke is pulled deeper into the fight for his neighborhood when, as a favor to an old friend, he tries to help a kid who's in trouble with Cottonmouth.",
+   "still": "832vQVsJOvAvVxjXlJ9uNNzMrvh"
+  },
+  {
+   "season": 1,
+   "number": 3,
+   "title": "Who's Gonna Take the Weight?",
+   "date": "2016-09-30",
+   "min": 57,
+   "rating": "8.1",
+   "imdb": "tt4179634",
+   "about": "In the aftermath of a chaotic event at a favorite Harlem hangout, Luke heeds the call to action -- and hits Cottonmouth where he'll feel it most.",
+   "still": "qgkHgHkbqa9BE0Y5D5UlR1ceMU7"
+  },
+  {
+   "season": 1,
+   "number": 4,
+   "title": "Step in the Arena",
+   "date": "2016-09-30",
+   "min": 53,
+   "rating": "8.2",
+   "imdb": "tt4179636",
+   "about": "As he rescues a victim of Cottonmouth's vengeance, Luke remembers his earlier life and the conspiracy that led to his superhuman strength.",
+   "still": "yP3jJUSHJNPJFHYk7Twoa2l1hlG"
+  },
+  {
+   "season": 1,
+   "number": 5,
+   "title": "Just to Get a Rep",
+   "date": "2016-09-30",
+   "min": 52,
+   "rating": "7.7",
+   "imdb": "tt4179642",
+   "about": "Cottonmouth strikes back at Luke by taking his vengeance out on the people of Harlem, while detectives Knight and Scarfe face an unexpected threat.",
+   "still": "7CQj233LIuOSoXhrBSPUu8Pf4wc"
+  },
+  {
+   "season": 1,
+   "number": 6,
+   "title": "Suckas Need Bodyguards",
+   "date": "2016-09-30",
+   "min": 54,
+   "rating": "7.8",
+   "imdb": "tt4179686",
+   "about": "After Cottonmouth and Scarfe's bloody clash, Luke realizes that saving the community may turn former allies into enemies, and enemies into allies.",
+   "still": "tLkb9OXzD7v5QfFK1JcBhvJN7ib"
+  },
+  {
+   "season": 1,
+   "number": 7,
+   "title": "Manifest",
+   "date": "2016-09-30",
+   "min": 52,
+   "rating": "8.3",
+   "imdb": "tt4179742",
+   "about": "Mariah's political career comes under fire, and Cottonmouth picks up information that could put Luke on the run.",
+   "still": "lmXenfyEgnvpURSC4K0Dno7ufqO"
+  },
+  {
+   "season": 1,
+   "number": 8,
+   "title": "Blowin' Up the Spot",
+   "date": "2016-09-30",
+   "min": 49,
+   "rating": "7.8",
+   "imdb": "tt4179760",
+   "about": "Mariah campaigns to turn the city and the police against Luke, and not even Misty or Claire may be able to save him.",
+   "still": "oV2SVw3r8asOQUEs2bRf0Hc0sk2"
+  },
+  {
+   "season": 1,
+   "number": 9,
+   "title": "DWYCK",
+   "date": "2016-09-30",
+   "min": 66,
+   "rating": "7.6",
+   "imdb": "tt4179772",
+   "about": "With Luke wounded and on the run, Misty faces a soul-searching interrogation. Mariah's rise to power takes a dark turn.",
+   "still": "32OABQoFMvizYMDqQGZXAj5gcz2"
+  },
+  {
+   "season": 1,
+   "number": 10,
+   "title": "Take It Personal",
+   "date": "2016-09-30",
+   "min": 48,
+   "rating": "7.7",
+   "imdb": "tt4179776",
+   "about": "Luke gets closer to the truth about Reva and her part in his fate, while Mariah wrestles with the morality of her new role. Misty hunts for Luke.",
+   "still": "5k0afhLbePlAWTC4tDuZdpz9NCz"
+  },
+  {
+   "season": 1,
+   "number": 11,
+   "title": "Now You're Mine",
+   "date": "2016-09-30",
+   "min": 51,
+   "rating": "8.1",
+   "imdb": "tt4179784",
+   "about": "In one bold move, a friend from his past puts Luke on the defensive, Misty in dire straits, and Harlem's safety in jeopardy.",
+   "still": "g9C4rA5XHeLRJLXJV2CwFPHN0LB"
+  },
+  {
+   "season": 1,
+   "number": 12,
+   "title": "Soliloquy of Chaos",
+   "date": "2016-09-30",
+   "min": 62,
+   "rating": "7.9",
+   "imdb": "tt4179798",
+   "about": "Misty digs deeper for the truth as the neighborhood's power players throw the city into confusion.",
+   "still": "lfbFuQ10ymuLSXUZWnQ8SQbovxu"
+  },
+  {
+   "season": 1,
+   "number": 13,
+   "title": "You Know My Steez",
+   "date": "2016-09-30",
+   "min": 46,
+   "rating": "7.6",
+   "imdb": "tt4179804",
+   "about": "With all of Harlem bearing witness, Luke takes on the fight of his life in hopes of emerging as the defender his city needs.",
+   "still": "2BeVTzfNKb5TySc26GLTqTUGO5y"
+  }
+ ],
+ "cast": [
+  {
+   "name": "Mike Colter",
+   "role": "Luke Cage",
+   "pic": "9LG9AzoY2ak6M2kwhKlGkLOUUot",
+   "who": "luke-cage",
+   "hero": "luke-cage"
+  },
+  {
+   "name": "Alfre Woodard",
+   "role": "Mariah Dillard",
+   "pic": "erXesg092Pi7SHKEK2UHeimPPKf"
+  },
+  {
+   "name": "Simone Missick",
+   "role": "Misty Knight",
+   "pic": "15IVj29u7NJgRoVnulCgbb9c8FA"
+  },
+  {
+   "name": "Theo Rossi",
+   "role": "Hernan ‘Shades’ Alvarez",
+   "pic": "344QE41Jileu4OE41cmYgBxc5BF"
+  },
+  {
+   "name": "Jaiden Kaine",
+   "role": "Zip",
+   "pic": "91GC8A6CwyAi2YQsXimLeJB627B"
+  },
+  {
+   "name": "Ron Cephas Jones",
+   "role": "Bobby Fish",
+   "pic": "lT5Jl1jgZVPWZdEeFHGN1G0Yc9A"
+  },
+  {
+   "name": "Rosario Dawson",
+   "role": "Claire Temple",
+   "pic": "siTzOI810a0K46wv1TORXMw5N7J",
+   "who": "claire-temple",
+   "hero": "claire-temple"
+  },
+  {
+   "name": "Karen Pittman",
+   "role": "Inspector Priscilla Ridley",
+   "pic": "uxJK6uJPL3tSODytazVKTWfAaSf"
+  },
+  {
+   "name": "Erik LaRay Harvey",
+   "role": "Willis 'Diamondback' Stryker",
+   "pic": "kd1Vxi8hHuh35dXtq2fC4SP5aOU"
+  },
+  {
+   "name": "Frank Whaley",
+   "role": "Rafael Scarfe",
+   "pic": "ugs5aGtFvqVBgT8rcKEi1LyFur4"
+  },
+  {
+   "name": "Jacob Vargas",
+   "role": "Domingo Colon",
+   "pic": "hq5SIxyGHGTBCxc9LPpyeHmOjkU"
+  },
+  {
+   "name": "Justin Swain",
+   "role": "Detective Mark Bailey",
+   "pic": "ch9tTkyuMr6eWThtM9FYQV7v5e6"
+  },
+  {
+   "name": "John Clarence Stewart",
+   "role": "Alex Wesley",
+   "pic": "7ZF51NhEzZNIDMVQ8k5wKwIsY76"
+  },
+  {
+   "name": "Deborah Ayorinde",
+   "role": "Candace",
+   "pic": "hTbuFZSSEk5nWD3XxsSzQQ47CPb"
+  }
+ ],
+ "by": [
+  "Cheo Hodari Coker"
+ ],
+ "tagline": "Hero is your word, not mine.",
+ "genres": [
+  "Drama",
+  "Action & Adventure",
+  "Crime"
+ ],
+ "age": {
+  "DE": "16",
+  "US": "TV-MA"
+ },
+ "mc": "tv/marvels-luke-cage",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/62126-marvel-s-luke-cage/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/62126-marvel-s-luke-cage/watch?locale=US"
+  }
+ }
+}

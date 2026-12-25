@@ -1,0 +1,167 @@
+{
+ "overview": "Pursued by Wilson Fisk's criminal empire, Maya's journey brings her home and she must confront her own family and legacy.",
+ "imdb": "tt13966962",
+ "rt": "tv/echo",
+ "home": "https://www.disneyplus.com/series/echo/4unBxmuv2B8B",
+ "ratings": {
+  "imdb": "5.9",
+  "rt": "71",
+  "mc": "62"
+ },
+ "episodes": [
+  {
+   "season": 1,
+   "number": 1,
+   "title": "Chafa",
+   "date": "2024-01-09",
+   "min": 51,
+   "rating": "7.0",
+   "imdb": "tt19407628",
+   "about": "After her mother's tragic death, young Maya is forced to leave her hometown of Tamaha, Oklahoma, and move to New York City where she meets Wilson Fisk, aka Kingpin, who raises her to be a ruthless assassin. After learning that Fisk had her father killed, Maya kills Kingpin and flees NYC.",
+   "still": "edI9rBakjdCoKfV1SxnXcfxrBRe"
+  },
+  {
+   "season": 1,
+   "number": 2,
+   "title": "Lowak",
+   "date": "2024-01-09",
+   "min": 41,
+   "rating": "6.4",
+   "imdb": "tt28785828",
+   "about": "Maya enlists the help of her disapproving family to take down Fisk's army. Meanwhile, she begins experiencing strange visions.",
+   "still": "j33mLOqagobNEl3pe1OPvwuwV76"
+  },
+  {
+   "season": 1,
+   "number": 3,
+   "title": "Tuklo",
+   "date": "2024-01-09",
+   "min": 44,
+   "rating": "6.8",
+   "imdb": "tt29762827",
+   "about": "Maya learns the meaning of collateral damage as Fisk's ruthless army arrives in Tamaha, Oklahoma.",
+   "still": "7Vhmfgbbvb4B9Op6G219phQ9l71"
+  },
+  {
+   "season": 1,
+   "number": 4,
+   "title": "Taloa",
+   "date": "2024-01-09",
+   "min": 40,
+   "rating": "6.6",
+   "imdb": "tt29762828",
+   "about": "Maya finds herself at a crossroads, facing the shadows of her past and contemplating her future.",
+   "still": "cpRkUWKz53P2TDMt5HM6G7Y2g8X"
+  },
+  {
+   "season": 1,
+   "number": 5,
+   "title": "Maya",
+   "date": "2024-01-09",
+   "min": 37,
+   "rating": "5.9",
+   "imdb": "tt29762830",
+   "about": "The lives of Maya's family hang in the balance as Fisk's army invades the Choctaw Nation powwow.",
+   "still": "45VvSf6PVxvLeVaJM2fwbW4yfAb"
+  }
+ ],
+ "cast": [
+  {
+   "name": "Alaqua Cox",
+   "role": "Maya Lopez / Echo",
+   "pic": "gvIuoDFjWTQe8WwhU5CZ6qAQCuT"
+  },
+  {
+   "name": "Chaske Spencer",
+   "role": "Henry 'Black Crow' Lopez",
+   "pic": "yYXfNYra3BKPTXfLtAdUJ0RinjE"
+  },
+  {
+   "name": "Tantoo Cardinal",
+   "role": "Chula Battiest",
+   "pic": "rxhjfygJlPwztf36iRI7UDn5dr7"
+  },
+  {
+   "name": "Devery Jacobs",
+   "role": "Bonnie",
+   "pic": "74QH7KCW6ZI2ekIYYCV4NyGet4X"
+  },
+  {
+   "name": "Cody Lightning",
+   "role": "Biscuits",
+   "pic": "gDaoXjEHlif8r6EpuKdbB5fgN6b"
+  },
+  {
+   "name": "Graham Greene",
+   "role": "Skully",
+   "pic": "c0Hbq95FMlfGElLqxUN8Dk7ra3e"
+  },
+  {
+   "name": "Vincent D'Onofrio",
+   "role": "Wilson Fisk / Kingpin",
+   "pic": "qkyiLolEqYMGH25xD4sFIXAjZQB",
+   "who": "kingpin",
+   "hero": "kingpin"
+  },
+  {
+   "name": "MorningStar Angeline",
+   "role": "Lowak",
+   "pic": "nB1PCopniuETacJofZ254Cr4CFo"
+  },
+  {
+   "name": "Dannie McCallum",
+   "role": "Tuklo",
+   "pic": "rKPuH69QMdhXpbU0Dn0lghk0Wr"
+  },
+  {
+   "name": "Braydee Cardinal",
+   "role": "Ancestor",
+   "pic": "vEn40ny4MNKnyNTBjlJNMJkHsa9"
+  },
+  {
+   "name": "Katarina Ziervogel",
+   "role": "Taloa",
+   "pic": "nBc4S8CX4QuYnfZftS2sfYq6vow"
+  },
+  {
+   "name": "Isabella Madrigal",
+   "role": "Young Chula",
+   "pic": "rY0r7xLFE7PIycCA4IOyZoKQCoZ"
+  },
+  {
+   "name": "Wren Zhawenim Gotts",
+   "role": "Young Bonnie",
+   "pic": "tcVUHM3n8turx1LUUjbQERP8Ad2"
+  },
+  {
+   "name": "Panther Tiwa",
+   "role": "Ancestor"
+  }
+ ],
+ "tagline": "No bad deed goes unpunished.",
+ "genres": [
+  "Action & Adventure",
+  "Crime",
+  "Drama"
+ ],
+ "trailer": "g0f1o-KGWPM",
+ "age": {
+  "DE": "16",
+  "US": "TV-MA"
+ },
+ "mc": "tv/echo",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/122226-echo/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/122226-echo/watch?locale=US"
+  }
+ }
+}

@@ -1,0 +1,7 @@
+{
+	"version": "0.0.1",
+	"configurations": [
+		{ "name": "multiverse", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev"], "port": 4190 },
+		{ "name": "multiverse-build", "runtimeExecutable": "npm", "runtimeArgs": ["run", "preview"], "port": 4191 }
+	]
+}

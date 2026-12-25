@@ -1,0 +1,86 @@
+{
+ "overview": "Agent Peggy Carter is relegated to a desk job and frustrated at her male boss and comrades' sexist dismissal of her place in the SSR. Ordered to work late one night, Carter gets an alert that the villain Zodiac has been spotted and decides to take care of it herself.",
+ "imdb": "tt3067038",
+ "ratings": {
+  "imdb": "7.3"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Hayley Atwell",
+   "role": "Peggy Carter",
+   "pic": "nFgUcsA4j2NnMRLLtOLPahSXtPo",
+   "who": "peggy-carter",
+   "hero": "peggy-carter"
+  },
+  {
+   "name": "Bradley Whitford",
+   "role": "Agent Flynn",
+   "pic": "oeDv2qZWTxELLaNtOIoeG72leNY"
+  },
+  {
+   "name": "Dominic Cooper",
+   "role": "Howard Stark",
+   "pic": "wFPdARerxpaAaHucYGTSNqViWpn",
+   "who": "howard-stark"
+  },
+  {
+   "name": "Neal McDonough",
+   "role": "Timothy 'Dum Dum' Dugan",
+   "pic": "3mI3i1CpjATSCta1Tb2qsyl1KCh"
+  },
+  {
+   "name": "Chris Evans",
+   "role": "Steve Rogers / Captain America",
+   "pic": "3bOGNsHlrswhyW79uvIHH1V43JI"
+  },
+  {
+   "name": "Shane Black",
+   "role": "Disembodied Voice",
+   "pic": "fafBg8LjtQqsXyFg8ZgW7DHQXKt"
+  },
+  {
+   "name": "Greg Haines",
+   "role": "Agent Johnson",
+   "pic": "dmlBqNIOLt1ef414ZKVQMbRbfB5"
+  },
+  {
+   "name": "Jon Barinholtz",
+   "role": "Analyst",
+   "pic": "3n4FbBuABKLx8WDcxdPsVu3sgL1"
+  },
+  {
+   "name": "Tim Trobec",
+   "role": "Hefty Guard",
+   "pic": "puLufsPuWbIgb6mU7Be6x7hLVBf"
+  }
+ ],
+ "by": [
+  "Louis D'Esposito"
+ ],
+ "tagline": "In an all-new Captain America adventure.",
+ "genres": [
+  "Adventure",
+  "Action",
+  "Science Fiction"
+ ],
+ "trailer": "hsmexv78GMg",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/211387-marvel-one-shot-agent-carter/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/211387-marvel-one-shot-agent-carter/watch?locale=US"
+  }
+ }
+}

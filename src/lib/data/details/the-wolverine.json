@@ -1,0 +1,117 @@
+{
+ "overview": "Wolverine faces his ultimate nemesis - and tests of his physical, emotional, and mortal limits - in a life-changing voyage to modern-day Japan.",
+ "imdb": "tt1430132",
+ "home": "https://www.20thcenturystudios.com/movies/the-wolverine",
+ "ratings": {
+  "imdb": "6.7",
+  "rt": "70",
+  "mc": "61"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Hugh Jackman",
+   "role": "Logan",
+   "pic": "4Xujtewxqt6aU0Y81tsS9gkjizk",
+   "who": "wolverine",
+   "hero": "wolverine"
+  },
+  {
+   "name": "Tao Okamoto",
+   "role": "Mariko",
+   "pic": "ztnb6OVslOSaTILOvGVpUOCY88W"
+  },
+  {
+   "name": "Rila Fukushima",
+   "role": "Yukio",
+   "pic": "raklPPc6AZcDnNrjmJu60FHxI2F"
+  },
+  {
+   "name": "Will Yun Lee",
+   "role": "Harada",
+   "pic": "zR29E2BHrp6PF7bxD6bVq0nDZXm"
+  },
+  {
+   "name": "Svetlana Khodchenkova",
+   "role": "Viper",
+   "pic": "xldEh62hTjgxcmJPAyDeBnwKFCg"
+  },
+  {
+   "name": "Hal Yamanouchi",
+   "role": "Yashida",
+   "pic": "xLKDaYedV8SmBQBC19HqCNSlRso"
+  },
+  {
+   "name": "Hiroyuki Sanada",
+   "role": "Shingen",
+   "pic": "SOwDxhGnRccP2lAtssQ7TxCzOe"
+  },
+  {
+   "name": "Famke Janssen",
+   "role": "Jean Grey",
+   "pic": "uvZGwNsLqe9NyA57Qlt46IkO8Bd",
+   "who": "jean-grey",
+   "hero": "jean-grey"
+  },
+  {
+   "name": "Brian Tee",
+   "role": "Noburo",
+   "pic": "ieqbktfBwcHkeikMfNDW94Yffzp"
+  },
+  {
+   "name": "Ken Yamamura",
+   "role": "Young Yashida",
+   "pic": "hzAAtzS3NwmwPTqzmH3SSFRz3NS"
+  },
+  {
+   "name": "Nobutaka Aoyagi",
+   "role": "Security"
+  },
+  {
+   "name": "Seiji Funamoto",
+   "role": "Servant"
+  },
+  {
+   "name": "Shinji Ikefuji",
+   "role": "Pock-Face",
+   "pic": "xq6gkUWJOZjTSJpcD6hXIexITay"
+  },
+  {
+   "name": "Qyoko Kudo",
+   "role": "Aya",
+   "pic": "osfKJKYxLdf0v13MRcr20tvfG7e"
+  }
+ ],
+ "by": [
+  "James Mangold"
+ ],
+ "tagline": "When he's most vulnerable, he's most dangerous.",
+ "genres": [
+  "Action",
+  "Science Fiction",
+  "Adventure"
+ ],
+ "trailer": "DwG56k6VGOE",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "rt": "m/the_wolverine_2012",
+ "mc": "movie/the-wolverine",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/76170-the-wolverine/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus",
+    "HBO Max Amazon Channel",
+    "HBO Max"
+   ],
+   "link": "https://www.themoviedb.org/movie/76170-the-wolverine/watch?locale=US"
+  }
+ }
+}

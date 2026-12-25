@@ -1,0 +1,133 @@
+import { clock } from './clock.svelte.ts';
+import extra from './data/cards.json';
+import people from './data/characters.json';
+import raw from './data/titles.json';
+import type { Region } from './region.ts';
+import { ARCS, EVENTS, NO_PHASE, SHORTS, SORT_YEAR, STRANDS, UNIVERSES, universesOf, type Universe } from './universes.ts';
+
+export type Order = 'story' | 'release';
+export type Group = 'film' | 'series' | 'special';
+export interface Character { id: string; name: string; pic?: string; /** There is a picture of the character in costume */ hero?: boolean; in: string[] }
+/** Best-known characters, most appearances first */
+export const CHARACTERS: Character[] = [...(people as Character[])].sort((a, b) => b.in.length - a.in.length);
+interface RawTitle { id: string; name: string; season?: number; setting: string; phase?: number; /** Year, month or day, as exactly as it is announced */ date?: string; /** Television special */ special?: boolean; /** Whole length, and for series that of each episode, in the order of `units` */ min?: number; mins?: number[]; need: string[]; seasons?: number[][]; tmdb?: string; still: boolean; focus?: number[] }
+export interface Title extends RawTitle {
+	/** Everything that can be ticked off: one key per episode, or the title itself. Same keys as mcu.guide, so accounts carry over. */
+	units: string[];
+	universes: Universe[];
+	label: string;
+	short: string;
+	kind: 'event' | 'film' | 'series' | 'short';
+	/** For filters: what people would call it */
+	group: Group;
+	/** Ids of the best-known characters in it */
+	characters: string[];
+	imdb?: number;
+	/** Hero pictures of the main characters, billing order */
+	who: string[];
+	/** Phase as Marvel assigns it. Empty for everything that officially belongs to none. */
+	ownPhase?: number;
+}
+export interface Episode { season: number; number: number; title: string; date?: string; min?: number; rating?: string; imdb?: string; about?: string; still?: string }
+export interface Actor { name: string; role: string; pic?: string; who?: string; hero?: string }
+export interface Details { overview: string; imdb?: string; rt?: string; home?: string; watch?: string; where?: Partial<Record<Region, Services>>; ratings: { imdb?: string; rt?: string; mc?: string }; episodes: Episode[]; cast?: Actor[]; by?: string[]; tagline?: string; genres?: string[]; trailer?: string; mc?: string; age?: Partial<Record<Region, string>> }
+/** Where a title can be watched in one country: with a subscription or free, otherwise to rent or buy */
+export interface Services { on: string[]; buy?: string[]; link?: string }
+
+const SHORT_NAME: Record<string, string> = { 'x-men-animated': 'Animated X-Men', 'x-men-first-class': 'X-Men: First Class', 'x-men-apocalypse': 'X-Men: Apocalypse', 'she-hulk': 'She-Hulk', 'the-fantastic-four-first-steps': 'Fantastic Four', 'shang-chi': 'Shang-Chi', 'the-falcon-and-the-winter-soldier': 'Falcon and Winter Soldier', 'a-funny-thing-happened-thors-hammer': 'Thor\u2019s Hammer' };
+const shorten = (t: RawTitle) => (SHORT_NAME[t.id] ?? (SHORTS.has(t.id) ? t.name : t.name.replace(/^[^:]+: /, '').replace('Doctor Strange in the ', '').replace('Guardians of the Galaxy Vol.', 'Guardians Vol.').replace('The Guardians of the Galaxy ', ''))) + (t.season ? ` S${t.season}` : '');
+
+export const episodeKey = (t: { tmdb?: string }, season: number, number: number) => `ep:${t.tmdb?.split('/')[1]}:${season}:${number}`;
+
+export const TITLES: Title[] = (raw as RawTitle[]).map((t) => ({
+	...t,
+	units: t.seasons?.flatMap(([s, n]) => Array.from({ length: n }, (_, i) => episodeKey(t, s, i + 1))) ?? [t.id],
+	universes: universesOf(t.id),
+	label: t.name + (t.season ? `, Season ${t.season}` : ''),
+	short: shorten(t),
+	kind: EVENTS.has(t.id) ? 'event' : SHORTS.has(t.id) ? 'short' : t.tmdb?.startsWith('movie') && !(t.min && t.min < 75) ? 'film' : 'series',
+	group: (t.seasons || t.tmdb?.startsWith('tv')) && !t.special && !SHORTS.has(t.id) ? 'series' : t.tmdb?.startsWith('movie') && !SHORTS.has(t.id) && !(t.min && t.min < 75) ? 'film' : 'special',
+	characters: CHARACTERS.filter((c) => c.in.includes(t.id)).map((c) => c.id),
+	imdb: (extra as Record<string, { imdb?: number }>)[t.id]?.imdb,
+	who: (extra as Record<string, { who?: string[] }>)[t.id]?.who ?? [],
+	ownPhase: ['mcu', 'ff', 'other'].includes(universesOf(t.id)[0]) && !NO_PHASE.test(t.id) ? t.phase : undefined
+}));
+export const BY_ID = new Map(TITLES.map((t) => [t.id, t]));
+export const get = (id: string) => BY_ID.get(id)!;
+
+const index = new Map(TITLES.map((t, i) => [t.id, i]));
+const storyYear = (t: Title) => SORT_YEAR[t.id] ?? +(t.setting.match(/\d{4}/)?.[0] ?? 9000);
+/** Known only by month or year: after everything with a day in it. Without any date: at the end. */
+const dateKey = (t: Title) => (t.date ?? '9').padEnd(10, '~');
+export const ORDERS: Record<Order, Title[]> = {
+	story: [...TITLES].sort((a, b) => storyYear(a) - storyYear(b) || index.get(a.id)! - index.get(b.id)!),
+	release: [...TITLES].sort((a, b) => (dateKey(a) < dateKey(b) ? -1 : dateKey(a) > dateKey(b) ? 1 : 0) || index.get(a.id)! - index.get(b.id)!)
+};
+const POSITION: Record<Order, Map<string, number>> = { story: new Map(ORDERS.story.map((t, i) => [t.id, i])), release: new Map(ORDERS.release.map((t, i) => [t.id, i])) };
+export const positionOf = (order: Order, id: string) => POSITION[order].get(id)!;
+
+/** Titles this one leads to, in story order */
+const leads = new Map<string, Set<string>>();
+for (const arc of ARCS) arc.slice(1).forEach((id, i) => { const [a, b] = positionOf('story', arc[i]) < positionOf('story', id) ? [arc[i], id] : [id, arc[i]]; (leads.get(a) ?? leads.set(a, new Set()).get(a)!).add(b); });
+export const leadsTo = (id: string) => ORDERS.story.filter((t) => leads.get(id)?.has(t.id));
+
+/* ---- Text ---- */
+export const isSoon = (t: Title) => !t.date || t.date.length < 10 || t.date > clock.today;
+export const plural = (n: number, w: string) => `${n} ${w}${n === 1 ? '' : 's'}`;
+export const day = (d?: string) => (!d || d.length === 4 ? (d ?? '') : d.length === 7 ? new Date(d + '-15T12:00').toLocaleDateString('en-GB', { month: 'long', year: 'numeric' }) : new Date(d + 'T12:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }));
+export const duration = (m: number) => (m < 60 ? `${m} min` : `${Math.floor(m / 60)} h${m % 60 ? ` ${m % 60} min` : ''}`);
+export const phaseLabel = (t: Title) => (t.ownPhase ? `Phase ${t.ownPhase}` : '');
+export const settingLabel = (t: Title) => (/^\D+$/.test(t.setting) ? t.setting : `Takes place ${t.setting.startsWith('c.') ? 'around ' + t.setting.slice(3) : (/\u2013|and/.test(t.setting) ? '' : 'in ') + t.setting}`);
+export const worldLabel = (t: Title, order: Order) => [t.universes.length > 1 ? `${t.universes.length} universes meet` : UNIVERSES[t.universes[0]].name, order === 'release' && phaseLabel(t)].filter(Boolean).join(', ');
+
+/* ---- Phases: how Marvel groups its releases, so they only appear in release order. Each begins with its first official title. ---- */
+export const SAGAS = [
+	{ name: 'The Infinity Saga', phases: [1, 2, 3] },
+	{ name: 'The Multiverse Saga', phases: [4, 5, 6] }
+];
+/** What Marvel calls the time after Secret Wars. Its phases have not been announced. */
+const NEXT_SAGA = { name: 'The Mutant Saga', from: 'x-men-2028' };
+/** Only to tell the phases apart where they stand side by side */
+export const PHASE_COLOR = ['', '#5aa2ff', '#35c4bd', '#7bcb62', '#efb53c', '#f0803f', '#cf70e6'];
+export const phaseTitles = (phase: number) => ORDERS.release.filter((t) => t.ownPhase === phase);
+
+/* ---- What stands on the line, top to bottom ---- */
+export type Row =
+	| { type: 'year'; key: string; text: string; gap: number; odd: boolean }
+	| { type: 'phase'; key: string; phase: number; saga?: string }
+	| { type: 'saga'; key: string; name: string }
+	| { type: 'title'; key: string; title: Title; index: number; side: -1 | 0 | 1; year: string };
+
+export function yearText(t: Title, order: Order) {
+	if (order === 'release') return t.date?.slice(0, 4) ?? '';
+	const y = Math.floor(storyYear(t));
+	return y < 0 ? (t.setting.match(/^\d+ BC/)?.[0] ?? '') : y >= 9000 ? '' : String(y);
+}
+/** Rows for all titles or a filtered part of them */
+export function rowsOf(order: Order, list: Title[]): Row[] {
+	const rows: Row[] = []; let year: string | null = null, phase = 0, last: -1 | 1 = 1;
+	list.forEach((t, i) => {
+		const y = yearText(t, order), p = order === 'release' && t.ownPhase && t.ownPhase > phase ? t.ownPhase : 0;
+		if (p) { rows.push({ type: 'phase', key: `phase-${p}`, phase: p, saga: SAGAS.find((s) => s.phases.includes(p) && !s.phases.includes(phase))?.name }); phase = p; }
+		if (order === 'release' && t.id === NEXT_SAGA.from) rows.push({ type: 'saga', key: 'saga-next', name: NEXT_SAGA.name });
+		if (y !== year) {
+			const n = parseInt(y), before = rows.findLast((r) => r.type === 'title')?.year, b = before === undefined ? NaN : parseInt(before);
+			rows.push({ type: 'year', key: `year-${y}-${i}`, text: y || (order === 'story' ? 'Year unknown' : 'No date yet'), gap: i && n > 1900 && rows.at(-1)?.type === 'title' ? Math.min(14, Math.max(0, b > 1900 ? n - b - 1 : 8)) : 0, odd: !/^\d+$/.test(y) }); year = y;
+		}
+		const u = t.universes[0], side = t.kind === 'event' ? 0 : u === 'mcu' ? (-last as -1 | 1) : STRANDS.find((s) => s.universe === u)!.side;
+		if (side) last = side;
+		rows.push({ type: 'title', key: t.id, title: t, index: i, side, year: y });
+	});
+	return rows;
+}
+export const ROWS: Record<Order, Row[]> = { story: rowsOf('story', ORDERS.story), release: rowsOf('release', ORDERS.release) };
+
+/* ---- Search ---- */
+export const plain = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+const EXTRA: Record<string, string> = { 'x-men-2': 'x2', 'the-daily-bugle': 'tiktok', 'black-panther-3': 'black panther 3', 'shang-chi-2': 'shang chi 2', 'thunderbolts': 'new avengers', 'the-fantastic-four-first-steps': 'fantastic 4' };
+const haystack = new Map(TITLES.map((t) => [t.id, ' ' + plain([t.label, t.season && `s${t.season}`, phaseLabel(t), t.date?.slice(0, 4), t.setting, t.universes.map((u) => UNIVERSES[u].name).join(' '), t.kind === 'short' ? 'one shot short' : t.kind === 'series' ? 'series show' : 'film movie', EXTRA[t.id], ...CHARACTERS.filter((c) => c.in.includes(t.id)).map((c) => c.name)].filter(Boolean).join(' ')) + ' ' + plain(t.name).replace(/ /g, '')]));
+export function search(query: string, order: Order) {
+	const q = plain(query), words = q.split(' ').filter(Boolean); if (!words.length) return ORDERS[order];
+	const rank = (t: Title) => { const n = plain(t.name); return n.startsWith(q) ? 0 : ` ${n}`.includes(` ${q}`) ? 1 : 2; };
+	return ORDERS[order].filter((t) => words.every((w) => haystack.get(t.id)!.includes(' ' + w)) || haystack.get(t.id)!.includes(q.replace(/ /g, ''))).sort((a, b) => rank(a) - rank(b));
+}

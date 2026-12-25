@@ -1,0 +1,129 @@
+{
+ "overview": "After the re-emergence of the world's first mutant, world-destroyer Apocalypse, the X-Men must unite to defeat his extinction level plan.",
+ "imdb": "tt3385516",
+ "home": "https://family.20thcenturystudios.com/movies/x-men-apocalypse",
+ "ratings": {
+  "imdb": "6.8",
+  "rt": "47",
+  "mc": "52"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "James McAvoy",
+   "role": "Professor Charles Xavier",
+   "pic": "u4REKbm3zhFI2J5tVyqRovGRYUJ",
+   "who": "professor-x",
+   "hero": "professor-x-2"
+  },
+  {
+   "name": "Michael Fassbender",
+   "role": "Erik Lehnsherr / Magneto",
+   "pic": "xvbnUiB2ZBR3QIt595OzNy657Vw",
+   "who": "magneto",
+   "hero": "magneto-2"
+  },
+  {
+   "name": "Jennifer Lawrence",
+   "role": "Raven / Mystique",
+   "pic": "6WTY6HjXMGxnHilJRVC3eLnu43F",
+   "who": "mystique",
+   "hero": "mystique"
+  },
+  {
+   "name": "Nicholas Hoult",
+   "role": "Hank McCoy / Beast",
+   "pic": "pXm8GWTm9eIA8pUGOjvmYjlxamu",
+   "who": "beast",
+   "hero": "beast"
+  },
+  {
+   "name": "Oscar Isaac",
+   "role": "En Sabah Nur / Apocalypse",
+   "pic": "dW5U5yrIIPmMjRThR9KT2xH6nTz"
+  },
+  {
+   "name": "Rose Byrne",
+   "role": "Moira MacTaggert",
+   "pic": "wR8YZlrewVW2FixRBrJcxaXU3R1"
+  },
+  {
+   "name": "Evan Peters",
+   "role": "Peter Maximoff / Quicksilver",
+   "pic": "m9okq20ca2Md38i2ekJeKs3vTwa"
+  },
+  {
+   "name": "Josh Helman",
+   "role": "Col. William Stryker",
+   "pic": "1thwLjrgvFv7ifjyVtTKQh23OCh"
+  },
+  {
+   "name": "Sophie Turner",
+   "role": "Jean Grey",
+   "pic": "8ur4aHFakVCinWk0cvrGO8qAUhv",
+   "who": "jean-grey",
+   "hero": "jean-grey-2"
+  },
+  {
+   "name": "Tye Sheridan",
+   "role": "Scott Summers / Cyclops",
+   "pic": "d5ZS2fjqC98cIGkhEGX0fRYhku4",
+   "who": "cyclops",
+   "hero": "cyclops"
+  },
+  {
+   "name": "Lucas Till",
+   "role": "Alex Summers / Havok",
+   "pic": "5m8xgsOgT3FgCBo2AsMn7dewe57"
+  },
+  {
+   "name": "Kodi Smit-McPhee",
+   "role": "Kurt Wagner / Nightcrawler",
+   "pic": "sesCWba9NwPDYDZzbVLs7OgLOti",
+   "who": "nightcrawler",
+   "hero": "nightcrawler"
+  },
+  {
+   "name": "Ben Hardy",
+   "role": "Angel",
+   "pic": "qCV3G1OHTJgPHX9kbWEBbS9RwVJ"
+  },
+  {
+   "name": "Alexandra Shipp",
+   "role": "Ororo Munroe / Storm",
+   "pic": "gGAh9UDh3C94yZlxb1uBWH9jMmw",
+   "who": "storm",
+   "hero": "storm-2"
+  }
+ ],
+ "by": [
+  "Bryan Singer"
+ ],
+ "tagline": "Only the strong will survive.",
+ "genres": [
+  "Science Fiction",
+  "Fantasy",
+  "Action"
+ ],
+ "trailer": "Jer8XjMrUB4",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "rt": "m/x_men_apocalypse",
+ "mc": "movie/x-men-apocalypse",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/246655-x-men-apocalypse/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/246655-x-men-apocalypse/watch?locale=US"
+  }
+ }
+}

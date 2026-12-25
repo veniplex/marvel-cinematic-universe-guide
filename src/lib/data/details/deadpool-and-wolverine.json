@@ -1,0 +1,121 @@
+{
+ "overview": "A listless Wade Wilson toils away in civilian life with his days as the morally flexible mercenary, Deadpool, behind him. But when his homeworld faces an existential threat, Wade must reluctantly suit-up again with an even more reluctant Wolverine.",
+ "imdb": "tt6263850",
+ "rt": "m/deadpool_and_wolverine",
+ "home": "https://www.marvel.com/movies/deadpool-and-wolverine",
+ "ratings": {
+  "imdb": "7.5",
+  "rt": "77",
+  "mc": "56"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Ryan Reynolds",
+   "role": "Wade Wilson / Deadpool / Nicepool",
+   "pic": "trzgptffGvAlAT6MEu01fz47cLW",
+   "who": "deadpool",
+   "hero": "deadpool"
+  },
+  {
+   "name": "Hugh Jackman",
+   "role": "Logan / Wolverine",
+   "pic": "4Xujtewxqt6aU0Y81tsS9gkjizk",
+   "who": "wolverine",
+   "hero": "wolverine"
+  },
+  {
+   "name": "Emma Corrin",
+   "role": "Cassandra Nova",
+   "pic": "koUh8fZvl8g4Q3zm7OiHSpvzq6f"
+  },
+  {
+   "name": "Matthew Macfadyen",
+   "role": "Mr. Paradox",
+   "pic": "sFaIfkykJdftwrc3BdEfpdg2mYW"
+  },
+  {
+   "name": "Dafne Keen",
+   "role": "Laura / X-23",
+   "pic": "34BhddK5z2YHjfppOleezVrQ7Jt"
+  },
+  {
+   "name": "Jon Favreau",
+   "role": "Happy Hogan",
+   "pic": "8MtRRnEHaBSw8Ztdl8saXiw1egP",
+   "who": "happy-hogan",
+   "hero": "happy-hogan"
+  },
+  {
+   "name": "Morena Baccarin",
+   "role": "Vanessa",
+   "pic": "4gyHyg6FJ1oFczOm5pmMkdEEo2J"
+  },
+  {
+   "name": "Rob Delaney",
+   "role": "Peter",
+   "pic": "xirfT1znRkkughLiPemKu3NhkKQ"
+  },
+  {
+   "name": "Leslie Uggams",
+   "role": "Blind Al",
+   "pic": "8zQO5GNWQwJG4we5AYfjopblRFe"
+  },
+  {
+   "name": "Jennifer Garner",
+   "role": "Elektra",
+   "pic": "eiX083VOa0RCGSgwENZgVi5MgDi"
+  },
+  {
+   "name": "Wesley Snipes",
+   "role": "Blade",
+   "pic": "oOjRfYKQOBS6XsRyXaZktmSQBph"
+  },
+  {
+   "name": "Channing Tatum",
+   "role": "Gambit",
+   "pic": "4TpgnS6l8YUXSne9Av9nda6mjxY",
+   "who": "gambit"
+  },
+  {
+   "name": "Chris Evans",
+   "role": "Johnny Storm",
+   "pic": "3bOGNsHlrswhyW79uvIHH1V43JI",
+   "who": "human-torch"
+  },
+  {
+   "name": "Henry Cavill",
+   "role": "The Cavillrine",
+   "pic": "kN3A5oLgtKYAxa9lAkpsIGYKYVo"
+  }
+ ],
+ "by": [
+  "Shawn Levy"
+ ],
+ "tagline": "Come together.",
+ "genres": [
+  "Action",
+  "Comedy",
+  "Science Fiction"
+ ],
+ "trailer": "Idh8n5XuYIA",
+ "age": {
+  "DE": "16",
+  "US": "R"
+ },
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/533535-deadpool-wolverine/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus",
+    "fuboTV"
+   ],
+   "link": "https://www.themoviedb.org/movie/533535-deadpool-wolverine/watch?locale=US"
+  }
+ }
+}

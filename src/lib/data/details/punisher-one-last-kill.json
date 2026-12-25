@@ -1,0 +1,112 @@
+{
+ "overview": "As Frank Castle searches for meaning beyond revenge, an unexpected force pulls him back into the fight.",
+ "imdb": "tt36042156",
+ "home": "https://www.disneyplus.com/browse/entity-c5b69f75-f159-4749-873d-9a1d1a4eb878",
+ "ratings": {
+  "rt": "74",
+  "mc": "63",
+  "imdb": "7.0"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Jon Bernthal",
+   "role": "Frank Castle",
+   "pic": "aSH27tGD4PJoCO54RQnARSSSIQy",
+   "who": "punisher",
+   "hero": "punisher"
+  },
+  {
+   "name": "Deborah Ann Woll",
+   "role": "Karen Page",
+   "pic": "e3gDBWyiGVeSQbVr66KGKC7PSkM",
+   "who": "karen-page",
+   "hero": "karen-page"
+  },
+  {
+   "name": "Jason R. Moore",
+   "role": "Curtis Hoyle",
+   "pic": "acAKyP5gCMaw4Hwdc8MFn53tZah"
+  },
+  {
+   "name": "Judith Light",
+   "role": "Ma",
+   "pic": "aSjRraeP4GFJxZKYjXevcfeRDcF"
+  },
+  {
+   "name": "Kelli Barrett",
+   "role": "Maria Castle",
+   "pic": "oFY6w4H6zEx1FDOXEXmCINnlcap"
+  },
+  {
+   "name": "Andre Royo",
+   "role": "Dre",
+   "pic": "tJzftaUtVvZs2RkFt2iQlQ5QWEh"
+  },
+  {
+   "name": "John Douglas Thompson",
+   "role": "Old Vet",
+   "pic": "ieN9RkPSnsdaXWjarOhXkl4Jofm"
+  },
+  {
+   "name": "Colton Hill",
+   "role": "Colton Hill"
+  },
+  {
+   "name": "Nick Koumalatsos",
+   "role": "Nick Koumalatsos",
+   "pic": "oy3dWuITzLcBn1yyyzfYSMVpHK2"
+  },
+  {
+   "name": "Addie Bernthal",
+   "role": "Lisa"
+  },
+  {
+   "name": "Mila Jaymes",
+   "role": "Charli"
+  },
+  {
+   "name": "Eduardo Campirano III",
+   "role": "Frank Jr."
+  },
+  {
+   "name": "Mugga",
+   "role": "Debbie",
+   "pic": "d4VSQrzuet6xILIHyFQsZR59mP4"
+  },
+  {
+   "name": "Dónall Ó Héalai",
+   "role": "Mickey",
+   "pic": "mGV8p0QEFHp46J3sVPnDjjKQLHQ"
+  }
+ ],
+ "by": [
+  "Reinaldo Marcus Green"
+ ],
+ "tagline": "Hey Frank.",
+ "genres": [
+  "Action",
+  "Drama",
+  "Crime"
+ ],
+ "trailer": "oSeqs_xeqv4",
+ "age": {
+  "DE": "18",
+  "US": "R"
+ },
+ "rt": "m/the_punisher_one_last_kill",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/1439930-the-punisher-one-last-kill/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/1439930-the-punisher-one-last-kill/watch?locale=US"
+  }
+ }
+}

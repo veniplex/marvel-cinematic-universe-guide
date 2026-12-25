@@ -1,0 +1,132 @@
+{
+ "overview": "The X-Men face their most formidable and powerful foe when one of their own, Jean Grey, starts to spiral out of control. During a rescue mission in outer space, Jean is nearly killed when she's hit by a mysterious cosmic force. Once she returns home, this force not only makes her infinitely more powerful, but far more unstable. The X-Men must now band together to save her soul and battle aliens that want to use Grey's new abilities to rule the galaxy.",
+ "imdb": "tt6565702",
+ "home": "https://www.20thcenturystudios.com/movies/dark-phoenix",
+ "ratings": {
+  "imdb": "5.7",
+  "rt": "22",
+  "mc": "43"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Sophie Turner",
+   "role": "Jean Grey / Dark Phoenix",
+   "pic": "8ur4aHFakVCinWk0cvrGO8qAUhv",
+   "who": "jean-grey",
+   "hero": "jean-grey-2"
+  },
+  {
+   "name": "James McAvoy",
+   "role": "Charles Xavier / Professor X",
+   "pic": "u4REKbm3zhFI2J5tVyqRovGRYUJ",
+   "who": "professor-x",
+   "hero": "professor-x-2"
+  },
+  {
+   "name": "Nicholas Hoult",
+   "role": "Hank McCoy / Beast",
+   "pic": "pXm8GWTm9eIA8pUGOjvmYjlxamu",
+   "who": "beast",
+   "hero": "beast"
+  },
+  {
+   "name": "Tye Sheridan",
+   "role": "Scott Summers / Cyclops",
+   "pic": "d5ZS2fjqC98cIGkhEGX0fRYhku4",
+   "who": "cyclops",
+   "hero": "cyclops"
+  },
+  {
+   "name": "Michael Fassbender",
+   "role": "Erik Lensherr / Magneto",
+   "pic": "xvbnUiB2ZBR3QIt595OzNy657Vw",
+   "who": "magneto",
+   "hero": "magneto-2"
+  },
+  {
+   "name": "Alexandra Shipp",
+   "role": "Ororo Munroe / Storm",
+   "pic": "gGAh9UDh3C94yZlxb1uBWH9jMmw",
+   "who": "storm",
+   "hero": "storm-2"
+  },
+  {
+   "name": "Evan Peters",
+   "role": "Peter Maximoff / Quicksilver",
+   "pic": "m9okq20ca2Md38i2ekJeKs3vTwa"
+  },
+  {
+   "name": "Jessica Chastain",
+   "role": "Vuk",
+   "pic": "lodMzLKSdrPcBry6TdoDsMN3Vge"
+  },
+  {
+   "name": "Kodi Smit-McPhee",
+   "role": "Kurt Wagner / Nightcrawler",
+   "pic": "sesCWba9NwPDYDZzbVLs7OgLOti",
+   "who": "nightcrawler",
+   "hero": "nightcrawler"
+  },
+  {
+   "name": "Jennifer Lawrence",
+   "role": "Raven Darkholme / Mystique",
+   "pic": "6WTY6HjXMGxnHilJRVC3eLnu43F",
+   "who": "mystique",
+   "hero": "mystique"
+  },
+  {
+   "name": "Scott Shepherd",
+   "role": "Dr. John Grey",
+   "pic": "leLuJUpF6uySDWPS7FwHpObAMs4"
+  },
+  {
+   "name": "Ato Essandoh",
+   "role": "Jones",
+   "pic": "wfeKOEUN5KyZUgoyTM6lcIBuO3d"
+  },
+  {
+   "name": "Brian d'Arcy James",
+   "role": "President of the United States",
+   "pic": "2Gz3b0A20Vrq7aadGfjZekdgGFK"
+  },
+  {
+   "name": "Halston Sage",
+   "role": "Alison Blaire / Dazzler",
+   "pic": "zLjeZvflHIy4BoG4zS5OrdPdYbh"
+  }
+ ],
+ "by": [
+  "Simon Kinberg"
+ ],
+ "tagline": "A Phoenix will rise. The X-Men will fall.",
+ "genres": [
+  "Science Fiction",
+  "Action",
+  "Adventure"
+ ],
+ "trailer": "azvR__GRQic",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "rt": "m/dark_phoenix",
+ "mc": "movie/dark-phoenix",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/320288-dark-phoenix/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus",
+    "fuboTV",
+    "YouTube TV",
+    "FXNow"
+   ],
+   "link": "https://www.themoviedb.org/movie/320288-dark-phoenix/watch?locale=US"
+  }
+ }
+}

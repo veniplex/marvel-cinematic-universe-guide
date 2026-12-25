@@ -1,0 +1,183 @@
+{
+ "overview": "Loki, the God of Mischief, steps out of his brother's shadow to embark on an adventure that takes place after the events of \"Avengers: Endgame.\"",
+ "imdb": "tt9140554",
+ "rt": "tv/loki",
+ "home": "https://www.disneyplus.com/series/wp/6pARMvILBGzF",
+ "ratings": {
+  "imdb": "8.2",
+  "rt": "92",
+  "mc": "74"
+ },
+ "episodes": [
+  {
+   "season": 1,
+   "number": 1,
+   "title": "Glorious Purpose",
+   "date": "2021-06-09",
+   "min": 53,
+   "rating": "8.6",
+   "imdb": "tt10161330",
+   "about": "After stealing the Tesseract in \"Avengers: Endgame,\" Loki lands before the Time Variance Authority.",
+   "still": "gxh0k3aADsYkt9tgkfm2kGn2qQj"
+  },
+  {
+   "season": 1,
+   "number": 2,
+   "title": "The Variant",
+   "date": "2021-06-16",
+   "min": 56,
+   "rating": "8.7",
+   "imdb": "tt10161334",
+   "about": "Mobius puts Loki to work, but not everyone at TVA is thrilled about the God of Mischief's presence.",
+   "still": "gqpcfkdmSsm6xiX2EsLkwUvA8g8"
+  },
+  {
+   "season": 1,
+   "number": 3,
+   "title": "Lamentis",
+   "date": "2021-06-23",
+   "min": 44,
+   "rating": "7.7",
+   "imdb": "tt10161336",
+   "about": "Loki finds out The Variant's plans, but he has his own that will forever alter both their destinies.",
+   "still": "aTjfWml9Prd8cUB9cfk8yOAEh7v"
+  },
+  {
+   "season": 1,
+   "number": 4,
+   "title": "The Nexus Event",
+   "date": "2021-06-30",
+   "min": 50,
+   "rating": "9.0",
+   "imdb": "tt10161340",
+   "about": "Frayed nerves and paranoia infiltrate the TVA as Mobius and Hunter B-15 search for Loki and Sylvie.",
+   "still": "niIXLqEr98mnQuYuMuEvq9Y6OQa"
+  },
+  {
+   "season": 1,
+   "number": 5,
+   "title": "Journey into Mystery",
+   "date": "2021-07-07",
+   "min": 51,
+   "rating": "8.9",
+   "imdb": "tt10161338",
+   "about": "Loki tries to escape The Void, a desolate purgatory where he meets variant versions of himself.",
+   "still": "5fRAAO13URmteku8mb39V9YPJBb"
+  },
+  {
+   "season": 1,
+   "number": 6,
+   "title": "For All Time. Always.",
+   "date": "2021-07-14",
+   "min": 48,
+   "rating": "8.7",
+   "imdb": "tt10161342",
+   "about": "The clock is ticking in the season finale which finds Loki and Sylvie on a date with destiny.",
+   "still": "98hGgYbNFP8GnZhJzAar22bWIAT"
+  }
+ ],
+ "cast": [
+  {
+   "name": "Tom Hiddleston",
+   "role": "Loki",
+   "pic": "mclHxMm8aPlCPKptP67257F5GPo",
+   "who": "loki",
+   "hero": "loki"
+  },
+  {
+   "name": "Sophia Di Martino",
+   "role": "The Variant",
+   "pic": "lBOtTkMnpz3yMT1msq60aDLtMhs"
+  },
+  {
+   "name": "Gugu Mbatha-Raw",
+   "role": "Judge Renslayer",
+   "pic": "sHAnv0kw5JHzWBOP7gAezwqgl8J"
+  },
+  {
+   "name": "Wunmi Mosaku",
+   "role": "Hunter B-15",
+   "pic": "vp7qDA7cYZj0MDYk1k4wysmznnN"
+  },
+  {
+   "name": "Tara Strong",
+   "role": "Miss Minutes",
+   "pic": "Cm3X7CCSuYbjW1ZKJ8vxCj4SI7"
+  },
+  {
+   "name": "Owen Wilson",
+   "role": "Mobius",
+   "pic": "5A46lNOwmpX77jAdhyKxU7e2Hub"
+  },
+  {
+   "name": "Neil Ellice",
+   "role": "Hunter D-90"
+  },
+  {
+   "name": "Sasha Lane",
+   "role": "Hunter C-20",
+   "pic": "iALlJMFPAH5xwfAzWHrZDNmHOSi"
+  },
+  {
+   "name": "Eugene Cordero",
+   "role": "Casey / Hunter K-5E",
+   "pic": "waruLSR8lXBjhAFL0J6ihuVY62d"
+  },
+  {
+   "name": "Jon Levine",
+   "role": "Paperwork Clerk",
+   "pic": "eeHUwEZ8VESvrX5ru1SNnkuakHA"
+  },
+  {
+   "name": "Aaron Beelner",
+   "role": "Scanner Clerk",
+   "pic": "q4C7R7eSqBNuPQ28kkfhXTMmlon"
+  },
+  {
+   "name": "Jack Veal",
+   "role": "Kid Loki",
+   "pic": "59JTd0HUKOUG9cOZud2bUL9weRA",
+   "who": "loki"
+  },
+  {
+   "name": "Deobia Oparei",
+   "role": "Boastful Loki",
+   "pic": "kcw8vNMlYgK8peuN80zhX6TqeNk",
+   "who": "loki"
+  },
+  {
+   "name": "Richard E. Grant",
+   "role": "Classic Loki",
+   "pic": "92oaBntIXhndCxUXaGywUyILIIE",
+   "who": "loki"
+  }
+ ],
+ "by": [
+  "Michael Waldron"
+ ],
+ "tagline": "Loki's time has come.",
+ "genres": [
+  "Drama",
+  "Sci-Fi & Fantasy"
+ ],
+ "trailer": "GgdWQBvS0_A",
+ "age": {
+  "DE": "12",
+  "US": "TV-14"
+ },
+ "mc": "tv/loki",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/84958-loki/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/84958-loki/watch?locale=US"
+  }
+ }
+}

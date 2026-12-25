@@ -1,0 +1,120 @@
+{
+ "overview": "Dangerously ill with a rare blood disorder, and determined to save others suffering his same fate, Dr. Michael Morbius attempts a desperate gamble. What at first appears to be a radical success soon reveals itself to be a remedy potentially worse than the disease.",
+ "imdb": "tt5108870",
+ "rt": "m/morbius",
+ "home": "https://www.sonypictures.com/movies/morbius",
+ "ratings": {
+  "imdb": "5.1",
+  "rt": "15",
+  "mc": "35"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Jared Leto",
+   "role": "Dr. Michael Morbius",
+   "pic": "ca3x0OfIKbJppZh8S1Alx3GfUZO"
+  },
+  {
+   "name": "Matt Smith",
+   "role": "Milo",
+   "pic": "wxMdHj4UA6LgIU5MiA7CKySZeVU"
+  },
+  {
+   "name": "Adria Arjona",
+   "role": "Martine Bancroft",
+   "pic": "xbYQ0I5rDY3g3Ra0NpJQVMacEG7"
+  },
+  {
+   "name": "Jared Harris",
+   "role": "Dr. Emil Nicholas",
+   "pic": "r9nIq0jPz1oBm4WwtlZhqlsX8p0"
+  },
+  {
+   "name": "Tyrese Gibson",
+   "role": "Agent Simon Stroud",
+   "pic": "jxoy4fbXNKFQtBdK73cLXEz3ufS"
+  },
+  {
+   "name": "Al Madrigal",
+   "role": "Agent Rodriguez",
+   "pic": "p4vN80EGGlzLb5J7G8Ss3n9K2pc"
+  },
+  {
+   "name": "Michael Keaton",
+   "role": "Adrian Toomes",
+   "pic": "tYSja1KByFnZ4Hkp3stPqkKHnNL"
+  },
+  {
+   "name": "Zaris-Angel Hator",
+   "role": "Anna",
+   "pic": "9dqaoHGVcKg2B8ziq9mucFnTQiQ"
+  },
+  {
+   "name": "Joe Ferrara",
+   "role": "Bush Pilot",
+   "pic": "r5GLQ0jT2xjjXpg8KZtETJoftNa"
+  },
+  {
+   "name": "Charlie Shotwell",
+   "role": "Young Michael",
+   "pic": "wNA0VZueKeNhTjkNhuX0Fnz0cVz"
+  },
+  {
+   "name": "Joseph Esson",
+   "role": "Young Milo",
+   "pic": "dn86qcJpg4Zp7BeKTm1pjyFVF8j"
+  },
+  {
+   "name": "Jason Rennie",
+   "role": "Ringleader Bully",
+   "pic": "kyyow0E0uQg8j8S2XSCMV7RKZxc"
+  },
+  {
+   "name": "Aryan Moaven",
+   "role": "Gang Member"
+  },
+  {
+   "name": "Christopher Louridas",
+   "role": "Gang Member"
+  }
+ ],
+ "by": [
+  "Daniel Espinosa"
+ ],
+ "tagline": "A new Marvel legend arrives.",
+ "genres": [
+  "Action",
+  "Science Fiction",
+  "Fantasy"
+ ],
+ "trailer": "wG2TjtueeSU",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/morbius",
+ "where": {
+  "DE": {
+   "on": [],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store"
+   ],
+   "link": "https://www.themoviedb.org/movie/526896-morbius/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus",
+    "fuboTV",
+    "YouTube TV",
+    "FXNow"
+   ],
+   "link": "https://www.themoviedb.org/movie/526896-morbius/watch?locale=US"
+  }
+ }
+}

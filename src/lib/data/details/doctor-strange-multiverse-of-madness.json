@@ -1,0 +1,125 @@
+{
+ "overview": "Doctor Strange, with the help of mystical allies both old and new, traverses the mind-bending and dangerous alternate realities of the Multiverse to confront a mysterious new adversary.",
+ "imdb": "tt9419884",
+ "rt": "m/doctor_strange_in_the_multiverse_of_madness",
+ "home": "https://www.marvel.com/movies/doctor-strange-in-the-multiverse-of-madness",
+ "ratings": {
+  "imdb": "6.8",
+  "rt": "73",
+  "mc": "60"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Benedict Cumberbatch",
+   "role": "Doctor Stephen Strange",
+   "pic": "wz3MRiMmoz6b5X3oSzMRC9nLxY1",
+   "who": "doctor-strange",
+   "hero": "doctor-strange"
+  },
+  {
+   "name": "Xochitl Gomez",
+   "role": "America Chavez",
+   "pic": "zCkrJ1bOPyO0Az3M5rp428lTrgN"
+  },
+  {
+   "name": "Elizabeth Olsen",
+   "role": "Wanda Maximoff / The Scarlet Witch",
+   "pic": "vXz0E5lQKZS1RnlmcHSGbdR0CzG",
+   "who": "scarlet-witch",
+   "hero": "scarlet-witch"
+  },
+  {
+   "name": "Chiwetel Ejiofor",
+   "role": "Baron Mordo",
+   "pic": "kq5DDnqqofoRI0t6ddtRlsJnNPT"
+  },
+  {
+   "name": "Benedict Wong",
+   "role": "Wong",
+   "pic": "yYfLyrC2CE6vBWSJfkpuVKL2POM",
+   "who": "wong",
+   "hero": "wong"
+  },
+  {
+   "name": "Rachel McAdams",
+   "role": "Dr. Christine Palmer",
+   "pic": "2DPh6KoNg0p57vvGc6N468zr3ct"
+  },
+  {
+   "name": "Jett Klyne",
+   "role": "Tommy Maximoff",
+   "pic": "6F7fGR6iQFzKNFfHCCYZbg82Alk"
+  },
+  {
+   "name": "Julian Hilliard",
+   "role": "Billy Maximoff",
+   "pic": "lp1IJliBZb9OFP5KK09HjSGOsau"
+  },
+  {
+   "name": "Michael Stuhlbarg",
+   "role": "Dr. Nic West",
+   "pic": "aYB3SQm3h6ZyAdlbGyiNfakjx56"
+  },
+  {
+   "name": "Hayley Atwell",
+   "role": "Captain Carter",
+   "pic": "nFgUcsA4j2NnMRLLtOLPahSXtPo",
+   "who": "peggy-carter",
+   "hero": "peggy-carter"
+  },
+  {
+   "name": "Anson Mount",
+   "role": "Black Bolt",
+   "pic": "A4YBdwnzJKRcZXfodjT4UalHOK9"
+  },
+  {
+   "name": "Lashana Lynch",
+   "role": "Captain Marvel",
+   "pic": "ypNxRag9uJ5nzPAN2um3amQK340"
+  },
+  {
+   "name": "John Krasinski",
+   "role": "Reed Richards",
+   "pic": "pmVGDb6Yl6OyFcHVGbu1EYNfyFK",
+   "who": "mister-fantastic"
+  },
+  {
+   "name": "Patrick Stewart",
+   "role": "Professor Charles Xavier",
+   "pic": "ufqtnLh3JJjPbEgxEag3MM5nZyv",
+   "who": "professor-x",
+   "hero": "professor-x"
+  }
+ ],
+ "by": [
+  "Sam Raimi"
+ ],
+ "tagline": "Enter a new dimension of Strange.",
+ "genres": [
+  "Fantasy",
+  "Action",
+  "Adventure"
+ ],
+ "trailer": "Rf8LAYJSOL8",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/doctor-strange-in-the-multiverse-of-madness",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/453395-doctor-strange-in-the-multiverse-of-madness/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus",
+    "YouTube TV"
+   ],
+   "link": "https://www.themoviedb.org/movie/453395-doctor-strange-in-the-multiverse-of-madness/watch?locale=US"
+  }
+ }
+}

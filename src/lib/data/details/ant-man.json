@@ -1,0 +1,127 @@
+{
+ "overview": "Armed with the astonishing ability to shrink in scale but increase in strength, master thief Scott Lang must embrace his inner-hero and help his mentor, Doctor Hank Pym, protect the secret behind his spectacular Ant-Man suit from a new generation of towering threats. Against seemingly insurmountable obstacles, Pym and Lang must plan and pull off a heist that will save the world.",
+ "imdb": "tt0478970",
+ "rt": "m/ant_man",
+ "home": "https://www.marvel.com/movies/ant-man",
+ "ratings": {
+  "imdb": "7.2",
+  "rt": "83",
+  "mc": "64"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Paul Rudd",
+   "role": "Scott Lang / Ant-Man",
+   "pic": "6jtwNOLKy0LdsRAKwZqgYMAfd5n",
+   "who": "ant-man",
+   "hero": "ant-man"
+  },
+  {
+   "name": "Michael Douglas",
+   "role": "Dr. Hank Pym",
+   "pic": "kVYGPIZowzXLEQfAGUNOqKjAbBb"
+  },
+  {
+   "name": "Evangeline Lilly",
+   "role": "Hope van Dyne",
+   "pic": "pJHX2jd7ytre3NQbF9nlyWUqxH3",
+   "who": "wasp",
+   "hero": "wasp"
+  },
+  {
+   "name": "Corey Stoll",
+   "role": "Darren Cross / Yellowjacket",
+   "pic": "2eMxKecTZBiS60gPUVWcimYgGDp"
+  },
+  {
+   "name": "Bobby Cannavale",
+   "role": "Paxton",
+   "pic": "wlp20ggyNI7x0xGUtTjC2Xl2XmD"
+  },
+  {
+   "name": "Anthony Mackie",
+   "role": "Sam Wilson / Falcon",
+   "pic": "vecvTm7SimizluJkyIwBxeLbvRm",
+   "who": "sam-wilson",
+   "hero": "sam-wilson"
+  },
+  {
+   "name": "Judy Greer",
+   "role": "Maggie Lang",
+   "pic": "pTLjIjh83R424RGxIfq4U0yx947"
+  },
+  {
+   "name": "Abby Ryder Fortson",
+   "role": "Cassie Lang",
+   "pic": "mNRZFVtAvj5P3HxM2PFM1YqXMAw"
+  },
+  {
+   "name": "Michael Peña",
+   "role": "Luis",
+   "pic": "afs4PCiwn8LR93a10drULLVeVLo"
+  },
+  {
+   "name": "David Dastmalchian",
+   "role": "Kurt",
+   "pic": "eLafwcpL64CqzwjjSgKpO7Rv4ae"
+  },
+  {
+   "name": "T.I.",
+   "role": "Dave",
+   "pic": "dHnR4QavU2ILjvbr3SXBh4cJSdJ"
+  },
+  {
+   "name": "Wood Harris",
+   "role": "Gale",
+   "pic": "v3puIl2KncqUd6amDyD1Y0crzkF"
+  },
+  {
+   "name": "Hayley Atwell",
+   "role": "Peggy Carter",
+   "pic": "nFgUcsA4j2NnMRLLtOLPahSXtPo",
+   "who": "peggy-carter",
+   "hero": "peggy-carter"
+  },
+  {
+   "name": "John Slattery",
+   "role": "Howard Stark",
+   "pic": "tm7g84OWD5gQRoyfG4hduBphP1j",
+   "who": "howard-stark"
+  }
+ ],
+ "by": [
+  "Peyton Reed"
+ ],
+ "tagline": "Heroes don't get any bigger.",
+ "genres": [
+  "Science Fiction",
+  "Adventure",
+  "Action"
+ ],
+ "trailer": "cx3joJnXydc",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/ant-man",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/102899-ant-man/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus",
+    "Philo",
+    "Starz Amazon Channel",
+    "Starz",
+    "Starz Apple TV channel",
+    "Starz Roku Premium Channel"
+   ],
+   "link": "https://www.themoviedb.org/movie/102899-ant-man/watch?locale=US"
+  }
+ }
+}

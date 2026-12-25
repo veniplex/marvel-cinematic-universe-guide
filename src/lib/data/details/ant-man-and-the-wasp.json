@@ -1,0 +1,117 @@
+{
+ "overview": "Just when his time under house arrest is about to end, Scott Lang once again puts his freedom at risk to help Hope van Dyne and Dr. Hank Pym dive into the quantum realm and try to accomplish, against time and any chance of success, a very dangerous rescue mission.",
+ "imdb": "tt5095030",
+ "rt": "m/ant_man_and_the_wasp",
+ "home": "https://www.marvel.com/movies/ant-man-and-the-wasp",
+ "ratings": {
+  "imdb": "6.9",
+  "rt": "87",
+  "mc": "70"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Paul Rudd",
+   "role": "Scott Lang / Ant-Man",
+   "pic": "6jtwNOLKy0LdsRAKwZqgYMAfd5n",
+   "who": "ant-man",
+   "hero": "ant-man"
+  },
+  {
+   "name": "Evangeline Lilly",
+   "role": "Hope Van Dyne / Wasp",
+   "pic": "pJHX2jd7ytre3NQbF9nlyWUqxH3",
+   "who": "wasp",
+   "hero": "wasp"
+  },
+  {
+   "name": "Michael Douglas",
+   "role": "Dr. Hank Pym",
+   "pic": "kVYGPIZowzXLEQfAGUNOqKjAbBb"
+  },
+  {
+   "name": "Hannah John-Kamen",
+   "role": "Ava / Ghost",
+   "pic": "2fqNQQW3B7upH4rBubhxXkIIoGk"
+  },
+  {
+   "name": "Randall Park",
+   "role": "Jimmy Woo",
+   "pic": "u1QpbjVIKegk79DJG9HFmg9Ljv4"
+  },
+  {
+   "name": "Michelle Pfeiffer",
+   "role": "Janet Van Dyne / Wasp",
+   "pic": "8qwNMFzmM3BxGKIj1iIqiHHBpx3"
+  },
+  {
+   "name": "Laurence Fishburne",
+   "role": "Dr. Bill Foster",
+   "pic": "2GbXERENPpl5MmlqOLlPVaVtifD"
+  },
+  {
+   "name": "Michael Peña",
+   "role": "Luis",
+   "pic": "afs4PCiwn8LR93a10drULLVeVLo"
+  },
+  {
+   "name": "Walton Goggins",
+   "role": "Sonny Burch",
+   "pic": "5lcVMJbWrNDFiWa1WxK4oR8zwev"
+  },
+  {
+   "name": "Bobby Cannavale",
+   "role": "Paxton",
+   "pic": "wlp20ggyNI7x0xGUtTjC2Xl2XmD"
+  },
+  {
+   "name": "Judy Greer",
+   "role": "Maggie",
+   "pic": "pTLjIjh83R424RGxIfq4U0yx947"
+  },
+  {
+   "name": "T.I.",
+   "role": "Dave",
+   "pic": "dHnR4QavU2ILjvbr3SXBh4cJSdJ"
+  },
+  {
+   "name": "David Dastmalchian",
+   "role": "Kurt",
+   "pic": "eLafwcpL64CqzwjjSgKpO7Rv4ae"
+  },
+  {
+   "name": "Abby Ryder Fortson",
+   "role": "Cassie",
+   "pic": "mNRZFVtAvj5P3HxM2PFM1YqXMAw"
+  }
+ ],
+ "by": [
+  "Peyton Reed"
+ ],
+ "tagline": "Real heroes. Not actual size.",
+ "genres": [
+  "Action",
+  "Adventure",
+  "Science Fiction"
+ ],
+ "trailer": "UUkn-enk2RU",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/ant-man-and-the-wasp",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/363088-ant-man-and-the-wasp/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/363088-ant-man-and-the-wasp/watch?locale=US"
+  }
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "overview": "When her duties send her to an anomalous wormhole linked to a Kree revolutionary, Carol's powers become entangled with that of Jersey City super-fan Kamala Khan, aka Ms. Marvel, and Carol's estranged niece, now S.A.B.E.R. astronaut Captain Monica Rambeau. Together, this unlikely trio must team up and learn to work in concert to save the universe.",
+ "imdb": "tt10676048",
+ "rt": "m/the_marvels",
+ "home": "https://www.marvel.com/movies/the-marvels",
+ "ratings": {
+  "imdb": "5.4",
+  "rt": "63",
+  "mc": "50"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Brie Larson",
+   "role": "Carol Danvers / Captain Marvel",
+   "pic": "xSGvMwNNJcEQvVcjiIUTyxyMfkZ",
+   "who": "captain-marvel",
+   "hero": "captain-marvel"
+  },
+  {
+   "name": "Teyonah Parris",
+   "role": "Monica Rambeau",
+   "pic": "mArqi5mGbKvfrNsrEEkdy0gDvGu",
+   "who": "monica-rambeau",
+   "hero": "monica-rambeau"
+  },
+  {
+   "name": "Iman Vellani",
+   "role": "Kamala Khan / Ms. Marvel",
+   "pic": "oBpOjLAH8heYNNJZN1Z5jVQhAKC",
+   "who": "ms-marvel",
+   "hero": "ms-marvel"
+  },
+  {
+   "name": "Samuel L. Jackson",
+   "role": "Nick Fury",
+   "pic": "qdfRtvPCj51C9Uy5VEgjgj69JyV",
+   "who": "nick-fury",
+   "hero": "nick-fury"
+  },
+  {
+   "name": "Zawe Ashton",
+   "role": "Dar-Benn",
+   "pic": "zbxVfvhPhCfgpgmWTdtHWurNqYu"
+  },
+  {
+   "name": "Gary Lewis",
+   "role": "Emperor Dro'ge",
+   "pic": "cOaibfAluUeWPtcSOjedfGXn9ym"
+  },
+  {
+   "name": "Park Seo-jun",
+   "role": "Prince Yan",
+   "pic": "k1ALgZkOApYt7PIUBkUitmknXQC"
+  },
+  {
+   "name": "Zenobia Shroff",
+   "role": "Muneeba Khan",
+   "pic": "fwU2vIUq9W9eXRKxx9r3papdOkS"
+  },
+  {
+   "name": "Mohan Kapur",
+   "role": "Yusuf Khan",
+   "pic": "lL0J5DBOwN1pwLCvuo7uQ0ApjF"
+  },
+  {
+   "name": "Saagar Shaikh",
+   "role": "Aamir Khan",
+   "pic": "hQsNsaJ8ekAHjJfkxfQPpH0qX5Q"
+  },
+  {
+   "name": "Leila Farzad",
+   "role": "Talia",
+   "pic": "cjB87g9aZOfmgKBvYhfNCJUM1Kn"
+  },
+  {
+   "name": "Abraham Popoola",
+   "role": "Dag",
+   "pic": "r5mojn6TjWgHefdMCJNiohvY82f"
+  },
+  {
+   "name": "Lashana Lynch",
+   "role": "Maria Rambeau",
+   "pic": "ypNxRag9uJ5nzPAN2um3amQK340"
+  },
+  {
+   "name": "Tessa Thompson",
+   "role": "Valkyrie",
+   "pic": "19ze60jXlb2j7dXc2UpA3MujXA8",
+   "who": "valkyrie",
+   "hero": "valkyrie"
+  }
+ ],
+ "by": [
+  "Nia DaCosta"
+ ],
+ "tagline": "Higher. Further. Faster. Together.",
+ "genres": [
+  "Science Fiction",
+  "Adventure",
+  "Action"
+ ],
+ "trailer": "uwmDH12MAA4",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/the-marvels",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/609681-the-marvels/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/609681-the-marvels/watch?locale=US"
+  }
+ }
+}

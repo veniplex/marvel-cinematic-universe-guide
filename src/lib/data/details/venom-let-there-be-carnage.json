@@ -1,0 +1,119 @@
+{
+ "overview": "After finding a host body in investigative reporter Eddie Brock, the alien symbiote must face a new enemy, Carnage, the alter ego of serial killer Cletus Kasady.",
+ "imdb": "tt7097896",
+ "rt": "m/venom_let_there_be_carnage",
+ "home": "https://www.venom.movie",
+ "ratings": {
+  "imdb": "5.9",
+  "rt": "58",
+  "mc": "49"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Tom Hardy",
+   "role": "Eddie Brock / Venom",
+   "pic": "d81K0RH8UX7tZj49tZaQhZ9ewH",
+   "who": "venom",
+   "hero": "venom"
+  },
+  {
+   "name": "Woody Harrelson",
+   "role": "Cletus Kasady / Carnage",
+   "pic": "igxYDQBbTEdAqaJxaW6ffqswmUU"
+  },
+  {
+   "name": "Michelle Williams",
+   "role": "Anne Weying",
+   "pic": "jn3BVMVbIptz2gc6Fhxo1qwJVvW"
+  },
+  {
+   "name": "Naomie Harris",
+   "role": "Frances Louise Barrison / Shriek",
+   "pic": "41TVAcYqKKF7PGf3x7QfaLvkLSW"
+  },
+  {
+   "name": "Reid Scott",
+   "role": "Dr. Dan Lewis",
+   "pic": "kBAeDUDA7XJRXFLGNALlpE5d3lA"
+  },
+  {
+   "name": "Stephen Graham",
+   "role": "Detective Mulligan",
+   "pic": "yguEO9zFvuccq87kOJpFLsmUgvs"
+  },
+  {
+   "name": "Peggy Lu",
+   "role": "Mrs. Chen",
+   "pic": "ng5eaDcOf9kSwIYGNmwF9wEfIHp"
+  },
+  {
+   "name": "Sian Webber",
+   "role": "Dr. Pazzo",
+   "pic": "9YExcxouY26QQHzuH7jZ4qR2GXl"
+  },
+  {
+   "name": "Michelle Greenidge",
+   "role": "Mugging Victim",
+   "pic": "to5tGfkCVdVnl49vZXOUhbJkAxV"
+  },
+  {
+   "name": "Rob Bowen",
+   "role": "Beaten Mugger"
+  },
+  {
+   "name": "Laurence Spellman",
+   "role": "Patient",
+   "pic": "47xoUxleCv94VQnkzkAoa1xRS5Z"
+  },
+  {
+   "name": "Little Simz",
+   "role": "Little Simz",
+   "pic": "8bZMkswwbkFfm0Lj84xSiTvgIiS"
+  },
+  {
+   "name": "Jack Bandeira",
+   "role": "Young Cletus",
+   "pic": "zv2g9aNQX8ZDxG3faqWQi4e3mE7"
+  },
+  {
+   "name": "Olumide Olorunfemi",
+   "role": "Young Shirek",
+   "pic": "i8VSGkFdQ0PC3OgCAyaiak8oK1A"
+  }
+ ],
+ "by": [
+  "Andy Serkis"
+ ],
+ "tagline": "You are what you eat.",
+ "genres": [
+  "Science Fiction",
+  "Action",
+  "Adventure"
+ ],
+ "trailer": "GVwq2HlKYpE",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/venom-let-there-be-carnage",
+ "where": {
+  "DE": {
+   "on": [
+    "RTL+",
+    "RTL+ Max Amazon Channel"
+   ],
+   "link": "https://www.themoviedb.org/movie/580489-venom-let-there-be-carnage/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus",
+    "fuboTV",
+    "YouTube TV",
+    "FXNow",
+    "Starz Apple TV channel"
+   ],
+   "link": "https://www.themoviedb.org/movie/580489-venom-let-there-be-carnage/watch?locale=US"
+  }
+ }
+}

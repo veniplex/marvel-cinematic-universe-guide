@@ -1,0 +1,144 @@
+{
+ "overview": "As the Avengers and their allies have continued to protect the world from threats too large for any one hero to handle, a new danger has emerged from the cosmic shadows: Thanos. A despot of intergalactic infamy, his goal is to collect all six Infinity Stones, artifacts of unimaginable power, and use them to inflict his twisted will on all of reality. Everything the Avengers have fought for has led up to this moment - the fate of Earth and existence itself has never been more uncertain.",
+ "imdb": "tt4154756",
+ "rt": "m/avengers_infinity_war",
+ "home": "https://www.marvel.com/movies/avengers-infinity-war",
+ "ratings": {
+  "imdb": "8.4",
+  "rt": "85",
+  "mc": "68"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Robert Downey Jr.",
+   "role": "Tony Stark / Iron Man",
+   "pic": "5qHNjhtjMD4YWH3UP0rm4tKwxCL",
+   "who": "iron-man",
+   "hero": "iron-man"
+  },
+  {
+   "name": "Chris Evans",
+   "role": "Steve Rogers / Captain America",
+   "pic": "3bOGNsHlrswhyW79uvIHH1V43JI",
+   "who": "captain-america",
+   "hero": "captain-america"
+  },
+  {
+   "name": "Chris Hemsworth",
+   "role": "Thor",
+   "pic": "piQGdoIQOF3C1EI5cbYZLAW1gfj",
+   "who": "thor",
+   "hero": "thor"
+  },
+  {
+   "name": "Josh Brolin",
+   "role": "Thanos",
+   "pic": "7QpneI3HoZCCDVPyWx3p3t7yeo7",
+   "who": "thanos",
+   "hero": "thanos"
+  },
+  {
+   "name": "Mark Ruffalo",
+   "role": "Bruce Banner / Hulk",
+   "pic": "iYzEb3Aaz294F9QwXjqwNfXjLiG",
+   "who": "hulk",
+   "hero": "hulk"
+  },
+  {
+   "name": "Scarlett Johansson",
+   "role": "Natasha Romanoff / Black Widow",
+   "pic": "mjReG6rR7NPMEIWb1T4YWtV11ty",
+   "who": "black-widow",
+   "hero": "black-widow"
+  },
+  {
+   "name": "Don Cheadle",
+   "role": "James Rhodes / War Machine",
+   "pic": "umhTmcVF26qZKEpSfG1ZNpcbs9D",
+   "who": "war-machine",
+   "hero": "war-machine"
+  },
+  {
+   "name": "Benedict Cumberbatch",
+   "role": "Doctor Strange",
+   "pic": "wz3MRiMmoz6b5X3oSzMRC9nLxY1",
+   "who": "doctor-strange",
+   "hero": "doctor-strange"
+  },
+  {
+   "name": "Tom Holland",
+   "role": "Peter Parker / Spider-Man",
+   "pic": "5OK84Wn1bIEIThFKcVoaN087mLj",
+   "who": "spider-man",
+   "hero": "spider-man"
+  },
+  {
+   "name": "Chadwick Boseman",
+   "role": "T'Challa / Black Panther",
+   "pic": "nL16SKfyP1b7Hk6LsuWiqMfbdb8",
+   "who": "black-panther",
+   "hero": "black-panther"
+  },
+  {
+   "name": "Zoe Saldaña",
+   "role": "Gamora",
+   "pic": "vQBwmsSOAd0JDaEcZ5p43J9xzsY",
+   "who": "gamora",
+   "hero": "gamora"
+  },
+  {
+   "name": "Karen Gillan",
+   "role": "Nebula",
+   "pic": "qYx8CflXVq48nGKX1IJsDrAj0sT",
+   "who": "nebula",
+   "hero": "nebula"
+  },
+  {
+   "name": "Tom Hiddleston",
+   "role": "Loki",
+   "pic": "mclHxMm8aPlCPKptP67257F5GPo",
+   "who": "loki",
+   "hero": "loki"
+  },
+  {
+   "name": "Paul Bettany",
+   "role": "Vision",
+   "pic": "awlH20l93cgHOIDPNP6FCnGuIJy",
+   "who": "vision",
+   "hero": "vision"
+  }
+ ],
+ "by": [
+  "Anthony Russo",
+  "Joe Russo"
+ ],
+ "tagline": "An entire universe. Once and for all.",
+ "genres": [
+  "Adventure",
+  "Action",
+  "Science Fiction"
+ ],
+ "trailer": "QwievZ1Tx-8",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/avengers-infinity-war",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/299536-avengers-infinity-war/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus",
+    "fuboTV",
+    "FXNow"
+   ],
+   "link": "https://www.themoviedb.org/movie/299536-avengers-infinity-war/watch?locale=US"
+  }
+ }
+}

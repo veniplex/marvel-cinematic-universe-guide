@@ -1,0 +1,127 @@
+{
+ "overview": "Peter Quill, still reeling from the loss of Gamora, must rally his team around him to defend the universe along with protecting one of their own. A mission that, if not completed successfully, could quite possibly lead to the end of the Guardians as we know them.",
+ "imdb": "tt6791350",
+ "rt": "m/guardians_of_the_galaxy_vol_3",
+ "home": "https://www.marvel.com/movies/guardians-of-the-galaxy-volume-3",
+ "ratings": {
+  "imdb": "7.9",
+  "rt": "82",
+  "mc": "64"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Chris Pratt",
+   "role": "Peter Quill / Star-Lord",
+   "pic": "cRH6HPAQ98PlOwwEvhYO4CM9lwu",
+   "who": "star-lord",
+   "hero": "star-lord"
+  },
+  {
+   "name": "Zoe Saldaña",
+   "role": "Gamora",
+   "pic": "vQBwmsSOAd0JDaEcZ5p43J9xzsY",
+   "who": "gamora",
+   "hero": "gamora"
+  },
+  {
+   "name": "Dave Bautista",
+   "role": "Drax",
+   "pic": "snk6JiXOOoRjPtHU5VMoy6qbd32",
+   "who": "drax",
+   "hero": "drax"
+  },
+  {
+   "name": "Karen Gillan",
+   "role": "Nebula",
+   "pic": "qYx8CflXVq48nGKX1IJsDrAj0sT",
+   "who": "nebula",
+   "hero": "nebula"
+  },
+  {
+   "name": "Pom Klementieff",
+   "role": "Mantis",
+   "pic": "6Jih1fz178231Ne1eg3WNBQ9vnJ",
+   "who": "mantis",
+   "hero": "mantis"
+  },
+  {
+   "name": "Vin Diesel",
+   "role": "Groot",
+   "pic": "nZdVry7lnUkE24PnXakok9okvL4",
+   "who": "groot",
+   "hero": "groot"
+  },
+  {
+   "name": "Bradley Cooper",
+   "role": "Rocket",
+   "pic": "vRjKkbaH5ZARDnflEyVLY966J5I",
+   "who": "rocket",
+   "hero": "rocket"
+  },
+  {
+   "name": "Sean Gunn",
+   "role": "Kraglin / Young Rocket",
+   "pic": "tiolBlPytndQVGHO9vLnBKWWenq"
+  },
+  {
+   "name": "Chukwudi Iwuji",
+   "role": "The High Evolutionary",
+   "pic": "5JILtFNmAmA8T4gRQrO5sn8krDv"
+  },
+  {
+   "name": "Will Poulter",
+   "role": "Adam Warlock",
+   "pic": "9blYMaj79VGC6BHTLmJp3V5S8r3"
+  },
+  {
+   "name": "Maria Bakalova",
+   "role": "Cosmo",
+   "pic": "vCz0ycZr1PgJVOAeS29fIiZE8pN"
+  },
+  {
+   "name": "Elizabeth Debicki",
+   "role": "Ayesha",
+   "pic": "sJxj44aKdY0pjSIgnxBgMWLrQmw"
+  },
+  {
+   "name": "Sylvester Stallone",
+   "role": "Stakar Ogord",
+   "pic": "Aprx4oBGwdTPHqlfcYbjWlCK3aI"
+  },
+  {
+   "name": "Stephen Blackehart",
+   "role": "Steemie Blueliver",
+   "pic": "v5niazocH1HjyCIxrnbrf93P1dK"
+  }
+ ],
+ "by": [
+  "James Gunn"
+ ],
+ "tagline": "Once more with feeling.",
+ "genres": [
+  "Science Fiction",
+  "Adventure",
+  "Action"
+ ],
+ "trailer": "AAE5VZktooM",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/guardians-of-the-galaxy-vol-3",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/447365-guardians-of-the-galaxy-vol-3/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/447365-guardians-of-the-galaxy-vol-3/watch?locale=US"
+  }
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "overview": "Queen Ramonda, Shuri, M’Baku, Okoye and the Dora Milaje fight to protect their nation from intervening world powers in the wake of King T’Challa’s death.  As the Wakandans strive to embrace their next chapter, the heroes must band together with the help of War Dog Nakia and Everett Ross and forge a new path for the kingdom of Wakanda.",
+ "imdb": "tt9114286",
+ "rt": "m/black_panther_wakanda_forever",
+ "home": "https://wakandaforevertickets.com",
+ "ratings": {
+  "imdb": "6.6",
+  "rt": "84",
+  "mc": "67"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Letitia Wright",
+   "role": "Shuri",
+   "pic": "f7PevpEeBqwzACPhoZ8K3ktrKvE",
+   "who": "shuri",
+   "hero": "shuri"
+  },
+  {
+   "name": "Tenoch Huerta Mejía",
+   "role": "Namor",
+   "pic": "5qoAmQpcPCjf4Pd6aTZOeINGYzk"
+  },
+  {
+   "name": "Lupita Nyong'o",
+   "role": "Nakia",
+   "pic": "y40Wu1T742kynOqtwXASc5Qgm49"
+  },
+  {
+   "name": "Danai Gurira",
+   "role": "Okoye",
+   "pic": "AQXXQ6Uc0L0keDIlesC5NybBuE",
+   "who": "okoye",
+   "hero": "okoye"
+  },
+  {
+   "name": "Winston Duke",
+   "role": "M'Baku",
+   "pic": "pqwok07EgGGTCa80kmGQmb8ut8M"
+  },
+  {
+   "name": "Angela Bassett",
+   "role": "Ramonda",
+   "pic": "tKnuviliyeKNGlo26IU5gIrJAtd"
+  },
+  {
+   "name": "Martin Freeman",
+   "role": "Everett Ross",
+   "pic": "nrO54AzrxiNgCjBUOSz6ebyxDZY"
+  },
+  {
+   "name": "Julia Louis-Dreyfus",
+   "role": "Valentina Allegra de Fontaine",
+   "pic": "iEfHQNrVbVFesDPjdySom9nqsFg",
+   "who": "valentina"
+  },
+  {
+   "name": "Dominique Thorne",
+   "role": "Riri",
+   "pic": "tuLlp79SfYc4mLzzjdC2ekLI7qd"
+  },
+  {
+   "name": "Florence Kasumba",
+   "role": "Ayo",
+   "pic": "v7armAbV6haib0fTl6ZktTUMRmg"
+  },
+  {
+   "name": "Michaela Coel",
+   "role": "Aneka",
+   "pic": "rbN1F0R8DMUh6IYwl0owyD8LukN"
+  },
+  {
+   "name": "Alex Livinalli",
+   "role": "Attuma",
+   "pic": "kcPcUfbPMiuNfY3Ox48lXc50NHS"
+  },
+  {
+   "name": "Mabel Cadena",
+   "role": "Namora",
+   "pic": "z0kAf1LBESLPj4zUaXSngKH7cwg"
+  },
+  {
+   "name": "Michael B. Jordan",
+   "role": "Killmonger",
+   "pic": "515xNvaMC6xOEOlo0sFqW69ZqUH"
+  }
+ ],
+ "by": [
+  "Ryan Coogler"
+ ],
+ "tagline": "Forever.",
+ "genres": [
+  "Action",
+  "Adventure",
+  "Science Fiction"
+ ],
+ "trailer": "_Z3QKkl1WyM",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/black-panther-wakanda-forever",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/505642-black-panther-wakanda-forever/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/505642-black-panther-wakanda-forever/watch?locale=US"
+  }
+ }
+}

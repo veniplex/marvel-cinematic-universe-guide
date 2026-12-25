@@ -1,0 +1,71 @@
+{
+ "overview": "A film set in the Marvel Cinematic Universe (MCU) based on the Marvel Comics team.",
+ "ratings": {},
+ "episodes": [],
+ "imdb": "tt29347085",
+ "cast": [
+  {
+   "name": "Sadie Sink",
+   "role": "Jean Grey",
+   "pic": "k7rP0YqnZfOy2UUDHfAsretHBnk",
+   "who": "jean-grey"
+  },
+  {
+   "name": "Kit Connor",
+   "role": "Scott Summers",
+   "pic": "1zx8xbJd8cUmNBertjzSuajCIGx",
+   "who": "cyclops"
+  },
+  {
+   "name": "Christopher Abbott",
+   "role": "Professor Charles Xavier",
+   "pic": "bE7zzh60RXydH3p632ZZSmsTlcn",
+   "who": "professor-x"
+  },
+  {
+   "name": "Samara Weaving",
+   "role": "Emma Frost",
+   "pic": "ngVKl0sxrut5PPMAIDsfXrVjA1R"
+  },
+  {
+   "name": "Inde Navarrette",
+   "role": "Rogue",
+   "pic": "8mYBaOximzwBgXOYRzbS6eUnoMX",
+   "who": "rogue"
+  },
+  {
+   "name": "Maya Boyd",
+   "role": "Storm",
+   "pic": "uUh4sUDcD5bdUhIbgRQsE3LUpem",
+   "who": "storm"
+  },
+  {
+   "name": "Adam Driver",
+   "role": "Nathaniel Milbury",
+   "pic": "b5w381C8Z33D1iF30KT4k8tJNsk"
+  },
+  {
+   "name": "Asa Germann",
+   "role": "Angel",
+   "pic": "ggtAKelkVGw5jAhcuZDN5QA2ntI"
+  },
+  {
+   "name": "Ben Wang",
+   "role": "Bobby Drake / Iceman",
+   "pic": "5A6JgNR9nlFVjuzJ1oOXyj2hfJo"
+  }
+ ],
+ "by": [
+  "Jake Schreier"
+ ],
+ "genres": [
+  "Science Fiction",
+  "Action",
+  "Adventure"
+ ],
+ "where": {
+  "DE": {
+   "on": []
+  }
+ }
+}

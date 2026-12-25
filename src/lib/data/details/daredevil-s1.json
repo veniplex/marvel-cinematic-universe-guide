@@ -1,0 +1,267 @@
+{
+ "overview": "Blinded as a young boy, Matt Murdock fights injustice by day as a lawyer and by night as the superhero Daredevil in Hell's Kitchen, New York City.",
+ "imdb": "tt3322312",
+ "rt": "tv/daredevil",
+ "home": "https://www.disneyplus.com/series/daredevil/5jKSWL7ZMg50",
+ "ratings": {
+  "imdb": "8.6",
+  "rt": "99",
+  "mc": "75"
+ },
+ "episodes": [
+  {
+   "season": 1,
+   "number": 1,
+   "title": "Into the Ring",
+   "date": "2015-04-10",
+   "min": 53,
+   "rating": "8.4",
+   "imdb": "tt3330796",
+   "about": "Murdock's vigilante crime fighting and his new law practice find equally dangerous challenges in a murder case tied to a corporate crime syndicate.",
+   "still": "mBrmtpUxuUmYq0e9brRn8n8sdWe"
+  },
+  {
+   "season": 1,
+   "number": 2,
+   "title": "Cut Man",
+   "date": "2015-04-10",
+   "min": 53,
+   "rating": "8.9",
+   "imdb": "tt3915096",
+   "about": "Murdock makes a near fatal error while trying to save a kidnapped boy, and finds an unlikely ally when he needs saving himself.",
+   "still": "ujNuAv6IkFAkl1JJ1c9VF1VtqUZ"
+  },
+  {
+   "season": 1,
+   "number": 3,
+   "title": "Rabbit in a Snowstorm",
+   "date": "2015-04-10",
+   "min": 53,
+   "rating": "8.2",
+   "imdb": "tt4000782",
+   "about": "Murdock and Foggy take on a mysterious wealthy client, but Murdock is convinced that there's more to the case than just the facts.",
+   "still": "j5HVoA9h20qX2VadR5oJiySjZfd"
+  },
+  {
+   "season": 1,
+   "number": 4,
+   "title": "In the Blood",
+   "date": "2015-04-10",
+   "min": 53,
+   "rating": "8.6",
+   "imdb": "tt4061068",
+   "about": "Two vicious Russian brothers working for Fisk strike back against Daredevil. Fisk moves to further consolidate his power in the criminal underworld.",
+   "still": "a10UVizY2XGABWHMsi5gzGy9VPn"
+  },
+  {
+   "season": 1,
+   "number": 5,
+   "title": "World on Fire",
+   "date": "2015-04-10",
+   "min": 56,
+   "rating": "8.7",
+   "imdb": "tt4061074",
+   "about": "Fisk moves forward with plans that threaten to rip Hell's Kitchen apart. Murdock and Foggy take on a case helping tenants victimized by a slumlord.",
+   "still": "vif8R3u4lakvK5GAtXNzpZij9Jo"
+  },
+  {
+   "season": 1,
+   "number": 6,
+   "title": "Condemned",
+   "date": "2015-04-10",
+   "min": 49,
+   "rating": "8.9",
+   "imdb": "tt4065594",
+   "about": "Daredevil finds himself trapped in the fallout of Fisk's plan to take control of Hell's Kitchen. Ben Urich digs closer to the truth.",
+   "still": "iGXrSJkyvCFRvHR8hEYU46xrlON"
+  },
+  {
+   "season": 1,
+   "number": 7,
+   "title": "Stick",
+   "date": "2015-04-10",
+   "min": 51,
+   "rating": "8.5",
+   "imdb": "tt4125416",
+   "about": "An important figure from Murdock's past reemerges seeking his help to battle a new enemy threatening Hell's Kitchen.",
+   "still": "lrWKT1xiihBFrkIOHYPDeEhjuUj"
+  },
+  {
+   "season": 1,
+   "number": 8,
+   "title": "Shadows in the Glass",
+   "date": "2015-04-10",
+   "min": 54,
+   "rating": "8.9",
+   "imdb": "tt4125418",
+   "about": "While Murdock, Foggy and Karen's mission becomes clearer, Fisk's world spins further out of control in his battle for Hell's Kitchen.",
+   "still": "x0kt6qHldGP8KQzvRyk4VXZ2Bok"
+  },
+  {
+   "season": 1,
+   "number": 9,
+   "title": "Speak of the Devil",
+   "date": "2015-04-10",
+   "min": 58,
+   "rating": "9.1",
+   "imdb": "tt4125420",
+   "about": "When Fisk gains the upper hand, the goal to destroy him becomes even more difficult, while Daredevil faces his own demons.",
+   "still": "rQTSUqBGlLyY3jmkGhXJpONdcNr"
+  },
+  {
+   "season": 1,
+   "number": 10,
+   "title": "Nelson v. Murdock",
+   "date": "2015-04-10",
+   "min": 57,
+   "rating": "8.4",
+   "imdb": "tt4125422",
+   "about": "Murdock and Foggy's relationship is put to the ultimate test while a new enemy against Fisk emerges.",
+   "still": "nNP0eEUkok8kDnRWVM2tV9Zabc1"
+  },
+  {
+   "season": 1,
+   "number": 11,
+   "title": "The Path of the Righteous",
+   "date": "2015-04-10",
+   "min": 59,
+   "rating": "8.7",
+   "imdb": "tt4125426",
+   "about": "Fisk and Murdock wrestle with the consequences of their chosen paths, while Ben and Karen get closer to Fisk's true past.",
+   "still": "cQFGj6I6LliVr9EYO7SvrZLbDuR"
+  },
+  {
+   "season": 1,
+   "number": 12,
+   "title": "The Ones We Leave Behind",
+   "date": "2015-04-10",
+   "min": 60,
+   "rating": "8.6",
+   "imdb": "tt4125424",
+   "about": "Fisk seeks revenge while Karen is haunted by recent events. Daredevil makes a startling discovery about Fisk's financing.",
+   "still": "qxcAa5OS5WzYIxHHufXRcNrKnAi"
+  },
+  {
+   "season": 1,
+   "number": 13,
+   "title": "Daredevil",
+   "date": "2015-04-10",
+   "min": 56,
+   "rating": "9.3",
+   "imdb": "tt4125428",
+   "about": "In the season finale, a boxed-in Fisk and a desperate Murdock, Foggy and Karen are forced to play their end games.",
+   "still": "2oAdCZfN5LqglMKZj7xX1Zgt8rQ"
+  }
+ ],
+ "cast": [
+  {
+   "name": "Charlie Cox",
+   "role": "Matt Murdock / Daredevil",
+   "pic": "91fFBazOvuNjwjcES2b199Ukspn",
+   "who": "daredevil",
+   "hero": "daredevil"
+  },
+  {
+   "name": "Deborah Ann Woll",
+   "role": "Karen Page",
+   "pic": "e3gDBWyiGVeSQbVr66KGKC7PSkM",
+   "who": "karen-page",
+   "hero": "karen-page"
+  },
+  {
+   "name": "Elden Henson",
+   "role": "Foggy Nelson",
+   "pic": "8U5g30U76UJe0erbJdWjGLVz7NF",
+   "who": "foggy-nelson",
+   "hero": "foggy-nelson"
+  },
+  {
+   "name": "Vincent D'Onofrio",
+   "role": "Wilson Fisk / Kingpin",
+   "pic": "qkyiLolEqYMGH25xD4sFIXAjZQB",
+   "who": "kingpin",
+   "hero": "kingpin"
+  },
+  {
+   "name": "Ayelet Zurer",
+   "role": "Vanessa Marianna",
+   "pic": "wSDtipN1Ew19x7duWaNEP8kPMCx"
+  },
+  {
+   "name": "Bob Gunton",
+   "role": "Leland Owlsley",
+   "pic": "ulbVvuBToBN3aCGcV028hwO0MOP"
+  },
+  {
+   "name": "Vondie Curtis-Hall",
+   "role": "Ben Urich",
+   "pic": "eJbwjnUB3VGGioAtQTmiYI4k7lH"
+  },
+  {
+   "name": "Toby Leonard Moore",
+   "role": "James Wesley",
+   "pic": "7GiM5k3T7QfvOOuXvrjNqduhIK4"
+  },
+  {
+   "name": "Royce Johnson",
+   "role": "Sgt. Brett Mahoney",
+   "pic": "4okawO40v1qfTMJCUm9adg150MQ"
+  },
+  {
+   "name": "Rob Morgan",
+   "role": "Turk Barrett",
+   "pic": "ps6wR3JZnk6MY9tbtOLORgadqs6"
+  },
+  {
+   "name": "Susan Varon",
+   "role": "Josie",
+   "pic": "vZksgxU5BMSYif3G1PPBg3gC6S0"
+  },
+  {
+   "name": "Rosario Dawson",
+   "role": "Claire Temple",
+   "pic": "siTzOI810a0K46wv1TORXMw5N7J",
+   "who": "claire-temple",
+   "hero": "claire-temple"
+  },
+  {
+   "name": "Geoffrey Cantor",
+   "role": "Mitchell Ellison",
+   "pic": "z9yI8sMuqx0vM2BYFadPKue3GsV"
+  },
+  {
+   "name": "Wai Ching Ho",
+   "role": "Madame Gao",
+   "pic": "hgPvheRhKwhx98c1vK29JztF5rB"
+  }
+ ],
+ "by": [
+  "Drew Goddard"
+ ],
+ "tagline": "Do not fear the dark. Become it.",
+ "genres": [
+  "Crime",
+  "Drama",
+  "Action & Adventure"
+ ],
+ "trailer": "jAy6NJ_D5vU",
+ "age": {
+  "DE": "18",
+  "US": "TV-MA"
+ },
+ "mc": "tv/marvels-daredevil",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/61889-marvel-s-daredevil/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/61889-marvel-s-daredevil/watch?locale=US"
+  }
+ }
+}

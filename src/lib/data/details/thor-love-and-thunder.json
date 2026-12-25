@@ -1,0 +1,129 @@
+{
+ "overview": "After his retirement is interrupted by Gorr the God Butcher, a galactic killer who seeks the extinction of the gods, Thor Odinson enlists the help of King Valkyrie, Korg, and ex-girlfriend Jane Foster, who now wields Mjolnir as the Mighty Thor. Together they embark upon a harrowing cosmic adventure to uncover the mystery of the God Butcher’s vengeance and stop him before it’s too late.",
+ "imdb": "tt10648342",
+ "rt": "m/thor_love_and_thunder",
+ "home": "https://www.marvel.com/movies/thor-love-and-thunder",
+ "ratings": {
+  "imdb": "6.1",
+  "rt": "64",
+  "mc": "57"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Chris Hemsworth",
+   "role": "Thor",
+   "pic": "piQGdoIQOF3C1EI5cbYZLAW1gfj",
+   "who": "thor",
+   "hero": "thor"
+  },
+  {
+   "name": "Natalie Portman",
+   "role": "Jane Foster / The Mighty Thor",
+   "pic": "edPU5HxncLWa1YkgRPNkSd68ONG"
+  },
+  {
+   "name": "Christian Bale",
+   "role": "Gorr",
+   "pic": "7Pxez9J8fuPd2Mn9kex13YALrCQ"
+  },
+  {
+   "name": "Tessa Thompson",
+   "role": "King Valkyrie",
+   "pic": "19ze60jXlb2j7dXc2UpA3MujXA8",
+   "who": "valkyrie",
+   "hero": "valkyrie"
+  },
+  {
+   "name": "Taika Waititi",
+   "role": "Korg / Old Kronan God",
+   "pic": "ww6L2ksfJNMbuiIdDuvVKndUHsv"
+  },
+  {
+   "name": "Russell Crowe",
+   "role": "Zeus",
+   "pic": "3IBZF0qCZMZ7zJYlgrH0sQzNZV"
+  },
+  {
+   "name": "Jaimie Alexander",
+   "role": "Sif",
+   "pic": "21IQHPAXNUHiqPrpIYr4X8h2wmf"
+  },
+  {
+   "name": "Idris Elba",
+   "role": "Heimdall",
+   "pic": "be1bVF7qGX91a6c5WeRPs5pKXln"
+  },
+  {
+   "name": "Chris Pratt",
+   "role": "Peter Quill / Star-Lord",
+   "pic": "cRH6HPAQ98PlOwwEvhYO4CM9lwu",
+   "who": "star-lord",
+   "hero": "star-lord"
+  },
+  {
+   "name": "Dave Bautista",
+   "role": "Drax",
+   "pic": "snk6JiXOOoRjPtHU5VMoy6qbd32",
+   "who": "drax",
+   "hero": "drax"
+  },
+  {
+   "name": "Karen Gillan",
+   "role": "Nebula",
+   "pic": "qYx8CflXVq48nGKX1IJsDrAj0sT",
+   "who": "nebula",
+   "hero": "nebula"
+  },
+  {
+   "name": "Pom Klementieff",
+   "role": "Mantis",
+   "pic": "6Jih1fz178231Ne1eg3WNBQ9vnJ",
+   "who": "mantis",
+   "hero": "mantis"
+  },
+  {
+   "name": "Vin Diesel",
+   "role": "Groot",
+   "pic": "nZdVry7lnUkE24PnXakok9okvL4",
+   "who": "groot",
+   "hero": "groot"
+  },
+  {
+   "name": "Bradley Cooper",
+   "role": "Rocket",
+   "pic": "vRjKkbaH5ZARDnflEyVLY966J5I",
+   "who": "rocket",
+   "hero": "rocket"
+  }
+ ],
+ "by": [
+  "Taika Waititi"
+ ],
+ "tagline": "The one is not the only.",
+ "genres": [
+  "Fantasy",
+  "Action",
+  "Comedy"
+ ],
+ "trailer": "Go8nTmfrQd8",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/thor-love-and-thunder",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/616037-thor-love-and-thunder/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/616037-thor-love-and-thunder/watch?locale=US"
+  }
+ }
+}

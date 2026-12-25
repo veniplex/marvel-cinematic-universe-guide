@@ -1,0 +1,123 @@
+{
+ "overview": "After finding themselves ensnared in a death trap, seven disillusioned castoffs must embark on a dangerous mission that will force them to confront the darkest corners of their pasts.",
+ "imdb": "tt20969586",
+ "rt": "m/thunderbolts",
+ "home": "https://www.marvel.com/movies/thunderbolts",
+ "ratings": {
+  "imdb": "7.1",
+  "rt": "88",
+  "mc": "68"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Florence Pugh",
+   "role": "Yelena Belova",
+   "pic": "qqDsryavx9rwSMhDAxW6OC7oNQg",
+   "who": "yelena-belova",
+   "hero": "yelena-belova"
+  },
+  {
+   "name": "Sebastian Stan",
+   "role": "Bucky Barnes",
+   "pic": "v20RLWst39klatsqUgSrwHxhwee",
+   "who": "bucky-barnes",
+   "hero": "bucky-barnes"
+  },
+  {
+   "name": "Julia Louis-Dreyfus",
+   "role": "Valentina Allegra de Fontaine",
+   "pic": "iEfHQNrVbVFesDPjdySom9nqsFg",
+   "who": "valentina"
+  },
+  {
+   "name": "Lewis Pullman",
+   "role": "Robert Reynolds",
+   "pic": "ws3WR1F2DfjtLLbK8XOGHEZbX1A"
+  },
+  {
+   "name": "David Harbour",
+   "role": "Alexei Shostakov",
+   "pic": "qMFtMWlYVtFVyBoBhX5IoA5sN5a",
+   "who": "red-guardian",
+   "hero": "red-guardian"
+  },
+  {
+   "name": "Wyatt Russell",
+   "role": "John Walker",
+   "pic": "zIldBzXdBWskPZB7x35G2hYEVDo",
+   "who": "john-walker",
+   "hero": "john-walker"
+  },
+  {
+   "name": "Hannah John-Kamen",
+   "role": "Ava Starr",
+   "pic": "2fqNQQW3B7upH4rBubhxXkIIoGk"
+  },
+  {
+   "name": "Olga Kurylenko",
+   "role": "Antonia Dreykov",
+   "pic": "ei6eYUhQFw2AaV6U5fyPptBaPF0"
+  },
+  {
+   "name": "Geraldine Viswanathan",
+   "role": "Mel",
+   "pic": "mZ1dKqL2ymRipGEudzr8TQliB52"
+  },
+  {
+   "name": "Wendell Pierce",
+   "role": "Congressman Gary",
+   "pic": "r6yKahL6Z8l9aUX5qvWxTmWl8Nm"
+  },
+  {
+   "name": "Chris Bauer",
+   "role": "Holt",
+   "pic": "1AjdNxbVmy6azlOxIfnCX5OruEA"
+  },
+  {
+   "name": "Violet McGraw",
+   "role": "Young Yelena",
+   "pic": "dvErrHU0FVNP5GFkxJxZbNayC1x",
+   "who": "yelena-belova"
+  },
+  {
+   "name": "Alexa Swinton",
+   "role": "Anya",
+   "pic": "udm4LLhC2I4XoeEwz456spZyKLv"
+  },
+  {
+   "name": "Eric Lange",
+   "role": "Houston",
+   "pic": "bjicjzgzM9cQFp3myiraT2E4gch"
+  }
+ ],
+ "by": [
+  "Jake Schreier"
+ ],
+ "tagline": "Everyone deserves a second shot.",
+ "genres": [
+  "Action",
+  "Science Fiction",
+  "Adventure"
+ ],
+ "trailer": "7rs_HhSA7XY",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/thunderbolts",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/986056-thunderbolts/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/986056-thunderbolts/watch?locale=US"
+  }
+ }
+}

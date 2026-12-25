@@ -1,0 +1,168 @@
+{
+ "overview": "After the Avengers are overtaken by a zombie plague, a desperate group of survivors discover the key to bringing an end to the super-powered undead, racing across a dystopian landscape and risking life and limb to save their world.",
+ "imdb": "tt16027014",
+ "rt": "tv/marvel_zombies",
+ "home": "https://www.disneyplus.com/browse/entity-d274138a-7c29-4ddf-9ea2-2f9d3c1a24a0",
+ "ratings": {
+  "imdb": "7.0",
+  "rt": "66",
+  "mc": "66"
+ },
+ "episodes": [
+  {
+   "season": 1,
+   "number": 1,
+   "title": "Episode 1",
+   "date": "2025-09-24",
+   "min": 38,
+   "rating": "7.3",
+   "imdb": "tt16175132",
+   "about": "Lone survivors face an unforgiving world of horrors.",
+   "still": "25QjykMVOADHoKBre3bLovFrz0j"
+  },
+  {
+   "season": 1,
+   "number": 2,
+   "title": "Episode 2",
+   "date": "2025-09-24",
+   "min": 34,
+   "rating": "7.5",
+   "imdb": "tt34376535",
+   "about": "On the open road, the hunger for flesh rules all.",
+   "still": "vvbPNdHl8gjuRnrU0YhbHrNXLlS"
+  },
+  {
+   "season": 1,
+   "number": 3,
+   "title": "Episode 3",
+   "date": "2025-09-24",
+   "min": 33,
+   "rating": "7.7",
+   "imdb": "tt34376536",
+   "about": "The rotting dead will taste their fear.",
+   "still": "8frDsFuOxAVVFzACTMQsk8vDXcP"
+  },
+  {
+   "season": 1,
+   "number": 4,
+   "title": "Episode 4",
+   "date": "2025-09-24",
+   "min": 32,
+   "rating": "7.6",
+   "imdb": "tt34376537",
+   "about": "A bloody end.",
+   "still": "qNQjFDAeqMDA3ISOUBYikkaVEI0"
+  }
+ ],
+ "cast": [
+  {
+   "name": "Iman Vellani",
+   "role": "Kamala Khan",
+   "pic": "oBpOjLAH8heYNNJZN1Z5jVQhAKC",
+   "who": "ms-marvel",
+   "hero": "ms-marvel"
+  },
+  {
+   "name": "Todd Williams",
+   "role": "Blade Knight",
+   "pic": "uLdgH4w3wT348vdgUE06kSMizlZ"
+  },
+  {
+   "name": "David Harbour",
+   "role": "Alexei Shostakov / Red Guardian",
+   "pic": "qMFtMWlYVtFVyBoBhX5IoA5sN5a",
+   "who": "red-guardian",
+   "hero": "red-guardian"
+  },
+  {
+   "name": "Simu Liu",
+   "role": "Shang-Chi",
+   "pic": "cCx2OghLj9KN73oyRZe92i2p3Ih",
+   "who": "shang-chi",
+   "hero": "shang-chi"
+  },
+  {
+   "name": "Awkwafina",
+   "role": "Katy Chen",
+   "pic": "l5AKkg3H1QhMuXmTTmq1EyjyiRb"
+  },
+  {
+   "name": "Elizabeth Olsen",
+   "role": "Wanda Maximoff / The Red Queen",
+   "pic": "vXz0E5lQKZS1RnlmcHSGbdR0CzG",
+   "who": "scarlet-witch",
+   "hero": "scarlet-witch"
+  },
+  {
+   "name": "Kenna J. Ramsey",
+   "role": "Zombie Okoye",
+   "pic": "qNVIcNloarEg7CnOg3MJf4nbWJQ",
+   "who": "okoye",
+   "hero": "okoye"
+  },
+  {
+   "name": "Florence Pugh",
+   "role": "Yelena Belova",
+   "pic": "qqDsryavx9rwSMhDAxW6OC7oNQg",
+   "who": "yelena-belova",
+   "hero": "yelena-belova"
+  },
+  {
+   "name": "Randall Park",
+   "role": "Jimmy Woo",
+   "pic": "u1QpbjVIKegk79DJG9HFmg9Ljv4"
+  },
+  {
+   "name": "Rama Vallury",
+   "role": "Baron Zemo"
+  },
+  {
+   "name": "Adam Hugill",
+   "role": "Rintrah",
+   "pic": "o0XToJB2MrTtNm5n2g3UYxcMNrV"
+  },
+  {
+   "name": "Daniel Swain",
+   "role": "London Master",
+   "pic": "yHOPiKNvVroZWXsYFYGh48QbgDs"
+  },
+  {
+   "name": "Sheila Atim",
+   "role": "Sara",
+   "pic": "esAjvG2IXvzQODNEHVCVsc4WALI"
+  },
+  {
+   "name": "Tessa Thompson",
+   "role": "Valkyrie",
+   "pic": "19ze60jXlb2j7dXc2UpA3MujXA8",
+   "who": "valkyrie",
+   "hero": "valkyrie"
+  }
+ ],
+ "tagline": "Who will save us from our heroes?",
+ "genres": [
+  "Sci-Fi & Fantasy",
+  "Animation",
+  "Action & Adventure"
+ ],
+ "trailer": "8VEmp_Ycjws",
+ "age": {
+  "DE": "16",
+  "US": "TV-MA"
+ },
+ "mc": "tv/marvel-zombies",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/138505-marvel-zombies/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/138505-marvel-zombies/watch?locale=US"
+  }
+ }
+}

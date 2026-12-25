@@ -1,0 +1,131 @@
+{
+ "overview": "With the world now aware of his dual life as the armored superhero Iron Man, billionaire inventor Tony Stark faces pressure from the government, the press and the public to share his technology with the military. Unwilling to let go of his invention, Stark, with Pepper Potts and James 'Rhodey' Rhodes at his side, must forge new alliances – and confront powerful enemies.",
+ "imdb": "tt1228705",
+ "rt": "m/iron_man_2",
+ "home": "https://www.marvel.com/movies/iron-man-2",
+ "ratings": {
+  "imdb": "6.9",
+  "rt": "72",
+  "mc": "57"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Robert Downey Jr.",
+   "role": "Tony Stark",
+   "pic": "5qHNjhtjMD4YWH3UP0rm4tKwxCL",
+   "who": "iron-man",
+   "hero": "iron-man"
+  },
+  {
+   "name": "Gwyneth Paltrow",
+   "role": "Pepper Potts",
+   "pic": "r4wbWWEEjmtRFZ0GU10XbLTgp47",
+   "who": "pepper-potts",
+   "hero": "pepper-potts"
+  },
+  {
+   "name": "Don Cheadle",
+   "role": "Lt. Col. James 'Rhodey' Rhodes",
+   "pic": "umhTmcVF26qZKEpSfG1ZNpcbs9D",
+   "who": "war-machine",
+   "hero": "war-machine"
+  },
+  {
+   "name": "Scarlett Johansson",
+   "role": "Natalie Rushman / Natasha Romanoff",
+   "pic": "mjReG6rR7NPMEIWb1T4YWtV11ty",
+   "who": "black-widow",
+   "hero": "black-widow"
+  },
+  {
+   "name": "Sam Rockwell",
+   "role": "Justin Hammer",
+   "pic": "afYhNpLwpa65Yy0Q0g00FNFhzx5"
+  },
+  {
+   "name": "Mickey Rourke",
+   "role": "Ivan Vanko",
+   "pic": "i6vXukUwRsJa7S9yhZgoKt9xLDv"
+  },
+  {
+   "name": "Samuel L. Jackson",
+   "role": "Nick Fury",
+   "pic": "qdfRtvPCj51C9Uy5VEgjgj69JyV",
+   "who": "nick-fury",
+   "hero": "nick-fury"
+  },
+  {
+   "name": "Clark Gregg",
+   "role": "Agent Coulson",
+   "pic": "7t2uHG5m4CN2lyYnGfZO54Hn3O0",
+   "who": "phil-coulson",
+   "hero": "phil-coulson"
+  },
+  {
+   "name": "John Slattery",
+   "role": "Howard Stark",
+   "pic": "tm7g84OWD5gQRoyfG4hduBphP1j",
+   "who": "howard-stark"
+  },
+  {
+   "name": "Garry Shandling",
+   "role": "Senator Stern",
+   "pic": "zGjPMqSqtZtP3npd5fhm7MYqxIU"
+  },
+  {
+   "name": "Paul Bettany",
+   "role": "Jarvis",
+   "pic": "awlH20l93cgHOIDPNP6FCnGuIJy"
+  },
+  {
+   "name": "Kate Mara",
+   "role": "U.S. Marshal",
+   "pic": "t8a9iWAZrkdKjRG8jmtT27bJf0W"
+  },
+  {
+   "name": "Leslie Bibb",
+   "role": "Christine Everhart",
+   "pic": "g3a1O9lOTZvrwQupUtg4Fc3CdTd"
+  },
+  {
+   "name": "Jon Favreau",
+   "role": "Happy Hogan",
+   "pic": "8MtRRnEHaBSw8Ztdl8saXiw1egP",
+   "who": "happy-hogan",
+   "hero": "happy-hogan"
+  }
+ ],
+ "by": [
+  "Jon Favreau"
+ ],
+ "tagline": "It's not the armor that makes the hero, but the man inside.",
+ "genres": [
+  "Adventure",
+  "Action",
+  "Science Fiction"
+ ],
+ "trailer": "5fUQkLdJ2kE",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/iron-man-2",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus",
+    "Joyn Plus",
+    "ProSieben Fun Amazon Channel",
+    "Seven Entertainment Amazon Channel"
+   ],
+   "link": "https://www.themoviedb.org/movie/10138-iron-man-2/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/10138-iron-man-2/watch?locale=US"
+  }
+ }
+}

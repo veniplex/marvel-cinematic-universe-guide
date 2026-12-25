@@ -1,0 +1,119 @@
+{
+ "overview": "Against his father Odin's will, The Mighty Thor - a powerful but arrogant warrior god - recklessly reignites an ancient war. Thor is cast down to Earth and forced to live among humans as punishment. Once here, Thor learns what it takes to be a true hero when the most dangerous villain of his world sends the darkest forces of Asgard to invade Earth.",
+ "imdb": "tt0800369",
+ "rt": "m/thor",
+ "home": "https://www.marvel.com/movies/thor",
+ "ratings": {
+  "imdb": "7.0",
+  "rt": "77",
+  "mc": "57"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Chris Hemsworth",
+   "role": "Thor",
+   "pic": "piQGdoIQOF3C1EI5cbYZLAW1gfj",
+   "who": "thor",
+   "hero": "thor"
+  },
+  {
+   "name": "Natalie Portman",
+   "role": "Jane Foster",
+   "pic": "edPU5HxncLWa1YkgRPNkSd68ONG"
+  },
+  {
+   "name": "Tom Hiddleston",
+   "role": "Loki",
+   "pic": "mclHxMm8aPlCPKptP67257F5GPo",
+   "who": "loki",
+   "hero": "loki"
+  },
+  {
+   "name": "Anthony Hopkins",
+   "role": "Odin",
+   "pic": "cbFWUHhk6pZKTEm48OKVM5awNNn"
+  },
+  {
+   "name": "Stellan Skarsgård",
+   "role": "Erik Selvig",
+   "pic": "mW7xmtGV4y79kQGn0zkKVGDMAmw"
+  },
+  {
+   "name": "Kat Dennings",
+   "role": "Darcy Lewis",
+   "pic": "nJHGtedRCIeAdysg18oJngUZmL3"
+  },
+  {
+   "name": "Clark Gregg",
+   "role": "Agent Coulson",
+   "pic": "7t2uHG5m4CN2lyYnGfZO54Hn3O0",
+   "who": "phil-coulson",
+   "hero": "phil-coulson"
+  },
+  {
+   "name": "Colm Feore",
+   "role": "King Laufey",
+   "pic": "oOxcf1qB1IvVZrBEE1PdrfMiyBK"
+  },
+  {
+   "name": "Idris Elba",
+   "role": "Heimdall",
+   "pic": "be1bVF7qGX91a6c5WeRPs5pKXln"
+  },
+  {
+   "name": "Ray Stevenson",
+   "role": "Volstagg",
+   "pic": "msafbswGI6uisRuNvQ8a1wMF5Ca"
+  },
+  {
+   "name": "Tadanobu Asano",
+   "role": "Hogun",
+   "pic": "3CBpfGRcPq1jEeYr51TiOiNbZzT"
+  },
+  {
+   "name": "Josh Dallas",
+   "role": "Fandral",
+   "pic": "p5ZpeV8E0JLu8gd7Y3w1OHRl5pS"
+  },
+  {
+   "name": "Jaimie Alexander",
+   "role": "Sif",
+   "pic": "21IQHPAXNUHiqPrpIYr4X8h2wmf"
+  },
+  {
+   "name": "Rene Russo",
+   "role": "Frigga",
+   "pic": "yWPSqrv3nfPPKC6I2S0sRTWZ5Yi"
+  }
+ ],
+ "by": [
+  "Kenneth Branagh"
+ ],
+ "tagline": "Courage is immortal.",
+ "genres": [
+  "Adventure",
+  "Fantasy",
+  "Action"
+ ],
+ "trailer": "uHBnrJowBZE",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/thor",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/10195-thor/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/10195-thor/watch?locale=US"
+  }
+ }
+}

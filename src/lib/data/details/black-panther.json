@@ -1,0 +1,119 @@
+{
+ "overview": "King T'Challa returns home to the reclusive, technologically advanced African nation of Wakanda to serve as his country's new leader. However, T'Challa soon finds that he is challenged for the throne by factions within his own country as well as without. Using powers reserved to Wakandan kings, T'Challa assumes the Black Panther mantle to join with ex-girlfriend Nakia, the queen-mother, his princess-kid sister, members of the Dora Milaje (the Wakandan 'special forces') and an American secret agent, to prevent Wakanda from being dragged into a world war.",
+ "imdb": "tt1825683",
+ "rt": "m/black_panther_2018",
+ "home": "https://www.marvel.com/movies/black-panther",
+ "ratings": {
+  "imdb": "7.3",
+  "rt": "96",
+  "mc": "88"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Chadwick Boseman",
+   "role": "T'Challa / Black Panther",
+   "pic": "nL16SKfyP1b7Hk6LsuWiqMfbdb8",
+   "who": "black-panther",
+   "hero": "black-panther"
+  },
+  {
+   "name": "Michael B. Jordan",
+   "role": "Erik Killmonger",
+   "pic": "515xNvaMC6xOEOlo0sFqW69ZqUH"
+  },
+  {
+   "name": "Lupita Nyong'o",
+   "role": "Nakia",
+   "pic": "y40Wu1T742kynOqtwXASc5Qgm49"
+  },
+  {
+   "name": "Danai Gurira",
+   "role": "Okoye",
+   "pic": "AQXXQ6Uc0L0keDIlesC5NybBuE",
+   "who": "okoye",
+   "hero": "okoye"
+  },
+  {
+   "name": "Martin Freeman",
+   "role": "Everett K. Ross",
+   "pic": "nrO54AzrxiNgCjBUOSz6ebyxDZY"
+  },
+  {
+   "name": "Daniel Kaluuya",
+   "role": "W'Kabi",
+   "pic": "jj2kZqJobjom36wlhlYhc38nTwN"
+  },
+  {
+   "name": "Letitia Wright",
+   "role": "Shuri",
+   "pic": "f7PevpEeBqwzACPhoZ8K3ktrKvE",
+   "who": "shuri",
+   "hero": "shuri"
+  },
+  {
+   "name": "Winston Duke",
+   "role": "M'Baku",
+   "pic": "pqwok07EgGGTCa80kmGQmb8ut8M"
+  },
+  {
+   "name": "Sterling K. Brown",
+   "role": "N'Jobu",
+   "pic": "uq4kBHad6mOA4iXpX8f16PQJBEA"
+  },
+  {
+   "name": "Angela Bassett",
+   "role": "Ramonda",
+   "pic": "tKnuviliyeKNGlo26IU5gIrJAtd"
+  },
+  {
+   "name": "Forest Whitaker",
+   "role": "Zuri",
+   "pic": "4w7l5JUwnwFNBy7J93ZwYN1nihm"
+  },
+  {
+   "name": "Andy Serkis",
+   "role": "Ulysses Klaue",
+   "pic": "eNGqhebQ4cDssjVeNFrKtUvweV5"
+  },
+  {
+   "name": "Florence Kasumba",
+   "role": "Ayo",
+   "pic": "v7armAbV6haib0fTl6ZktTUMRmg"
+  },
+  {
+   "name": "John Kani",
+   "role": "T'Chaka",
+   "pic": "g7tqg3q128a5O2qXMCwVnXsow9I"
+  }
+ ],
+ "by": [
+  "Ryan Coogler"
+ ],
+ "tagline": "Long live the king.",
+ "genres": [
+  "Action",
+  "Adventure",
+  "Science Fiction"
+ ],
+ "trailer": "xjDjIWPwcPU",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/black-panther",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/284054-black-panther/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/284054-black-panther/watch?locale=US"
+  }
+ }
+}

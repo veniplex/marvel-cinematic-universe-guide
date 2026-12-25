@@ -1,0 +1,124 @@
+{
+ "overview": "Plagued with worry and insomnia since saving New York from destruction, Tony Stark, now, is more dependent on the suits that give him his Iron Man persona—so much so that every aspect of his life is affected, including his relationship with Pepper. After a malevolent enemy known as the Mandarin reduces his personal world to rubble, Tony must rely solely on instinct and ingenuity to avenge his losses and protect the people he loves, as he begins an odyssey of rebuilding and retribution.",
+ "imdb": "tt1300854",
+ "rt": "m/iron_man_3",
+ "home": "https://www.marvel.com/movies/iron-man-3",
+ "ratings": {
+  "imdb": "7.1",
+  "rt": "79",
+  "mc": "62"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Robert Downey Jr.",
+   "role": "Tony Stark",
+   "pic": "5qHNjhtjMD4YWH3UP0rm4tKwxCL",
+   "who": "iron-man",
+   "hero": "iron-man"
+  },
+  {
+   "name": "Gwyneth Paltrow",
+   "role": "Pepper Potts",
+   "pic": "r4wbWWEEjmtRFZ0GU10XbLTgp47",
+   "who": "pepper-potts",
+   "hero": "pepper-potts"
+  },
+  {
+   "name": "Don Cheadle",
+   "role": "Colonel James Rhodes",
+   "pic": "umhTmcVF26qZKEpSfG1ZNpcbs9D",
+   "who": "war-machine",
+   "hero": "war-machine"
+  },
+  {
+   "name": "Guy Pearce",
+   "role": "Aldrich Killian",
+   "pic": "vTqk6Nh3WgqPubkS23eOlMAwmwa"
+  },
+  {
+   "name": "Rebecca Hall",
+   "role": "Maya Hansen",
+   "pic": "coC58ANiDbqRIyle5zEl9QDektf"
+  },
+  {
+   "name": "Jon Favreau",
+   "role": "Happy Hogan",
+   "pic": "8MtRRnEHaBSw8Ztdl8saXiw1egP",
+   "who": "happy-hogan",
+   "hero": "happy-hogan"
+  },
+  {
+   "name": "Ben Kingsley",
+   "role": "Trevor Slattery",
+   "pic": "vQtBqpF2HDdzbfXHDzR4u37i1Ac"
+  },
+  {
+   "name": "James Badge Dale",
+   "role": "Savin",
+   "pic": "lnm8Jm11btONDU7dzPk9liuMibk"
+  },
+  {
+   "name": "Stephanie Szostak",
+   "role": "Brandt",
+   "pic": "ejqFLxGCQ2CTRr63P4qgqVTpAFP"
+  },
+  {
+   "name": "Paul Bettany",
+   "role": "Jarvis",
+   "pic": "awlH20l93cgHOIDPNP6FCnGuIJy"
+  },
+  {
+   "name": "William Sadler",
+   "role": "President Ellis",
+   "pic": "rWeb2kjYCA7V9MC9kRwRpm57YoY"
+  },
+  {
+   "name": "Dale Dickey",
+   "role": "Mrs. Davis",
+   "pic": "588WXHw17JYi2rAqIVQXzgYENu3"
+  },
+  {
+   "name": "Ty Simpkins",
+   "role": "Harley Keener",
+   "pic": "wrcCDIekFJhdWxqMdPFSiO8zjkK"
+  },
+  {
+   "name": "Miguel Ferrer",
+   "role": "Vice President Rodriguez",
+   "pic": "n6VZ8OQmozHmnJQRwR55gBH8Tl0"
+  }
+ ],
+ "by": [
+  "Shane Black"
+ ],
+ "tagline": "Unleash the power behind the armor.",
+ "genres": [
+  "Action",
+  "Adventure",
+  "Science Fiction"
+ ],
+ "trailer": "YLorLVa95Xo",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/iron-man-3",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus",
+    "Joyn Plus",
+    "ProSieben Fun Amazon Channel",
+    "Seven Entertainment Amazon Channel"
+   ],
+   "link": "https://www.themoviedb.org/movie/68721-iron-man-3/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/68721-iron-man-3/watch?locale=US"
+  }
+ }
+}

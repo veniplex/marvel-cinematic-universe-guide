@@ -1,0 +1,110 @@
+{
+ "overview": "WHIH Newsfront is a television program presented by Christine Everhart in the WHIH World News network, informing about major events from political, scientific, and entertainment news, in the Marvel Cinematic Universe.",
+ "imdb": "tt5296048",
+ "ratings": {
+  "imdb": "6.4"
+ },
+ "episodes": [
+  {
+   "season": 1,
+   "number": 1,
+   "title": "WHIH Newsfront Promo",
+   "date": "2015-07-02",
+   "min": 1,
+   "rating": "6.0",
+   "imdb": "tt5665996",
+   "about": "The first video is a promotion video and announces the video for next week. Christine Everhart talks about next week's news, where they are going to discuss the Avengers at the Battle of Sokovia and the release of former criminal Scott Lang.",
+   "still": "aHn8A6SBCBZdhNcrPqNMhQQpFxj"
+  },
+  {
+   "season": 1,
+   "number": 2,
+   "title": "WHIH Newsfront Top Stories",
+   "date": "2015-07-07",
+   "min": 2,
+   "rating": "6.3",
+   "imdb": "tt5666004",
+   "about": "The second video was aired on July 7. WHIH reports that since the events at Sokovia, the issue for more goverment control and transparancy for superheroes continues to be a important topic. The rest of the video reminds the viewers of the incident in 2012 where Scott Lang broke in at Vistacorp Headquarters and stole millions of dollars. More background information is given in the Mashable article: 'Everyday hero or thief? Cyber criminal to address 2012 arrest.'",
+   "still": "jzOSpoi5xeKETZH3SJecG74wn1v"
+  },
+  {
+   "season": 1,
+   "number": 3,
+   "title": "WHIH EXCLUSIVE: 2012 VistaCorp break-in security footage involving cyber-criminal Scott Lang",
+   "date": "2015-07-11",
+   "min": 2,
+   "rating": "6.3",
+   "imdb": "tt5666012",
+   "about": "On July 10, 2015 WHIH News claimed to have obtained footage of the 2012 break-in at VistaCorp involving cyber-criminal Scott Lang. The next day they released the footage as a WHIH Exclusive.",
+   "still": "h9J0Wj8xcRrk84dUV2oWEJNox8F"
+  },
+  {
+   "season": 1,
+   "number": 4,
+   "title": "WIRED Insider Interviews Darren Cross, CEO of Pym Technologies",
+   "date": "2015-07-13",
+   "min": 3,
+   "rating": "6.5",
+   "imdb": "tt5666022",
+   "about": "Darren Cross speaks with WIRED Insider about the future of Pym Technologies.",
+   "still": "xLpOC3FuqEjl1hb3R9ajeRPu2aI"
+  },
+  {
+   "season": 1,
+   "number": 5,
+   "title": "WHIH Exclusive: Scott Lang Interview",
+   "date": "2015-07-16",
+   "min": 4,
+   "about": "Christine Everhart takes an interview of Scott Lang via satellite to his prison. More background information is given in the Mashable article: 'Confessions of a whistle blower.'",
+   "still": "kEspbfEl6Y9dyk8DzKfgwd2Gr73",
+   "imdb": "tt5666022",
+   "rating": "6.5"
+  }
+ ],
+ "cast": [
+  {
+   "name": "Leslie Bibb",
+   "role": "Christine Everhart",
+   "pic": "g3a1O9lOTZvrwQupUtg4Fc3CdTd"
+  },
+  {
+   "name": "Al Madrigal",
+   "role": "Will Adams",
+   "pic": "p4vN80EGGlzLb5J7G8Ss3n9K2pc"
+  },
+  {
+   "name": "Paul Rudd",
+   "role": "Scott Lang",
+   "pic": "6jtwNOLKy0LdsRAKwZqgYMAfd5n",
+   "who": "ant-man",
+   "hero": "ant-man"
+  },
+  {
+   "name": "Corey Stoll",
+   "role": "Darren Cross",
+   "pic": "2eMxKecTZBiS60gPUVWcimYgGDp"
+  },
+  {
+   "name": "James Rondell",
+   "role": "James Rondell",
+   "pic": "j7030V1vwZgfp97DIuHYjKmZNze"
+  },
+  {
+   "name": "Kris Mckee",
+   "role": "Dove"
+  }
+ ],
+ "genres": [
+  "Sci-Fi & Fantasy",
+  "Drama",
+  "News"
+ ],
+ "where": {
+  "DE": {
+   "on": []
+  },
+  "US": {
+   "on": []
+  }
+ }
+}

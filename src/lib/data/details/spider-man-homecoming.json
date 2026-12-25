@@ -1,0 +1,124 @@
+{
+ "overview": "Following the events of Captain America: Civil War, Peter Parker, with the help of his mentor Tony Stark, tries to balance his life as an ordinary high school student in Queens, New York City, with fighting crime as his superhero alter ego Spider-Man as a new threat, the Vulture, emerges.",
+ "imdb": "tt2250912",
+ "rt": "m/spider_man_homecoming",
+ "home": "https://www.sonypictures.com/movies/spidermanhomecoming",
+ "ratings": {
+  "imdb": "7.4",
+  "rt": "92",
+  "mc": "73"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Tom Holland",
+   "role": "Peter Parker / Spider-Man",
+   "pic": "5OK84Wn1bIEIThFKcVoaN087mLj",
+   "who": "spider-man",
+   "hero": "spider-man"
+  },
+  {
+   "name": "Michael Keaton",
+   "role": "Adrian Toomes / Vulture",
+   "pic": "tYSja1KByFnZ4Hkp3stPqkKHnNL"
+  },
+  {
+   "name": "Robert Downey Jr.",
+   "role": "Tony Stark / Iron Man",
+   "pic": "5qHNjhtjMD4YWH3UP0rm4tKwxCL",
+   "who": "iron-man",
+   "hero": "iron-man"
+  },
+  {
+   "name": "Marisa Tomei",
+   "role": "May Parker",
+   "pic": "fj6t3XEXFTfA3mxicQAK3uZDdow"
+  },
+  {
+   "name": "Jon Favreau",
+   "role": "Happy Hogan",
+   "pic": "8MtRRnEHaBSw8Ztdl8saXiw1egP",
+   "who": "happy-hogan",
+   "hero": "happy-hogan"
+  },
+  {
+   "name": "Gwyneth Paltrow",
+   "role": "Pepper Potts",
+   "pic": "r4wbWWEEjmtRFZ0GU10XbLTgp47",
+   "who": "pepper-potts",
+   "hero": "pepper-potts"
+  },
+  {
+   "name": "Zendaya",
+   "role": "Michelle",
+   "pic": "3WdOloHpjtjL96uVOhFRRCcYSwq"
+  },
+  {
+   "name": "Donald Glover",
+   "role": "Aaron Davis",
+   "pic": "jqVkQfeeEmdga1G0jpBwwXXwwSK"
+  },
+  {
+   "name": "Jacob Batalon",
+   "role": "Ned",
+   "pic": "53YhaL4xw4Sb1ssoHkeSSBaO29c"
+  },
+  {
+   "name": "Laura Harrier",
+   "role": "Liz",
+   "pic": "hYS8z1DxP6jvsBNXMRALiSI3nhw"
+  },
+  {
+   "name": "Tony Revolori",
+   "role": "Flash",
+   "pic": "tSF6XmXDikrKZbFUeoDnafXxKjT"
+  },
+  {
+   "name": "Tyne Daly",
+   "role": "Anne Marie Hoag",
+   "pic": "uR0nx2bniih1Kdhst5R3LH59smk"
+  },
+  {
+   "name": "Abraham Attah",
+   "role": "Abraham",
+   "pic": "8r5GdE98NDuj8hMJktXtFWVtxxl"
+  },
+  {
+   "name": "Hannibal Buress",
+   "role": "Coach Wilson",
+   "pic": "mcw3Orbg4vbALXTVG4hriZjH1sj"
+  }
+ ],
+ "by": [
+  "Jon Watts"
+ ],
+ "tagline": "Homework can wait. The city can't.",
+ "genres": [
+  "Action",
+  "Adventure",
+  "Science Fiction"
+ ],
+ "trailer": "xEvV3OsE2WM",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/spider-man-homecoming",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/315635-spider-man-homecoming/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus",
+    "fuboTV",
+    "YouTube TV",
+    "FXNow"
+   ],
+   "link": "https://www.themoviedb.org/movie/315635-spider-man-homecoming/watch?locale=US"
+  }
+ }
+}

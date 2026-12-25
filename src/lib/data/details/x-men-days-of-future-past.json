@@ -1,0 +1,131 @@
+{
+ "overview": "The ultimate X-Men ensemble fights a war for the survival of the species across two time periods as they join forces with their younger selves in an epic battle that must change the past – to save our future.",
+ "imdb": "tt1877832",
+ "home": "https://www.20thcenturystudios.com/movies/x-men-days-of-future-past",
+ "ratings": {
+  "imdb": "7.9",
+  "rt": "90",
+  "mc": "75"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Hugh Jackman",
+   "role": "Logan / Wolverine",
+   "pic": "4Xujtewxqt6aU0Y81tsS9gkjizk",
+   "who": "wolverine",
+   "hero": "wolverine"
+  },
+  {
+   "name": "James McAvoy",
+   "role": "Charles Xavier",
+   "pic": "u4REKbm3zhFI2J5tVyqRovGRYUJ",
+   "who": "professor-x",
+   "hero": "professor-x-2"
+  },
+  {
+   "name": "Michael Fassbender",
+   "role": "Erik Lehnsherr",
+   "pic": "xvbnUiB2ZBR3QIt595OzNy657Vw",
+   "who": "magneto",
+   "hero": "magneto-2"
+  },
+  {
+   "name": "Patrick Stewart",
+   "role": "Professor X",
+   "pic": "ufqtnLh3JJjPbEgxEag3MM5nZyv",
+   "who": "professor-x",
+   "hero": "professor-x"
+  },
+  {
+   "name": "Ian McKellen",
+   "role": "Magneto",
+   "pic": "5cnnnpnJG6TiYUSS7qgJheUZgnv",
+   "who": "magneto",
+   "hero": "magneto"
+  },
+  {
+   "name": "Jennifer Lawrence",
+   "role": "Raven / Mystique",
+   "pic": "6WTY6HjXMGxnHilJRVC3eLnu43F",
+   "who": "mystique",
+   "hero": "mystique"
+  },
+  {
+   "name": "Halle Berry",
+   "role": "Storm",
+   "pic": "84HRDZodRCuBSpYGSc3ow8WucI4",
+   "who": "storm",
+   "hero": "storm"
+  },
+  {
+   "name": "Nicholas Hoult",
+   "role": "Hank / Beast",
+   "pic": "pXm8GWTm9eIA8pUGOjvmYjlxamu",
+   "who": "beast",
+   "hero": "beast"
+  },
+  {
+   "name": "Anna Paquin",
+   "role": "Rogue",
+   "pic": "5FjBCsn3kujldP8LizoCrc3hsHp",
+   "who": "rogue",
+   "hero": "rogue"
+  },
+  {
+   "name": "Elliot Page",
+   "role": "Kitty Pryde",
+   "pic": "nXO8DE4biVXY4UDYP0NdIY1zvXS"
+  },
+  {
+   "name": "Peter Dinklage",
+   "role": "Dr. Bolivar Trask",
+   "pic": "9CAd7wr8QZyIN0E7nm8v1B6WkGn"
+  },
+  {
+   "name": "Shawn Ashmore",
+   "role": "Bobby / Iceman",
+   "pic": "tXA1gFtsp9HWnzlQsaZSoZC8L4r"
+  },
+  {
+   "name": "Omar Sy",
+   "role": "Bishop",
+   "pic": "Uuy6WuizieB4fOIGFp0gY90Yq2"
+  },
+  {
+   "name": "Evan Peters",
+   "role": "Peter / Quicksilver",
+   "pic": "m9okq20ca2Md38i2ekJeKs3vTwa"
+  }
+ ],
+ "by": [
+  "Bryan Singer"
+ ],
+ "tagline": "To save the future, they must alter the past.",
+ "genres": [
+  "Action",
+  "Adventure",
+  "Science Fiction"
+ ],
+ "trailer": "gsjtg7m1MMM",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "rt": "m/x_men_days_of_future_past",
+ "mc": "movie/x-men-days-of-future-past",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/127585-x-men-days-of-future-past/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/127585-x-men-days-of-future-past/watch?locale=US"
+  }
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "overview": "Following the events of Age of Ultron, the collective governments of the world pass an act designed to regulate all superhuman activity. This polarizes opinion amongst the Avengers, causing two factions to side with Iron Man or Captain America, which causes an epic battle between former allies.",
+ "imdb": "tt3498820",
+ "rt": "m/captain_america_civil_war",
+ "home": "https://www.marvel.com/movies/captain-america-civil-war",
+ "ratings": {
+  "imdb": "7.8",
+  "rt": "90",
+  "mc": "75"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Chris Evans",
+   "role": "Steve Rogers / Captain America",
+   "pic": "3bOGNsHlrswhyW79uvIHH1V43JI",
+   "who": "captain-america",
+   "hero": "captain-america"
+  },
+  {
+   "name": "Robert Downey Jr.",
+   "role": "Tony Stark / Iron Man",
+   "pic": "5qHNjhtjMD4YWH3UP0rm4tKwxCL",
+   "who": "iron-man",
+   "hero": "iron-man"
+  },
+  {
+   "name": "Scarlett Johansson",
+   "role": "Natasha Romanoff / Black Widow",
+   "pic": "mjReG6rR7NPMEIWb1T4YWtV11ty",
+   "who": "black-widow",
+   "hero": "black-widow"
+  },
+  {
+   "name": "Sebastian Stan",
+   "role": "Bucky Barnes / Winter Soldier",
+   "pic": "v20RLWst39klatsqUgSrwHxhwee",
+   "who": "bucky-barnes",
+   "hero": "bucky-barnes"
+  },
+  {
+   "name": "Anthony Mackie",
+   "role": "Sam Wilson / Falcon",
+   "pic": "vecvTm7SimizluJkyIwBxeLbvRm",
+   "who": "sam-wilson",
+   "hero": "sam-wilson"
+  },
+  {
+   "name": "Don Cheadle",
+   "role": "Lieutenant James Rhodes / War Machine",
+   "pic": "umhTmcVF26qZKEpSfG1ZNpcbs9D",
+   "who": "war-machine",
+   "hero": "war-machine"
+  },
+  {
+   "name": "Jeremy Renner",
+   "role": "Clint Barton / Hawkeye",
+   "pic": "yB84D1neTYXfWBaV0QOE9RF2VCu",
+   "who": "hawkeye",
+   "hero": "hawkeye"
+  },
+  {
+   "name": "Chadwick Boseman",
+   "role": "T'Challa / Black Panther",
+   "pic": "nL16SKfyP1b7Hk6LsuWiqMfbdb8",
+   "who": "black-panther",
+   "hero": "black-panther"
+  },
+  {
+   "name": "Paul Bettany",
+   "role": "Vision",
+   "pic": "awlH20l93cgHOIDPNP6FCnGuIJy",
+   "who": "vision",
+   "hero": "vision"
+  },
+  {
+   "name": "Elizabeth Olsen",
+   "role": "Wanda Maximoff / Scarlet Witch",
+   "pic": "vXz0E5lQKZS1RnlmcHSGbdR0CzG",
+   "who": "scarlet-witch",
+   "hero": "scarlet-witch"
+  },
+  {
+   "name": "Paul Rudd",
+   "role": "Scott Lang / Ant-Man",
+   "pic": "6jtwNOLKy0LdsRAKwZqgYMAfd5n",
+   "who": "ant-man",
+   "hero": "ant-man"
+  },
+  {
+   "name": "Emily VanCamp",
+   "role": "Sharon Carter",
+   "pic": "zTl2KVglr7D7jnBLjbqe1BbbJiV"
+  },
+  {
+   "name": "Tom Holland",
+   "role": "Peter Parker / Spider-Man",
+   "pic": "5OK84Wn1bIEIThFKcVoaN087mLj",
+   "who": "spider-man",
+   "hero": "spider-man"
+  },
+  {
+   "name": "Daniel Brühl",
+   "role": "Zemo",
+   "pic": "3YlmTfiy5qZXkrdKGjaM1uMjGKP"
+  }
+ ],
+ "by": [
+  "Joe Russo",
+  "Anthony Russo"
+ ],
+ "tagline": "United we stand. Divided we fall.",
+ "genres": [
+  "Adventure",
+  "Action",
+  "Science Fiction"
+ ],
+ "trailer": "dKrVegVI0Us",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/captain-america-civil-war",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/271110-captain-america-civil-war/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/271110-captain-america-civil-war/watch?locale=US"
+  }
+ }
+}

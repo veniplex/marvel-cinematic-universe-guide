@@ -1,0 +1,120 @@
+{
+ "overview": "A teenage Peter Parker grapples with both high school and amazing super-human crises as his alter-ego Spider-Man.",
+ "imdb": "tt0948470",
+ "home": "https://www.sonypictures.com/movies/theamazingspiderman",
+ "ratings": {
+  "imdb": "7.0",
+  "rt": "71",
+  "mc": "66"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Andrew Garfield",
+   "role": "Spider-Man / Peter Parker",
+   "pic": "beO5YvbTjrr5yy8hW26KVDMSr35",
+   "who": "spider-man",
+   "hero": "spider-man"
+  },
+  {
+   "name": "Emma Stone",
+   "role": "Gwen Stacy",
+   "pic": "mstXxlDqhoK0s0molsNpskJ1wLH"
+  },
+  {
+   "name": "Rhys Ifans",
+   "role": "The Lizard / Dr. Curt Connors",
+   "pic": "5X8XcIqCDxsQYyHdx7mBwPVkSTs"
+  },
+  {
+   "name": "Denis Leary",
+   "role": "Captain Stacy",
+   "pic": "ph4hP11V1GpiOegnSklflqdo62G"
+  },
+  {
+   "name": "Martin Sheen",
+   "role": "Uncle Ben",
+   "pic": "m2Y3Q0uyuW6htrn2W9UWCWMkpZu"
+  },
+  {
+   "name": "Sally Field",
+   "role": "Aunt May",
+   "pic": "iMeq1j9Xwvaf6PbTJ0FQz69fpuA"
+  },
+  {
+   "name": "Irrfan Khan",
+   "role": "Rajit Ratha",
+   "pic": "qkA9PpWJRw3rNjVkWfNZdwLvRZx"
+  },
+  {
+   "name": "Campbell Scott",
+   "role": "Richard Parker",
+   "pic": "1kj769jco2U73xasSEu0TyX9I5w"
+  },
+  {
+   "name": "Embeth Davidtz",
+   "role": "Mary Parker",
+   "pic": "nwsdu9lOsKJ5v9RwOCc7kAiuxSO"
+  },
+  {
+   "name": "Chris Zylka",
+   "role": "Flash Thompson",
+   "pic": "8ctswPqjqNpDPxW792xnHEZnWwA"
+  },
+  {
+   "name": "Max Charles",
+   "role": "Peter Parker (Age 4)",
+   "pic": "wVnQgfJ1M7gfJhRSFrAfKZwxNip",
+   "who": "spider-man",
+   "hero": "spider-man"
+  },
+  {
+   "name": "C. Thomas Howell",
+   "role": "Jack's Father",
+   "pic": "739YbFWpAYyo9neHvBGThgmT4YH"
+  },
+  {
+   "name": "Jake Keiffer",
+   "role": "Jack",
+   "pic": "xrpPkVkFK5efs7WBIQRiMJvuTI8"
+  },
+  {
+   "name": "Kari Coleman",
+   "role": "Helen Stacy",
+   "pic": "lXUwo3DFAOPPiDbFLSINjqfDVRe"
+  }
+ ],
+ "by": [
+  "Marc Webb"
+ ],
+ "tagline": "The untold story begins.",
+ "genres": [
+  "Action",
+  "Adventure",
+  "Science Fiction"
+ ],
+ "trailer": "WLxul0Vzuhk",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "rt": "m/the_amazing_spider_man",
+ "mc": "movie/the-amazing-spider-man",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/1930-the-amazing-spider-man/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus",
+    "fuboTV",
+    "YouTube TV",
+    "FXNow"
+   ],
+   "link": "https://www.themoviedb.org/movie/1930-the-amazing-spider-man/watch?locale=US"
+  }
+ }
+}

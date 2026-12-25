@@ -1,0 +1,120 @@
+{
+ "overview": "Natasha Romanoff, also known as Black Widow, confronts the darker parts of her ledger when a dangerous conspiracy with ties to her past arises. Pursued by a force that will stop at nothing to bring her down, Natasha must deal with her history as a spy and the broken relationships left in her wake long before she became an Avenger.",
+ "imdb": "tt3480822",
+ "rt": "m/black_widow_2021",
+ "home": "https://www.marvel.com/movies/black-widow",
+ "ratings": {
+  "imdb": "6.6",
+  "rt": "79",
+  "mc": "68"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Scarlett Johansson",
+   "role": "Natasha Romanoff / Black Widow",
+   "pic": "mjReG6rR7NPMEIWb1T4YWtV11ty",
+   "who": "black-widow",
+   "hero": "black-widow"
+  },
+  {
+   "name": "Florence Pugh",
+   "role": "Yelena Belova",
+   "pic": "qqDsryavx9rwSMhDAxW6OC7oNQg",
+   "who": "yelena-belova",
+   "hero": "yelena-belova"
+  },
+  {
+   "name": "Rachel Weisz",
+   "role": "Melina",
+   "pic": "9tfHL5tholha1YF6bSKt422ETPM"
+  },
+  {
+   "name": "David Harbour",
+   "role": "Alexei",
+   "pic": "qMFtMWlYVtFVyBoBhX5IoA5sN5a",
+   "who": "red-guardian",
+   "hero": "red-guardian"
+  },
+  {
+   "name": "Ray Winstone",
+   "role": "Dreykov",
+   "pic": "kDShEv6zPfArgcwXliGWKR65Mmo"
+  },
+  {
+   "name": "Ever Anderson",
+   "role": "Young Natasha",
+   "pic": "uyf2YlKOyrbfxyw0K5EJbzorF72"
+  },
+  {
+   "name": "Violet McGraw",
+   "role": "Young Yelena",
+   "pic": "dvErrHU0FVNP5GFkxJxZbNayC1x",
+   "who": "yelena-belova"
+  },
+  {
+   "name": "O-T Fagbenle",
+   "role": "Mason",
+   "pic": "baIiZBDYpYXfG4SlonbcqyYg6l"
+  },
+  {
+   "name": "William Hurt",
+   "role": "Secretary Ross",
+   "pic": "j3mjmuHLBW4XQSw53C8Sh0Lh3ZQ"
+  },
+  {
+   "name": "Olga Kurylenko",
+   "role": "Antonia / Taskmaster",
+   "pic": "ei6eYUhQFw2AaV6U5fyPptBaPF0"
+  },
+  {
+   "name": "Ryan Kiera Armstrong",
+   "role": "Young Antonia",
+   "pic": "fBToPwwvEWHw9MhRzZP1packFDi"
+  },
+  {
+   "name": "Liani Samuel",
+   "role": "Lerato",
+   "pic": "x80TD1jUsZwJOn1NnrU6f8h6tY1"
+  },
+  {
+   "name": "Michelle Lee",
+   "role": "Oksana",
+   "pic": "r6QzFK8IBxO1Kp3zm3GJ3FUuwwR"
+  },
+  {
+   "name": "Lewis Young",
+   "role": "Scientist Morocco 1",
+   "pic": "te6OwBPLWZlQuVKxxff3dcwHM7a"
+  }
+ ],
+ "by": [
+  "Cate Shortland"
+ ],
+ "tagline": "Her world. Her secrets. Her legacy.",
+ "genres": [
+  "Action",
+  "Adventure",
+  "Science Fiction"
+ ],
+ "trailer": "Fp9pNPdNwjI",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/black-widow",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/497698-black-widow/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/497698-black-widow/watch?locale=US"
+  }
+ }
+}

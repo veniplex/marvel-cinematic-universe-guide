@@ -1,0 +1,119 @@
+{
+ "overview": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man.",
+ "imdb": "tt0145487",
+ "home": "https://www.sonypictures.com/movies/spiderman",
+ "ratings": {
+  "imdb": "7.5",
+  "rt": "90",
+  "mc": "73"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Tobey Maguire",
+   "role": "Spider-Man / Peter Parker",
+   "pic": "s6PwSvq6gC7PGEjIku69tPbvR8M",
+   "who": "spider-man",
+   "hero": "spider-man"
+  },
+  {
+   "name": "Willem Dafoe",
+   "role": "Green Goblin / Norman Osborn",
+   "pic": "ui8e4sgZAwMPi3hzEO53jyBJF9B",
+   "who": "green-goblin",
+   "hero": "green-goblin"
+  },
+  {
+   "name": "Kirsten Dunst",
+   "role": "Mary Jane Watson",
+   "pic": "yhLKGjuiMMdbGnFrR8AREkCZcVF"
+  },
+  {
+   "name": "James Franco",
+   "role": "Harry Osborn",
+   "pic": "bjmAntHGiibLZixH8nTNVBzaFQn"
+  },
+  {
+   "name": "Cliff Robertson",
+   "role": "Ben Parker",
+   "pic": "8pH2RWCPtXKzT9P33MbzgnzPlF0"
+  },
+  {
+   "name": "Rosemary Harris",
+   "role": "May Parker",
+   "pic": "3Mu02enwaF8dFuT195f7esILXns"
+  },
+  {
+   "name": "J.K. Simmons",
+   "role": "J. Jonah Jameson",
+   "pic": "ScmKoJ9eiSUOthAt1PDNLi8Fkw",
+   "who": "j-jonah-jameson"
+  },
+  {
+   "name": "Joe Manganiello",
+   "role": "Flash Thompson",
+   "pic": "mTdACmitdrwor0Nrv5sr0u123vZ"
+  },
+  {
+   "name": "Gerry Becker",
+   "role": "Maximilian Fargas",
+   "pic": "qU9Zh8AFTgAIx623j5bFb3Lba7L"
+  },
+  {
+   "name": "Bill Nunn",
+   "role": "Joseph 'Robbie' Robertson",
+   "pic": "trxNvS6g5yvwbXzx2LK6JqutE5z"
+  },
+  {
+   "name": "Jack Betts",
+   "role": "Henry Balkan",
+   "pic": "aC8uOwxVW2NJ5sYUvQImFZuVKQ7"
+  },
+  {
+   "name": "Stanley Anderson",
+   "role": "General Slocum",
+   "pic": "6kHp1SlLRw0NobVdY8X6DbBAPt8"
+  },
+  {
+   "name": "Ron Perkins",
+   "role": "Dr. Mendel Stromm"
+  },
+  {
+   "name": "Michael Papajohn",
+   "role": "Carjacker",
+   "pic": "hdTJBfIXfvRdlD1p8y6rra207UP"
+  }
+ ],
+ "by": [
+  "Sam Raimi"
+ ],
+ "tagline": "Go for the ultimate spin.",
+ "genres": [
+  "Action",
+  "Science Fiction"
+ ],
+ "trailer": "t06RUxPbp_c",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "rt": "m/spiderman",
+ "mc": "movie/spider-man",
+ "where": {
+  "DE": {
+   "on": [
+    "Sony Pictures Core Amazon Channel"
+   ],
+   "link": "https://www.themoviedb.org/movie/557-spider-man/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus",
+    "fuboTV",
+    "YouTube TV",
+    "FXNow"
+   ],
+   "link": "https://www.themoviedb.org/movie/557-spider-man/watch?locale=US"
+  }
+ }
+}

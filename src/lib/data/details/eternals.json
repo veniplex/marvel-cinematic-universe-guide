@@ -1,0 +1,113 @@
+{
+ "overview": "The Eternals are a team of ancient aliens who have been living on Earth in secret for thousands of years. When an unexpected tragedy forces them out of the shadows, they are forced to reunite against mankind’s most ancient enemy, the Deviants.",
+ "imdb": "tt9032400",
+ "rt": "m/eternals",
+ "home": "https://www.marvel.com/movies/eternals",
+ "ratings": {
+  "imdb": "6.2",
+  "rt": "48",
+  "mc": "52"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Gemma Chan",
+   "role": "Sersi",
+   "pic": "stTKj4iNauhqlVmZ6XAsFsvcMCY"
+  },
+  {
+   "name": "Richard Madden",
+   "role": "Ikaris",
+   "pic": "9QQFfVZ6PLe3WVmOL56wGNOnbGL"
+  },
+  {
+   "name": "Angelina Jolie",
+   "role": "Thena",
+   "pic": "bXNxIKcJ5cNNW8QFrBPWcfTSu9x"
+  },
+  {
+   "name": "Salma Hayek Pinault",
+   "role": "Ajak",
+   "pic": "1qfYF7NGRObmeKR7IVXUFVIC0CN"
+  },
+  {
+   "name": "Kumail Nanjiani",
+   "role": "Kingo",
+   "pic": "9EyrK1Cv7ey1h1GgmsVAOn45w6G"
+  },
+  {
+   "name": "Lia McHugh",
+   "role": "Sprite",
+   "pic": "vPnN8xBLsm5vMZvMpRBNJ5WuAdl"
+  },
+  {
+   "name": "Brian Tyree Henry",
+   "role": "Phastos",
+   "pic": "2MsJh0bpyzwvOUnXOltHp3j85Pb"
+  },
+  {
+   "name": "Lauren Ridloff",
+   "role": "Makkari",
+   "pic": "eyMriacYFsWtdgzedVPfXmT0TFa"
+  },
+  {
+   "name": "Barry Keoghan",
+   "role": "Druig",
+   "pic": "ngoitknM6hw8fffLywyvjzy6Iti"
+  },
+  {
+   "name": "Don Lee",
+   "role": "Gilgamesh",
+   "pic": "xqnARIEzfyr3BalhFBWHmCusLKH"
+  },
+  {
+   "name": "Bill Skarsgård",
+   "role": "Kro",
+   "pic": "xBXLx1m0uzhXIbY3wN8lmPGeUHl"
+  },
+  {
+   "name": "Kit Harington",
+   "role": "Dane Whitman",
+   "pic": "iGXlJbExWwZmo9sUDsYuzf4Sv4y"
+  },
+  {
+   "name": "Harish Patel",
+   "role": "Karun",
+   "pic": "g2aHA5J5ODMcBgIwCa72ykcmN85"
+  },
+  {
+   "name": "Haaz Sleiman",
+   "role": "Ben",
+   "pic": "vhNbQ8BTP6wK2jArwv2bwbuN31t"
+  }
+ ],
+ "by": [
+  "Chloé Zhao"
+ ],
+ "tagline": "In the beginning...",
+ "genres": [
+  "Science Fiction",
+  "Action",
+  "Adventure"
+ ],
+ "trailer": "x_me3xsvDgk",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/eternals",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/524434-eternals/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/524434-eternals/watch?locale=US"
+  }
+ }
+}

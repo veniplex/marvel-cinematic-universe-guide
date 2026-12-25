@@ -1,0 +1,129 @@
+{
+ "overview": "The Guardians must fight to keep their newfound family together as they unravel the mysteries of Peter Quill's true parentage.",
+ "imdb": "tt3896198",
+ "rt": "m/guardians_of_the_galaxy_vol_2",
+ "home": "https://www.marvel.com/movies/guardians-of-the-galaxy-vol-2",
+ "ratings": {
+  "imdb": "7.6",
+  "rt": "85",
+  "mc": "67"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Chris Pratt",
+   "role": "Peter Quill / Star-Lord",
+   "pic": "cRH6HPAQ98PlOwwEvhYO4CM9lwu",
+   "who": "star-lord",
+   "hero": "star-lord"
+  },
+  {
+   "name": "Zoe Saldaña",
+   "role": "Gamora",
+   "pic": "vQBwmsSOAd0JDaEcZ5p43J9xzsY",
+   "who": "gamora",
+   "hero": "gamora"
+  },
+  {
+   "name": "Dave Bautista",
+   "role": "Drax",
+   "pic": "snk6JiXOOoRjPtHU5VMoy6qbd32",
+   "who": "drax",
+   "hero": "drax"
+  },
+  {
+   "name": "Vin Diesel",
+   "role": "Baby Groot",
+   "pic": "nZdVry7lnUkE24PnXakok9okvL4",
+   "who": "groot",
+   "hero": "groot"
+  },
+  {
+   "name": "Bradley Cooper",
+   "role": "Rocket",
+   "pic": "vRjKkbaH5ZARDnflEyVLY966J5I",
+   "who": "rocket",
+   "hero": "rocket"
+  },
+  {
+   "name": "Kurt Russell",
+   "role": "Ego",
+   "pic": "6g1d98oH4miG4k0ZiZWmF3Dt0bO"
+  },
+  {
+   "name": "Michael Rooker",
+   "role": "Yondu",
+   "pic": "ngOuHNIAGrKyY1O7F0f9C5Q9ONg",
+   "who": "yondu",
+   "hero": "yondu"
+  },
+  {
+   "name": "Karen Gillan",
+   "role": "Nebula",
+   "pic": "qYx8CflXVq48nGKX1IJsDrAj0sT",
+   "who": "nebula",
+   "hero": "nebula"
+  },
+  {
+   "name": "Pom Klementieff",
+   "role": "Mantis",
+   "pic": "6Jih1fz178231Ne1eg3WNBQ9vnJ",
+   "who": "mantis",
+   "hero": "mantis"
+  },
+  {
+   "name": "Sylvester Stallone",
+   "role": "Stakar Ogord",
+   "pic": "Aprx4oBGwdTPHqlfcYbjWlCK3aI"
+  },
+  {
+   "name": "Elizabeth Debicki",
+   "role": "Ayesha",
+   "pic": "sJxj44aKdY0pjSIgnxBgMWLrQmw"
+  },
+  {
+   "name": "Chris Sullivan",
+   "role": "Taserface",
+   "pic": "gKZ9xSFrDzUPv27iAkMpH6Qf0Sk"
+  },
+  {
+   "name": "Tommy Flanagan",
+   "role": "Tullk",
+   "pic": "cwLJNAezwtCPHTq5YnWhtb8htLn"
+  },
+  {
+   "name": "Laura Haddock",
+   "role": "Meredith Quill",
+   "pic": "6kRUvA7N3pMzznG9PdiqCOvxhGQ"
+  }
+ ],
+ "by": [
+  "James Gunn"
+ ],
+ "tagline": "You only get one chance to save the galaxy twice.",
+ "genres": [
+  "Science Fiction",
+  "Adventure",
+  "Action"
+ ],
+ "trailer": "wUn05hdkhjM",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/guardians-of-the-galaxy-vol-2",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/283995-guardians-of-the-galaxy-vol-2/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/283995-guardians-of-the-galaxy-vol-2/watch?locale=US"
+  }
+ }
+}

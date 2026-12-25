@@ -1,0 +1,183 @@
+{
+ "overview": "Former Avenger Clint Barton has a seemingly simple mission: get back to his family for Christmas. Possible? Maybe with the help of Kate Bishop, a 22-year-old archer with dreams of becoming a superhero. The two are forced to work together when a presence from Barton’s past threatens to derail far more than the festive spirit.",
+ "imdb": "tt10160804",
+ "rt": "tv/hawkeye",
+ "home": "https://www.disneyplus.com/series/hawkeye/11Zy8m9Dkj5l",
+ "ratings": {
+  "imdb": "7.4",
+  "rt": "92",
+  "mc": "66"
+ },
+ "episodes": [
+  {
+   "season": 1,
+   "number": 1,
+   "title": "Never Meet Your Heroes",
+   "date": "2021-11-24",
+   "min": 51,
+   "rating": "7.5",
+   "imdb": "tt10166574",
+   "about": "Archer Kate Bishop lands in the middle of a criminal conspiracy, forcing Hawkeye out of retirement.",
+   "still": "AwCNTaG7VPVwaBRSZkvQUMEfyuZ"
+  },
+  {
+   "season": 1,
+   "number": 2,
+   "title": "Hide and Seek",
+   "date": "2021-11-24",
+   "min": 52,
+   "rating": "7.6",
+   "imdb": "tt10166576",
+   "about": "Clint has to help Kate disentangle herself from the Tracksuit mafia and a real-life murder mystery.",
+   "still": "v6DjX5jATXUpkILMFMEOR61PWr5"
+  },
+  {
+   "season": 1,
+   "number": 3,
+   "title": "Echoes",
+   "date": "2021-12-01",
+   "min": 44,
+   "rating": "8.2",
+   "imdb": "tt10166580",
+   "about": "After narrowly escaping the Tracksuits and their daunting leader Maya Lopez, Clint and Kate work together to find answers. With each step they take, however, they find themselves sliding deeper into a rapidly growing criminal conspiracy.",
+   "still": "4JIxm0YFv0d8nMEwmMBrOOs2H0k"
+  },
+  {
+   "season": 1,
+   "number": 4,
+   "title": "Partners, Am I Right?",
+   "date": "2021-12-08",
+   "min": 42,
+   "rating": "8.0",
+   "imdb": "tt10166578",
+   "about": "Secrets are revealed and hard truths emerge, culminating in a battle against two opposing forces.",
+   "still": "3K3CPASP9NhbxPwkSvCskRpmzTL"
+  },
+  {
+   "season": 1,
+   "number": 5,
+   "title": "Ronin",
+   "date": "2021-12-15",
+   "min": 46,
+   "rating": "8.4",
+   "imdb": "tt10166584",
+   "about": "After a fallout between Clint and Kate, the younger archer is ready to abandon her dream of becoming a hero. Meanwhile, a guilt-ridden Clint prepares to go face-to-face with the Tracksuit mafia, owning up to past actions. Everything changes, however, when Kate makes a surprising discovery.",
+   "still": "oaDRxEaBGVFqYyc4ycbyLRstZ1F"
+  },
+  {
+   "season": 1,
+   "number": 6,
+   "title": "So This Is Christmas?",
+   "date": "2021-12-22",
+   "min": 62,
+   "rating": "8.0",
+   "imdb": "tt10166582",
+   "about": "Clint and Kate’s partnership is tested as they face the consequences of exposing the conspiracy.",
+   "still": "nXuI42V8HgmyMlewU2tiOEEjKsC"
+  }
+ ],
+ "cast": [
+  {
+   "name": "Jeremy Renner",
+   "role": "Clint Barton / Hawkeye",
+   "pic": "yB84D1neTYXfWBaV0QOE9RF2VCu",
+   "who": "hawkeye",
+   "hero": "hawkeye"
+  },
+  {
+   "name": "Hailee Steinfeld",
+   "role": "Kate Bishop",
+   "pic": "qDInsG0cxWNxS1X4t59TBZ5S6x5",
+   "who": "kate-bishop",
+   "hero": "kate-bishop"
+  },
+  {
+   "name": "Tony Dalton",
+   "role": "Jack Duquesne",
+   "pic": "2iQXgOKkZobc93mMM4yDuYkuLA8"
+  },
+  {
+   "name": "Alaqua Cox",
+   "role": "Maya Lopez",
+   "pic": "gvIuoDFjWTQe8WwhU5CZ6qAQCuT"
+  },
+  {
+   "name": "Fra Fee",
+   "role": "Kazimierz 'Kazi' Kazimierczak",
+   "pic": "1UnZxfqaRTpoqpafM9PEAvlHAc7"
+  },
+  {
+   "name": "Aleks Paunovic",
+   "role": "Ivan",
+   "pic": "k8j9Nr0xS2vEUMV8Wl0y5cC2NeB"
+  },
+  {
+   "name": "Piotr Adamczyk",
+   "role": "Tomas",
+   "pic": "sOhY6yYAP0IgnCweTpjhxQ659Qt"
+  },
+  {
+   "name": "Vera Farmiga",
+   "role": "Eleanor Bishop",
+   "pic": "5Vs7huBmTKftwlsc2BPAntyaQYj"
+  },
+  {
+   "name": "Linda Cardellini",
+   "role": "Laura Barton",
+   "pic": "bcycvynDprC1rrhBNrnBjn5uOUd"
+  },
+  {
+   "name": "Cade Woodward",
+   "role": "Nathaniel Barton",
+   "pic": "6tXfrNe9ilHeAby6Eg5tNvq5MGY"
+  },
+  {
+   "name": "Carlos Navarro",
+   "role": "Enrique",
+   "pic": "gY7QpsT6p7fV91AXaLjfJ1dKbIb"
+  },
+  {
+   "name": "Ava Russo",
+   "role": "Lila Barton",
+   "pic": "r4L5Uf97lENyZechQ5EWgtT9DIm"
+  },
+  {
+   "name": "Ben Sakamoto",
+   "role": "Cooper Barton",
+   "pic": "4hklkWgX9tvZoLVg8YYpMd2B1Pu"
+  },
+  {
+   "name": "Clayton English",
+   "role": "Grills",
+   "pic": "6ge4bvnq28ET6hxH0GittFXaN8h"
+  }
+ ],
+ "by": [
+  "Jonathan Igla"
+ ],
+ "tagline": "This holiday season, the best gifts come with a bow.",
+ "genres": [
+  "Drama",
+  "Comedy",
+  "Action & Adventure"
+ ],
+ "trailer": "5VYb3B1ETlk",
+ "age": {
+  "DE": "12",
+  "US": "TV-14"
+ },
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/88329-hawkeye/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/88329-hawkeye/watch?locale=US"
+  }
+ }
+}

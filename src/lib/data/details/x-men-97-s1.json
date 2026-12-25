@@ -1,0 +1,236 @@
+{
+ "overview": "Picking up where 'X-Men' left off, the X-Men are in a period of transition, struggling with the loss of Professor X. And while their world is in a strained state of calm when it comes to mutant-human relations—everyone knows that's likely temporary.",
+ "imdb": "tt16026746",
+ "rt": "tv/x_men_97",
+ "home": "https://www.disneyplus.com/series/x-men-97/vc1XIz90ZNH5",
+ "ratings": {
+  "imdb": "8.7",
+  "rt": "99",
+  "mc": "82"
+ },
+ "episodes": [
+  {
+   "season": 1,
+   "number": 1,
+   "title": "To Me, My X-Men",
+   "date": "2024-03-20",
+   "min": 33,
+   "rating": "8.2",
+   "imdb": "tt21350562",
+   "about": "Cyclops races to find the source of new anti-mutant technology.",
+   "still": "zLXRYta8yBVXvl1Hr6jjgL6Ofxh"
+  },
+  {
+   "season": 1,
+   "number": 2,
+   "title": "Mutant Liberation Begins",
+   "date": "2024-03-20",
+   "min": 33,
+   "rating": "9.0",
+   "imdb": "tt31322425",
+   "about": "When Magneto is forced by the UN to stand trial, a group of anti-mutant rioters test his resolve.",
+   "still": "28IFCY8Ac2DBSwMNiN9JG0KcYWf"
+  },
+  {
+   "season": 1,
+   "number": 3,
+   "title": "Fire Made Flesh",
+   "date": "2024-03-27",
+   "min": 33,
+   "rating": "8.5",
+   "imdb": "tt31322434",
+   "about": "The team is propelled into a tragic confrontation with an immortal mad scientist.",
+   "still": "4OrsWyKwX23DLRvDcIH65hkXkR7"
+  },
+  {
+   "season": 1,
+   "number": 4,
+   "title": "Motendo / Lifedeath (1)",
+   "date": "2024-04-03",
+   "min": 30,
+   "rating": "6.9",
+   "imdb": "tt31322435",
+   "about": "Jubilee must relive the X-Men's greatest adventures when she's transported into a 16-bit video game.",
+   "still": "tgSlV8iSSiYzQ9NGmzl6m28vdmZ"
+  },
+  {
+   "season": 1,
+   "number": 5,
+   "title": "Remember It",
+   "date": "2024-04-10",
+   "min": 37,
+   "rating": "9.7",
+   "imdb": "tt31322436",
+   "about": "Team members hit Genosha as UN honorees while a press event risks exposing the team's dirty laundry.",
+   "still": "1xrDxXEnRSC9R9Fu5zDba6gnmsp"
+  },
+  {
+   "season": 1,
+   "number": 6,
+   "title": "Lifedeath (2)",
+   "date": "2024-04-17",
+   "min": 34,
+   "rating": "7.7",
+   "imdb": "tt31322437",
+   "about": "Storm is forced to face her worst fears in order to free herself.",
+   "still": "wdGC6xOP2qEkUgS9UexR3fHIB1T"
+  },
+  {
+   "season": 1,
+   "number": 7,
+   "title": "Bright Eyes",
+   "date": "2024-04-24",
+   "min": 34,
+   "rating": "8.5",
+   "imdb": "tt31322438",
+   "about": "The X-Men finds Sentinel inventor Bolivar Trask, realizing they've been played by a mastermind.",
+   "still": "ajVbdVC5M8snrAeLyRSfPQYGmFP"
+  },
+  {
+   "season": 1,
+   "number": 8,
+   "title": "Tolerance Is Extinction (1)",
+   "date": "2024-05-01",
+   "min": 34,
+   "rating": "9.2",
+   "imdb": "tt31322442",
+   "about": "The X-Men must unite to face a new threat.",
+   "still": "5XkNl84mTrmg2gtVDBGK3edJerN"
+  },
+  {
+   "season": 1,
+   "number": 9,
+   "title": "Tolerance Is Extinction (2)",
+   "date": "2024-05-08",
+   "min": 32,
+   "rating": "9.3",
+   "imdb": "tt31322443",
+   "about": "The X-Men work to settle the score before it is too late.",
+   "still": "3a0bFAIlfHRiMx9TlvFiePDIfZm"
+  },
+  {
+   "season": 1,
+   "number": 10,
+   "title": "Tolerance Is Extinction (3)",
+   "date": "2024-05-15",
+   "min": 43,
+   "rating": "9.3",
+   "imdb": "tt31322446",
+   "about": "The X-Men's dream is put to the test as mutant-human relations reach a tipping point.",
+   "still": "uuhP8ILtwpIk4edTiZ9Tu6oGQQm"
+  }
+ ],
+ "cast": [
+  {
+   "name": "George Buza",
+   "role": "Beast",
+   "pic": "dQ3auD3785T0o5kJK67HmocMQR2",
+   "who": "beast",
+   "hero": "beast"
+  },
+  {
+   "name": "Ray Chase",
+   "role": "Cyclops / Cyclops / Russian Judge",
+   "pic": "xeJKJnvIwItI90roo7mMUduBbbq",
+   "who": "cyclops",
+   "hero": "cyclops"
+  },
+  {
+   "name": "Holly Chou",
+   "role": "Jubilee / Chinese Judge",
+   "pic": "8sPU4zmJIwHk2qJ63wxOTnEcrS4"
+  },
+  {
+   "name": "Jennifer Hale",
+   "role": "Jean Grey / Madelyne / Jean Grey",
+   "pic": "oNQCrdiSm0mABCcE5YaHwuZQK8X",
+   "who": "jean-grey",
+   "hero": "jean-grey"
+  },
+  {
+   "name": "Cal Dodd",
+   "role": "Wolverine",
+   "pic": "lnBlxGfIGnXxKkULmQ2bJYYbFNf",
+   "who": "wolverine",
+   "hero": "wolverine"
+  },
+  {
+   "name": "Lenore Zann",
+   "role": "Rogue",
+   "pic": "qOuxxt2zybggVDl1NiQloVIVFNU",
+   "who": "rogue",
+   "hero": "rogue"
+  },
+  {
+   "name": "Matthew Waterson",
+   "role": "Magneto / Magneto / Security Guard",
+   "pic": "eqL4KlMVQrL5yZrF1YDXKz5gHIj",
+   "who": "magneto",
+   "hero": "magneto"
+  },
+  {
+   "name": "Gui Agustini",
+   "role": "Roberto"
+  },
+  {
+   "name": "Alison Sealy-Smith",
+   "role": "Storm / Storm / The Adversary",
+   "pic": "w4TSJBggA4c1YnXenKIOHYwuLla",
+   "who": "storm",
+   "hero": "storm"
+  },
+  {
+   "name": "Ross Marquand",
+   "role": "Professor X / Professor X / Demonic Xavier",
+   "pic": "2CxkVPimin0c2v7fUK3MGjgEnLt",
+   "who": "professor-x",
+   "hero": "professor-x"
+  },
+  {
+   "name": "JP Karliak",
+   "role": "Morph / Mullet / Morph / Weasely Doctor (voice",
+   "pic": "7Rc3n8KmKUaztqfsIpddO1a2ggn"
+  },
+  {
+   "name": "Catherine Disher",
+   "role": "Val Cooper",
+   "pic": "4KQR1ke8UdW4y0HMUCARIAG4Dwk"
+  },
+  {
+   "name": "Chris Britton",
+   "role": "Mr. Sinister / Mister Sinister",
+   "pic": "aglAvk5ctIPWVWsGHX5T41Cna2V"
+  },
+  {
+   "name": "Gil Birmingham",
+   "role": "Forge",
+   "pic": "bWYOwtq0zUgpbEhTyiJHo2TmVju"
+  }
+ ],
+ "tagline": "New episodes. New era.",
+ "genres": [
+  "Animation",
+  "Action & Adventure",
+  "Sci-Fi & Fantasy"
+ ],
+ "trailer": "mp1Pax-QHlA",
+ "age": {
+  "DE": "12",
+  "US": "TV-14"
+ },
+ "mc": "tv/x-men-97",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/138502-x-men-97/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/138502-x-men-97/watch?locale=US"
+  }
+ }
+}

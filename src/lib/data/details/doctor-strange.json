@@ -1,0 +1,118 @@
+{
+ "overview": "After his career is destroyed, a brilliant but arrogant surgeon gets a new lease on life when a sorcerer takes him under her wing and trains him to defend the world against evil.",
+ "imdb": "tt1211837",
+ "rt": "m/doctor_strange_2016",
+ "home": "https://www.marvel.com/movies/doctor-strange",
+ "ratings": {
+  "imdb": "7.5",
+  "rt": "89",
+  "mc": "72"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Benedict Cumberbatch",
+   "role": "Dr. Stephen Strange",
+   "pic": "wz3MRiMmoz6b5X3oSzMRC9nLxY1",
+   "who": "doctor-strange",
+   "hero": "doctor-strange"
+  },
+  {
+   "name": "Chiwetel Ejiofor",
+   "role": "Mordo",
+   "pic": "kq5DDnqqofoRI0t6ddtRlsJnNPT"
+  },
+  {
+   "name": "Rachel McAdams",
+   "role": "Dr. Christine Palmer",
+   "pic": "2DPh6KoNg0p57vvGc6N468zr3ct"
+  },
+  {
+   "name": "Benedict Wong",
+   "role": "Wong",
+   "pic": "yYfLyrC2CE6vBWSJfkpuVKL2POM",
+   "who": "wong",
+   "hero": "wong"
+  },
+  {
+   "name": "Mads Mikkelsen",
+   "role": "Kaecilius",
+   "pic": "AsX4bdvZ8UCayWTmAf9lAqOA8V7"
+  },
+  {
+   "name": "Tilda Swinton",
+   "role": "The Ancient One",
+   "pic": "dzjT4LKgs7eOma84GsPy78DsGNH"
+  },
+  {
+   "name": "Michael Stuhlbarg",
+   "role": "Dr. Nicodemus West",
+   "pic": "aYB3SQm3h6ZyAdlbGyiNfakjx56"
+  },
+  {
+   "name": "Benjamin Bratt",
+   "role": "Jonathan Pangborn",
+   "pic": "hBenHPT4iJEG2kt5z2TOGnkRZwh"
+  },
+  {
+   "name": "Scott Adkins",
+   "role": "Lucian / Strong Zealot",
+   "pic": "9NRr2a1riIn5CWn5McZLJlk4vxR"
+  },
+  {
+   "name": "Zara Phythian",
+   "role": "Brunette Zealot",
+   "pic": "dCYA8TFgY2s7kc7SHwk2Y7smMAn"
+  },
+  {
+   "name": "Alaa Safi",
+   "role": "Tall Zealot",
+   "pic": "vL4qtdTEzGvHM0RtNq61ntuBD7A"
+  },
+  {
+   "name": "Katrina Durden",
+   "role": "Blonde Zealot",
+   "pic": "8QNoD9AyHu4fn1AfMIfvLNZU1h4"
+  },
+  {
+   "name": "Topo Wresniwiro",
+   "role": "Hamir",
+   "pic": "xwpye9I6xOGOjE8JgizR7uylpfx"
+  },
+  {
+   "name": "Umit Ulgen",
+   "role": "Sol Rama",
+   "pic": "lXREVtAsMSTFlVzf7KyE1HjGKnz"
+  }
+ ],
+ "by": [
+  "Scott Derrickson"
+ ],
+ "tagline": "The impossibilities are endless.",
+ "genres": [
+  "Fantasy",
+  "Adventure",
+  "Action"
+ ],
+ "trailer": "HSzx-zryEgM",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/doctor-strange",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/284052-doctor-strange/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus",
+    "YouTube TV"
+   ],
+   "link": "https://www.themoviedb.org/movie/284052-doctor-strange/watch?locale=US"
+  }
+ }
+}

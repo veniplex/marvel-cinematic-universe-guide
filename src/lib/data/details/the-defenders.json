@@ -1,0 +1,215 @@
+{
+ "overview": "Daredevil, Jessica Jones, Luke Cage and Iron Fist join forces to take on common enemies as a sinister conspiracy threatens New York City.",
+ "imdb": "tt4230076",
+ "rt": "tv/marvels_the_defenders",
+ "home": "https://www.disneyplus.com/series/the-defenders/1vLuQyD9nTYk",
+ "ratings": {
+  "imdb": "7.2",
+  "rt": "78",
+  "mc": "63"
+ },
+ "episodes": [
+  {
+   "season": 1,
+   "number": 1,
+   "title": "The H Word",
+   "date": "2017-08-18",
+   "min": 51,
+   "rating": "7.2",
+   "imdb": "tt4270062",
+   "about": "Matt Murdock, Jessica Jones, Luke Cage and Danny Rand investigate criminals and fight injustice, unaware their paths are about to cross.",
+   "still": "s20gwWFCgmfkDFXgQicU8s6qOS1"
+  },
+  {
+   "season": 1,
+   "number": 2,
+   "title": "Mean Right Hook",
+   "date": "2017-08-18",
+   "min": 44,
+   "rating": "7.7",
+   "imdb": "tt4270066",
+   "about": "As a new conspiracy takes shape, Matt finds old habits are hard to break, Jessica gets in over her head, Luke tracks a lead, and Danny meets his match.",
+   "still": "2RsYOY8vgBwCvE007hYujuszeP4"
+  },
+  {
+   "season": 1,
+   "number": 3,
+   "title": "Worst Behavior",
+   "date": "2017-08-18",
+   "min": 54,
+   "rating": "8.7",
+   "imdb": "tt4270076",
+   "about": "Elektra's secrets are revealed. Danny changes his tactics. Matt gives Jessica some legal advice. Luke searches for the White Hat.",
+   "still": "4FqFNc8RFWtG4nNMhVVhIxmgHWp"
+  },
+  {
+   "season": 1,
+   "number": 4,
+   "title": "Royal Dragon",
+   "date": "2017-08-18",
+   "min": 44,
+   "rating": "8.3",
+   "imdb": "tt4270082",
+   "about": "As the Defenders get to know each other over dinner, they're greeted by a series of party crashers -- none of them friendly.",
+   "still": "7xMz8c9shcU9UzTENfBsjdJtcHy"
+  },
+  {
+   "season": 1,
+   "number": 5,
+   "title": "Take Shelter",
+   "date": "2017-08-18",
+   "min": 50,
+   "rating": "7.8",
+   "imdb": "tt4270086",
+   "about": "Elektra's loyalties are questioned, Colleen clashes with an old acquaintance, and Luke proves he knows how to take a hit.",
+   "still": "rQxUoevRVVGnmZzCwtLPSHI2sg2"
+  },
+  {
+   "season": 1,
+   "number": 6,
+   "title": "Ashes, Ashes",
+   "date": "2017-08-18",
+   "min": 51,
+   "rating": "8.1",
+   "imdb": "tt4270094",
+   "about": "Stick offers up a theory, Danny finds himself sidelined, and Alexandra learns that it's not easy being the leader.",
+   "still": "eVYmdhKfl5St8x5BEeKe8XxtTTQ"
+  },
+  {
+   "season": 1,
+   "number": 7,
+   "title": "Fish in the Jailhouse",
+   "date": "2017-08-18",
+   "min": 45,
+   "rating": "7.8",
+   "imdb": "tt4270098",
+   "about": "Matt, Jessica and Luke embark on a desperate search. Colleen and Claire debate heroism. Elektra tries to recruit an all-important ally.",
+   "still": "12lgI9XxLG3ojwu1jOyJ7DipLGe"
+  },
+  {
+   "season": 1,
+   "number": 8,
+   "title": "The Defenders",
+   "date": "2017-08-18",
+   "min": 55,
+   "rating": "8.1",
+   "imdb": "tt4270102",
+   "about": "As New York edges closer to disaster, Elektra sees what's beyond the wall, and the Defenders make a last-ditch effort to save the city.",
+   "still": "tas7oLD4tfVfAKNakJ58VBSLHJQ"
+  }
+ ],
+ "cast": [
+  {
+   "name": "Charlie Cox",
+   "role": "Matt Murdock / Daredevil",
+   "pic": "91fFBazOvuNjwjcES2b199Ukspn",
+   "who": "daredevil",
+   "hero": "daredevil"
+  },
+  {
+   "name": "Krysten Ritter",
+   "role": "Jessica Jones",
+   "pic": "sOlFqP13d3GFp7ccCHgcfTgWIWu",
+   "who": "jessica-jones",
+   "hero": "jessica-jones"
+  },
+  {
+   "name": "Mike Colter",
+   "role": "Luke Cage",
+   "pic": "9LG9AzoY2ak6M2kwhKlGkLOUUot",
+   "who": "luke-cage",
+   "hero": "luke-cage"
+  },
+  {
+   "name": "Finn Jones",
+   "role": "Danny Rand / Iron Fist",
+   "pic": "rKzzQ7oc80xDYDmZykBjmXWt0VZ",
+   "who": "iron-fist",
+   "hero": "iron-fist"
+  },
+  {
+   "name": "Élodie Yung",
+   "role": "Elektra Natchios",
+   "pic": "oRs65jexRkX8D4GRsHj5sb7E9Mx"
+  },
+  {
+   "name": "Wai Ching Ho",
+   "role": "Madame Gao",
+   "pic": "hgPvheRhKwhx98c1vK29JztF5rB"
+  },
+  {
+   "name": "Rosario Dawson",
+   "role": "Claire Temple",
+   "pic": "siTzOI810a0K46wv1TORXMw5N7J",
+   "who": "claire-temple",
+   "hero": "claire-temple"
+  },
+  {
+   "name": "Jessica Henwick",
+   "role": "Colleen Wing",
+   "pic": "ayMJbMeg68uJyirPKmcAtHYML8r"
+  },
+  {
+   "name": "Scott Glenn",
+   "role": "Stick",
+   "pic": "8DHORod2l6ZFS9KR0gNAAM3WZfI"
+  },
+  {
+   "name": "Sigourney Weaver",
+   "role": "Alexandra Reid",
+   "pic": "wTSnfktNBLd6kwQxgvkqYw6vEon"
+  },
+  {
+   "name": "Yutaka Takeuchi",
+   "role": "Murakami",
+   "pic": "z8jCaZnVGWrex0FTgmOHdiQSf28"
+  },
+  {
+   "name": "Elden Henson",
+   "role": "Foggy Nelson",
+   "pic": "8U5g30U76UJe0erbJdWjGLVz7NF",
+   "who": "foggy-nelson",
+   "hero": "foggy-nelson"
+  },
+  {
+   "name": "Simone Missick",
+   "role": "Misty Knight",
+   "pic": "15IVj29u7NJgRoVnulCgbb9c8FA"
+  },
+  {
+   "name": "Babs Olusanmokun",
+   "role": "Sowande",
+   "pic": "bqycmpUrpISeLzQniiYwAZ5X1RN"
+  }
+ ],
+ "by": [
+  "Doug Petrie",
+  "Marco Ramirez"
+ ],
+ "tagline": "The devil of Hell's Kitchen, the smart-ass detective, the hero of Harlem & the kid with the glowing fist.",
+ "genres": [
+  "Sci-Fi & Fantasy",
+  "Action & Adventure",
+  "Crime"
+ ],
+ "trailer": "MAbjq7ydKDI",
+ "age": {
+  "DE": "16",
+  "US": "TV-MA"
+ },
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/62285-marvel-s-the-defenders/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/62285-marvel-s-the-defenders/watch?locale=US"
+  }
+ },
+ "mc": "tv/marvels-the-defenders"
+}

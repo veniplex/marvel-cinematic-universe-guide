@@ -1,0 +1,117 @@
+{
+ "overview": "In the near future, a weary Logan cares for an ailing Professor X in a hideout on the Mexican border. But Logan's attempts to hide from the world and his legacy are upended when a young mutant arrives, pursued by dark forces.",
+ "imdb": "tt3315342",
+ "home": "https://www.20thcenturystudios.com/movies/logan",
+ "ratings": {
+  "imdb": "8.1",
+  "rt": "93",
+  "mc": "77"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Hugh Jackman",
+   "role": "Logan / X-24",
+   "pic": "4Xujtewxqt6aU0Y81tsS9gkjizk",
+   "who": "wolverine",
+   "hero": "wolverine"
+  },
+  {
+   "name": "Dafne Keen",
+   "role": "Laura",
+   "pic": "34BhddK5z2YHjfppOleezVrQ7Jt"
+  },
+  {
+   "name": "Patrick Stewart",
+   "role": "Charles",
+   "pic": "ufqtnLh3JJjPbEgxEag3MM5nZyv",
+   "who": "professor-x",
+   "hero": "professor-x"
+  },
+  {
+   "name": "Elizabeth Rodriguez",
+   "role": "Gabriela",
+   "pic": "9f851DP7NHAOKvvlZdXxYigDYbl"
+  },
+  {
+   "name": "Boyd Holbrook",
+   "role": "Pierce",
+   "pic": "xmkpedcct3ey1d1HGDNsUMQPHcB"
+  },
+  {
+   "name": "Stephen Merchant",
+   "role": "Caliban",
+   "pic": "6WM2rK6390Nwk398syJbGcPvRct"
+  },
+  {
+   "name": "Richard E. Grant",
+   "role": "Dr. Rice",
+   "pic": "92oaBntIXhndCxUXaGywUyILIIE"
+  },
+  {
+   "name": "Stephen Dunlevy",
+   "role": "Macon",
+   "pic": "e0HDyS2xosZ7ByWFBfRoaw07tE5"
+  },
+  {
+   "name": "Eriq La Salle",
+   "role": "Will Munson",
+   "pic": "3h8c10QW6k7Ck0IWko76SUMiD7F"
+  },
+  {
+   "name": "Elise Neal",
+   "role": "Kathryn Munson",
+   "pic": "3to5jbcufE5mArk0ufKER6gptzH"
+  },
+  {
+   "name": "Quincy Fouse",
+   "role": "Nate Munson",
+   "pic": "dhmAa34BkmKiPwvEthEYhOT4CSE"
+  },
+  {
+   "name": "Al Coronel",
+   "role": "Federale Commander",
+   "pic": "AqpiJNwIOgqULzpoTYWjKTY4plV"
+  },
+  {
+   "name": "Frank Gallegos",
+   "role": "Federale Lieutenant",
+   "pic": "afA26ruPKk3AXnpKCkESk0NHDAC"
+  },
+  {
+   "name": "Anthony Escobar",
+   "role": "Federale",
+   "pic": "ozL9LFKeTpJhutxFSwjr45En1Az"
+  }
+ ],
+ "by": [
+  "James Mangold"
+ ],
+ "tagline": "His time has come.",
+ "genres": [
+  "Action",
+  "Drama",
+  "Science Fiction"
+ ],
+ "trailer": "XaE_9pfybL4",
+ "age": {
+  "DE": "16",
+  "US": "R"
+ },
+ "rt": "m/logan_2017",
+ "mc": "movie/logan-2017",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/263115-logan/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/263115-logan/watch?locale=US"
+  }
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "overview": "A continuation of the documentary spoof of what Thor and his roommate Darryl were up to during the events of \"Captain America: Civil War\". While Cap and Iron Man duke it out, Thor tries to pay Darryl his rent in Asgardian coins.",
+ "imdb": "tt6599818",
+ "ratings": {
+  "imdb": "7.2"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Chris Hemsworth",
+   "role": "Thor",
+   "pic": "piQGdoIQOF3C1EI5cbYZLAW1gfj",
+   "who": "thor",
+   "hero": "thor"
+  },
+  {
+   "name": "Daley Pearson",
+   "role": "Darryl Jacobson",
+   "pic": "iX77YtxdoslRXdG6EVK2WEknbwD"
+  }
+ ],
+ "by": [
+  "Taika Waititi"
+ ],
+ "tagline": "Rogers & Barnes. Stark & Rhodes. Thor & Darryl.",
+ "genres": [
+  "Science Fiction",
+  "Comedy",
+  "Fantasy"
+ ],
+ "trailer": "n3TOw6r7ghc",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/441829-team-thor-part-2/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/441829-team-thor-part-2/watch?locale=US"
+  }
+ },
+ "age": {
+  "US": "PG"
+ }
+}

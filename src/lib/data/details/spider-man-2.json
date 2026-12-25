@@ -1,0 +1,123 @@
+{
+ "overview": "Peter Parker is going through a major identity crisis. Burned out from being Spider-Man, he decides to shelve his superhero alter ego, which leaves the city suffering in the wake of carnage left by the evil Doc Ock. In the meantime, Parker still can't act on his feelings for Mary Jane Watson, a girl he's loved since childhood. A certain anger begins to brew in his best friend Harry Osborn as well...",
+ "imdb": "tt0316654",
+ "home": "https://www.sonypictures.com/movies/spiderman2",
+ "ratings": {
+  "imdb": "7.5",
+  "rt": "93",
+  "mc": "83"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Tobey Maguire",
+   "role": "Spider-Man / Peter Parker",
+   "pic": "s6PwSvq6gC7PGEjIku69tPbvR8M",
+   "who": "spider-man",
+   "hero": "spider-man"
+  },
+  {
+   "name": "Kirsten Dunst",
+   "role": "Mary Jane Watson",
+   "pic": "yhLKGjuiMMdbGnFrR8AREkCZcVF"
+  },
+  {
+   "name": "James Franco",
+   "role": "Harry Osborn",
+   "pic": "bjmAntHGiibLZixH8nTNVBzaFQn"
+  },
+  {
+   "name": "Alfred Molina",
+   "role": "Doc Ock / Otto Octavius",
+   "pic": "nJo91Czesn6z0d0pkfbDoVZY3sg",
+   "who": "doctor-octopus",
+   "hero": "doctor-octopus"
+  },
+  {
+   "name": "Rosemary Harris",
+   "role": "May Parker",
+   "pic": "3Mu02enwaF8dFuT195f7esILXns"
+  },
+  {
+   "name": "J.K. Simmons",
+   "role": "J. Jonah Jameson",
+   "pic": "ScmKoJ9eiSUOthAt1PDNLi8Fkw",
+   "who": "j-jonah-jameson"
+  },
+  {
+   "name": "Donna Murphy",
+   "role": "Rosalie Octavius",
+   "pic": "nbhjInhXh1puhwnfRU7Ov1XFmD0"
+  },
+  {
+   "name": "Daniel Gillies",
+   "role": "John Jameson",
+   "pic": "3EVKjIDFZOHeLzxOvJ4DmAVYMXg"
+  },
+  {
+   "name": "Dylan Baker",
+   "role": "Dr. Curt Connors",
+   "pic": "4mw6xj8Aj3ixjjeUj9pZdZPTbvz"
+  },
+  {
+   "name": "Bill Nunn",
+   "role": "Joseph 'Robbie' Robertson",
+   "pic": "trxNvS6g5yvwbXzx2LK6JqutE5z"
+  },
+  {
+   "name": "Vanessa Ferlito",
+   "role": "Louise",
+   "pic": "i128WKjZ3JkoJBOLw48hF4Uwu5V"
+  },
+  {
+   "name": "Aasif Mandvi",
+   "role": "Mr. Aziz",
+   "pic": "hoBCqgxK2JqV3MOQYncHRMfwu8V"
+  },
+  {
+   "name": "Willem Dafoe",
+   "role": "Green Goblin / Norman Osborn",
+   "pic": "ui8e4sgZAwMPi3hzEO53jyBJF9B",
+   "who": "green-goblin",
+   "hero": "green-goblin"
+  },
+  {
+   "name": "Cliff Robertson",
+   "role": "Ben Parker",
+   "pic": "8pH2RWCPtXKzT9P33MbzgnzPlF0"
+  }
+ ],
+ "by": [
+  "Sam Raimi"
+ ],
+ "tagline": "There's a hero in all of us.",
+ "genres": [
+  "Action",
+  "Adventure",
+  "Science Fiction"
+ ],
+ "trailer": "CA5vsCnLm34",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "rt": "m/spiderman_2",
+ "mc": "movie/spider-man-2",
+ "where": {
+  "DE": {
+   "on": [
+    "Sony Pictures Core Amazon Channel"
+   ],
+   "link": "https://www.themoviedb.org/movie/558-spider-man-2/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus",
+    "fuboTV",
+    "YouTube TV",
+    "FXNow"
+   ],
+   "link": "https://www.themoviedb.org/movie/558-spider-man-2/watch?locale=US"
+  }
+ }
+}

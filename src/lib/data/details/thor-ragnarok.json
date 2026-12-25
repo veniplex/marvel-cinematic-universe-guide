@@ -1,0 +1,123 @@
+{
+ "overview": "Thor is imprisoned on the other side of the universe and finds himself in a race against time to get back to Asgard to stop Ragnarok, the destruction of his home-world and the end of Asgardian civilization, at the hands of a powerful new threat, the ruthless Hela.",
+ "imdb": "tt3501632",
+ "rt": "m/thor_ragnarok",
+ "home": "https://www.marvel.com/movies/thor-ragnarok",
+ "ratings": {
+  "imdb": "7.9",
+  "rt": "93",
+  "mc": "74"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Chris Hemsworth",
+   "role": "Thor",
+   "pic": "piQGdoIQOF3C1EI5cbYZLAW1gfj",
+   "who": "thor",
+   "hero": "thor"
+  },
+  {
+   "name": "Mark Ruffalo",
+   "role": "Bruce Banner / Hulk",
+   "pic": "iYzEb3Aaz294F9QwXjqwNfXjLiG",
+   "who": "hulk",
+   "hero": "hulk"
+  },
+  {
+   "name": "Tom Hiddleston",
+   "role": "Loki",
+   "pic": "mclHxMm8aPlCPKptP67257F5GPo",
+   "who": "loki",
+   "hero": "loki"
+  },
+  {
+   "name": "Cate Blanchett",
+   "role": "Hela",
+   "pic": "vUuEHiAR0eD3XEJhg2DWIjymUAA"
+  },
+  {
+   "name": "Idris Elba",
+   "role": "Heimdall",
+   "pic": "be1bVF7qGX91a6c5WeRPs5pKXln"
+  },
+  {
+   "name": "Jeff Goldblum",
+   "role": "Grandmaster",
+   "pic": "ceSmXnD0FUSTaq2WIrnZu9caL0t"
+  },
+  {
+   "name": "Tessa Thompson",
+   "role": "Valkyrie",
+   "pic": "19ze60jXlb2j7dXc2UpA3MujXA8",
+   "who": "valkyrie",
+   "hero": "valkyrie"
+  },
+  {
+   "name": "Karl Urban",
+   "role": "Skurge",
+   "pic": "7Y96dAfg0HcFrcLjlD5eD9N0uj4"
+  },
+  {
+   "name": "Anthony Hopkins",
+   "role": "Odin",
+   "pic": "cbFWUHhk6pZKTEm48OKVM5awNNn"
+  },
+  {
+   "name": "Benedict Cumberbatch",
+   "role": "Doctor Strange",
+   "pic": "wz3MRiMmoz6b5X3oSzMRC9nLxY1",
+   "who": "doctor-strange",
+   "hero": "doctor-strange"
+  },
+  {
+   "name": "Taika Waititi",
+   "role": "Korg",
+   "pic": "ww6L2ksfJNMbuiIdDuvVKndUHsv"
+  },
+  {
+   "name": "Rachel House",
+   "role": "Topaz",
+   "pic": "2LCQF7Bn0I91o17GGkox0ZhhbE7"
+  },
+  {
+   "name": "Clancy Brown",
+   "role": "Surtur",
+   "pic": "1JeBRNG7VS7r64V9lOvej9bZXW5"
+  },
+  {
+   "name": "Tadanobu Asano",
+   "role": "Hogun",
+   "pic": "3CBpfGRcPq1jEeYr51TiOiNbZzT"
+  }
+ ],
+ "by": [
+  "Taika Waititi"
+ ],
+ "tagline": "No hammer. No problem.",
+ "genres": [
+  "Action",
+  "Adventure",
+  "Comedy"
+ ],
+ "trailer": "ue80QwXMRHg",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/thor-ragnarok",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/284053-thor-ragnarok/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/284053-thor-ragnarok/watch?locale=US"
+  }
+ }
+}

@@ -1,0 +1,210 @@
+{
+ "overview": "Mayor Wilson Fisk crushes New York City underfoot as he hunts down public enemy number one, the Hell's Kitchen vigilante known as Daredevil. But beneath the horned mask, Matt Murdock will try to fight back from the shadows to tear down the Kingpin's corrupt empire and redeem his home. Resist. Rebel. Rebuild.",
+ "imdb": "tt18923754",
+ "rt": "tv/daredevil_born_again",
+ "home": "https://www.disneyplus.com/series/daredevil-born-again/6Eu8fmI0MaUk",
+ "ratings": {
+  "imdb": "8.1",
+  "rt": "87",
+  "mc": "73"
+ },
+ "episodes": [
+  {
+   "season": 2,
+   "number": 1,
+   "title": "The Northern Star",
+   "date": "2026-03-24",
+   "min": 53,
+   "rating": "8.1",
+   "imdb": "tt21357492",
+   "about": "Daredevil is in hiding, but he isn't laying low. A shadowy player from Washington, D.C. emerges.",
+   "still": "hxZQi3iq4IC8K7EBd4ez2W0OQPO"
+  },
+  {
+   "season": 2,
+   "number": 2,
+   "title": "Shoot the Moon",
+   "date": "2026-03-31",
+   "min": 49,
+   "rating": "7.8",
+   "imdb": "tt21357494",
+   "about": "Fisk tries a new tactic to lure Daredevil out of hiding.",
+   "still": "kbpZdUUA54SKeuJDXMLZJWr5qtF"
+  },
+  {
+   "season": 2,
+   "number": 3,
+   "title": "The Scales & the Sword",
+   "date": "2026-03-31",
+   "min": 50,
+   "rating": "8.6",
+   "imdb": "tt21357496",
+   "about": "Matt Murdock and Karen Page find new allies.",
+   "still": "vdlYtcgS1x3JURs39cxDD8MtT65"
+  },
+  {
+   "season": 2,
+   "number": 4,
+   "title": "Gloves Off",
+   "date": "2026-04-07",
+   "min": 54,
+   "rating": "9.3",
+   "imdb": "tt21357500",
+   "about": "Bullseye adopts a new morning routine. Fisk takes the ring.",
+   "still": "2wG70Lehic8WukXmUEL9jjENNn6"
+  },
+  {
+   "season": 2,
+   "number": 5,
+   "title": "The Grand Design",
+   "date": "2026-04-14",
+   "min": 53,
+   "rating": "9.0",
+   "imdb": "tt21357498",
+   "about": "The Anti-Vigilante Task Force intensifies its search for Daredevil and Bullseye.",
+   "still": "3Pw0G3sjFcd0qgtYqkvtIvTHxGQ"
+  },
+  {
+   "season": 2,
+   "number": 6,
+   "title": "Requiem",
+   "date": "2026-04-21",
+   "min": 52,
+   "rating": "8.9",
+   "imdb": "tt21357502",
+   "about": "Fisk's operation is dealt an irrevocable blow. The resistance spills over into the streets.",
+   "still": "lbuiEvKOaQEw4mG880gsdg8GKvr"
+  },
+  {
+   "season": 2,
+   "number": 7,
+   "title": "The Hateful Darkness",
+   "date": "2026-04-28",
+   "min": 48,
+   "rating": "8.8",
+   "imdb": "tt21357504",
+   "about": "A trial close to Matt Murdock's heart grabs the city's attention.",
+   "still": "rmlntMleUjbXWgEk0beQla6qTDZ"
+  },
+  {
+   "season": 2,
+   "number": 8,
+   "title": "The Southern Cross",
+   "date": "2026-05-05",
+   "min": 54,
+   "rating": "9.4",
+   "imdb": "tt21357506",
+   "about": "The city and its heroes enter an unprecedented era.",
+   "still": "dpwUQPQFWmQU2Ym3tgCKGExVCWV"
+  }
+ ],
+ "cast": [
+  {
+   "name": "Charlie Cox",
+   "role": "Matt Murdock / Daredevil",
+   "pic": "91fFBazOvuNjwjcES2b199Ukspn",
+   "who": "daredevil",
+   "hero": "daredevil"
+  },
+  {
+   "name": "Vincent D'Onofrio",
+   "role": "Wilson Fisk",
+   "pic": "qkyiLolEqYMGH25xD4sFIXAjZQB",
+   "who": "kingpin",
+   "hero": "kingpin"
+  },
+  {
+   "name": "Wilson Bethel",
+   "role": "Benjamin Poindexter / Bullseye",
+   "pic": "xHLjGi9onJXwHoZALZ9pLBVnH5x"
+  },
+  {
+   "name": "Deborah Ann Woll",
+   "role": "Karen Page",
+   "pic": "e3gDBWyiGVeSQbVr66KGKC7PSkM",
+   "who": "karen-page",
+   "hero": "karen-page"
+  },
+  {
+   "name": "Margarita Levieva",
+   "role": "Heather Glenn",
+   "pic": "7rSf7C5oKuvjgEBfe2GVv064Le"
+  },
+  {
+   "name": "Matthew Lillard",
+   "role": "Mr. Charles",
+   "pic": "mIEKAfe0iC41RDXibbTy48LtNOi"
+  },
+  {
+   "name": "Lili Taylor",
+   "role": "Gov Marge McCaffrey",
+   "pic": "vWcMUi3QyvCr3QuFbjtwyPx7WtU"
+  },
+  {
+   "name": "Michael Gandolfini",
+   "role": "Daniel Blake",
+   "pic": "949lN8eoD3oXx1TmpjzmPQvt2TI"
+  },
+  {
+   "name": "Nikki M. James",
+   "role": "Kirsten Mcduffie",
+   "pic": "p8QNdGGulI8RPWP5L0V4egWvsXM"
+  },
+  {
+   "name": "Arty Froushan",
+   "role": "Buck Cashman",
+   "pic": "zYNvzONSgyfnC4efHXh6zcrVj4d"
+  },
+  {
+   "name": "Genneya Walton",
+   "role": "BB Urich",
+   "pic": "eP3wMmU1drxDHW54t5hvDcIxs05"
+  },
+  {
+   "name": "Zabryna Guevara",
+   "role": "Sheila Rivera",
+   "pic": "7NlCmTZoauvyqjNdzTZv2auwOXg"
+  },
+  {
+   "name": "Ayelet Zurer",
+   "role": "Vanessa Fisk",
+   "pic": "wSDtipN1Ew19x7duWaNEP8kPMCx"
+  },
+  {
+   "name": "Hamish Allan-Headley",
+   "role": "Powell",
+   "pic": "wUi5ldLGBg9zjxFnh46EdulABUV"
+  }
+ ],
+ "by": [
+  "Dario Scardapane",
+  "Chris Ord",
+  "Matt Corman"
+ ],
+ "tagline": "All hell breaks loose.",
+ "genres": [
+  "Drama",
+  "Action & Adventure",
+  "Crime"
+ ],
+ "trailer": "U1MqJBVn8Rk",
+ "age": {
+  "DE": "18",
+  "US": "TV-MA"
+ },
+ "mc": "tv/daredevil-born-again",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/202555-daredevil-born-again/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/202555-daredevil-born-again/watch?locale=US"
+  }
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "overview": "Spider-Man swings into Sophomore year as sinister forces gather, including an evil alien symbiote! But Peter is not alone as Lonnie, Harry, Nico, and Gwen Stacy are each thrust into their own transformations – testing loyalties and forging new destinies. With the line between hero and villain never thinner, Spider-Man's greatest battle will be for his soul and the fate of everyone he cares about.",
+ "ratings": {},
+ "episodes": [
+  {
+   "season": 2,
+   "number": 1,
+   "title": "Episode 1",
+   "date": "2027-01-13"
+  },
+  {
+   "season": 2,
+   "number": 2,
+   "title": "Episode 2",
+   "date": "2027-01-20",
+   "still": "l8oREls92l6rEXfa1POk96T3BZ5"
+  },
+  {
+   "season": 2,
+   "number": 3,
+   "title": "Episode 3",
+   "date": "2027-01-27",
+   "still": "1nsrPuXS8fIaG1zobxfFhHbRpp"
+  },
+  {
+   "season": 2,
+   "number": 4,
+   "title": "Episode 4"
+  },
+  {
+   "season": 2,
+   "number": 5,
+   "title": "Episode 5"
+  },
+  {
+   "season": 2,
+   "number": 6,
+   "title": "Episode 6"
+  },
+  {
+   "season": 2,
+   "number": 7,
+   "title": "Episode 7"
+  },
+  {
+   "season": 2,
+   "number": 8,
+   "title": "Episode 8"
+  },
+  {
+   "season": 2,
+   "number": 9,
+   "title": "Episode 9"
+  },
+  {
+   "season": 2,
+   "number": 10,
+   "title": "Episode 10"
+  }
+ ],
+ "imdb": "tt16027074",
+ "home": "https://www.disneyplus.com/series/your-friendly-neighborhood-spider-man/7e5MeUbivjlO",
+ "trailer": "vRq5f75XuyU",
+ "cast": [
+  {
+   "name": "Hudson Thames",
+   "role": "Peter Parker / Spider-Man",
+   "pic": "7VpYPW62UlqwFhKyhN7tR1olv4X",
+   "who": "spider-man",
+   "hero": "spider-man"
+  },
+  {
+   "name": "Charlie Cox",
+   "role": "Daredevil",
+   "pic": "91fFBazOvuNjwjcES2b199Ukspn",
+   "who": "daredevil",
+   "hero": "daredevil"
+  },
+  {
+   "name": "Hugh Dancy",
+   "role": "Dr. Otto Octavius",
+   "pic": "6UIiS3nxdNTbIo0G2kFNXpcDKhE",
+   "who": "doctor-octopus",
+   "hero": "doctor-octopus"
+  }
+ ],
+ "genres": [
+  "Animation",
+  "Action & Adventure",
+  "Sci-Fi & Fantasy"
+ ],
+ "age": {
+  "DE": "6",
+  "US": "TV-PG"
+ },
+ "where": {
+  "DE": {
+   "on": []
+  }
+ }
+}

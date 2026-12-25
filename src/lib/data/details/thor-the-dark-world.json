@@ -1,0 +1,117 @@
+{
+ "overview": "Thor fights to restore order across the cosmos… but an ancient race led by the vengeful Malekith returns to plunge the universe back into darkness. Faced with an enemy that even Odin and Asgard cannot withstand, Thor must embark on his most perilous and personal journey yet, one that will reunite him with Jane Foster and force him to sacrifice everything to save us all.",
+ "imdb": "tt1981115",
+ "rt": "m/thor_the_dark_world",
+ "home": "https://www.marvel.com/movies/thor-the-dark-world",
+ "ratings": {
+  "imdb": "6.7",
+  "rt": "67",
+  "mc": "54"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Chris Hemsworth",
+   "role": "Thor",
+   "pic": "piQGdoIQOF3C1EI5cbYZLAW1gfj",
+   "who": "thor",
+   "hero": "thor"
+  },
+  {
+   "name": "Natalie Portman",
+   "role": "Jane Foster",
+   "pic": "edPU5HxncLWa1YkgRPNkSd68ONG"
+  },
+  {
+   "name": "Tom Hiddleston",
+   "role": "Loki",
+   "pic": "mclHxMm8aPlCPKptP67257F5GPo",
+   "who": "loki",
+   "hero": "loki"
+  },
+  {
+   "name": "Christopher Eccleston",
+   "role": "Malekith",
+   "pic": "v6ezjezzDo6xP2wlONO5ZzBciwl"
+  },
+  {
+   "name": "Anthony Hopkins",
+   "role": "Odin",
+   "pic": "cbFWUHhk6pZKTEm48OKVM5awNNn"
+  },
+  {
+   "name": "Jaimie Alexander",
+   "role": "Sif",
+   "pic": "21IQHPAXNUHiqPrpIYr4X8h2wmf"
+  },
+  {
+   "name": "Zachary Levi",
+   "role": "Fandral",
+   "pic": "1W8L3kEMMPF9umT3ZGaNIiCYKfZ"
+  },
+  {
+   "name": "Ray Stevenson",
+   "role": "Volstagg",
+   "pic": "msafbswGI6uisRuNvQ8a1wMF5Ca"
+  },
+  {
+   "name": "Tadanobu Asano",
+   "role": "Hogun",
+   "pic": "3CBpfGRcPq1jEeYr51TiOiNbZzT"
+  },
+  {
+   "name": "Idris Elba",
+   "role": "Heimdall",
+   "pic": "be1bVF7qGX91a6c5WeRPs5pKXln"
+  },
+  {
+   "name": "Rene Russo",
+   "role": "Frigga",
+   "pic": "yWPSqrv3nfPPKC6I2S0sRTWZ5Yi"
+  },
+  {
+   "name": "Adewale Akinnuoye-Agbaje",
+   "role": "Algrim / Kurse",
+   "pic": "zdtwVtVmmm7VzYfu8xH7mbuTvrH"
+  },
+  {
+   "name": "Kat Dennings",
+   "role": "Darcy Lewis",
+   "pic": "nJHGtedRCIeAdysg18oJngUZmL3"
+  },
+  {
+   "name": "Stellan Skarsgård",
+   "role": "Erik Selvig",
+   "pic": "mW7xmtGV4y79kQGn0zkKVGDMAmw"
+  }
+ ],
+ "by": [
+  "Alan Taylor"
+ ],
+ "tagline": "Delve into the darkness.",
+ "genres": [
+  "Action",
+  "Adventure",
+  "Fantasy"
+ ],
+ "trailer": "npvJ9FTgZbM",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/thor-the-dark-world",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/76338-thor-the-dark-world/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/76338-thor-the-dark-world/watch?locale=US"
+  }
+ }
+}

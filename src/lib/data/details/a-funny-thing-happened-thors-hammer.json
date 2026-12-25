@@ -1,0 +1,59 @@
+{
+ "overview": "Agent Coulson stops at a convenience store and deals with a coincidental robbery during his visit.",
+ "imdb": "tt2011109",
+ "ratings": {
+  "imdb": "7.0"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Clark Gregg",
+   "role": "Agent Phil Coulson",
+   "pic": "7t2uHG5m4CN2lyYnGfZO54Hn3O0",
+   "who": "phil-coulson",
+   "hero": "phil-coulson"
+  },
+  {
+   "name": "Jessica Manuel",
+   "role": "Clerk",
+   "pic": "aFWvfsKlrmh0zG3aBWsUUow602z"
+  },
+  {
+   "name": "Jeff Prewett",
+   "role": "Robber 1",
+   "pic": "xuuBpaNgf0FkCPEg41HnlCiJ4iG"
+  },
+  {
+   "name": "Zach Hudson",
+   "role": "Robber 2",
+   "pic": "t9AuKCoQ7zZHbTcFkWQRneO18P9"
+  }
+ ],
+ "by": [
+  "Leythum"
+ ],
+ "tagline": "A quick stop for some gas, donuts and a can of whoop ass.",
+ "genres": [
+  "Science Fiction",
+  "Fantasy",
+  "Adventure"
+ ],
+ "trailer": "AqcnUD468no",
+ "age": {
+  "DE": "12"
+ },
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/76535-marvel-one-shot-a-funny-thing-happened-on-the-way-to-thor-s-hammer/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/76535-marvel-one-shot-a-funny-thing-happened-on-the-way-to-thor-s-hammer/watch?locale=US"
+  }
+ }
+}

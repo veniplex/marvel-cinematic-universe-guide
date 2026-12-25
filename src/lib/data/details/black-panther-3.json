@@ -1,0 +1,40 @@
+{
+ "overview": "The third Black Panther film.",
+ "ratings": {},
+ "episodes": [],
+ "imdb": "tt37884905",
+ "cast": [
+  {
+   "name": "David Jonsson",
+   "role": "T'Challa / Black Panther",
+   "pic": "nIT9PmgMHHwSYG39hjqL6vv3TWU",
+   "who": "black-panther",
+   "hero": "black-panther"
+  },
+  {
+   "name": "Letitia Wright",
+   "role": "Shuri",
+   "pic": "f7PevpEeBqwzACPhoZ8K3ktrKvE",
+   "who": "shuri",
+   "hero": "shuri"
+  },
+  {
+   "name": "Winston Duke",
+   "role": "M'Baku",
+   "pic": "pqwok07EgGGTCa80kmGQmb8ut8M"
+  }
+ ],
+ "by": [
+  "Ryan Coogler"
+ ],
+ "genres": [
+  "Science Fiction",
+  "Action",
+  "Adventure"
+ ],
+ "where": {
+  "DE": {
+   "on": []
+  }
+ }
+}

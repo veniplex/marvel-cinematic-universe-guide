@@ -1,0 +1,117 @@
+{
+ "overview": "Investigative journalist Eddie Brock attempts a comeback following a scandal, but accidentally becomes the host of Venom, a violent, super powerful alien symbiote. Soon, he must rely on his newfound powers to protect the world from a shadowy organization looking for a symbiote of their own.",
+ "imdb": "tt1270797",
+ "rt": "m/venom_2018",
+ "home": "https://www.sonypictures.com/movies/venom",
+ "ratings": {
+  "imdb": "6.6",
+  "rt": "31",
+  "mc": "35"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Tom Hardy",
+   "role": "Eddie Brock / Venom",
+   "pic": "d81K0RH8UX7tZj49tZaQhZ9ewH",
+   "who": "venom",
+   "hero": "venom"
+  },
+  {
+   "name": "Michelle Williams",
+   "role": "Anne Weying",
+   "pic": "jn3BVMVbIptz2gc6Fhxo1qwJVvW"
+  },
+  {
+   "name": "Riz Ahmed",
+   "role": "Carlton Drake / Riot",
+   "pic": "1uP9RaX7BGVx7XGTEmwObBJJzsC"
+  },
+  {
+   "name": "Scott Haze",
+   "role": "Security Chief Roland Treece",
+   "pic": "i0k562EpJiuglK2VnUNAh12fZfj"
+  },
+  {
+   "name": "Reid Scott",
+   "role": "Dr. Dan Lewis",
+   "pic": "kBAeDUDA7XJRXFLGNALlpE5d3lA"
+  },
+  {
+   "name": "Jenny Slate",
+   "role": "Dr. Dora Skirth",
+   "pic": "mMxsNO6r966ut0sordYzj2iDOb6"
+  },
+  {
+   "name": "Melora Walters",
+   "role": "Homeless Woman Maria",
+   "pic": "FSxiDBekrKgmzow1j3UhmNHOhI"
+  },
+  {
+   "name": "Woody Harrelson",
+   "role": "Cletus Kasady / Carnage",
+   "pic": "igxYDQBbTEdAqaJxaW6ffqswmUU"
+  },
+  {
+   "name": "Peggy Lu",
+   "role": "Mrs. Chen",
+   "pic": "ng5eaDcOf9kSwIYGNmwF9wEfIHp"
+  },
+  {
+   "name": "Malcolm C. Murray",
+   "role": "Lewis Donate",
+   "pic": "1TkiBdgPv0AmKFXyB1dINzd4GJ8"
+  },
+  {
+   "name": "Sope Aluko",
+   "role": "Dr. Collins",
+   "pic": "dNfAM8jNgwa1693nuplfjp70Ls4"
+  },
+  {
+   "name": "Wayne Péré",
+   "role": "Dr. Emerson",
+   "pic": "lwXHBf6Iy627B7wLgzIy43NKzRi"
+  },
+  {
+   "name": "Michelle Lee",
+   "role": "Malaysia EMT / Riot Host",
+   "pic": "r6QzFK8IBxO1Kp3zm3GJ3FUuwwR"
+  },
+  {
+   "name": "Kurt Yue",
+   "role": "Mission Control Translator",
+   "pic": "kPy0d5uUNiJJB18T55IdE01Ruru"
+  }
+ ],
+ "by": [
+  "Ruben Fleischer"
+ ],
+ "tagline": "The world has enough superheroes.",
+ "genres": [
+  "Science Fiction",
+  "Action"
+ ],
+ "trailer": "xLCn88bfW1o",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/venom-2018",
+ "where": {
+  "DE": {
+   "on": [
+    "RTL+",
+    "RTL+ Max Amazon Channel"
+   ],
+   "link": "https://www.themoviedb.org/movie/335983-venom/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus",
+    "fuboTV",
+    "YouTube TV"
+   ],
+   "link": "https://www.themoviedb.org/movie/335983-venom/watch?locale=US"
+  }
+ }
+}

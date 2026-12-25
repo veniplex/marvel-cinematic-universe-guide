@@ -1,0 +1,224 @@
+{
+ "overview": "Peter Parker is on his way to becoming a hero, but his path to get there is anything but ordinary.",
+ "imdb": "tt16027074",
+ "rt": "tv/your_friendly_neighborhood_spider_man",
+ "home": "https://www.disneyplus.com/series/your-friendly-neighborhood-spider-man/7e5MeUbivjlO",
+ "ratings": {
+  "imdb": "7.5",
+  "rt": "97",
+  "mc": "76"
+ },
+ "episodes": [
+  {
+   "season": 1,
+   "number": 1,
+   "title": "Amazing Fantasy",
+   "date": "2025-01-29",
+   "min": 31,
+   "rating": "7.3",
+   "imdb": "tt16085792",
+   "about": "During high school orientation Peter's life is forever changed. A new era of Spider-Man begins here!",
+   "still": "fMUCJEEpAGWydtTDT9OkWXRXP8p"
+  },
+  {
+   "season": 1,
+   "number": 2,
+   "title": "The Parker Luck",
+   "date": "2025-01-29",
+   "min": 29,
+   "rating": "7.2",
+   "imdb": "tt35051377",
+   "about": "Peter begins an exclusive internship, but his first day is way more complicated than he expected.",
+   "still": "4yeCexOZGijSmjkfBsW5JkqhtX7"
+  },
+  {
+   "season": 1,
+   "number": 3,
+   "title": "Secret Identity Crisis",
+   "date": "2025-02-05",
+   "min": 32,
+   "rating": "7.4",
+   "imdb": "tt35200818",
+   "about": "Peter deals with the fallout of his secret revealed. Meanwhile, Lonnie's perfect life falls apart.",
+   "still": "2UYKDLjegwH18JcOzQISPBmM4tF"
+  },
+  {
+   "season": 1,
+   "number": 4,
+   "title": "Hitting the Big Time",
+   "date": "2025-02-05",
+   "min": 33,
+   "rating": "7.3",
+   "imdb": "tt35200821",
+   "about": "Peter and Norman work through creative differences, while Lonnie undergoes a loyalty test.",
+   "still": "ntYEeWJQqQaXzLtIsTPaQo5ypEe"
+  },
+  {
+   "season": 1,
+   "number": 5,
+   "title": "The Unicorn Unleashed",
+   "date": "2025-02-05",
+   "min": 31,
+   "rating": "7.5",
+   "imdb": "tt35200825",
+   "about": "Peter makes a new friend. Meanwhile, Lonnie finds himself in the sights of a dangerous gang.",
+   "still": "8wrmJDovTL87iMFMKClq8Af9fp0"
+  },
+  {
+   "season": 1,
+   "number": 6,
+   "title": "Duel with the Devil",
+   "date": "2025-02-12",
+   "min": 32,
+   "rating": "8.0",
+   "imdb": "tt35200828",
+   "about": "Peter's night off is derailed when he must suit up to stop a mysterious intruder.",
+   "still": "bHNHliyiVRCAmf5aFkGokAXiMBr"
+  },
+  {
+   "season": 1,
+   "number": 7,
+   "title": "Scorpion Rising",
+   "date": "2025-02-12",
+   "min": 32,
+   "rating": "8.4",
+   "imdb": "tt35200837",
+   "about": "Peter and Lonnie face the consequences of their secret lives. Spider-Man faces his biggest threat.",
+   "still": "qbWh7TgxyZSkPEXCnQ1quhoRXa5"
+  },
+  {
+   "season": 1,
+   "number": 8,
+   "title": "Tangled Web",
+   "date": "2025-02-12",
+   "min": 33,
+   "rating": "7.5",
+   "imdb": "tt35200845",
+   "about": "Norman gives Spider-Man an ultimatum, causing Peter to do some soul-searching.",
+   "still": "7EaLzfRO0DlFJeJl9pqPBw9IoOw"
+  },
+  {
+   "season": 1,
+   "number": 9,
+   "title": "Hero or Menace",
+   "date": "2025-02-19",
+   "min": 31,
+   "rating": "8.2",
+   "imdb": "tt35200856",
+   "about": "Spider-Man swings into action, as Lonnie looks to settle a score and Norman visits an old friend.",
+   "still": "hhuoQy3vVP7l4b5aadPC3Y4tJHN"
+  },
+  {
+   "season": 1,
+   "number": 10,
+   "title": "If This Be My Destiny...",
+   "date": "2025-02-19",
+   "min": 33,
+   "rating": "8.7",
+   "imdb": "tt35200865",
+   "about": "Peter's internship takes a dark turn with the arrival of an unexpected visitor.",
+   "still": "rd41osBhmqycodPyMI7w2795SfI"
+  }
+ ],
+ "cast": [
+  {
+   "name": "Hudson Thames",
+   "role": "Peter Parker / Spider-Man",
+   "pic": "7VpYPW62UlqwFhKyhN7tR1olv4X",
+   "who": "spider-man",
+   "hero": "spider-man"
+  },
+  {
+   "name": "Cathy Ang",
+   "role": "Pearl Pangan",
+   "pic": "nF4MFh0ds8gbuJV9OaxodhUIfTN"
+  },
+  {
+   "name": "Kari Wahlgren",
+   "role": "May Parker / Roxanna Volkov",
+   "pic": "kc0BOnSdzCfq8w9qoNVEm5K12x1"
+  },
+  {
+   "name": "Eugene Byrd",
+   "role": "Lonnie Lincoln",
+   "pic": "4Vs64bmZC4MgOnwIhGEeZWUw7q1"
+  },
+  {
+   "name": "Colman Domingo",
+   "role": "Norman Osborn",
+   "pic": "t0cgfvtA7Thxnrtj5baRi656zlc",
+   "who": "green-goblin",
+   "hero": "green-goblin"
+  },
+  {
+   "name": "Erica Luttrell",
+   "role": "Asha / Emma / Mrs. Lincoln",
+   "pic": "qRsIqCvNf2uUDoKYxNxtW0FxX8r"
+  },
+  {
+   "name": "Grace Song",
+   "role": "Nico Minoru",
+   "pic": "5QQQSk8BfZfepGUwxeiLBJtFJcV"
+  },
+  {
+   "name": "Leilani Barrett",
+   "role": "Big Donovan / Big Donavan"
+  },
+  {
+   "name": "Roger Craig Smith",
+   "role": "Coach Grayfield / James Sanders",
+   "pic": "6oE356GbRHAf91Llw7LDpvsAf5L"
+  },
+  {
+   "name": "Zeno Robinson",
+   "role": "Harry Osborn / Harry Osborn / Mr. Campbell",
+   "pic": "PyoUSDPm4AiGcp6W2WTBD2zSMt"
+  },
+  {
+   "name": "Ettore Ewen",
+   "role": "Bulldozer",
+   "pic": "7NAWUhr7FCwvBpJKVBnqtY32oRu"
+  },
+  {
+   "name": "Zehra Fazal",
+   "role": "Dr. Connors / Hot Rod / Susan O'Hara",
+   "pic": "gEL0hqxcckQth8ogIEByxirXa7f"
+  },
+  {
+   "name": "Paul F. Tompkins",
+   "role": "Bentley Wittman",
+   "pic": "pL9v2aubEAOSW0lgrWyP0vvGr34"
+  },
+  {
+   "name": "Phil LaMarr",
+   "role": "Mr. Taylor / Mr. Lincoln / Mr. Taylor",
+   "pic": "xP2kNlsmXtzXq0geutflO4K9mSE"
+  }
+ ],
+ "tagline": "Brand new season.",
+ "genres": [
+  "Animation",
+  "Action & Adventure",
+  "Sci-Fi & Fantasy"
+ ],
+ "trailer": "N3J2JRQg040",
+ "age": {
+  "DE": "6",
+  "US": "TV-PG"
+ },
+ "mc": "tv/your-friendly-neighborhood-spider-man",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/138503-your-friendly-neighborhood-spider-man/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/138503-your-friendly-neighborhood-spider-man/watch?locale=US"
+  }
+ }
+}

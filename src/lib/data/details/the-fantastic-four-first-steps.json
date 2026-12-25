@@ -1,0 +1,118 @@
+{
+ "overview": "Against the vibrant backdrop of a 1960s-inspired, retro-futuristic world, Marvel's First Family is forced to balance their roles as heroes with the strength of their family bond, while defending Earth from a ravenous space god called Galactus and his enigmatic Herald, Silver Surfer.",
+ "imdb": "tt10676052",
+ "rt": "m/the_fantastic_four_first_steps",
+ "home": "https://www.marvel.com/movies/the-fantastic-four-first-steps",
+ "ratings": {
+  "imdb": "6.8",
+  "mc": "65",
+  "rt": "86"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Pedro Pascal",
+   "role": "Reed Richards / Mister Fantastic",
+   "pic": "oKcMbVn0NJTNzQt0ClKKvVXkm60",
+   "who": "mister-fantastic",
+   "hero": "mister-fantastic"
+  },
+  {
+   "name": "Vanessa Kirby",
+   "role": "Sue Storm / Invisible Woman",
+   "pic": "a8a9U00KL2JJkkekzhNnueIGKKF",
+   "who": "invisible-woman",
+   "hero": "invisible-woman"
+  },
+  {
+   "name": "Ebon Moss-Bachrach",
+   "role": "Ben Grimm / The Thing",
+   "pic": "bpynXAyo75U5c3nkPHAEGv37OXK",
+   "who": "the-thing",
+   "hero": "the-thing"
+  },
+  {
+   "name": "Joseph Quinn",
+   "role": "Johnny Storm / Human Torch",
+   "pic": "zshhuioZaH8S5ZKdMcojzWi1ntl",
+   "who": "human-torch",
+   "hero": "human-torch"
+  },
+  {
+   "name": "Ralph Ineson",
+   "role": "Galactus",
+   "pic": "sn3ONJw2pJxMHiCqPwvkaiWr5mc"
+  },
+  {
+   "name": "Julia Garner",
+   "role": "Shalla-Bal / Silver Surfer",
+   "pic": "ud1RXbvW70J89iqeic7no8olxvb"
+  },
+  {
+   "name": "Paul Walter Hauser",
+   "role": "Harvey Elder / Mole Man",
+   "pic": "hXjjbYg1Ah8mFf5ZcaakyXzDKMx"
+  },
+  {
+   "name": "Natasha Lyonne",
+   "role": "Rachel Rozman",
+   "pic": "2QJoTBEIeYyjGSDot9qxv2ayPH3"
+  },
+  {
+   "name": "Sarah Niles",
+   "role": "Lynne Nichols / F4 Chief of Staff",
+   "pic": "ySelhnmCCX9VnlPvceO9c5XOelK"
+  },
+  {
+   "name": "Mark Gatiss",
+   "role": "Ted Gilbert",
+   "pic": "rkZKKDRbnGqqg2fjd5iPYDS4syy"
+  },
+  {
+   "name": "Ada Scott",
+   "role": "Franklin Richards"
+  },
+  {
+   "name": "Matthew Wood",
+   "role": "H.E.R.B.I.E.",
+   "pic": "u1UjHLTeS5Dregg85A3GICf7Nkf"
+  },
+  {
+   "name": "Angela Jones",
+   "role": "Mole Man Attack Witness"
+  },
+  {
+   "name": "Maisie Shakman",
+   "role": "Donna / Saved Girl"
+  }
+ ],
+ "by": [
+  "Matt Shakman"
+ ],
+ "tagline": "Welcome to the family.",
+ "genres": [
+  "Science Fiction",
+  "Adventure",
+  "Action"
+ ],
+ "trailer": "LJa5wv93YGM",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/the-fantastic-four-first-steps",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/617126-the-fantastic-4-first-steps/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/617126-the-fantastic-4-first-steps/watch?locale=US"
+  }
+ }
+}

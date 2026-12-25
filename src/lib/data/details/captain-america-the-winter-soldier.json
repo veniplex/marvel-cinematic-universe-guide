@@ -1,0 +1,127 @@
+{
+ "overview": "After the cataclysmic events in New York with The Avengers, Steve Rogers, aka Captain America is living quietly in Washington, D.C. and trying to adjust to the modern world. But when a S.H.I.E.L.D. colleague comes under attack, Steve becomes embroiled in a web of intrigue that threatens to put the world at risk. Joining forces with the Black Widow, Captain America struggles to expose the ever-widening conspiracy while fighting off professional assassins sent to silence him at every turn. When the full scope of the villainous plot is revealed, Captain America and the Black Widow enlist the help of a new ally, the Falcon. However, they soon find themselves up against an unexpected and formidable enemy—the Winter Soldier.",
+ "imdb": "tt1843866",
+ "rt": "m/captain_america_the_winter_soldier",
+ "home": "https://www.marvel.com/movies/captain-america-the-winter-soldier",
+ "ratings": {
+  "imdb": "7.7",
+  "rt": "90",
+  "mc": "70"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Chris Evans",
+   "role": "Steve Rogers / Captain America",
+   "pic": "3bOGNsHlrswhyW79uvIHH1V43JI",
+   "who": "captain-america",
+   "hero": "captain-america"
+  },
+  {
+   "name": "Samuel L. Jackson",
+   "role": "Nick Fury",
+   "pic": "qdfRtvPCj51C9Uy5VEgjgj69JyV",
+   "who": "nick-fury",
+   "hero": "nick-fury"
+  },
+  {
+   "name": "Scarlett Johansson",
+   "role": "Natasha Romanoff / Black Widow",
+   "pic": "mjReG6rR7NPMEIWb1T4YWtV11ty",
+   "who": "black-widow",
+   "hero": "black-widow"
+  },
+  {
+   "name": "Robert Redford",
+   "role": "Alexander Pierce",
+   "pic": "m5ayL8ASLdaaFYzqJZNYvrKRuhD"
+  },
+  {
+   "name": "Sebastian Stan",
+   "role": "Bucky Barnes / Winter Soldier",
+   "pic": "v20RLWst39klatsqUgSrwHxhwee",
+   "who": "bucky-barnes",
+   "hero": "bucky-barnes"
+  },
+  {
+   "name": "Anthony Mackie",
+   "role": "Sam Wilson / Falcon",
+   "pic": "vecvTm7SimizluJkyIwBxeLbvRm",
+   "who": "sam-wilson",
+   "hero": "sam-wilson"
+  },
+  {
+   "name": "Cobie Smulders",
+   "role": "Maria Hill",
+   "pic": "klOl0L9mSV74DRgVRgaY7pUnVXm",
+   "who": "maria-hill"
+  },
+  {
+   "name": "Frank Grillo",
+   "role": "Brock Rumlow",
+   "pic": "kuEco4vo1xrsM8DyrNSZUEi593P"
+  },
+  {
+   "name": "Maximiliano Hernández",
+   "role": "Jasper Sitwell",
+   "pic": "yZYUmF4t7Wu3CWjAcSANvTlSop9"
+  },
+  {
+   "name": "Emily VanCamp",
+   "role": "Kate / Agent 13",
+   "pic": "zTl2KVglr7D7jnBLjbqe1BbbJiV"
+  },
+  {
+   "name": "Hayley Atwell",
+   "role": "Peggy Carter",
+   "pic": "nFgUcsA4j2NnMRLLtOLPahSXtPo",
+   "who": "peggy-carter",
+   "hero": "peggy-carter"
+  },
+  {
+   "name": "Toby Jones",
+   "role": "Dr. Arnim Zola",
+   "pic": "1qNisdp4f1KstdfvAgYXMdrhwfk"
+  },
+  {
+   "name": "Stan Lee",
+   "role": "Smithsonian Guard",
+   "pic": "kKeyWoFtTqOPsbmwylNHmuB3En9"
+  },
+  {
+   "name": "Callan Mulvey",
+   "role": "Jack Rollins",
+   "pic": "wJ8P1yNVmkx1PS1mc6Pi48tphfG"
+  }
+ ],
+ "by": [
+  "Joe Russo",
+  "Anthony Russo"
+ ],
+ "tagline": "In heroes we trust.",
+ "genres": [
+  "Action",
+  "Adventure",
+  "Science Fiction"
+ ],
+ "trailer": "7SlILk2WMTI",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/captain-america-the-winter-soldier",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/100402-captain-america-the-winter-soldier/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/100402-captain-america-the-winter-soldier/watch?locale=US"
+  }
+ }
+}

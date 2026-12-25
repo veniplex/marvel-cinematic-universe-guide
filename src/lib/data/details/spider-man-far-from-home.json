@@ -1,0 +1,125 @@
+{
+ "overview": "Peter Parker and his friends go on a summer trip to Europe. However, they will hardly be able to rest - Peter will have to agree to help Nick Fury uncover the mystery of creatures that cause natural disasters and destruction throughout the continent.",
+ "imdb": "tt6320628",
+ "rt": "m/spider_man_far_from_home",
+ "home": "https://www.marvel.com/movies/spider-man-far-from-home",
+ "ratings": {
+  "imdb": "7.3",
+  "rt": "91",
+  "mc": "69"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Tom Holland",
+   "role": "Peter Parker / Spider-Man",
+   "pic": "5OK84Wn1bIEIThFKcVoaN087mLj",
+   "who": "spider-man",
+   "hero": "spider-man"
+  },
+  {
+   "name": "Jake Gyllenhaal",
+   "role": "Quentin Beck / Mysterio",
+   "pic": "ct2Gh2sJSxd4yaMrSsqSt1HpIC3"
+  },
+  {
+   "name": "Samuel L. Jackson",
+   "role": "Nick Fury",
+   "pic": "qdfRtvPCj51C9Uy5VEgjgj69JyV",
+   "who": "nick-fury",
+   "hero": "nick-fury"
+  },
+  {
+   "name": "Marisa Tomei",
+   "role": "May Parker",
+   "pic": "fj6t3XEXFTfA3mxicQAK3uZDdow"
+  },
+  {
+   "name": "Jon Favreau",
+   "role": "Happy Hogan",
+   "pic": "8MtRRnEHaBSw8Ztdl8saXiw1egP",
+   "who": "happy-hogan",
+   "hero": "happy-hogan"
+  },
+  {
+   "name": "Zendaya",
+   "role": "MJ",
+   "pic": "3WdOloHpjtjL96uVOhFRRCcYSwq"
+  },
+  {
+   "name": "Jacob Batalon",
+   "role": "Ned Leeds",
+   "pic": "53YhaL4xw4Sb1ssoHkeSSBaO29c"
+  },
+  {
+   "name": "Tony Revolori",
+   "role": "Flash Thompson",
+   "pic": "tSF6XmXDikrKZbFUeoDnafXxKjT"
+  },
+  {
+   "name": "Angourie Rice",
+   "role": "Betty Brant",
+   "pic": "iHZzyhvIYW9CSsMSLnxm9FsJohL"
+  },
+  {
+   "name": "Remy Hii",
+   "role": "Brad Davis",
+   "pic": "nCXWaFzPNgkr5cwoHkmkqIsQsXJ"
+  },
+  {
+   "name": "Martin Starr",
+   "role": "Mr. Harrington",
+   "pic": "cxGxr0S1jnvOpOHyZDYXrg2GHju"
+  },
+  {
+   "name": "JB Smoove",
+   "role": "Mr. Dell",
+   "pic": "x3bMhniW5Ncz4hEswcnGWefx4h"
+  },
+  {
+   "name": "Jorge Lendeborg Jr.",
+   "role": "Jason Ionello",
+   "pic": "1633mS58BuM33No4kTPsusePEJa"
+  },
+  {
+   "name": "Cobie Smulders",
+   "role": "Maria Hill",
+   "pic": "klOl0L9mSV74DRgVRgaY7pUnVXm",
+   "who": "maria-hill"
+  }
+ ],
+ "by": [
+  "Jon Watts"
+ ],
+ "tagline": "It's time to step up.",
+ "genres": [
+  "Action",
+  "Adventure",
+  "Science Fiction"
+ ],
+ "trailer": "LFoz8ZJWmPs",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/spider-man-far-from-home",
+ "where": {
+  "DE": {
+   "on": [
+    "Apple TV",
+    "Disney Plus",
+    "Apple TV Amazon Channel"
+   ],
+   "link": "https://www.themoviedb.org/movie/429617-spider-man-far-from-home/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus",
+    "fuboTV",
+    "YouTube TV",
+    "FXNow"
+   ],
+   "link": "https://www.themoviedb.org/movie/429617-spider-man-far-from-home/watch?locale=US"
+  }
+ }
+}

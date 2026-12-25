@@ -1,0 +1,124 @@
+{
+ "overview": "Before Charles Xavier and Erik Lensherr took the names Professor X and Magneto, they were two young men discovering their powers for the first time. Before they were arch-enemies, they were closest of friends, working together with other mutants (some familiar, some new), to stop the greatest threat the world has ever known.",
+ "imdb": "tt1270798",
+ "home": "https://www.20thcenturystudios.com/movies/x-men-first-class",
+ "ratings": {
+  "imdb": "7.7",
+  "rt": "86",
+  "mc": "65"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "James McAvoy",
+   "role": "Charles Xavier (24 Years)",
+   "pic": "u4REKbm3zhFI2J5tVyqRovGRYUJ",
+   "who": "professor-x",
+   "hero": "professor-x-2"
+  },
+  {
+   "name": "Michael Fassbender",
+   "role": "Erik Lehnsherr",
+   "pic": "xvbnUiB2ZBR3QIt595OzNy657Vw",
+   "who": "magneto",
+   "hero": "magneto-2"
+  },
+  {
+   "name": "Jennifer Lawrence",
+   "role": "Raven / Mystique",
+   "pic": "6WTY6HjXMGxnHilJRVC3eLnu43F",
+   "who": "mystique",
+   "hero": "mystique"
+  },
+  {
+   "name": "Rose Byrne",
+   "role": "Moira MacTaggert",
+   "pic": "wR8YZlrewVW2FixRBrJcxaXU3R1"
+  },
+  {
+   "name": "Kevin Bacon",
+   "role": "Sebastian Shaw",
+   "pic": "rjX2Oz3tCZMfSwOoIAyEhdtXnTE"
+  },
+  {
+   "name": "January Jones",
+   "role": "Emma Frost",
+   "pic": "9HYdabnECNzUPG9QcO9qLnZZG8h"
+  },
+  {
+   "name": "Nicholas Hoult",
+   "role": "Hank / Beast",
+   "pic": "pXm8GWTm9eIA8pUGOjvmYjlxamu",
+   "who": "beast",
+   "hero": "beast"
+  },
+  {
+   "name": "Lucas Till",
+   "role": "Alex Summers / Havok",
+   "pic": "5m8xgsOgT3FgCBo2AsMn7dewe57"
+  },
+  {
+   "name": "Zoë Kravitz",
+   "role": "Angel Salvadore",
+   "pic": "n0mhAgmY6eJQmA7kaugsTZEJgHo"
+  },
+  {
+   "name": "Caleb Landry Jones",
+   "role": "Cassidy / Banshee",
+   "pic": "8M5lPHrERwAIfWK56RkH30FOjhV"
+  },
+  {
+   "name": "Oliver Platt",
+   "role": "Man in Black Suit",
+   "pic": "ipBzOzgWRdxxYoM5xNN1cfenFaC"
+  },
+  {
+   "name": "Jason Flemyng",
+   "role": "Azazel",
+   "pic": "nYl0180ACnLzVlGbaAfuPtdGr9K"
+  },
+  {
+   "name": "Edi Gathegi",
+   "role": "Darwin / Armando Muñoz",
+   "pic": "dt8yMyycDlzxkjhmuuJJ4tXDbp4"
+  },
+  {
+   "name": "Matt Craven",
+   "role": "CIA Director McCone",
+   "pic": "tWF8B3Dj7zvKRmkTplp7ice6Wo9"
+  }
+ ],
+ "by": [
+  "Matthew Vaughn"
+ ],
+ "tagline": "Witness the moment that will change our world.",
+ "genres": [
+  "Action",
+  "Science Fiction",
+  "Adventure"
+ ],
+ "trailer": "2BAYQD_j6Xc",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "rt": "m/x_men_first_class",
+ "mc": "movie/x-men-first-class",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/49538-x-men-first-class/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus",
+    "HBO Max Amazon Channel",
+    "Cinemax Amazon Channel",
+    "Cinemax Apple TV channel"
+   ],
+   "link": "https://www.themoviedb.org/movie/49538-x-men-first-class/watch?locale=US"
+  }
+ }
+}

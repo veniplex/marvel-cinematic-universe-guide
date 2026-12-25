@@ -1,0 +1,181 @@
+{
+ "overview": "A great student, avid gamer, and voracious fan-fic scribe, Kamala Khan has a special affinity for superheroes, particularly Captain Marvel. However, she struggles to fit in at home and at school — that is, until she gets superpowers like the heroes she’s always looked up to. Life is easier with superpowers, right?",
+ "imdb": "tt10857164",
+ "rt": "tv/ms_marvel",
+ "home": "https://disneyplus.com/series/ms-marvel/45BsikoMcOOo",
+ "ratings": {
+  "imdb": "6.2",
+  "rt": "98",
+  "mc": "78"
+ },
+ "episodes": [
+  {
+   "season": 1,
+   "number": 1,
+   "title": "Generation Why",
+   "date": "2022-06-08",
+   "min": 50,
+   "rating": "7.1",
+   "imdb": "tt11860740",
+   "about": "Kamala Khan attends Avengercon only to discover that she herself might have superpowers.",
+   "still": "gaBBBVXwSED1XNHe2wyQypp6ead"
+  },
+  {
+   "season": 1,
+   "number": 2,
+   "title": "Crushed",
+   "date": "2022-06-15",
+   "min": 52,
+   "rating": "6.9",
+   "imdb": "tt11950110",
+   "about": "Kamala and Bruno explore the source of her newfound powers just in time for a perilous adventure.",
+   "still": "aemUtd7mjsVy1A0L4mMWZR1kKNA"
+  },
+  {
+   "season": 1,
+   "number": 3,
+   "title": "Destined",
+   "date": "2022-06-22",
+   "min": 48,
+   "rating": "6.9",
+   "imdb": "tt11950112",
+   "about": "Ahead of Aamir’s wedding, Kamala may face grave consequences due to a crucial decision she makes.",
+   "still": "9xFmSh70LOfX7L7irdVyyJ2xRSp"
+  },
+  {
+   "season": 1,
+   "number": 4,
+   "title": "Seeing Red",
+   "date": "2022-06-29",
+   "min": 48,
+   "rating": "6.5",
+   "imdb": "tt11950118",
+   "about": "Kamala travels around the world to solve the mystery of the bangle and her family’s history.",
+   "still": "aRR3GD9S2yHeVG7CCV5M1DTWHJc"
+  },
+  {
+   "season": 1,
+   "number": 5,
+   "title": "Time and Again",
+   "date": "2022-07-06",
+   "min": 41,
+   "rating": "6.4",
+   "imdb": "tt11950120",
+   "about": "The bangle reveals to Kamala secrets about her family lineage, as well as the truth behind the Veil.",
+   "still": "zWYW7hExUaKCHYUzUGj7izGQVEW"
+  },
+  {
+   "season": 1,
+   "number": 6,
+   "title": "No Normal",
+   "date": "2022-07-13",
+   "min": 50,
+   "rating": "7.0",
+   "imdb": "tt11950122",
+   "about": "Back in Jersey, Kamala finds Kamran and protects him from Damage Control who will stop at nothing to take him in.",
+   "still": "3cbOYF4iX2jEi5lTDQ5C0xAchPo"
+  }
+ ],
+ "cast": [
+  {
+   "name": "Iman Vellani",
+   "role": "Kamala Khan",
+   "pic": "oBpOjLAH8heYNNJZN1Z5jVQhAKC",
+   "who": "ms-marvel",
+   "hero": "ms-marvel"
+  },
+  {
+   "name": "Matt Lintz",
+   "role": "Bruno",
+   "pic": "oeOU0Hdwt6UCIiRILU1plMAq7VA"
+  },
+  {
+   "name": "Yasmeen Fletcher",
+   "role": "Nakia",
+   "pic": "dlFwMUnYiO4TqdlnDjA7cHEfWoh"
+  },
+  {
+   "name": "Zenobia Shroff",
+   "role": "Muneeba",
+   "pic": "fwU2vIUq9W9eXRKxx9r3papdOkS"
+  },
+  {
+   "name": "Mohan Kapur",
+   "role": "Yusuf",
+   "pic": "lL0J5DBOwN1pwLCvuo7uQ0ApjF"
+  },
+  {
+   "name": "Saagar Shaikh",
+   "role": "Aamir",
+   "pic": "hQsNsaJ8ekAHjJfkxfQPpH0qX5Q"
+  },
+  {
+   "name": "Rish Shah",
+   "role": "Kamran",
+   "pic": "mxk7ArOC6QjtGitmLDqLvJn6Ra6"
+  },
+  {
+   "name": "Sophia Mahmud",
+   "role": "Auntie Zara"
+  },
+  {
+   "name": "Anjali Bhimani",
+   "role": "Auntie Ruby",
+   "pic": "eTqzTiQuykq7BCGfvxh6aLbJAJO"
+  },
+  {
+   "name": "Alysia Reiner",
+   "role": "Agent Deever",
+   "pic": "eHtaKC4HSI2cz4kZF2pAYhPN74U"
+  },
+  {
+   "name": "Samina Ahmad",
+   "role": "Sana",
+   "pic": "lnRMtkhkBJl17OLsSwRJi1JS8nO"
+  },
+  {
+   "name": "Nimra Bucha",
+   "role": "Najma",
+   "pic": "quVTaCakr1l00cZNhJq7L2TzfuU"
+  },
+  {
+   "name": "Arian Moayed",
+   "role": "Agent Cleary",
+   "pic": "hYBqwt0HelUqgKSd1VDUAyvfDME"
+  },
+  {
+   "name": "Paul Kim",
+   "role": "Paul",
+   "pic": "acDzcUMVIgNlosYVYPDGmN1OMOX"
+  }
+ ],
+ "by": [
+  "Bisha K. Ali"
+ ],
+ "tagline": "The future is in her hands.",
+ "genres": [
+  "Sci-Fi & Fantasy",
+  "Action & Adventure",
+  "Comedy"
+ ],
+ "trailer": "m9EX0f6V11Y",
+ "age": {
+  "DE": "12",
+  "US": "TV-14"
+ },
+ "mc": "tv/ms-marvel",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/92782-ms-marvel/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/92782-ms-marvel/watch?locale=US"
+  }
+ }
+}

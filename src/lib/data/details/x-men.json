@@ -1,0 +1,128 @@
+{
+ "overview": "Two mutants, Rogue and Wolverine, come to a private academy for their kind whose resident superhero team, the X-Men, must oppose a terrorist organization with similar powers.",
+ "imdb": "tt0120903",
+ "home": "https://www.20thcenturystudios.com/movies/x-men",
+ "ratings": {
+  "imdb": "7.3",
+  "rt": "82",
+  "mc": "64"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Hugh Jackman",
+   "role": "Logan / Wolverine",
+   "pic": "4Xujtewxqt6aU0Y81tsS9gkjizk",
+   "who": "wolverine",
+   "hero": "wolverine"
+  },
+  {
+   "name": "Patrick Stewart",
+   "role": "Xavier",
+   "pic": "ufqtnLh3JJjPbEgxEag3MM5nZyv",
+   "who": "professor-x",
+   "hero": "professor-x"
+  },
+  {
+   "name": "Ian McKellen",
+   "role": "Magneto",
+   "pic": "5cnnnpnJG6TiYUSS7qgJheUZgnv",
+   "who": "magneto",
+   "hero": "magneto"
+  },
+  {
+   "name": "Famke Janssen",
+   "role": "Jean Grey",
+   "pic": "uvZGwNsLqe9NyA57Qlt46IkO8Bd",
+   "who": "jean-grey",
+   "hero": "jean-grey"
+  },
+  {
+   "name": "James Marsden",
+   "role": "Cyclops",
+   "pic": "gmM9kCBzMeSGmkVXJGAkm25i9pe",
+   "who": "cyclops"
+  },
+  {
+   "name": "Halle Berry",
+   "role": "Storm",
+   "pic": "84HRDZodRCuBSpYGSc3ow8WucI4",
+   "who": "storm",
+   "hero": "storm"
+  },
+  {
+   "name": "Anna Paquin",
+   "role": "Rogue",
+   "pic": "5FjBCsn3kujldP8LizoCrc3hsHp",
+   "who": "rogue",
+   "hero": "rogue"
+  },
+  {
+   "name": "Tyler Mane",
+   "role": "Sabretooth",
+   "pic": "3M8oXR5bBsnOJX29SGrQ1vx9L7R"
+  },
+  {
+   "name": "Ray Park",
+   "role": "Toad",
+   "pic": "1BxwBrCTfTw9u9RGwEl6qWbPnZL"
+  },
+  {
+   "name": "Rebecca Romijn",
+   "role": "Mystique",
+   "pic": "doqFBHNbNhoLF9RX9SYPqwu1mvd",
+   "who": "mystique"
+  },
+  {
+   "name": "Bruce Davison",
+   "role": "Senator Kelly",
+   "pic": "41JtouCUhnnBwWmdsemPydtk3FB"
+  },
+  {
+   "name": "Matthew Sharp",
+   "role": "Henry Guyrich",
+   "pic": "r4YpRV7mTuuDx6esAVQKYkPHpUL"
+  },
+  {
+   "name": "Brett Morris",
+   "role": "Young Magneto",
+   "pic": "walMRMpMZIWVmfkJXZUT8s2tktw",
+   "who": "magneto"
+  },
+  {
+   "name": "Rhona Shekter",
+   "role": "Magneto's Mother",
+   "pic": "uCkKVeRPLjXO3AXwusGtilxEv5W"
+  }
+ ],
+ "by": [
+  "Bryan Singer"
+ ],
+ "tagline": "Trust a few. Fear the rest.",
+ "genres": [
+  "Adventure",
+  "Action",
+  "Science Fiction"
+ ],
+ "trailer": "s4Wqw8tqgdM",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "rt": "m/xmen",
+ "mc": "movie/x-men",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/36657-x-men/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/36657-x-men/watch?locale=US"
+  }
+ }
+}

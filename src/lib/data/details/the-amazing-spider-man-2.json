@@ -1,0 +1,122 @@
+{
+ "overview": "For Peter Parker, life is busy. Between taking out the bad guys as Spider-Man and spending time with the person he loves, Gwen Stacy, high school graduation cannot come quickly enough. Peter has not forgotten about the promise he made to Gwen’s father to protect her by staying away, but that is a promise he cannot keep. Things will change for Peter when a new villain, Electro, emerges, an old friend, Harry Osborn, returns, and Peter uncovers new clues about his past.",
+ "imdb": "tt1872181",
+ "home": "https://www.sonypictures.com/movies/theamazingspiderman2",
+ "ratings": {
+  "imdb": "6.6",
+  "rt": "51",
+  "mc": "53"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Andrew Garfield",
+   "role": "Spider-Man / Peter Parker",
+   "pic": "beO5YvbTjrr5yy8hW26KVDMSr35",
+   "who": "spider-man",
+   "hero": "spider-man"
+  },
+  {
+   "name": "Emma Stone",
+   "role": "Gwen Stacy",
+   "pic": "mstXxlDqhoK0s0molsNpskJ1wLH"
+  },
+  {
+   "name": "Jamie Foxx",
+   "role": "Electro / Max Dillon",
+   "pic": "zD8Nsy4Xrghp7WunwpCj5JKBPeU"
+  },
+  {
+   "name": "Dane DeHaan",
+   "role": "Green Goblin / Harry Osborn",
+   "pic": "vZ7ix8UeRYgepFPFc4FIVKDLKDX",
+   "who": "green-goblin",
+   "hero": "green-goblin"
+  },
+  {
+   "name": "Colm Feore",
+   "role": "Donald Menken",
+   "pic": "oOxcf1qB1IvVZrBEE1PdrfMiyBK"
+  },
+  {
+   "name": "Felicity Jones",
+   "role": "Felicia",
+   "pic": "35KdWSfTldNEdsn4MUGFIRoxJEu"
+  },
+  {
+   "name": "Paul Giamatti",
+   "role": "Aleksei Sytsevich",
+   "pic": "wbrVVJRr5TwhDZuvijBgOorzcAb"
+  },
+  {
+   "name": "Sally Field",
+   "role": "Aunt May",
+   "pic": "iMeq1j9Xwvaf6PbTJ0FQz69fpuA"
+  },
+  {
+   "name": "Embeth Davidtz",
+   "role": "Mary Parker",
+   "pic": "nwsdu9lOsKJ5v9RwOCc7kAiuxSO"
+  },
+  {
+   "name": "Campbell Scott",
+   "role": "Richard Parker",
+   "pic": "1kj769jco2U73xasSEu0TyX9I5w"
+  },
+  {
+   "name": "Marton Csokas",
+   "role": "Dr. Ashley Kafka",
+   "pic": "gmeUY7FR0bFLdu7Ma5kvpH3Gt6B"
+  },
+  {
+   "name": "Louis Cancelmi",
+   "role": "Man in Black Suit",
+   "pic": "4MUGuoK0WbLsTt3sg2CD4OsLynZ"
+  },
+  {
+   "name": "Max Charles",
+   "role": "Young Peter Parker",
+   "pic": "wVnQgfJ1M7gfJhRSFrAfKZwxNip",
+   "who": "spider-man",
+   "hero": "spider-man"
+  },
+  {
+   "name": "B.J. Novak",
+   "role": "Allistar Smythe",
+   "pic": "o8Xf1khxhKGTz3QAplXD35opRA8"
+  }
+ ],
+ "by": [
+  "Marc Webb"
+ ],
+ "tagline": "His greatest battle begins.",
+ "genres": [
+  "Action",
+  "Adventure",
+  "Science Fiction"
+ ],
+ "trailer": "DlM2CWNTQ84",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "rt": "m/the_amazing_spider_man_2",
+ "mc": "movie/the-amazing-spider-man-2",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/102382-the-amazing-spider-man-2/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus",
+    "fuboTV",
+    "YouTube TV",
+    "FXNow"
+   ],
+   "link": "https://www.themoviedb.org/movie/102382-the-amazing-spider-man-2/watch?locale=US"
+  }
+ }
+}

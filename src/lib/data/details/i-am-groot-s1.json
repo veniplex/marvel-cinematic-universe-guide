@@ -1,0 +1,120 @@
+{
+ "overview": "Marvel Studios’ “I Am Groot” is a collection of five original shorts starring Baby Groot, everyone’s favorite little tree, and features several new and unusual characters.",
+ "imdb": "tt13623148",
+ "rt": "tv/i_am_groot",
+ "home": "https://www.disneyplus.com/series/i-am-groot/3FfVmffm1ijj",
+ "ratings": {
+  "imdb": "6.7",
+  "rt": "89",
+  "mc": "0"
+ },
+ "episodes": [
+  {
+   "season": 1,
+   "number": 1,
+   "title": "Groot's First Steps",
+   "date": "2022-08-10",
+   "min": 6,
+   "rating": "6.5",
+   "imdb": "tt13820496",
+   "about": "Baby Groot takes his first steps out of his pot, only to learn you have to walk before you can run.",
+   "still": "iecIwrRoq1uZfhJ9XRrZD29Zr4R"
+  },
+  {
+   "season": 1,
+   "number": 2,
+   "title": "The Little Guy",
+   "date": "2022-08-10",
+   "min": 6,
+   "rating": "7.3",
+   "imdb": "tt14513152",
+   "about": "Groot discovers a miniature civilization that believes the seemingly enormous tree toddler is the hero they’ve been waiting for.",
+   "still": "6pFcTY18M9EpKQEEZZMzVnX4bMF"
+  },
+  {
+   "season": 1,
+   "number": 3,
+   "title": "Groot's Pursuit",
+   "date": "2022-08-10",
+   "min": 6,
+   "rating": "6.7",
+   "imdb": "tt21316834",
+   "about": "Groot investigates a spooky noise that’s been haunting the Quadrant, which leads to an intense dance off.",
+   "still": "nv0q5V1vGwRVO4Rv3MOEmniUbWj"
+  },
+  {
+   "season": 1,
+   "number": 4,
+   "title": "Groot Takes a Bath",
+   "date": "2022-08-10",
+   "min": 6,
+   "rating": "7.0",
+   "imdb": "tt21316848",
+   "about": "Everybody needs some alone time to relax and wash up, but things go quite differently when you’re a Flora Colossi toddler.",
+   "still": "stKeLppDBwscxoE9RXxNyrur27G"
+  },
+  {
+   "season": 1,
+   "number": 5,
+   "title": "Magnum Opus",
+   "date": "2022-08-10",
+   "min": 5,
+   "rating": "7.3",
+   "imdb": "tt21316870",
+   "about": "Groot sets out to paint a family portrait of himself and the Guardians, only to discover just how messy the artistic process can be.",
+   "still": "cnhzecqkKHBIyM4QMbxRy5fbW3l"
+  }
+ ],
+ "cast": [
+  {
+   "name": "Vin Diesel",
+   "role": "Baby Groot",
+   "pic": "nZdVry7lnUkE24PnXakok9okvL4",
+   "who": "groot",
+   "hero": "groot"
+  },
+  {
+   "name": "Bradley Cooper",
+   "role": "Rocket",
+   "pic": "vRjKkbaH5ZARDnflEyVLY966J5I",
+   "who": "rocket",
+   "hero": "rocket"
+  },
+  {
+   "name": "James Gunn",
+   "role": "Wrist Watch Voice",
+   "pic": "pnKqZub3IlKYbyH9RRTMDOoqEn0"
+  },
+  {
+   "name": "Trevor Devall",
+   "role": "Iwua",
+   "pic": "iCFqgVzkhLkMOw9DKmUmfQ3OyCZ"
+  }
+ ],
+ "tagline": "A hero of few words returns.",
+ "genres": [
+  "Animation",
+  "Comedy",
+  "Family"
+ ],
+ "trailer": "D7eFpRf4tac",
+ "age": {
+  "DE": "6",
+  "US": "TV-G"
+ },
+ "mc": "tv/i-am-groot",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/232125-i-am-groot/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/232125-i-am-groot/watch?locale=US"
+  }
+ }
+}

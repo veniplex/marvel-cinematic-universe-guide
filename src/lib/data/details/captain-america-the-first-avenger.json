@@ -1,0 +1,122 @@
+{
+ "overview": "During World War II, Steve Rogers is a sickly man from Brooklyn who's transformed into super-soldier Captain America to aid in the war effort. Rogers must stop the Red Skull – Adolf Hitler's ruthless head of weaponry, and the leader of an organization that intends to use a mysterious device of untold powers for world domination.",
+ "imdb": "tt0458339",
+ "rt": "m/captain_america_the_first_avenger",
+ "home": "https://www.marvel.com/movies/captain-america-the-first-avenger",
+ "ratings": {
+  "imdb": "6.9",
+  "rt": "80",
+  "mc": "66"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Chris Evans",
+   "role": "Captain America / Steve Rogers",
+   "pic": "3bOGNsHlrswhyW79uvIHH1V43JI",
+   "who": "captain-america",
+   "hero": "captain-america"
+  },
+  {
+   "name": "Hayley Atwell",
+   "role": "Peggy Carter",
+   "pic": "nFgUcsA4j2NnMRLLtOLPahSXtPo",
+   "who": "peggy-carter",
+   "hero": "peggy-carter"
+  },
+  {
+   "name": "Sebastian Stan",
+   "role": "James Buchanan 'Bucky' Barnes",
+   "pic": "v20RLWst39klatsqUgSrwHxhwee",
+   "who": "bucky-barnes",
+   "hero": "bucky-barnes"
+  },
+  {
+   "name": "Tommy Lee Jones",
+   "role": "Colonel Chester Phillips",
+   "pic": "mCiZNRAzbnPojJEZwVZWLw9kzxR"
+  },
+  {
+   "name": "Hugo Weaving",
+   "role": "Johann Schmidt / Red Skull",
+   "pic": "lSC8Et0PYi5zeQb3IpPkFje7hgR"
+  },
+  {
+   "name": "Dominic Cooper",
+   "role": "Howard Stark",
+   "pic": "wFPdARerxpaAaHucYGTSNqViWpn",
+   "who": "howard-stark"
+  },
+  {
+   "name": "Richard Armitage",
+   "role": "Heinz Kruger",
+   "pic": "oNoKjTOUNUiJ01UNQSCQDkt5EHi"
+  },
+  {
+   "name": "Stanley Tucci",
+   "role": "Dr. Abraham Erskine",
+   "pic": "q4TanMDI5Rgsvw4SfyNbPBh4URr"
+  },
+  {
+   "name": "Samuel L. Jackson",
+   "role": "Nick Fury",
+   "pic": "qdfRtvPCj51C9Uy5VEgjgj69JyV",
+   "who": "nick-fury",
+   "hero": "nick-fury"
+  },
+  {
+   "name": "Toby Jones",
+   "role": "Dr. Arnim Zola",
+   "pic": "1qNisdp4f1KstdfvAgYXMdrhwfk"
+  },
+  {
+   "name": "Neal McDonough",
+   "role": "Timothy 'Dum Dum' Dugan",
+   "pic": "3mI3i1CpjATSCta1Tb2qsyl1KCh"
+  },
+  {
+   "name": "Derek Luke",
+   "role": "Gabe Jones",
+   "pic": "sJR0LET3ppMwyqIMdV0B0LL9ObB"
+  },
+  {
+   "name": "Kenneth Choi",
+   "role": "Jim Morita",
+   "pic": "fPNC3CZuMgQpGmm8satSSYy5SP9"
+  },
+  {
+   "name": "JJ Feild",
+   "role": "James Montgomery Falsworth",
+   "pic": "ixelMubtR3MlwmkAkeVsie5dLoT"
+  }
+ ],
+ "by": [
+  "Joe Johnston"
+ ],
+ "tagline": "The one who never gives up awakens.",
+ "genres": [
+  "Action",
+  "Adventure",
+  "Science Fiction"
+ ],
+ "trailer": "W4DlMggBPvc",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/captain-america-the-first-avenger",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/1771-captain-america-the-first-avenger/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/1771-captain-america-the-first-avenger/watch?locale=US"
+  }
+ }
+}

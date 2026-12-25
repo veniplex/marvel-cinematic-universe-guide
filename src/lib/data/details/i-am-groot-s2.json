@@ -1,0 +1,118 @@
+{
+ "overview": "The troublemaking twig returns to mischief in the second season of “I Am Groot.” This time, Baby Groot finds himself exploring the universe and beyond aboard the Guardians' spaceships, coming face-to-face—or nose-to-nose—with new and colorful creatures and environments.",
+ "imdb": "tt13623148",
+ "rt": "tv/i_am_groot",
+ "home": "https://www.disneyplus.com/series/i-am-groot/3FfVmffm1ijj",
+ "ratings": {
+  "imdb": "6.7"
+ },
+ "episodes": [
+  {
+   "season": 2,
+   "number": 1,
+   "title": "Are You My Groot?",
+   "date": "2023-09-06",
+   "min": 5,
+   "rating": "6.1",
+   "imdb": "tt21798870",
+   "about": "Groot stumbles across a strange egg in a nest while exploring the alien planet of Terma. He instantly falls for the little creature that emerges when the egg cracks, adopting it as his own.",
+   "still": "rJelmgL1yTFfH2PhC3LufMhYQko"
+  },
+  {
+   "season": 2,
+   "number": 2,
+   "title": "Groot Noses Around",
+   "date": "2023-09-06",
+   "min": 4,
+   "rating": "6.5",
+   "imdb": "tt28603271",
+   "about": "When Groot discovers a bionic nose-shaped device that grants him a sense of smell, he quickly learns not to stick his new nose where it doesn't belong.",
+   "still": "bf39ykfbUodisUirJXcUbI8bRFe"
+  },
+  {
+   "season": 2,
+   "number": 3,
+   "title": "Groot's Snow Day",
+   "date": "2023-09-06",
+   "min": 5,
+   "rating": "6.5",
+   "imdb": "tt28603279",
+   "about": "After landing on the icy planet of Falligar, Groot fashions a snowman with scraps of junk, inadvertently creating an unstoppable snowman-robot that wreaks havoc.",
+   "still": "6H9lUVRUJyWn7t0VAix83TszrfJ"
+  },
+  {
+   "season": 2,
+   "number": 4,
+   "title": "Groot's Sweet Treat",
+   "date": "2023-09-06",
+   "min": 4,
+   "rating": "6.5",
+   "imdb": "tt28603282",
+   "about": "As an intergalactic ice cream truck approaches, Groot—desperate to get a treat— frantically scours the ship for coins",
+   "still": "4PSxBL0Muya07GIteMxJhA4A2iB"
+  },
+  {
+   "season": 2,
+   "number": 5,
+   "title": "Groot and the Great Prophecy",
+   "date": "2023-09-06",
+   "min": 6,
+   "rating": "6.8",
+   "imdb": "tt28603284",
+   "about": "In this adventure narrated by The Watcher, Groot finds himself in the heart of an ancient Drez-Lar temple with a mythic prophecy he must fulfill to save the universe.",
+   "still": "o7gblk3nygQh2lEIjCHEdLK3RHA"
+  }
+ ],
+ "cast": [
+  {
+   "name": "Vin Diesel",
+   "role": "Baby Groot",
+   "pic": "nZdVry7lnUkE24PnXakok9okvL4",
+   "who": "groot",
+   "hero": "groot"
+  },
+  {
+   "name": "Jeffrey Wright",
+   "role": "The Watcher",
+   "pic": "yGcuHGW4glqRpOPxgiCvjcren7F"
+  },
+  {
+   "name": "Dee Bradley Baker",
+   "role": "Terma Baby Bird",
+   "pic": "9oFnToDZWp0I484s7Ua1EzNQQ2m"
+  },
+  {
+   "name": "Bradley Cooper",
+   "role": "Rocket",
+   "pic": "vRjKkbaH5ZARDnflEyVLY966J5I",
+   "who": "rocket",
+   "hero": "rocket"
+  }
+ ],
+ "tagline": "A hero of few words returns.",
+ "genres": [
+  "Animation",
+  "Comedy",
+  "Family"
+ ],
+ "trailer": "1k8H2CywVqg",
+ "age": {
+  "DE": "6",
+  "US": "TV-G"
+ },
+ "mc": "tv/i-am-groot",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/232125-i-am-groot/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/232125-i-am-groot/watch?locale=US"
+  }
+ }
+}

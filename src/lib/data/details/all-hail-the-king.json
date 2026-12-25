@@ -1,0 +1,73 @@
+{
+ "overview": "A documentary filmmaker interviews the now-famous Trevor Slattery from behind bars.",
+ "imdb": "tt3438640",
+ "ratings": {
+  "imdb": "7.1"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Ben Kingsley",
+   "role": "Trevor Slattery",
+   "pic": "vQtBqpF2HDdzbfXHDzR4u37i1Ac"
+  },
+  {
+   "name": "Scoot McNairy",
+   "role": "Jackson Norriss",
+   "pic": "oP2LJEqupxVZ2XdEW1lN5Q5LF3M"
+  },
+  {
+   "name": "Lester Speight",
+   "role": "Herman",
+   "pic": "p7Grah3dcQSsWY2nrnZe7l1s9Md"
+  },
+  {
+   "name": "Sam Rockwell",
+   "role": "Justin Hammer",
+   "pic": "afYhNpLwpa65Yy0Q0g00FNFhzx5"
+  },
+  {
+   "name": "Matt Gerald",
+   "role": "White Power Dave",
+   "pic": "six7c3aZpiEomHjj4ZYokq8Vgtx"
+  },
+  {
+   "name": "Allen Maldonado",
+   "role": "Fletcher Heggs",
+   "pic": "rl8YFsk4XsFZqCZO5jHNwP0Qoog"
+  },
+  {
+   "name": "Crystal the Monkey",
+   "role": "Bar Monkey",
+   "pic": "aRNtzlLpct7ivWeqMDhIeXPoORF"
+  }
+ ],
+ "by": [
+  "Drew Pearce"
+ ],
+ "tagline": "The Toast of Croydon is back.",
+ "genres": [
+  "Action",
+  "Comedy",
+  "Fantasy"
+ ],
+ "trailer": "XlJuWdLpdNw",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/253980-marvel-one-shot-all-hail-the-king/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/253980-marvel-one-shot-all-hail-the-king/watch?locale=US"
+  }
+ }
+}

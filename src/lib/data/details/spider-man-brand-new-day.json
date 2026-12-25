@@ -1,0 +1,109 @@
+{
+ "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+ "imdb": "tt22084616",
+ "home": "https://spidermanbrandnewday.movie",
+ "ratings": {
+  "imdb": "7.8",
+  "rt": "90",
+  "mc": "66"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Tom Holland",
+   "role": "Peter Parker / Spider-Man",
+   "pic": "5OK84Wn1bIEIThFKcVoaN087mLj",
+   "who": "spider-man",
+   "hero": "spider-man"
+  },
+  {
+   "name": "Sadie Sink",
+   "role": "Jean Grey",
+   "pic": "k7rP0YqnZfOy2UUDHfAsretHBnk",
+   "who": "jean-grey"
+  },
+  {
+   "name": "Tramell Tillman",
+   "role": "William 'Bill' Metzger",
+   "pic": "bEA15zMnkcXlRroYjKrFUWiiK7y"
+  },
+  {
+   "name": "Zendaya",
+   "role": "MJ",
+   "pic": "3WdOloHpjtjL96uVOhFRRCcYSwq"
+  },
+  {
+   "name": "Jacob Batalon",
+   "role": "Ned Leeds",
+   "pic": "53YhaL4xw4Sb1ssoHkeSSBaO29c"
+  },
+  {
+   "name": "Jon Bernthal",
+   "role": "Frank Castle / Punisher",
+   "pic": "aSH27tGD4PJoCO54RQnARSSSIQy",
+   "who": "punisher",
+   "hero": "punisher"
+  },
+  {
+   "name": "Mark Ruffalo",
+   "role": "Bruce Banner / Hulk",
+   "pic": "iYzEb3Aaz294F9QwXjqwNfXjLiG",
+   "who": "hulk",
+   "hero": "hulk"
+  },
+  {
+   "name": "Florence Pugh",
+   "role": "Yelena Belova / Black Widow",
+   "pic": "qqDsryavx9rwSMhDAxW6OC7oNQg",
+   "who": "yelena-belova",
+   "hero": "yelena-belova"
+  },
+  {
+   "name": "Liza Colón-Zayas",
+   "role": "Detective Jean DeWolff",
+   "pic": "q2gHcef0wckji0AS8ZEO6cYx065"
+  },
+  {
+   "name": "Marisa Tomei",
+   "role": "May Parker",
+   "pic": "fj6t3XEXFTfA3mxicQAK3uZDdow"
+  }
+ ],
+ "by": [
+  "Destin Daniel Cretton"
+ ],
+ "tagline": "A brand new day starts now.",
+ "genres": [
+  "Science Fiction",
+  "Action",
+  "Adventure"
+ ],
+ "trailer": "P3uI5sLosKU",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "rt": "m/spider_man_brand_new_day",
+ "mc": "movie/spider-man-brand-new-day",
+ "where": {
+  "DE": {
+   "on": [
+    "Netflix",
+    "Netflix Standard with Ads"
+   ],
+   "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=DE"
+  },
+  "US": {
+   "on": [],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home",
+    "FlixFling"
+   ],
+   "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=US"
+  }
+ }
+}

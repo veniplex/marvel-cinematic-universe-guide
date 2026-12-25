@@ -1,0 +1,202 @@
+{
+ "overview": "Season 2 continues with the heroic mutant team of X-Men, divided and thrown across different eras in time as they struggle to navigate their return home. Meanwhile, back in the 1990s, suspicious foes and new strains of mutant intolerance are on the rise in the wake of the X-Men's absence.",
+ "imdb": "tt16026746",
+ "rt": "tv/x_men_97",
+ "home": "https://www.disneyplus.com/series/x-men-97/vc1XIz90ZNH5",
+ "ratings": {
+  "imdb": "8.7",
+  "rt": "98",
+  "mc": "90"
+ },
+ "episodes": [
+  {
+   "season": 2,
+   "number": 1,
+   "title": "Days of Past Future",
+   "date": "2026-07-01",
+   "min": 33,
+   "rating": "8.2",
+   "imdb": "tt21350568",
+   "about": "Forge and Bishop launch an ambitious plan to rescue the X-Men who have been scattered through time.",
+   "still": "5CRyNvTEd1ZjpJrtueadX2Q1WiR"
+  },
+  {
+   "season": 2,
+   "number": 2,
+   "title": "A Force to Be Reckoned With",
+   "date": "2026-07-01",
+   "min": 29,
+   "rating": "8.2",
+   "imdb": "tt43101050",
+   "about": "After E-Day, a covert paramilitary force rises to try to fill the void left by the X-Men.",
+   "still": "yb7DraYTEkE4tanFcWNR3Oivjl3"
+  },
+  {
+   "season": 2,
+   "number": 3,
+   "title": "Rise of Apocalypse (1)",
+   "date": "2026-07-01",
+   "min": 29,
+   "rating": "8.4",
+   "imdb": "tt43114444",
+   "about": "The plan to rescue the team from Ancient Egypt is turned upside-down by an unexpected visitor.",
+   "still": "zKhuSeat4EojcnmAbAb6GWRzoiu"
+  },
+  {
+   "season": 2,
+   "number": 4,
+   "title": "Rise of Apocalypse (2)",
+   "date": "2026-07-08",
+   "min": 35,
+   "rating": "9.4",
+   "imdb": "tt43101051",
+   "about": "An alliance between the X-Men and En Sabah Nur starts to crack when Rama-Tut seeks ultimate power.",
+   "still": "rw5XdSt1tStL2uN2m4i6TsX0V2v"
+  },
+  {
+   "season": 2,
+   "number": 5,
+   "title": "Weapon X, Lies, and DVDs",
+   "date": "2026-07-15",
+   "min": 31,
+   "rating": "7.7",
+   "imdb": "tt43114656",
+   "about": "Wolverine, Morph, and a motley crew of old rivals face off against Weapon X's latest experiment.",
+   "still": "tywd0yT6uwDhIOy06JsHyH50Kf2"
+  },
+  {
+   "season": 2,
+   "number": 6,
+   "title": "Danger.Exe",
+   "date": "2026-07-22",
+   "min": 34,
+   "rating": "7.9",
+   "imdb": "tt43101054",
+   "about": "Former X-Man Polaris returns to Xavier's mansion just as a new threat emerges on campus.",
+   "still": "yP1l2mY7DzYawCHo3gGew0elU1d"
+  },
+  {
+   "season": 2,
+   "number": 7,
+   "title": "Strange Land, Savage Heart",
+   "date": "2026-07-29",
+   "min": 30,
+   "rating": "7.9",
+   "imdb": "tt43114967",
+   "about": "The X-Men travel to the Savage Land and are surprised to find a familiar face.",
+   "still": "ve1DiV6wIhb67tC7MI4Zy0LfCB3"
+  },
+  {
+   "season": 2,
+   "number": 8,
+   "title": "The Dead Man's Hand",
+   "date": "2026-08-05",
+   "min": 34,
+   "rating": "8.3",
+   "imdb": "tt43108085",
+   "about": "The X-Men confront a ghost from their past.",
+   "still": "qTJxnopAGQPMgGW7EUxHHnJVSXL"
+  },
+  {
+   "season": 2,
+   "number": 9,
+   "title": "Survival of the Fittest",
+   "date": "2026-08-12",
+   "min": 32,
+   "rating": "8.5",
+   "imdb": "tt43100273",
+   "about": "The X-Men are pushed to their limits as their past comes back to haunt them.",
+   "still": "4ZS9gq1GkqyWM4GgJhSnAHUMvpr"
+  }
+ ],
+ "cast": [
+  {
+   "name": "Ross Marquand",
+   "role": "Professor X / Apocalypse / Professor X",
+   "pic": "2CxkVPimin0c2v7fUK3MGjgEnLt",
+   "who": "professor-x",
+   "hero": "professor-x"
+  },
+  {
+   "name": "Ray Chase",
+   "role": "Cyclops",
+   "pic": "xeJKJnvIwItI90roo7mMUduBbbq",
+   "who": "cyclops",
+   "hero": "cyclops"
+  },
+  {
+   "name": "Jennifer Hale",
+   "role": "Jean Grey / Jean Grey / Wolfsbane",
+   "pic": "oNQCrdiSm0mABCcE5YaHwuZQK8X",
+   "who": "jean-grey",
+   "hero": "jean-grey"
+  },
+  {
+   "name": "Isaac Robinson-Smith",
+   "role": "Bishop",
+   "pic": "ceNxqevAX7c9uAzl8IthjG3slqy"
+  },
+  {
+   "name": "Adrian Hough",
+   "role": "Nightcrawler / Nightcrawler / Strong Guy",
+   "pic": "58REQAaSAbiAnCptqrhx6bDhTQc",
+   "who": "nightcrawler",
+   "hero": "nightcrawler"
+  },
+  {
+   "name": "Cal Dodd",
+   "role": "Wolverine",
+   "pic": "lnBlxGfIGnXxKkULmQ2bJYYbFNf",
+   "who": "wolverine",
+   "hero": "wolverine"
+  },
+  {
+   "name": "George Buza",
+   "role": "Beast",
+   "pic": "dQ3auD3785T0o5kJK67HmocMQR2",
+   "who": "beast",
+   "hero": "beast"
+  },
+  {
+   "name": "Rachel Kimsey",
+   "role": "Ship / Computer Cube",
+   "pic": "epDyu5dJYkJDisKZpCERzW3EWmw"
+  },
+  {
+   "name": "Catherine Disher",
+   "role": "Val Cooper",
+   "pic": "4KQR1ke8UdW4y0HMUCARIAG4Dwk"
+  },
+  {
+   "name": "Chris Potter",
+   "role": "Cable",
+   "pic": "buOqRGFZH26b3E9UnxFBphRg9ON"
+  }
+ ],
+ "tagline": "New episodes. New era.",
+ "genres": [
+  "Animation",
+  "Action & Adventure",
+  "Sci-Fi & Fantasy"
+ ],
+ "trailer": "mfUtseK27pc",
+ "age": {
+  "DE": "12",
+  "US": "TV-14"
+ },
+ "mc": "tv/x-men-97",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/138502-x-men-97/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/tv/138502-x-men-97/watch?locale=US"
+  }
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "overview": "Professor Charles Xavier and his team of genetically gifted superheroes face a rising tide of anti-mutant sentiment led by Col. William Stryker. Storm, Wolverine and Jean Grey must join Magneto and Mystique to unhinge Stryker's scheme to exterminate all mutants.",
+ "imdb": "tt0290334",
+ "home": "https://www.20thcenturystudios.com/movies/x2",
+ "ratings": {
+  "imdb": "7.4",
+  "rt": "85",
+  "mc": "68"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Patrick Stewart",
+   "role": "Professor Charles Xavier",
+   "pic": "ufqtnLh3JJjPbEgxEag3MM5nZyv",
+   "who": "professor-x",
+   "hero": "professor-x"
+  },
+  {
+   "name": "Hugh Jackman",
+   "role": "Logan / Wolverine",
+   "pic": "4Xujtewxqt6aU0Y81tsS9gkjizk",
+   "who": "wolverine",
+   "hero": "wolverine"
+  },
+  {
+   "name": "Ian McKellen",
+   "role": "Erik Lehnsherr / Magneto",
+   "pic": "5cnnnpnJG6TiYUSS7qgJheUZgnv",
+   "who": "magneto",
+   "hero": "magneto"
+  },
+  {
+   "name": "Halle Berry",
+   "role": "Ororo Munroe / Storm",
+   "pic": "84HRDZodRCuBSpYGSc3ow8WucI4",
+   "who": "storm",
+   "hero": "storm"
+  },
+  {
+   "name": "Famke Janssen",
+   "role": "Jean Grey",
+   "pic": "uvZGwNsLqe9NyA57Qlt46IkO8Bd",
+   "who": "jean-grey",
+   "hero": "jean-grey"
+  },
+  {
+   "name": "James Marsden",
+   "role": "Scott Summers / Cyclops",
+   "pic": "gmM9kCBzMeSGmkVXJGAkm25i9pe",
+   "who": "cyclops"
+  },
+  {
+   "name": "Rebecca Romijn",
+   "role": "Raven Darkholme / Mystique / Grace",
+   "pic": "doqFBHNbNhoLF9RX9SYPqwu1mvd",
+   "who": "mystique"
+  },
+  {
+   "name": "Brian Cox",
+   "role": "William Stryker",
+   "pic": "scSjbFCTRngXlkJRoKptM5kQGw7"
+  },
+  {
+   "name": "Alan Cumming",
+   "role": "Kurt Wagner / Nightcrawler",
+   "pic": "axil8ufunARfqyU4ceZNh36fkVQ",
+   "who": "nightcrawler"
+  },
+  {
+   "name": "Bruce Davison",
+   "role": "Senator Kelly",
+   "pic": "41JtouCUhnnBwWmdsemPydtk3FB"
+  },
+  {
+   "name": "Shawn Ashmore",
+   "role": "Bobby Drake / Ice Man",
+   "pic": "tXA1gFtsp9HWnzlQsaZSoZC8L4r"
+  },
+  {
+   "name": "Aaron Stanford",
+   "role": "John Allerdyce / Pyro",
+   "pic": "xt2c0vdTb6UmSFq6fl09iCcIFve"
+  },
+  {
+   "name": "Kelly Hu",
+   "role": "Yuriko Oyama / Deathstrike",
+   "pic": "jLhnDPiUIrIcdKJYnnVSZ4nbgyh"
+  },
+  {
+   "name": "Anna Paquin",
+   "role": "Rogue",
+   "pic": "5FjBCsn3kujldP8LizoCrc3hsHp",
+   "who": "rogue",
+   "hero": "rogue"
+  }
+ ],
+ "by": [
+  "Bryan Singer"
+ ],
+ "tagline": "The time has come for those who are different to stand united.",
+ "genres": [
+  "Adventure",
+  "Action",
+  "Science Fiction"
+ ],
+ "trailer": "yVzqz_zpP20",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/x2-x-men-united",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/36658-x2/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/36658-x2/watch?locale=US"
+  }
+ }
+}

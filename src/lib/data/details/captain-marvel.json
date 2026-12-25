@@ -1,0 +1,121 @@
+{
+ "overview": "The story follows Carol Danvers as she becomes one of the universe’s most powerful heroes when Earth is caught in the middle of a galactic war between two alien races. Set in the 1990s, Captain Marvel is an all-new adventure from a previously unseen period in the history of the Marvel Cinematic Universe.",
+ "imdb": "tt4154664",
+ "rt": "m/captain_marvel",
+ "home": "https://www.marvel.com/movies/captain-marvel",
+ "ratings": {
+  "imdb": "6.7",
+  "rt": "79",
+  "mc": "64"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Brie Larson",
+   "role": "Carol Danvers / Vers / Captain Marvel",
+   "pic": "xSGvMwNNJcEQvVcjiIUTyxyMfkZ",
+   "who": "captain-marvel",
+   "hero": "captain-marvel"
+  },
+  {
+   "name": "Samuel L. Jackson",
+   "role": "Nick Fury",
+   "pic": "qdfRtvPCj51C9Uy5VEgjgj69JyV",
+   "who": "nick-fury",
+   "hero": "nick-fury"
+  },
+  {
+   "name": "Ben Mendelsohn",
+   "role": "Talos / Keller",
+   "pic": "uRB2ufOpCNun8G1LPsZJPnfhavb"
+  },
+  {
+   "name": "Jude Law",
+   "role": "Yon-Rogg",
+   "pic": "6UadpSbfC39WMChAcdnNunzwDxv"
+  },
+  {
+   "name": "Annette Bening",
+   "role": "Supreme Intelligence / Dr. Wendy Lawson",
+   "pic": "kGslMAWcpv8MKzODhDRDkFE0uX7"
+  },
+  {
+   "name": "Djimon Hounsou",
+   "role": "Korath",
+   "pic": "tpvtxxvCx2Mb5DV632hmuYlHoiY"
+  },
+  {
+   "name": "Lee Pace",
+   "role": "Ronan",
+   "pic": "eeTc0d2AX1vFYVxZ6Qw7qZpg4Tz"
+  },
+  {
+   "name": "Lashana Lynch",
+   "role": "Maria Rambeau",
+   "pic": "ypNxRag9uJ5nzPAN2um3amQK340"
+  },
+  {
+   "name": "Gemma Chan",
+   "role": "Minn-Erva",
+   "pic": "stTKj4iNauhqlVmZ6XAsFsvcMCY"
+  },
+  {
+   "name": "Clark Gregg",
+   "role": "Agent Coulson",
+   "pic": "7t2uHG5m4CN2lyYnGfZO54Hn3O0",
+   "who": "phil-coulson",
+   "hero": "phil-coulson"
+  },
+  {
+   "name": "Rune Temte",
+   "role": "Bron-Charr",
+   "pic": "uTP4vXJzckoeIlFXnucVzr7ghCx"
+  },
+  {
+   "name": "Algenis Perez Soto",
+   "role": "Att-Lass",
+   "pic": "pUCNFbXpXuEelbrbiOo52vG3daa"
+  },
+  {
+   "name": "Mckenna Grace",
+   "role": "Young Carol (13 Years Old)",
+   "pic": "xDu93HDRDCKuzotH1Ojz2gXPjmc"
+  },
+  {
+   "name": "Akira Akbar",
+   "role": "Monica Rambeau (11 Years Old)",
+   "pic": "4h4MsWOx5hFysgycsKfOn1z6DBJ",
+   "who": "monica-rambeau"
+  }
+ ],
+ "by": [
+  "Ryan Fleck",
+  "Anna Boden"
+ ],
+ "tagline": "Higher. Further. Faster.",
+ "genres": [
+  "Action",
+  "Adventure",
+  "Science Fiction"
+ ],
+ "trailer": "GX33bIOA5aA",
+ "age": {
+  "DE": "12",
+  "US": "PG-13"
+ },
+ "mc": "movie/captain-marvel",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/299537-captain-marvel/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/299537-captain-marvel/watch?locale=US"
+  }
+ }
+}

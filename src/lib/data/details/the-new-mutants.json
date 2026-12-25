@@ -1,0 +1,109 @@
+{
+ "overview": "Five young mutants, just discovering their abilities while held in a secret facility against their will, fight to escape their past sins and save themselves.",
+ "imdb": "tt4682266",
+ "home": "https://www.20thcenturystudios.com/movies/the-new-mutants",
+ "ratings": {
+  "imdb": "5.3",
+  "rt": "36",
+  "mc": "43"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Blu Hunt",
+   "role": "Dani Moonstar",
+   "pic": "5ilXt7HoEbaJPYZbmRYDDRXvve"
+  },
+  {
+   "name": "Charlie Heaton",
+   "role": "Samuel Guthrie",
+   "pic": "8Se6WZuvRmoB990bT29OPgVAyBo"
+  },
+  {
+   "name": "Maisie Williams",
+   "role": "Rahne Sinclair",
+   "pic": "zk1rlBVci2fmnFhMezaPpa4kwZF"
+  },
+  {
+   "name": "Henrique Zaga",
+   "role": "Roberto da Costa",
+   "pic": "ievztVvYh3chqStu5ZdZI6anxfh"
+  },
+  {
+   "name": "Anya Taylor-Joy",
+   "role": "Illyana Rasputin",
+   "pic": "qYNofOjlRke2MlJVihmJmEdQI4v"
+  },
+  {
+   "name": "Alice Braga",
+   "role": "Dr. Reyes",
+   "pic": "d9JdgvUiqyWuGQLmozNfGZOpIBz"
+  },
+  {
+   "name": "Adam Beach",
+   "role": "Dani's Father",
+   "pic": "3ZMGfnRc7dYnAPl6ZSbGhqj6LHx"
+  },
+  {
+   "name": "Happy Anderson",
+   "role": "Reverend Craig",
+   "pic": "xdkUre1Yr9F0B40tFhhwbCJoE7c"
+  },
+  {
+   "name": "Dustin Ceithamer",
+   "role": "Smiling Man"
+  },
+  {
+   "name": "Marilyn Manson",
+   "role": "Smiling Man",
+   "pic": "7LtxWnlvhOwNuiCgckh1ppNhmub"
+  },
+  {
+   "name": "Thomas Kee",
+   "role": "Sam's Father",
+   "pic": "2KKOhmwMELOhLFybbt9mi3EiMSW"
+  },
+  {
+   "name": "Colbi Gannett",
+   "role": "Young Illyana",
+   "pic": "jOF0AEgE2y2BhlKJowjxY3hp7xp"
+  },
+  {
+   "name": "Jacinto Vega SpiritWolf",
+   "role": "Frozen Cheyenne",
+   "pic": "hAet695BrDE5JXQvIHVtZGbePUJ"
+  }
+ ],
+ "by": [
+  "Josh Boone"
+ ],
+ "tagline": "There is something new to fear.",
+ "genres": [
+  "Science Fiction",
+  "Horror"
+ ],
+ "trailer": "W_vJhUAOFpI",
+ "age": {
+  "DE": "16",
+  "US": "PG-13"
+ },
+ "rt": "m/the_new_mutants",
+ "mc": "movie/the-new-mutants",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/340102-the-new-mutants/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus",
+    "fuboTV",
+    "YouTube TV",
+    "FXNow"
+   ],
+   "link": "https://www.themoviedb.org/movie/340102-the-new-mutants/watch?locale=US"
+  }
+ }
+}

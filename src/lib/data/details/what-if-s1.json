@@ -1,0 +1,233 @@
+{
+ "overview": "Taking inspiration from the comic books of the same name, each episode of this animated anthology series questions, revisits and twists classic Marvel Cinematic moments.",
+ "imdb": "tt10168312",
+ "home": "https://www.disneyplus.com/series/what-if/7672ZVj1ZxU9",
+ "ratings": {
+  "imdb": "7.3",
+  "rt": "94",
+  "mc": "69"
+ },
+ "episodes": [
+  {
+   "season": 1,
+   "number": 1,
+   "title": "What If... Captain Carter Were the First Avenger?",
+   "date": "2021-08-11",
+   "min": 36,
+   "rating": "7.0",
+   "imdb": "tt10670784",
+   "about": "When Steve Rogers is seriously injured, Peggy Carter becomes the world’s first Super Soldier.",
+   "still": "iraDBIZNHvtK6GWCG2rHLGpPv2O"
+  },
+  {
+   "season": 1,
+   "number": 2,
+   "title": "What If... T'Challa Became a Star-Lord?",
+   "date": "2021-08-18",
+   "min": 37,
+   "rating": "7.7",
+   "imdb": "tt13106186",
+   "about": "The rough-and-tumble space pirates known as the Ravagers abduct T’Challa instead of Peter Quill.",
+   "still": "urF7o2y7sG6GB53R0krSk9krw0E"
+  },
+  {
+   "season": 1,
+   "number": 3,
+   "title": "What If... The World Lost Its Mightiest Heroes?",
+   "date": "2021-08-25",
+   "min": 35,
+   "rating": "7.8",
+   "imdb": "tt13106188",
+   "about": "Nick Fury struggles to launch The Avengers when candidates are targeted by a serial killer.",
+   "still": "diTO5LCNpVOewxIxEpJXNy6JjGl"
+  },
+  {
+   "season": 1,
+   "number": 4,
+   "title": "What If... Doctor Strange Lost His Heart Instead of His Hands?",
+   "date": "2021-09-01",
+   "min": 38,
+   "rating": "8.9",
+   "imdb": "tt13106190",
+   "about": "A grief-stricken Doctor Strange uses the Eye of Agamotto in a dangerous effort to change the past.",
+   "still": "oNoesVA8NqPaMcyAneQg8MMgcAQ"
+  },
+  {
+   "season": 1,
+   "number": 5,
+   "title": "What If... Zombies!?",
+   "date": "2021-09-08",
+   "min": 34,
+   "rating": "7.7",
+   "imdb": "tt13106194",
+   "about": "When The Avengers are infected by a zombie plague, surviving heroes search for a cure.",
+   "still": "6bGTn0hYYQeCFwAB8CKjRmk2MvV"
+  },
+  {
+   "season": 1,
+   "number": 6,
+   "title": "What If... Killmonger Rescued Tony Stark?",
+   "date": "2021-09-15",
+   "min": 36,
+   "rating": "6.6",
+   "imdb": "tt13106196",
+   "about": "An American soldier called Killmonger rescues Tony Stark when his Humvee is attacked in Afghanistan.",
+   "still": "9xdfxaiukrGDc1xXWf0unQuGmrg"
+  },
+  {
+   "season": 1,
+   "number": 7,
+   "title": "What If... Thor Were an Only Child?",
+   "date": "2021-09-22",
+   "min": 38,
+   "rating": "6.4",
+   "imdb": "tt13106200",
+   "about": "Thor, who never learned to be a good hero, throws an out-of-control intergalactic party on Earth.",
+   "still": "vZcOTpr6AOwmYvPR6qP4E0AxjW1"
+  },
+  {
+   "season": 1,
+   "number": 8,
+   "title": "What If... Ultron Won?",
+   "date": "2021-09-29",
+   "min": 32,
+   "rating": "8.9",
+   "imdb": "tt15387948",
+   "about": "Natasha Romanoff and Clint Barton seek to destroy killer-robot Ultron following a cataclysmic event.",
+   "still": "cAeBSoSch3qUtKgtO1b5ZWzhgqC"
+  },
+  {
+   "season": 1,
+   "number": 9,
+   "title": "What If... The Watcher Broke His Oath?",
+   "date": "2021-10-06",
+   "min": 37,
+   "rating": "8.4",
+   "imdb": "tt13106212",
+   "about": "The Watcher breaks his oath and recruits heroes from across the multiverse to battle against Ultron.",
+   "still": "qsgIiCfnQCi3CF7tQ6M7Nw4lB9O"
+  }
+ ],
+ "cast": [
+  {
+   "name": "Jeffrey Wright",
+   "role": "The Watcher",
+   "pic": "yGcuHGW4glqRpOPxgiCvjcren7F"
+  },
+  {
+   "name": "Chadwick Boseman",
+   "role": "Star Lord T'Challa / T'Challa / Black Panther",
+   "pic": "nL16SKfyP1b7Hk6LsuWiqMfbdb8",
+   "who": "black-panther",
+   "hero": "black-panther"
+  },
+  {
+   "name": "Samuel L. Jackson",
+   "role": "Nick Fury",
+   "pic": "qdfRtvPCj51C9Uy5VEgjgj69JyV",
+   "who": "nick-fury",
+   "hero": "nick-fury"
+  },
+  {
+   "name": "Mick Wingert",
+   "role": "Tony Stark / Iron Man",
+   "pic": "2Apga68BihekhCSPHNk5pXqC5Gq",
+   "who": "iron-man",
+   "hero": "iron-man"
+  },
+  {
+   "name": "Josh Keaton",
+   "role": "Steve Rogers / Captain America / Skinny Steve Rogers",
+   "pic": "9ss2EXbN0VarF1tM2Qotwxy6fJs",
+   "who": "captain-america",
+   "hero": "captain-america"
+  },
+  {
+   "name": "Danai Gurira",
+   "role": "Okoye",
+   "pic": "AQXXQ6Uc0L0keDIlesC5NybBuE",
+   "who": "okoye",
+   "hero": "okoye"
+  },
+  {
+   "name": "Ross Marquand",
+   "role": "Johann Schmidt / Red Skull / Ultron / Sub-Ultron Sentries",
+   "pic": "2CxkVPimin0c2v7fUK3MGjgEnLt",
+   "who": "ultron",
+   "hero": "ultron"
+  },
+  {
+   "name": "Jeremy Renner",
+   "role": "Clint Barton / Hawkeye",
+   "pic": "yB84D1neTYXfWBaV0QOE9RF2VCu",
+   "who": "hawkeye",
+   "hero": "hawkeye"
+  },
+  {
+   "name": "Alexandra Daniels",
+   "role": "Carol Danvers / Captain Marvel",
+   "pic": "wnrZb1wBTkaTO3VraPWWV5bPuOX",
+   "who": "captain-marvel",
+   "hero": "captain-marvel"
+  },
+  {
+   "name": "Frank Grillo",
+   "role": "Brock Rumlow",
+   "pic": "kuEco4vo1xrsM8DyrNSZUEi593P"
+  },
+  {
+   "name": "Lake Bell",
+   "role": "Natasha Romanoff / Black Widow",
+   "pic": "sITVdq39jtR1l3VohWYDyxorx1v",
+   "who": "black-widow",
+   "hero": "black-widow"
+  },
+  {
+   "name": "Tom Hiddleston",
+   "role": "Loki",
+   "pic": "mclHxMm8aPlCPKptP67257F5GPo",
+   "who": "loki",
+   "hero": "loki"
+  },
+  {
+   "name": "Toby Jones",
+   "role": "Arnim Zola",
+   "pic": "1qNisdp4f1KstdfvAgYXMdrhwfk"
+  },
+  {
+   "name": "Benedict Cumberbatch",
+   "role": "Doctor Strange / Doctor Strange / Strange Supreme",
+   "pic": "wz3MRiMmoz6b5X3oSzMRC9nLxY1",
+   "who": "doctor-strange",
+   "hero": "doctor-strange"
+  }
+ ],
+ "tagline": "One question changes everything.",
+ "genres": [
+  "Animation",
+  "Action & Adventure",
+  "Sci-Fi & Fantasy"
+ ],
+ "trailer": "1dOx38iLreg",
+ "age": {
+  "DE": "12",
+  "US": "TV-14"
+ },
+ "mc": "tv/marvels-what-if",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus",
+    "NFL Game Pass Amazon Channel"
+   ],
+   "link": "https://www.themoviedb.org/tv/91363-what-if/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus",
+    "PBS"
+   ],
+   "link": "https://www.themoviedb.org/tv/91363-what-if/watch?locale=US"
+  }
+ }
+}

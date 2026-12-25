@@ -1,0 +1,117 @@
+{
+ "overview": "Wisecracking mercenary Deadpool battles the evil and powerful Cable and other bad guys to save a boy's life.",
+ "imdb": "tt5463162",
+ "home": "https://www.20thcenturystudios.com/movies/deadpool-2",
+ "ratings": {
+  "imdb": "7.6",
+  "rt": "83",
+  "mc": "66"
+ },
+ "episodes": [],
+ "cast": [
+  {
+   "name": "Ryan Reynolds",
+   "role": "Wade Wilson / Deadpool / Juggernaut",
+   "pic": "trzgptffGvAlAT6MEu01fz47cLW",
+   "who": "deadpool",
+   "hero": "deadpool"
+  },
+  {
+   "name": "Josh Brolin",
+   "role": "Cable",
+   "pic": "7QpneI3HoZCCDVPyWx3p3t7yeo7"
+  },
+  {
+   "name": "Morena Baccarin",
+   "role": "Vanessa",
+   "pic": "4gyHyg6FJ1oFczOm5pmMkdEEo2J"
+  },
+  {
+   "name": "Julian Dennison",
+   "role": "Firefist",
+   "pic": "zSFwaT2osi7D2G0vFetub4yCDwi"
+  },
+  {
+   "name": "Zazie Beetz",
+   "role": "Domino",
+   "pic": "sgxzT54GnvgeMnOZgpQQx9csAdd"
+  },
+  {
+   "name": "T.J. Miller",
+   "role": "Weasel",
+   "pic": "rRrVvBxOkyYM5XdLXimShHR1Itn"
+  },
+  {
+   "name": "Leslie Uggams",
+   "role": "Blind Al",
+   "pic": "8zQO5GNWQwJG4we5AYfjopblRFe"
+  },
+  {
+   "name": "Karan Soni",
+   "role": "Dopinder",
+   "pic": "t3eNrzRKy3wTVCUiEp002UXbjxX"
+  },
+  {
+   "name": "Brianna Hildebrand",
+   "role": "Negasonic Teenage Warhead",
+   "pic": "8lGwV4rMQReWMlsXhLBYMRTYzTA"
+  },
+  {
+   "name": "Jack Kesy",
+   "role": "Black Tom",
+   "pic": "z9lMOGw235m2HeCP4xlwQHXkq5X"
+  },
+  {
+   "name": "Eddie Marsan",
+   "role": "Headmaster",
+   "pic": "9atfOgIxhfOKvv2be8HEp6SzOct"
+  },
+  {
+   "name": "Shioli Kutsuna",
+   "role": "Yukio",
+   "pic": "5EdMbcRIemzLszjEr36Ic0Obmdb"
+  },
+  {
+   "name": "Stefan Kapičić",
+   "role": "Colossus",
+   "pic": "6qHO7ckiyjLNOmW0v5RZj1MpLBj"
+  },
+  {
+   "name": "Randal Reeder",
+   "role": "Buck",
+   "pic": "eJfW7w36Vl8dEnN9T2dnlkUReWG"
+  }
+ ],
+ "by": [
+  "David Leitch"
+ ],
+ "tagline": "Prepare for the Second Coming.",
+ "genres": [
+  "Action",
+  "Comedy",
+  "Adventure"
+ ],
+ "trailer": "20bpjtCbCz0",
+ "age": {
+  "DE": "16",
+  "US": "R"
+ },
+ "rt": "m/deadpool_2",
+ "mc": "movie/deadpool-2",
+ "where": {
+  "DE": {
+   "on": [
+    "Disney Plus"
+   ],
+   "link": "https://www.themoviedb.org/movie/383498-deadpool-2/watch?locale=DE"
+  },
+  "US": {
+   "on": [
+    "Disney Plus",
+    "HBO Max Amazon Channel",
+    "HBO Max"
+   ],
+   "link": "https://www.themoviedb.org/movie/383498-deadpool-2/watch?locale=US"
+  }
+ }
+}
