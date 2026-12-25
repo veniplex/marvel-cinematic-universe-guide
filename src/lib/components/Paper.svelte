@@ -8,7 +8,8 @@
 	$effect(() => { if (navigator.language.startsWith('de')) lang = 'de'; });
 </script>
 
-<svelte:head><title>{title.en} | MCU Timeline</title></svelte:head>
+<!-- Holds personal data: not for search results, copies or AI training -->
+<svelte:head><title>{title.en} | MCU Timeline</title><meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex, noai, noimageai" /></svelte:head>
 <main id="paper">
 	<nav class="top"><a href="/" onclick={(e) => { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); back(); }}><i></i>Timeline</a></nav>
 	<div class="seg" role="group" aria-label="Language"><button aria-pressed={lang === 'en'} onclick={() => (lang = 'en')}>English</button><button aria-pressed={lang === 'de'} onclick={() => (lang = 'de')}>Deutsch</button></div>

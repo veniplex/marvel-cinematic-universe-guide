@@ -30,7 +30,7 @@
 				{#if next}<em class="nx">Next up</em>{/if}
 				<b>{t.name.replace(/-/g, '\u2011')}</b><small>{meta}</small>
 				<span class="uni">{#if t.universes.length > 1}{#each t.universes as u (u)}<i style:--u={UNIVERSES[u].color}></i>{/each}{/if}<span style:color={t.universes.length > 1 ? null : UNIVERSES[t.universes[0]].color}>{worldLabel(t, progress.order)}</span></span>
-				{#if t.imdb || t.who.length}<span class="plus">{#if t.imdb}<span class="imdb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.500l2.900 6.300 6.900.8-5.100 4.700 1.400 6.800L12 17.700l-6.100 3.400 1.400-6.800L2.200 9.600l6.900-.8z" /></svg><i>IMDb </i>{t.imdb.toFixed(1)}</span>{/if}{#if t.who.length}<span class="crew">{#each t.who as h (h)}<img src="/img/hero/{h}-s.avif" alt="" width="30" height="30" loading="lazy" decoding="async" />{/each}</span>{/if}</span>{/if}
+				{#if t.imdb || t.who.length}<span class="plus">{#if t.imdb}<span class="imdb"><img src="/img/by/imdb.svg" alt="IMDb" width="32" height="16" loading="lazy" decoding="async" />{t.imdb.toFixed(1)}</span>{/if}{#if t.who.length}<span class="crew">{#each t.who as h (h)}<img src="/img/hero/{h}-s.avif" alt="" width="30" height="30" loading="lazy" decoding="async" />{/each}</span>{/if}</span>{/if}
 			</span>
 		</a>
 		{#if !soon}<button class="ok" aria-pressed={on} aria-label="{t.label} watched" onclick={() => ontick(t, index)}><Check part={done / t.units.length} /></button>{/if}

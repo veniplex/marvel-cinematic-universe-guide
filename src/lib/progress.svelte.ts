@@ -1,15 +1,19 @@
+import { MOST, allFromTen } from './stones.ts';
 import { TITLES, isSoon, type Order, type Title } from './titles.ts';
 
 const KEY = 'mcu-timeline-1';
 type Units = Record<string, number>;
-interface Saved { units: Units; ratings: Record<string, number>; order: Order; owner: string | null; skipped: Record<string, number>; pending: Units; pendingRatings: Record<string, number>; pendingSkipped: Record<string, number> }
+interface Saved { units: Units; stones: Record<string, number>; order: Order; owner: string | null; skipped: Record<string, number>; pending: Units; pendingStones: Record<string, number>; pendingSkipped: Record<string, number> }
+/** Written before ratings were given in stones */
+interface Older { ratings?: Record<string, number>; pendingRatings?: Record<string, number> }
 
 /**
  * Watched titles, ratings and the chosen order. Lives in this browser first; while signed in,
  * every change is also queued in `pending` until the account has taken it (0 means removed).
  */
-class Progress {
+export class Progress {
 	units = $state<Units>({});
+	/** One to six Infinity Stones */
 	ratings = $state<Record<string, number>>({});
 	/** Titles this person does not want to watch: never suggested as next */
 	skipped = $state<Record<string, number>>({});
@@ -31,14 +35,14 @@ class Progress {
 	}
 	private read() {
 		try {
-			const s = JSON.parse(localStorage.getItem(KEY) ?? '{}') as Partial<Saved>;
-			this.units = s.units ?? {}; this.ratings = s.ratings ?? {}; this.owner = s.owner ?? null; this.pending = s.pending ?? {}; this.pendingRatings = s.pendingRatings ?? {}; this.skipped = s.skipped ?? {}; this.pendingSkipped = s.pendingSkipped ?? {};
+			const s = JSON.parse(localStorage.getItem(KEY) ?? '{}') as Partial<Saved> & Older;
+			this.units = s.units ?? {}; this.ratings = s.stones ?? allFromTen(s.ratings); this.owner = s.owner ?? null; this.pending = s.pending ?? {}; this.pendingRatings = s.pendingStones ?? allFromTen(s.pendingRatings); this.skipped = s.skipped ?? {}; this.pendingSkipped = s.pendingSkipped ?? {};
 			if (s.order === 'release' || s.order === 'story') this.order = s.order;
 			else if (localStorage.getItem('sortMode') === 'release') this.order = 'release'; // chosen in the earlier version of mcu.guide
 		} catch { /* unreadable or blocked storage: start empty */ }
 	}
 	save() {
-		try { localStorage.setItem(KEY, JSON.stringify({ units: this.units, ratings: this.ratings, order: this.order, owner: this.owner, pending: this.pending, pendingRatings: this.pendingRatings, skipped: this.skipped, pendingSkipped: this.pendingSkipped } satisfies Saved)); } catch { /* private mode */ }
+		try { localStorage.setItem(KEY, JSON.stringify({ units: this.units, stones: this.ratings, order: this.order, owner: this.owner, pending: this.pending, pendingStones: this.pendingRatings, skipped: this.skipped, pendingSkipped: this.pendingSkipped } satisfies Saved)); } catch { /* private mode */ }
 	}
 	private changed() { this.save(); if (this.owner) this.onchange?.(); }
 
@@ -70,11 +74,11 @@ class Progress {
 	}
 	setOrder(order: Order) { this.orderPicked = true; this.order = order; this.changed(); }
 	/** From a backup file: adds to what is here, takes nothing away */
-	import(s: { units?: Units; ratings?: Record<string, number>; skipped?: Record<string, number> }) {
+	import(s: { units?: Units; stones?: Record<string, number>; ratings?: Record<string, number>; skipped?: Record<string, number> }) {
 		const good = (m: unknown): [string, number][] => Object.entries(m && typeof m === 'object' ? m : {}).filter((e): e is [string, number] => typeof e[1] === 'number' && e[1] > 0);
 		const known = new Set(TITLES.flatMap((t) => [t.id, ...t.units])); let n = 0;
 		for (const [u, at] of good(s.units)) if (known.has(u) && !this.units[u]) { this.units[u] = at; n++; if (this.owner) this.pending[u] = at; }
-		for (const [id, v] of good(s.ratings)) if (known.has(id) && v <= 10 && !this.ratings[id]) { this.ratings[id] = v; n++; if (this.owner) this.pendingRatings[id] = v; }
+		for (const [id, v] of good(s.stones ?? allFromTen(s.ratings))) if (known.has(id) && v <= MOST && !this.ratings[id]) { this.ratings[id] = v; n++; if (this.owner) this.pendingRatings[id] = v; }
 		for (const [id] of good(s.skipped)) if (known.has(id) && !this.skipped[id]) { this.skipped[id] = 1; n++; if (this.owner) this.pendingSkipped[id] = 1; }
 		this.changed(); return n;
 	}

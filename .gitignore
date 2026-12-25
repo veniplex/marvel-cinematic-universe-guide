@@ -7,6 +7,6 @@ dist
 .env
 .env.*
 !.env.example
-# frühere Entwürfe
+# earlier drafts
 strand
 ideen

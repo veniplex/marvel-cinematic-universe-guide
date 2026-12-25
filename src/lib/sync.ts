@@ -2,13 +2,14 @@ import { initializeApp, type FirebaseOptions } from 'firebase/app';
 import { GithubAuthProvider, GoogleAuthProvider, deleteUser, getAuth, onAuthStateChanged, reauthenticateWithPopup, signInWithPopup, signOut as leave, type Auth } from 'firebase/auth';
 import { Timestamp, collection, deleteField, doc, getDoc, getDocs, initializeFirestore, onSnapshot, persistentLocalCache, persistentMultipleTabManager, setDoc, writeBatch, type Firestore } from 'firebase/firestore';
 import { progress } from './progress.svelte.ts';
+import { allFromTen } from './stones.ts';
 import type { Order } from './titles.ts';
 
 interface Listeners { user: (u: { name: string; photo: string | null } | null) => void; error: (message: string) => void; order: (o: Order) => void }
 let auth: Auth, db: Firestore, uid: string | null = null, on: Listeners, stops: (() => void)[] = [];
 
 /**
- * users/{uid}                  settings, ratings and skipped titles, shared with mcu.guide (always merged)
+ * users/{uid}                  settings, ratings (`stones`, 1 to 6) and skipped titles, shared with mcu.guide (always merged)
  * users/{uid}/watched/{unit}   one document per watched title or episode
  */
 export function start(config: FirebaseOptions, listeners: Listeners) {
@@ -36,8 +37,11 @@ function listen(id: string) {
 		}, failed),
 		onSnapshot(doc(db, 'users', id), { includeMetadataChanges: true }, (s) => {
 			if (s.metadata.fromCache && !ratings) return;
-			ratings = s.data()?.ratings ?? {}; skipped = s.data()?.skipped ?? {};
+			const older = s.data()?.ratings as Record<string, number> | undefined;
+			ratings = { ...allFromTen(older), ...s.data()?.stones }; skipped = s.data()?.skipped ?? {};
 			if (first) { first = false; const m = s.data()?.sortMode; if (m) on.order(m === 'release' ? 'release' : 'story'); }
+			/* Ratings from before the stones: converted once, then the old ones go */
+			if (older && !s.metadata.fromCache) setDoc(doc(db, 'users', id), { stones: ratings, ratings: deleteField() }, { merge: true }).catch(() => {});
 			apply();
 		}, failed)
 	);
@@ -62,7 +66,7 @@ async function flush() {
 				if (progress.owner !== id) return;
 				for (const [u, at] of units) if (progress.pending[u] === at) delete progress.pending[u];
 			}
-			const maps = { ratings, skipped }, changed = Object.entries(maps).filter(([, m]) => Object.keys(m).length);
+			const maps = { stones: ratings, skipped }, changed = Object.entries(maps).filter(([, m]) => Object.keys(m).length);
 			if (changed.length || (sentOrder !== null && sentOrder !== order)) {
 				await setDoc(doc(db, 'users', id), { sortMode: order === 'story' ? 'chronological' : 'release', ...Object.fromEntries(changed.map(([n, m]) => [n, Object.fromEntries(Object.entries(m).map(([k, v]) => [k, v || deleteField()]))])) }, { merge: true });
 				if (progress.owner !== id) return;

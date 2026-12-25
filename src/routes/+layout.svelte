@@ -6,6 +6,7 @@
 	import '../app.css';
 	import { afterNavigate, onNavigate, goto } from '$app/navigation';
 	import { page } from '$app/state';
+	import { PUBLIC_BING_SITE_VERIFICATION, PUBLIC_GOOGLE_SITE_VERIFICATION } from '$app/env/public';
 	import { onMount, setContext, untrack } from 'svelte';
 	import { account } from '#lib/account.svelte.ts';
 	import { toast } from '#lib/actions.svelte.ts';
@@ -96,7 +97,12 @@
 	<link rel="preload" href={text} as="font" type="font/woff2" crossorigin="anonymous" />
 	<link rel="preload" href={display} as="font" type="font/woff2" crossorigin="anonymous" />
 	<link rel="canonical" href="{page.url.origin}{page.url.pathname}" />
+	<link rel="alternate" type="text/plain" href="/llms.txt" title="The whole timeline as text" />
 	<meta property="og:type" content="website" />
+	<meta property="og:site_name" content="MCU Timeline" />
+	<meta property="og:url" content="{page.url.origin}{page.url.pathname}" />
+	{#if PUBLIC_GOOGLE_SITE_VERIFICATION}<meta name="google-site-verification" content={PUBLIC_GOOGLE_SITE_VERIFICATION} />{/if}
+	{#if PUBLIC_BING_SITE_VERIFICATION}<meta name="msvalidate.01" content={PUBLIC_BING_SITE_VERIFICATION} />{/if}
 	<meta name="twitter:card" content="summary_large_image" />
 </svelte:head>
 <svelte:window onclickcapture={(e) => (clicked = (e.target as Element).closest?.('a') ?? null)}

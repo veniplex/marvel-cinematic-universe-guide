@@ -13,6 +13,8 @@
 	const hero = $derived(CHARACTERS.find((c) => c.id === view.settings.hero));
 </script>
 
+<!-- Shows only what is on this device: nothing to find for search engines -->
+<svelte:head><meta name="robots" content="noindex" /></svelte:head>
 <main id="you">
 	<nav class="top"><a href="/" onclick={(e) => { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); back(); }}><i></i>Timeline</a></nav>
 	<header class="me1">

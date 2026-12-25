@@ -16,7 +16,7 @@
 			<li>Posters, pictures, casts and descriptions: TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB.</li>
 			<li>Streaming services: JustWatch, by way of TMDB.</li>
 			<li>IMDb ratings: Information courtesy of IMDb (<a href="https://www.imdb.com" target="_blank" rel="noopener">imdb.com</a>). Used with permission.</li>
-			<li>Critics' scores: Rotten Tomatoes and Metacritic. The names and scores belong to them.</li>
+			<li>Critics' scores: Rotten Tomatoes and Metacritic. The names, logos and scores belong to them.</li>
 		</ul>
 		<h2>No guarantee</h2>
 		<p>Order, dates, ratings and streaming services are put together with care, but may contain mistakes or be out of date. Coming titles can be moved, renamed or cancelled. What counts is what the studios and services say.</p>
@@ -34,7 +34,7 @@
 			<li>Poster, Bilder, Besetzung und Beschreibungen: TMDB. Dieses Produkt verwendet die TMDB-API, wird aber von TMDB weder unterstützt noch zertifiziert.</li>
 			<li>Streamingdienste: JustWatch, über TMDB.</li>
 			<li>IMDb-Bewertungen: Information courtesy of IMDb (<a href="https://www.imdb.com" target="_blank" rel="noopener">imdb.com</a>). Used with permission.</li>
-			<li>Kritikerwertungen: Rotten Tomatoes und Metacritic. Namen und Wertungen gehören den jeweiligen Anbietern.</li>
+			<li>Kritikerwertungen: Rotten Tomatoes und Metacritic. Namen, Logos und Wertungen gehören den jeweiligen Anbietern.</li>
 		</ul>
 		<h2>Keine Gewähr</h2>
 		<p>Reihenfolge, Termine, Bewertungen und Streamingdienste sind sorgfältig zusammengestellt, können aber Fehler enthalten oder veraltet sein. Kommende Titel können verschoben, umbenannt oder gestrichen werden. Maßgeblich sind die Angaben der Studios und Dienste.</p>

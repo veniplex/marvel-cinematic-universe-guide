@@ -3,7 +3,7 @@
  * which would otherwise go on serving its old files to everybody who has been there before.
  */
 import { immutable } from '$app/manifest';
-import { dev, version } from '$app/environment';
+import { dev, version } from '$app/env';
 import { self } from '$app/service-worker';
 
 const PAGES = `mcu-pages-${version}`, FILES = 'mcu-files-2', PICTURES = 'mcu-pictures-1', MANY = 600;

@@ -15,7 +15,7 @@
 	let sure = $state(false), file: HTMLInputElement;
 	const any = $derived(Object.keys(progress.units).length + Object.keys(progress.ratings).length > 0);
 	function save() {
-		const url = URL.createObjectURL(new Blob([JSON.stringify({ app: 'mcu-timeline', units: progress.units, ratings: progress.ratings, skipped: progress.skipped })], { type: 'application/json' }));
+		const url = URL.createObjectURL(new Blob([JSON.stringify({ app: 'mcu-timeline', units: progress.units, stones: progress.ratings, skipped: progress.skipped })], { type: 'application/json' }));
 		Object.assign(document.createElement('a'), { href: url, download: 'mcu-timeline-progress.json' }).click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
 	}
 	async function open() {

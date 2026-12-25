@@ -1,4 +1,4 @@
-"""Baut alle Bildgrößen aus den Vorlagen in .cache (Aufruf: python scripts/images.py)."""
+"""Builds every picture size from the originals in .cache. Run: python scripts/images.py"""
 import os, math
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image, ImageDraw, ImageOps

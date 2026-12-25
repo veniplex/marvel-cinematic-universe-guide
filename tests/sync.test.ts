@@ -33,9 +33,9 @@ const signIn = async (uid = 'me') => { cloud.auth!({ uid, displayName: 'A', phot
 beforeEach(async () => { cloud.online = true; cloud.auth!(null); progress.release(); progress.setOrder('story'); cloud.doc = {}; cloud.watched.clear(); cloud.commits = 0; errors.length = orders.length = 0; await settle(); });
 describe('account sync', () => {
 	it('uploads what was ticked before signing in and keeps the account data', async () => {
-		cloud.watched.set('iron-man', { watchedAt: { toMillis: () => 7 } }); cloud.doc = { locale: 'de', sortMode: 'release', ratings: { 'iron-man': 9 } };
-		progress.toggle(get('thor')); progress.rate('thor', 8); progress.skip(['x-men-animated'], true); await signIn();
-		expect([...cloud.watched.keys()].sort()).toEqual(['iron-man', 'thor']); expect(cloud.doc.ratings).toEqual({ 'iron-man': 9, thor: 8 }); expect(cloud.doc.skipped).toEqual({ 'x-men-animated': 1 }); expect(cloud.doc.locale).toBe('de');
+		cloud.watched.set('iron-man', { watchedAt: { toMillis: () => 7 } }); cloud.doc = { locale: 'de', sortMode: 'release', ratings: { 'iron-man': 9 }, stones: { hulk: 2 } };
+		progress.toggle(get('thor')); progress.rate('thor', 4); progress.skip(['x-men-animated'], true); await signIn();
+		expect([...cloud.watched.keys()].sort()).toEqual(['iron-man', 'thor']); expect(cloud.doc.stones).toEqual({ 'iron-man': 5, hulk: 2, thor: 4 }); expect(cloud.doc.ratings).toBeUndefined(); expect(cloud.doc.skipped).toEqual({ 'x-men-animated': 1 }); expect(cloud.doc.locale).toBe('de');
 		expect(progress.units['iron-man']).toBe(7); expect(orders).toEqual(['release']); expect(progress.pending).toEqual({});
 	});
 	it('takes over an account of the earlier version: nothing is lost, badges unlock by themselves', async () => {
@@ -48,13 +48,13 @@ describe('account sync', () => {
 		expect(cloud.watched.size).toBe(old.length); expect(cloud.commits).toBe(0); expect(cloud.doc).toEqual(before);
 	});
 	it('deletes an account completely', async () => {
-		await signIn(); progress.toggle(get('thor')); progress.rate('thor', 8); await settle(); cloud.auth!; await sync.remove(); await settle();
+		await signIn(); progress.toggle(get('thor')); progress.rate('thor', 6); await settle(); cloud.auth!; await sync.remove(); await settle();
 		expect(cloud.watched.size).toBe(0); expect(cloud.doc).toEqual({}); expect(progress.units).toEqual({}); expect(progress.owner).toBeNull();
 	});
 	it('splits large uploads', async () => { progress.set(TITLES.flatMap((t) => t.units), true); const n = Object.keys(progress.units).length; await signIn(); await settle(); expect(cloud.watched.size).toBe(n); expect(cloud.commits).toBeGreaterThan(1); });
 	it('writes, removes and unrates', async () => {
-		await signIn(); progress.toggle(get('thor')); progress.rate('thor', 5); await settle(); expect(cloud.watched.has('thor')).toBe(true); expect(cloud.doc.ratings.thor).toBe(5);
-		progress.toggle(get('thor')); progress.rate('thor', 5); await settle(); expect(cloud.watched.has('thor')).toBe(false); expect(cloud.doc.ratings).toEqual({});
+		await signIn(); progress.toggle(get('thor')); progress.rate('thor', 5); await settle(); expect(cloud.watched.has('thor')).toBe(true); expect(cloud.doc.stones.thor).toBe(5);
+		progress.toggle(get('thor')); progress.rate('thor', 5); await settle(); expect(cloud.watched.has('thor')).toBe(false); expect(cloud.doc.stones).toEqual({});
 	});
 	it('does not merge with an empty cache before the server answered', async () => { progress.toggle(get('thor')); cloud.auth!({ uid: 'me' }); push(true); await settle(); expect(progress.owner).toBeNull(); push(); await settle(); expect(progress.owner).toBe('me'); });
 	it('keeps changes made offline and sends them later', async () => {

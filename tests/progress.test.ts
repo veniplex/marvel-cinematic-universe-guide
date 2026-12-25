@@ -66,5 +66,11 @@ describe('overview', () => {
 	it('lets nobody finish a phase before its last film is out', () => { progress.set(ORDERS.story.filter((t) => !isSoon(t)).flatMap((t) => t.units), true); expect(earned(BADGES.find((x) => x.id === 'phase-6')!)).toBe(false); expect(earned(BADGES.find((x) => x.id === 'all')!)).toBe(true); });
 	it('counts remaining time by episode', () => { const s = get('loki-s1'); progress.set(s.units.slice(0, 3), true); expect(minutesLeft([s])).toBe(s.mins!.slice(3).reduce((a, b) => a + b)); });
 	it('knows what a title builds on', () => { const l = builtOn('avengers-endgame').map((t) => t.id); expect(l).toContain('avengers-infinity-war'); expect(l).not.toContain('avengers-endgame'); });
-	it('takes in a backup without losing anything', () => { progress.toggle(get('thor')); expect(progress.import({ units: { 'iron-man': 5, nonsense: 3 }, ratings: { thor: 8, 'iron-man': 99 } })).toBe(2); expect(Object.keys(progress.units).sort()).toEqual(['iron-man', 'thor']); expect(progress.ratings).toEqual({ thor: 8 }); });
+	it('takes in a backup without losing anything', () => { progress.toggle(get('thor')); expect(progress.import({ units: { 'iron-man': 5, nonsense: 3 }, stones: { thor: 5, 'iron-man': 99 } })).toBe(2); expect(Object.keys(progress.units).sort()).toEqual(['iron-man', 'thor']); expect(progress.ratings).toEqual({ thor: 5 }); });
+	it('turns ratings from 1 to 10 into Infinity Stones, once', async () => {
+		const { fromTen, STONES } = await import('../src/lib/stones.ts'); expect(STONES).toHaveLength(6); expect([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(fromTen)).toEqual([0, 1, 1, 2, 2, 3, 4, 4, 5, 5, 6]);
+		expect(progress.import({ ratings: { thor: 10 } })).toBe(1); expect(progress.ratings.thor).toBe(6);
+		const { Progress } = await import('../src/lib/progress.svelte.ts'); store.set('mcu-timeline-1', JSON.stringify({ units: {}, ratings: { thor: 10, 'iron-man': 5 }, owner: null }));
+		const a = new Progress(); a.load(); expect(a.ratings).toEqual({ thor: 6, 'iron-man': 3 }); a.save(); const b = new Progress(); b.load(); expect(b.ratings).toEqual({ thor: 6, 'iron-man': 3 });
+	});
 });

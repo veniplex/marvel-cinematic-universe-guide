@@ -4,13 +4,15 @@
 	import { getContext, tick as tickDom } from 'svelte';
 	import { skip, tick } from '#lib/actions.svelte.ts';
 	import { clock } from '#lib/clock.svelte.ts';
+	import { MOST } from '#lib/stones.ts';
 	import { REGIONS } from '#lib/region.ts';
 	import Check from '#lib/components/Check.svelte';
 	import Legal from '#lib/components/Legal.svelte';
 	import Poster from '#lib/components/Poster.svelte';
 	import Rail from '#lib/components/Rail.svelte';
-	import Stars from '#lib/components/Stars.svelte';
+	import Stones from '#lib/components/Stones.svelte';
 	import { progress } from '#lib/progress.svelte.ts';
+	import { placeOf, work } from '#lib/seo.ts';
 	import { hours, leftOf } from '#lib/stats.ts';
 	import { CHARACTERS, ORDERS, day, duration, episodeKey, get, isSoon, leadsTo, phaseLabel, plural, positionOf, settingLabel, type Actor, type Episode, type Title } from '#lib/titles.ts';
 	import { UNIVERSES } from '#lib/universes.ts';
@@ -41,12 +43,12 @@
 	const q = $derived(encodeURIComponent(t.name));
 	/* IMDb rates a series as a whole, the other two every season */
 	const scores = $derived([
-		{ name: 'IMDb', of: t.season ? 'whole series' : 'of 10', value: d.ratings.imdb, of10: +(d.ratings.imdb ?? 0), href: d.imdb ? `https://www.imdb.com/title/${d.imdb}/` : `https://www.imdb.com/find/?q=${q}` },
-		{ name: 'Rotten Tomatoes', of: 'critics', value: d.ratings.rt && d.ratings.rt + '%', of10: +(d.ratings.rt ?? 0) / 10, href: d.rt ? `https://www.rottentomatoes.com/${d.rt}${t.season && d.rt.startsWith('tv/') ? `/s${String(t.season).padStart(2, '0')}` : ''}` : `https://www.rottentomatoes.com/search?search=${q}` },
-		{ name: 'Metacritic', of: 'of 100', value: d.ratings.mc, of10: +(d.ratings.mc ?? 0) / 10, href: d.mc ? `https://www.metacritic.com/${d.mc}${d.mc.startsWith('tv/') ? `/season-${t.season ?? 1}` : ''}/` : `https://www.metacritic.com/search/${q}/` }
+		{ name: 'IMDb', logo: 'imdb', of: t.season ? 'whole series' : 'of 10', value: d.ratings.imdb, of10: +(d.ratings.imdb ?? 0), href: d.imdb ? `https://www.imdb.com/title/${d.imdb}/` : `https://www.imdb.com/find/?q=${q}` },
+		{ name: 'Rotten Tomatoes', logo: +(d.ratings.rt ?? 0) >= 60 ? 'rt-fresh' : 'rt-rotten', of: 'critics', value: d.ratings.rt && d.ratings.rt + '%', of10: +(d.ratings.rt ?? 0) / 10, href: d.rt ? `https://www.rottentomatoes.com/${d.rt}${t.season && d.rt.startsWith('tv/') ? `/s${String(t.season).padStart(2, '0')}` : ''}` : `https://www.rottentomatoes.com/search?search=${q}` },
+		{ name: 'Metacritic', logo: 'metacritic', of: 'of 100', value: d.ratings.mc, of10: +(d.ratings.mc ?? 0) / 10, href: d.mc ? `https://www.metacritic.com/${d.mc}${d.mc.startsWith('tv/') ? `/season-${t.season ?? 1}` : ''}/` : `https://www.metacritic.com/search/${q}/` }
 	].filter((s) => s.value));
 	const crowd = $derived(scores.length ? scores.reduce((n, s) => n + s.of10, 0) / scores.length : 0);
-	const verdict = $derived(!mine || !crowd ? '' : Math.abs(mine - crowd) < 1 ? 'You agree with everyone else' : `You liked it ${mine > crowd ? 'more' : 'less'} than most`);
+	const verdict = $derived(!mine || !crowd ? '' : Math.abs(mine * (10 / MOST) - crowd) < 1 ? 'You agree with everyone else' : `You liked it ${mine * (10 / MOST) > crowd ? 'more' : 'less'} than most`);
 
 	/* Name and universe stay in sight once the heading has scrolled away */
 	let past = $state(false), heading = $state<HTMLElement>();
@@ -67,19 +69,20 @@
 		setTimeout(() => (shared = ''), 1800);
 	}
 	function key(e: KeyboardEvent) {
-		if (e.ctrlKey || e.metaKey || e.altKey || document.querySelector('dialog[open]') || (e.target as Element).closest?.('.stars')) return;
+		if (e.ctrlKey || e.metaKey || e.altKey || document.querySelector('dialog[open]') || (e.target as Element).closest?.('.stones')) return;
 		if (e.key === 'Escape') back(); else if (e.key === 'ArrowLeft' && prev) goto(`/${prev.id}`, { replace: true }); else if (e.key === 'ArrowRight' && next) goto(`/${next.id}`, { replace: true });
 	}
-	const about = $derived(d.overview.length > 155 ? d.overview.slice(0, 152).replace(/\s+\S*$/, '') + '\u2026' : d.overview || `${t.label} in the Marvel timeline.`);
+	const place = $derived(`${placeOf(t)} ${d.overview}`.trim()), about = $derived(place.length > 160 ? place.slice(0, 158).replace(/\s+\S*$/, '') + '\u2026' : place);
 </script>
 
 <svelte:window onkeydown={key} />
 <svelte:head>
-	<title>{t.label} | MCU Timeline</title>
+	<title>When to watch {t.label} | MCU Timeline</title>
 	<meta name="description" content={about} />
 	<meta property="og:title" content={t.label} />
 	<meta property="og:description" content={about} />
 	<meta property="og:image" content="{page.url.origin}{t.still ? `/img/og/${t.id}.jpg` : '/og.jpg'}" />
+	{@html work(page.url.origin, t, d)}
 </svelte:head>
 
 {#snippet face(c: Actor)}
@@ -94,7 +97,7 @@
 		<div class="shot">{#if e.still}<img src="/img/ep/{e.still}.avif" alt="" width="300" height="169" loading="lazy" decoding="async" />{/if}<b>{e.number}</b></div>
 		<div class="et">
 			<h3>{e.title}</h3>
-			<p class="em">{#if e.rating}<a href="https://www.imdb.com/title/{e.imdb}/" target="_blank" rel="noopener" aria-label="IMDb {e.rating}">{e.rating}</a>{/if}<span>{[e.min && `${e.min} min`, day(e.date)].filter(Boolean).join(', ')}</span></p>
+			<p class="em">{#if e.rating}<a href="https://www.imdb.com/title/{e.imdb}/" target="_blank" rel="noopener" aria-label="IMDb {e.rating}"><img src="/img/by/imdb.svg" alt="" width="32" height="16" loading="lazy" />{e.rating}</a>{/if}<span>{[e.min && `${e.min} min`, day(e.date)].filter(Boolean).join(', ')}</span></p>
 			{#if e.about && !hide(e)}<p class="ea">{e.about}</p>{/if}
 		</div>
 		{#if !later}<button class="tk" aria-pressed={seen} aria-label="Episode {e.number}, {e.title}, watched" onclick={() => progress.set([k], !seen)}><Check /></button>{/if}
@@ -114,7 +117,7 @@
 				</header>
 				<div class="does">
 					{#if d.trailer}<a href="https://www.youtube.com/watch?v={d.trailer}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.500v13l10.500-6.500z" /></svg>Trailer</a>{/if}
-					{#if view.ready && !soon}{#each services.slice(0, 3) as [n, p] (n)}<a href={watchLink(n)} target="_blank" rel="noopener"><img src="/img/on/{file(p)}.webp" alt="" width="28" height="28" />{n.replace('Disney Plus', 'Disney+').replace(/ Store$/, '')}</a>{/each}{/if}
+					{#if view.ready && !soon}{#each services.slice(0, 3) as [n, p] (n)}<a href={watchLink(n)} target="_blank" rel="noopener"><img src="/img/on/{file(p)}.webp" alt="" width="34" height="34" />{n.replace('Disney Plus', 'Disney+').replace(/ Store$/, '')}</a>{/each}{/if}
 					{#if !soon && !on}<button aria-pressed={!!progress.skipped[t.id]} onclick={() => skip(t)}>{progress.skipped[t.id] ? 'Skipped' : 'Skip'}</button>{/if}
 				</div>
 				{#if d.tagline}<p class="tag">{d.tagline}</p>{/if}
@@ -134,8 +137,8 @@
 				{#if !soon || scores.length}
 					<section class="rate" id="rate">
 						<h2>Ratings</h2>
-						{#if scores.length}<ul class="scores">{#each scores as s (s.name)}<li><a href={s.href} target="_blank" rel="noopener"><b>{s.value}</b><span>{s.name}</span><small>{s.of}</small></a></li>{/each}</ul>{/if}
-						{#if !soon}<Stars value={mine} note={verdict} onrate={(n) => progress.rate(t.id, n)} />{/if}
+						{#if scores.length}<ul class="scores">{#each scores as s (s.name)}<li><a href={s.href} target="_blank" rel="noopener"><img src="/img/by/{s.logo}.svg" alt="" width={s.logo === 'imdb' ? 56 : 28} height="28" /><b>{s.value}</b><span>{s.name}</span><small>{s.of}</small></a></li>{/each}</ul>{/if}
+						{#if !soon}<Stones value={mine} note={verdict} onrate={(n) => progress.rate(t.id, n)} />{/if}
 					</section>
 				{/if}
 
