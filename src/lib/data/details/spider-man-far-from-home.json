@@ -12,7 +12,7 @@
  "cast": [
   {
    "name": "Tom Holland",
-   "role": "Peter Parker / Spider-Man",
+   "role": "Peter Parker",
    "pic": "5OK84Wn1bIEIThFKcVoaN087mLj",
    "who": "spider-man",
    "hero": "spider-man"
@@ -86,6 +86,12 @@
    "role": "Maria Hill",
    "pic": "klOl0L9mSV74DRgVRgaY7pUnVXm",
    "who": "maria-hill"
+  },
+  {
+   "name": "J.K. Simmons",
+   "role": "J. Jonah Jameson",
+   "pic": "ScmKoJ9eiSUOthAt1PDNLi8Fkw",
+   "who": "j-jonah-jameson"
   }
  ],
  "by": [
@@ -110,6 +116,16 @@
     "Disney Plus",
     "Apple TV Amazon Channel"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videobuster"
+   ],
    "link": "https://www.themoviedb.org/movie/429617-spider-man-far-from-home/watch?locale=DE"
   },
   "US": {
@@ -118,6 +134,14 @@
     "fuboTV",
     "YouTube TV",
     "FXNow"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home",
+    "Plex"
    ],
    "link": "https://www.themoviedb.org/movie/429617-spider-man-far-from-home/watch?locale=US"
   }

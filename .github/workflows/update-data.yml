@@ -2,15 +2,14 @@ name: Update data
 
 on:
   schedule:
-    - cron: '0 3 * * *' # ratings, every day
-    - cron: '30 3 * * 1' # everything, every Monday
+    - cron: '0 3 * * *' # everything, every day
   workflow_dispatch:
     inputs:
       target:
         description: What to update
         default: all
         type: choice
-        options: [ratings, data, all]
+        options: [all, data, ratings, trailers, cast]
 
 permissions:
   contents: write
@@ -29,13 +28,18 @@ jobs:
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
           OMDB_API_KEY: ${{ secrets.OMDB_API_KEY }}
-          TARGET: ${{ inputs.target || (github.event.schedule == '30 3 * * 1' && 'all' || 'ratings') }}
-        run: node scripts/update.ts $([ "$TARGET" = all ] && echo data ratings || echo "$TARGET")
+          TARGET: ${{ inputs.target || 'all' }}
+        run: |
+          set -o pipefail
+          node scripts/update.ts $([ "$TARGET" = all ] && echo data ratings || echo "$TARGET") | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: New episode pictures and faces
+        run: |
+          if [ -d .cache/tmdb ]; then python3 -m pip install --quiet --break-system-packages 'pillow>=11.3' && python3 scripts/people.py; fi
       - name: Only publish data that passes the tests
         run: npm test
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/lib/data static/img/on
+          git add src/lib/data static/img/on static/img/ep static/img/face
           git diff --cached --quiet || { git commit -m "chore(data): automated data refresh"; git pull --rebase; git push; }

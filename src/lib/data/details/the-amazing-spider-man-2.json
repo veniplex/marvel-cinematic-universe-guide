@@ -12,7 +12,7 @@
   {
    "name": "Andrew Garfield",
    "role": "Spider-Man / Peter Parker",
-   "pic": "beO5YvbTjrr5yy8hW26KVDMSr35",
+   "pic": "5ydZ6TluPtxlz5G8nlWMB7SGmow",
    "who": "spider-man",
    "hero": "spider-man"
   },
@@ -69,11 +69,6 @@
    "pic": "gmeUY7FR0bFLdu7Ma5kvpH3Gt6B"
   },
   {
-   "name": "Louis Cancelmi",
-   "role": "Man in Black Suit",
-   "pic": "4MUGuoK0WbLsTt3sg2CD4OsLynZ"
-  },
-  {
    "name": "Max Charles",
    "role": "Young Peter Parker",
    "pic": "wVnQgfJ1M7gfJhRSFrAfKZwxNip",
@@ -95,7 +90,7 @@
   "Adventure",
   "Science Fiction"
  ],
- "trailer": "DlM2CWNTQ84",
+ "trailer": "nbp3Ra3Yp74",
  "age": {
   "DE": "12",
   "US": "PG-13"
@@ -107,6 +102,16 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videobuster"
+   ],
    "link": "https://www.themoviedb.org/movie/102382-the-amazing-spider-man-2/watch?locale=DE"
   },
   "US": {
@@ -115,6 +120,16 @@
     "fuboTV",
     "YouTube TV",
     "FXNow"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home",
+    "FlixFling",
+    "Spectrum On Demand",
+    "Plex"
    ],
    "link": "https://www.themoviedb.org/movie/102382-the-amazing-spider-man-2/watch?locale=US"
   }

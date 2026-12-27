@@ -72,6 +72,13 @@
    "hero": "groot"
   },
   {
+   "name": "Bradley Cooper",
+   "role": "Rocket",
+   "pic": "vRjKkbaH5ZARDnflEyVLY966J5I",
+   "who": "rocket",
+   "hero": "rocket"
+  },
+  {
    "name": "Jeffrey Wright",
    "role": "The Watcher",
    "pic": "yGcuHGW4glqRpOPxgiCvjcren7F"
@@ -80,13 +87,6 @@
    "name": "Dee Bradley Baker",
    "role": "Terma Baby Bird",
    "pic": "9oFnToDZWp0I484s7Ua1EzNQQ2m"
-  },
-  {
-   "name": "Bradley Cooper",
-   "role": "Rocket",
-   "pic": "vRjKkbaH5ZARDnflEyVLY966J5I",
-   "who": "rocket",
-   "hero": "rocket"
   }
  ],
  "tagline": "A hero of few words returns.",

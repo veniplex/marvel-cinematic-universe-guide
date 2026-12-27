@@ -122,14 +122,14 @@
  ],
  "cast": [
   {
-   "name": "Aubrey Joseph",
-   "role": "Tyrone Johnson / Cloak",
-   "pic": "cUdkKvjf9JzgRKvA4snH2sdTbhP"
-  },
-  {
    "name": "Olivia Holt",
    "role": "Tandy Bowen / Dagger",
    "pic": "gOYenPpic8MJnfzszGyUWgsYHSC"
+  },
+  {
+   "name": "Aubrey Joseph",
+   "role": "Tyrone Johnson / Cloak",
+   "pic": "cUdkKvjf9JzgRKvA4snH2sdTbhP"
   },
   {
    "name": "Gloria Reuben",
@@ -140,11 +140,6 @@
    "name": "Andrea Roth",
    "role": "Melissa Bowen",
    "pic": "xkxB0LETefC9t91sgNhw5xfJTvA"
-  },
-  {
-   "name": "J.D. Evermore",
-   "role": "Detective Connors",
-   "pic": "bTLrDTIj9DNnYP8afZXPTo31CJA"
   },
   {
    "name": "Miles Mussenden",
@@ -165,6 +160,11 @@
    "name": "Jaime Zevallos",
    "role": "Father Delgado",
    "pic": "BAbo8u4hvNA6jRSWu78r6kBhp8"
+  },
+  {
+   "name": "J.D. Evermore",
+   "role": "Detective Connors",
+   "pic": "bTLrDTIj9DNnYP8afZXPTo31CJA"
   },
   {
    "name": "Noëlle Renée Bercy",
@@ -209,6 +209,14 @@
   "DE": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "MagentaTV",
+    "maxdome Store",
+    "Videoload",
+    "Freenet meinVOD"
    ],
    "link": "https://www.themoviedb.org/tv/66190-marvel-s-cloak-dagger/watch?locale=DE"
   },

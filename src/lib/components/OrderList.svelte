@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Preview from './Preview.svelte';
 	import { page } from '$app/state';
 	import { getContext } from 'svelte';
 	import Legal from './Legal.svelte';
@@ -24,14 +25,14 @@
 <svelte:head>
 	<title>{name} | MCU Timeline</title>
 	<meta name="description" content={about} />
-	<meta property="og:title" content={name} /><meta property="og:description" content={about} /><meta property="og:image" content="{page.url.origin}/og.jpg" />
 	{@html orderList(page.url.origin, order, name, path)}
 </svelte:head>
+<Preview title={name} {about} />
 <main id="paper">
 	<nav class="top"><a href="/" onclick={(e) => { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); back(); }}><i></i>Timeline</a></nav>
 	<nav class="seg" aria-label="Order"><a href="/chronological-order" data-sveltekit-replacestate aria-current={story ? 'page' : undefined}>Story</a><a href="/release-order" data-sveltekit-replacestate aria-current={story ? undefined : 'page'}>Release</a></nav>
 	<article class="orders"><h1>{name}</h1><p class="lead">{about}</p>
 		{#each parts as p (p.key)}<h2>{p.name}</h2><ol start={p.from}>{#each p.list as t (t.id)}<li><a href="/{t.id}">{t.label}</a><small>{t.facts}</small></li>{/each}</ol>{/each}
 	</article>
-	<Legal />
+	<Legal slim />
 </main>

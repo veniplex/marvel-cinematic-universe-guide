@@ -51,7 +51,7 @@
   "Comedy",
   "Fantasy"
  ],
- "trailer": "XlJuWdLpdNw",
+ "trailer": "Ja5ngzBOziQ",
  "age": {
   "DE": "12",
   "US": "PG-13"
@@ -66,6 +66,9 @@
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video"
    ],
    "link": "https://www.themoviedb.org/movie/253980-marvel-one-shot-all-hail-the-king/watch?locale=US"
   }

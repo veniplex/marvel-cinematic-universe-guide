@@ -116,42 +116,42 @@
   },
   {
    "name": "Hayley Atwell",
-   "role": "Peggy Carter / Captain Carter / Peggy Carter",
+   "role": "Peggy Carter / Captain Carter",
    "pic": "nFgUcsA4j2NnMRLLtOLPahSXtPo",
    "who": "peggy-carter",
    "hero": "peggy-carter"
   },
   {
    "name": "Josh Keaton",
-   "role": "Steve Rogers / Captain America / Steve Rogers / The Hydra Stomper",
+   "role": "Steve Rogers / Captain America",
    "pic": "9ss2EXbN0VarF1tM2Qotwxy6fJs",
    "who": "captain-america",
    "hero": "captain-america"
   },
   {
    "name": "Sebastian Stan",
-   "role": "Bucky Barnes / Bucky Barnes / The Winter Soldier",
+   "role": "Bucky Barnes",
    "pic": "v20RLWst39klatsqUgSrwHxhwee",
    "who": "bucky-barnes",
    "hero": "bucky-barnes"
   },
   {
    "name": "Benedict Cumberbatch",
-   "role": "Doctor Strange / Strange Supreme / Demon Strange",
+   "role": "Doctor Strange / Strange Supreme",
    "pic": "wz3MRiMmoz6b5X3oSzMRC9nLxY1",
    "who": "doctor-strange",
    "hero": "doctor-strange"
   },
   {
    "name": "Lake Bell",
-   "role": "Natasha Romanoff / Black Widow / Natasha Romanoff",
+   "role": "Natasha Romanoff / Black Widow",
    "pic": "sITVdq39jtR1l3VohWYDyxorx1v",
    "who": "black-widow",
    "hero": "black-widow"
   },
   {
    "name": "Mick Wingert",
-   "role": "Tony Stark / Iron Man / Tony Stark",
+   "role": "Tony Stark",
    "pic": "2Apga68BihekhCSPHNk5pXqC5Gq",
    "who": "iron-man",
    "hero": "iron-man"
@@ -164,18 +164,8 @@
    "hero": "thor"
   },
   {
-   "name": "Taika Waititi",
-   "role": "Korg",
-   "pic": "ww6L2ksfJNMbuiIdDuvVKndUHsv"
-  },
-  {
-   "name": "Clancy Brown",
-   "role": "Surtur",
-   "pic": "1JeBRNG7VS7r64V9lOvej9bZXW5"
-  },
-  {
    "name": "Mark Ruffalo",
-   "role": "Bruce Banner / Hulk / Bruce Banner",
+   "role": "Bruce Banner / Hulk",
    "pic": "iYzEb3Aaz294F9QwXjqwNfXjLiG",
    "who": "hulk",
    "hero": "hulk"
@@ -188,14 +178,99 @@
    "hero": "nick-fury"
   },
   {
-   "name": "Elizabeth Olsen",
-   "role": "Wanda-Merlin",
-   "pic": "vXz0E5lQKZS1RnlmcHSGbdR0CzG"
+   "name": "Jon Favreau",
+   "role": "Happy Hogan / Happy 'The Freak' Hogan",
+   "pic": "8MtRRnEHaBSw8Ztdl8saXiw1egP",
+   "who": "happy-hogan",
+   "hero": "happy-hogan"
   },
   {
-   "name": "Devery Jacobs",
-   "role": "Kahhori",
-   "pic": "74QH7KCW6ZI2ekIYYCV4NyGet4X"
+   "name": "Josh Brolin",
+   "role": "Thanos",
+   "pic": "7QpneI3HoZCCDVPyWx3p3t7yeo7",
+   "who": "thanos",
+   "hero": "thanos"
+  },
+  {
+   "name": "Paul Rudd",
+   "role": "Scott Lang",
+   "pic": "6jtwNOLKy0LdsRAKwZqgYMAfd5n",
+   "who": "ant-man",
+   "hero": "ant-man"
+  },
+  {
+   "name": "Cobie Smulders",
+   "role": "Maria Hill",
+   "pic": "klOl0L9mSV74DRgVRgaY7pUnVXm",
+   "who": "maria-hill"
+  },
+  {
+   "name": "Karen Gillan",
+   "role": "Nebula",
+   "pic": "qYx8CflXVq48nGKX1IJsDrAj0sT",
+   "who": "nebula",
+   "hero": "nebula"
+  },
+  {
+   "name": "Jeremy Renner",
+   "role": "Clint Barton / Hawkeye",
+   "pic": "yB84D1neTYXfWBaV0QOE9RF2VCu",
+   "who": "hawkeye",
+   "hero": "hawkeye"
+  },
+  {
+   "name": "Tom Hiddleston",
+   "role": "Loki",
+   "pic": "mclHxMm8aPlCPKptP67257F5GPo",
+   "who": "loki",
+   "hero": "loki"
+  },
+  {
+   "name": "Cynthia Kaye McWilliams",
+   "role": "Gamora",
+   "pic": "cHc9xD68PKvE20dJERcuK2Et2z3",
+   "who": "gamora",
+   "hero": "gamora"
+  },
+  {
+   "name": "Fred Tatasciore",
+   "role": "Groot",
+   "pic": "8YCIAGSWcxeTmPfOWMtVjLSwGOH",
+   "who": "groot",
+   "hero": "groot"
+  },
+  {
+   "name": "John Slattery",
+   "role": "Howard Stark",
+   "pic": "tm7g84OWD5gQRoyfG4hduBphP1j",
+   "who": "howard-stark"
+  },
+  {
+   "name": "Madeleine McGraw",
+   "role": "Hope van Dyne",
+   "pic": "6pCrbeTe4evCfn08sOeukWs6xg9",
+   "who": "wasp",
+   "hero": "wasp"
+  },
+  {
+   "name": "Mace Montgomery Miskel",
+   "role": "Peter Quill",
+   "who": "star-lord",
+   "hero": "star-lord"
+  },
+  {
+   "name": "Tessa Thompson",
+   "role": "Valkyrie",
+   "pic": "19ze60jXlb2j7dXc2UpA3MujXA8",
+   "who": "valkyrie",
+   "hero": "valkyrie"
+  },
+  {
+   "name": "Michael Rooker",
+   "role": "Yondu Udonta",
+   "pic": "ngOuHNIAGrKyY1O7F0f9C5Q9ONg",
+   "who": "yondu",
+   "hero": "yondu"
   }
  ],
  "tagline": "One question changes everything.",
@@ -213,8 +288,7 @@
  "where": {
   "DE": {
    "on": [
-    "Disney Plus",
-    "NFL Game Pass Amazon Channel"
+    "Disney Plus"
    ],
    "link": "https://www.themoviedb.org/tv/91363-what-if/watch?locale=DE"
   },

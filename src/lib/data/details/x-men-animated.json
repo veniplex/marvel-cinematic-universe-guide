@@ -796,7 +796,7 @@
    "about": "Fabian Cortez helps Apocalypse escape from the astral plane.",
    "still": "2UEVXOpSG5hE9ESD9MKoNOlhUD7",
    "imdb": "tt0751317",
-   "rating": "6.8"
+   "rating": "6.9"
   },
   {
    "season": 5,
@@ -845,51 +845,11 @@
  ],
  "cast": [
   {
-   "name": "Tony Daniels",
-   "role": "Gambit",
-   "pic": "4gfMyePGYM1D4AuoMPPd7zbKbhE",
-   "who": "gambit"
-  },
-  {
-   "name": "Cedric Smith",
-   "role": "Professor X",
-   "pic": "wW6TtXWBChAD4ANSxVV8r6g8aw5",
-   "who": "professor-x",
-   "hero": "professor-x"
-  },
-  {
    "name": "Norm Spencer",
    "role": "Cyclops",
    "pic": "2UgkhRFpZtGhEdbCkkeBfuwujTk",
    "who": "cyclops",
    "hero": "cyclops"
-  },
-  {
-   "name": "Catherine Disher",
-   "role": "Jean Grey",
-   "pic": "4KQR1ke8UdW4y0HMUCARIAG4Dwk",
-   "who": "jean-grey",
-   "hero": "jean-grey"
-  },
-  {
-   "name": "Alison Sealy-Smith",
-   "role": "Storm",
-   "pic": "w4TSJBggA4c1YnXenKIOHYwuLla",
-   "who": "storm",
-   "hero": "storm"
-  },
-  {
-   "name": "Lenore Zann",
-   "role": "Rogue",
-   "pic": "qOuxxt2zybggVDl1NiQloVIVFNU",
-   "who": "rogue",
-   "hero": "rogue"
-  },
-  {
-   "name": "Chris Potter",
-   "role": "Gambit",
-   "pic": "buOqRGFZH26b3E9UnxFBphRg9ON",
-   "who": "gambit"
   },
   {
    "name": "Cal Dodd",
@@ -899,9 +859,11 @@
    "hero": "wolverine"
   },
   {
-   "name": "Alyson Court",
-   "role": "Jubilee",
-   "pic": "kPeTYEV6vyyAJEsUlomVpiLcd6v"
+   "name": "Lenore Zann",
+   "role": "Rogue",
+   "pic": "qOuxxt2zybggVDl1NiQloVIVFNU",
+   "who": "rogue",
+   "hero": "rogue"
   },
   {
    "name": "George Buza",
@@ -911,25 +873,66 @@
    "hero": "beast"
   },
   {
-   "name": "Iona Morris",
+   "name": "Alyson Court",
+   "role": "Jubilee",
+   "pic": "kPeTYEV6vyyAJEsUlomVpiLcd6v"
+  },
+  {
+   "name": "Catherine Disher",
+   "role": "Jean Grey",
+   "pic": "4KQR1ke8UdW4y0HMUCARIAG4Dwk",
+   "who": "jean-grey",
+   "hero": "jean-grey"
+  },
+  {
+   "name": "Cedric Smith",
+   "role": "Professor X",
+   "pic": "wW6TtXWBChAD4ANSxVV8r6g8aw5",
+   "who": "professor-x",
+   "hero": "professor-x"
+  },
+  {
+   "name": "Alison Sealy-Smith",
    "role": "Storm",
-   "pic": "4Ij1bKHykl7w61Vqnygz17djyPp",
+   "pic": "w4TSJBggA4c1YnXenKIOHYwuLla",
    "who": "storm",
    "hero": "storm"
   },
   {
-   "name": "Don Francks",
-   "role": "Sabretooth",
-   "pic": "q1bvy838NZCLDxWLpwhJYC5FsDA"
+   "name": "Chris Potter",
+   "role": "Gambit",
+   "pic": "buOqRGFZH26b3E9UnxFBphRg9ON",
+   "who": "gambit"
   },
   {
-   "name": "Barry Flatman",
-   "role": "Henry Gyrich",
-   "pic": "jFilSZK7Th9qTQFQ3ZToU53ieAY"
+   "name": "David Hemblen",
+   "role": "Magneto",
+   "pic": "J4P6glhqi6wAVODKkuhiZm2dzM",
+   "who": "magneto",
+   "hero": "magneto"
+  },
+  {
+   "name": "Jennifer Dale",
+   "role": "Mystique",
+   "pic": "adl9ZaLienQe8c9jMuYgPuNpOR3",
+   "who": "mystique",
+   "hero": "mystique"
+  },
+  {
+   "name": "Adrian Hough",
+   "role": "Nightcrawler",
+   "pic": "58REQAaSAbiAnCptqrhx6bDhTQc",
+   "who": "nightcrawler",
+   "hero": "nightcrawler"
+  },
+  {
+   "name": "Lawrence Bayne",
+   "role": "Erik the Red / Cable",
+   "pic": "mfb2WumVLTAHFE0FVvKWvEjgmV5"
   },
   {
    "name": "Stephen Ouimette",
-   "role": "Cameron Hodge / Archangel",
+   "role": "Archangel / Cameron Hodge",
    "pic": "kk7rbjYnNNgLN1f853vRepd3GcA"
   }
  ],
@@ -956,6 +959,12 @@
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/tv/4574-x-men/watch?locale=US"
   }

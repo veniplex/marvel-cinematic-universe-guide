@@ -112,19 +112,30 @@
    "pic": "6CInTvBeLwXLx2id9TgaULaVEO4"
   },
   {
+   "name": "Chad Michael Murray",
+   "role": "Jack Thompson",
+   "pic": "jIkzUQUVLkgn3HFMFRJBDAD0OLj"
+  },
+  {
    "name": "Enver Gjokaj",
    "role": "Daniel Sousa",
    "pic": "gL6ddPdRVTwaNGIGGz1EC6UeHqj"
   },
   {
+   "name": "Dominic Cooper",
+   "role": "Howard Stark",
+   "pic": "wFPdARerxpaAaHucYGTSNqViWpn",
+   "who": "howard-stark"
+  },
+  {
+   "name": "Shea Whigham",
+   "role": "Roger Dooley",
+   "pic": "d3caK3l4UfbnzOxv95wLoFLZzMO"
+  },
+  {
    "name": "Kyle Bornheimer",
    "role": "Ray Krzeminski",
    "pic": "79KUwXqB2FdKqxsAMppkJ8Aa78e"
-  },
-  {
-   "name": "Chad Michael Murray",
-   "role": "Jack Thompson",
-   "pic": "jIkzUQUVLkgn3HFMFRJBDAD0OLj"
   },
   {
    "name": "Lyndsy Fonseca",
@@ -157,20 +168,9 @@
    "pic": "l4aw6O7mSrsWOdpJZFnaUVKx8f9"
   },
   {
-   "name": "Dominic Cooper",
-   "role": "Howard Stark",
-   "pic": "wFPdARerxpaAaHucYGTSNqViWpn",
-   "who": "howard-stark"
-  },
-  {
    "name": "James Urbaniak",
    "role": "Miles Van Ert",
    "pic": "7KUK2x6OI5XdPX5xrYAo9hxL49Z"
-  },
-  {
-   "name": "James Frain",
-   "role": "Leet Brannis",
-   "pic": "1KnxsxRbVZkh5bdY3gA8v4YKhKR"
   }
  ],
  "by": [
@@ -192,11 +192,25 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "MagentaTV",
+    "maxdome Store",
+    "Videoload",
+    "Freenet meinVOD"
+   ],
    "link": "https://www.themoviedb.org/tv/61550-marvel-s-agent-carter/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/tv/61550-marvel-s-agent-carter/watch?locale=US"
   }

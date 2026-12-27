@@ -152,9 +152,14 @@
    "pic": "7K8jgfSKFRiflHxySb1OaycRfve"
   },
   {
-   "name": "Brigid Brannagh",
-   "role": "Stacey Yorkes",
-   "pic": "p7FD0q7Uvio1CK5eirJbDDmMNqX"
+   "name": "Angel Parker",
+   "role": "Catherine Wilder",
+   "pic": "bbdo6p0rPHQQOp867Uel3Gwfrin"
+  },
+  {
+   "name": "Ryan Sands",
+   "role": "Geoffrey Wilder",
+   "pic": "4gTsTZbAJ6a2OedzCLmTRHvbZCF"
   },
   {
    "name": "Annie Wersching",
@@ -167,9 +172,24 @@
    "pic": "zWLkC7AodrsZ2jooVMwwBWkAQsB"
   },
   {
+   "name": "Ever Carradine",
+   "role": "Janet Stein",
+   "pic": "pXLhIYVT5bdJF37Drx4138bjX6c"
+  },
+  {
    "name": "James Marsters",
    "role": "Victor Stein",
    "pic": "oJnBB3g2IINnsLSr8B79bJ9ykkx"
+  },
+  {
+   "name": "Brigid Brannagh",
+   "role": "Stacey Yorkes",
+   "pic": "p7FD0q7Uvio1CK5eirJbDDmMNqX"
+  },
+  {
+   "name": "Kevin Weisman",
+   "role": "Dale Yorkes",
+   "pic": "c0YWHu02cHGynufhOM7eNtIQ5ze"
   },
   {
    "name": "Brittany Ishibashi",
@@ -177,19 +197,14 @@
    "pic": "qIBMA7pQi4wnukwbTIn0YgzVMPn"
   },
   {
-   "name": "Ever Carradine",
-   "role": "Janet Stein",
-   "pic": "pXLhIYVT5bdJF37Drx4138bjX6c"
+   "name": "James Yaegashi",
+   "role": "Robert Minoru",
+   "pic": "aeINg1xUlthMoN8ImouqkCkThYi"
   },
   {
-   "name": "Ryan Sands",
-   "role": "Geoffrey Wilder",
-   "pic": "4gTsTZbAJ6a2OedzCLmTRHvbZCF"
-  },
-  {
-   "name": "Angel Parker",
-   "role": "Catherine Wilder",
-   "pic": "bbdo6p0rPHQQOp867Uel3Gwfrin"
+   "name": "Julian McMahon",
+   "role": "Jonah",
+   "pic": "PirhJFimrT5iK0qru4SzlwLW4G"
   }
  ],
  "by": [
@@ -202,7 +217,7 @@
   "Drama",
   "Sci-Fi & Fantasy"
  ],
- "trailer": "jwgUGF_pqMk",
+ "trailer": "y-OJVwUG76k",
  "age": {
   "DE": "12",
   "US": "TV-14"
@@ -223,7 +238,14 @@
   },
   "US": {
    "on": [
+    "The CW",
     "Tubi TV"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/tv/67466-marvel-s-runaways/watch?locale=US"
   }

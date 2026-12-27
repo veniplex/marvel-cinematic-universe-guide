@@ -1,7 +1,9 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { BY_ID, ORDERS, ROWS, TITLES, day, episodeKey, get, isSoon, leadsTo, phaseTitles, search, type Details } from '../src/lib/titles.ts';
+import { BY_ID, CHARACTERS, ORDERS, ROWS, TITLES, day, episodeKey, get, isSoon, leadsTo, phaseTitles, search, typeLabel, worldLabel, type Details } from '../src/lib/titles.ts';
 import { guessRegion } from '../src/lib/region.ts';
+import { scoreOf } from '../src/lib/score.ts';
+import { TEAMS } from '../src/lib/teams.ts';
 import { ARCS, SHORTS, EVENTS } from '../src/lib/universes.ts';
 
 const details = (id: string) => JSON.parse(readFileSync(`src/lib/data/details/${id}.json`, 'utf8')) as Details;
@@ -13,16 +15,25 @@ describe('titles', () => {
 	});
 	it('have pictures and details, and their episodes match the ticks', () => {
 		for (const t of TITLES) {
-			if (t.still) expect(existsSync(`static/img/still/${t.id}-1280.avif`), t.id).toBe(true);
-			if (t.id !== 'the-daily-bugle') expect(existsSync(`static/img/poster/${t.id}-600.avif`), t.id).toBe(true);
+			if (t.still) expect(existsSync(`static/img/still/${t.id}-1280.avif`), t.id).toBe(true); expect(existsSync(`static/img/og/${t.id}.jpg`), `share picture of ${t.id}`).toBe(true);
+			expect(existsSync(`static/img/poster/${t.id}-600.avif`), t.id).toBe(true);
 			const eps = details(t.id).episodes; if (t.seasons) expect(eps.map((e) => episodeKey(t, e.season, e.number)).sort(), t.id).toEqual([...t.units].sort());
 		}
+	});
+	it('show faces and episode pictures that are there, and nobody from behind the camera', () => {
+		for (const t of TITLES) { const d = details(t.id); for (const c of d.cast ?? []) { if (c.pic) expect(existsSync(`static/img/face/${c.pic}.avif`), `${c.name} in ${t.id}`).toBe(true); expect(c.role, t.id).not.toMatch(/archive|stand-in|puppet|uncredited|double$/i); } for (const x of d.episodes) if (x.still) expect(existsSync(`static/img/ep/${x.still}.avif`), `${t.id} ${x.season}x${x.number}`).toBe(true); }
 	});
 	it('use the watch keys of mcu.guide', () => { expect(get('iron-man').units).toEqual(['iron-man']); expect(get('daredevil-s1').units[0]).toBe('ep:61889:1:1'); });
 	it('never share a watch key', () => { const all = TITLES.flatMap((t) => t.units); expect(new Set(all).size).toBe(all.length); });
 });
 describe('lengths and characters', () => {
 	it('series are as long as their episodes together', () => { for (const t of TITLES) { if (t.seasons && !isSoon(t)) { expect(t.mins, t.id).toHaveLength(t.units.length); expect(t.mins!.reduce((a, b) => a + b), t.id).toBe(t.min); } else if (!isSoon(t)) expect(t.min, t.id).toBeGreaterThan(0); } });
+	it('every character belongs to one team', () => { expect(TEAMS.flatMap((t) => t.ids).sort()).toEqual(CHARACTERS.map((c) => c.id).sort()); });
+	it('every character has a round picture to choose', () => { for (const c of CHARACTERS) expect(existsSync(`static/img/me/${c.id}.avif`), c.id).toBe(true); });
+	it('supporting cast of a series is there, however short the part', () => {
+		const roles = (id: string) => details(id).cast!.map((c) => c.role).join();
+		for (const [t, r] of [['eyes-of-wakanda', 'Noni'], ['hawkeye', 'Yelena'], ['luke-cage-s1', 'Cottonmouth'], ['loki-s1', 'Sylvie'], ['loki-s1', 'He Who Remains'], ['wandavision', 'Agatha Harkness'], ['she-hulk', 'Daredevil'], ['x-men-animated', 'Magneto']]) expect(roles(t), t).toContain(r);
+	});
 	it('characters stand in the titles they appear in, namesakes do not', () => {
 		const has = (t: string, c: string) => get(t).characters.includes(c);
 		for (const [t, c] of [['x-men', 'professor-x'], ['logan', 'professor-x'], ['black-widow', 'red-guardian'], ['iron-man', 'happy-hogan'], ['echo', 'daredevil'], ['iron-man-3', 'hulk'], ['the-avengers', 'thanos']]) expect(has(t, c), `${c} in ${t}`).toBe(true);
@@ -63,5 +74,16 @@ describe('search', () => {
 	const first = (q: string) => search(q, 'story')[0]?.id;
 	it('finds titles the way people type them', () => {
 		expect(first('iron man')).toBe('iron-man'); expect(first('spiderman')).toMatch(/spider-man/); expect(first('x2')).toBe('x-men-2'); expect(first('loki s2')).toBe('loki-s2'); expect(first('no way')).toBe('spider-man-no-way-home'); expect(search('phase 4', 'release').length).toBeGreaterThan(10); expect(search('zzz', 'story')).toEqual([]);
+	});
+});
+describe('cards', () => {
+	it('score is the median of the ratings there are', () => {
+		expect(scoreOf({ imdb: '7.9', rt: '94', mc: '79' })).toBe(79); expect(scoreOf({ imdb: '7.0', rt: '66', mc: '66' })).toBe(66);
+		expect(scoreOf({ imdb: '6.6', rt: '86' })).toBe(76); expect(scoreOf({ imdb: '7.3' })).toBe(73); expect(scoreOf({})).toBeUndefined();
+		for (const t of TITLES) { const r = details(t.id).ratings; expect(t.score, t.id).toBe(scoreOf(r)); expect(r.mc, t.id).not.toBe('0'); }
+	});
+	it('name type and universe', () => {
+		expect(['iron-man', 'item-47', 'loki-s2', 'werewolf-by-night', 'team-thor', 'whih-newsfront', 'marvel-zombies-the-winter-soldier'].map((id) => typeLabel(get(id)))).toEqual(['Film', 'One-Shot', 'Series, Season 2', 'Special', 'Short film', 'Web series, Season 1', 'Special']);
+		expect(['logan', 'x-men-97-s1', 'deadpool-and-wolverine'].map((id) => worldLabel(get(id)))).toEqual(['X-Men universe', 'Animated X-Men universe', '2 universes meet']);
 	});
 });

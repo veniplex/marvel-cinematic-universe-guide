@@ -45,7 +45,7 @@
   {
    "name": "Wyatt Russell",
    "role": "John Walker",
-   "pic": "zIldBzXdBWskPZB7x35G2hYEVDo",
+   "pic": "tOodupCDElZitKwOy7NkmQaltDc",
    "who": "john-walker",
    "hero": "john-walker"
   },
@@ -83,7 +83,7 @@
   {
    "name": "Alexa Swinton",
    "role": "Anya",
-   "pic": "udm4LLhC2I4XoeEwz456spZyKLv"
+   "pic": "1PPKZqXddkxu8q6XEHGAddOkdck"
   },
   {
    "name": "Eric Lange",
@@ -100,7 +100,7 @@
   "Science Fiction",
   "Adventure"
  ],
- "trailer": "7rs_HhSA7XY",
+ "trailer": "-sAOWhvheK8",
  "age": {
   "DE": "12",
   "US": "PG-13"
@@ -111,11 +111,28 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload",
+    "Freenet meinVOD"
+   ],
    "link": "https://www.themoviedb.org/movie/986056-thunderbolts/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/986056-thunderbolts/watch?locale=US"
   }

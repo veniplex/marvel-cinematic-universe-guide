@@ -112,7 +112,7 @@
  "cast": [
   {
    "name": "Ross Marquand",
-   "role": "Professor X / Apocalypse / Professor X",
+   "role": "Professor X / Apocalypse",
    "pic": "2CxkVPimin0c2v7fUK3MGjgEnLt",
    "who": "professor-x",
    "hero": "professor-x"
@@ -126,19 +126,14 @@
   },
   {
    "name": "Jennifer Hale",
-   "role": "Jean Grey / Jean Grey / Wolfsbane",
+   "role": "Jean Grey / Wolfsbane",
    "pic": "oNQCrdiSm0mABCcE5YaHwuZQK8X",
    "who": "jean-grey",
    "hero": "jean-grey"
   },
   {
-   "name": "Isaac Robinson-Smith",
-   "role": "Bishop",
-   "pic": "ceNxqevAX7c9uAzl8IthjG3slqy"
-  },
-  {
    "name": "Adrian Hough",
-   "role": "Nightcrawler / Nightcrawler / Strong Guy",
+   "role": "Nightcrawler",
    "pic": "58REQAaSAbiAnCptqrhx6bDhTQc",
    "who": "nightcrawler",
    "hero": "nightcrawler"
@@ -156,6 +151,45 @@
    "pic": "dQ3auD3785T0o5kJK67HmocMQR2",
    "who": "beast",
    "hero": "beast"
+  },
+  {
+   "name": "Alison Sealy-Smith",
+   "role": "Storm",
+   "pic": "w4TSJBggA4c1YnXenKIOHYwuLla",
+   "who": "storm",
+   "hero": "storm"
+  },
+  {
+   "name": "Lenore Zann",
+   "role": "Rogue",
+   "pic": "qOuxxt2zybggVDl1NiQloVIVFNU",
+   "who": "rogue",
+   "hero": "rogue"
+  },
+  {
+   "name": "Matthew Waterson",
+   "role": "Magneto / Eson",
+   "pic": "eqL4KlMVQrL5yZrF1YDXKz5gHIj",
+   "who": "magneto",
+   "hero": "magneto"
+  },
+  {
+   "name": "AJ LoCascio",
+   "role": "Gambit / Bobby LeBeau",
+   "pic": "pHycR75zn1mnGzDTEbxwXj1728P",
+   "who": "gambit"
+  },
+  {
+   "name": "Randall Carpenter",
+   "role": "Mystique",
+   "pic": "gt2AbOrJkVsjxztrOfY0eFotypX",
+   "who": "mystique",
+   "hero": "mystique"
+  },
+  {
+   "name": "Isaac Robinson-Smith",
+   "role": "Bishop",
+   "pic": "ceNxqevAX7c9uAzl8IthjG3slqy"
   },
   {
    "name": "Rachel Kimsey",

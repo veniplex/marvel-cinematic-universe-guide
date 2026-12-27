@@ -87,6 +87,13 @@
    "name": "Miguel Ferrer",
    "role": "Vice President Rodriguez",
    "pic": "n6VZ8OQmozHmnJQRwR55gBH8Tl0"
+  },
+  {
+   "name": "Mark Ruffalo",
+   "role": "Bruce Banner",
+   "pic": "iYzEb3Aaz294F9QwXjqwNfXjLiG",
+   "who": "hulk",
+   "hero": "hulk"
   }
  ],
  "by": [
@@ -112,11 +119,28 @@
     "ProSieben Fun Amazon Channel",
     "Seven Entertainment Amazon Channel"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videobuster",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/68721-iron-man-3/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/68721-iron-man-3/watch?locale=US"
   }

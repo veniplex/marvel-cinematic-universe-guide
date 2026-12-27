@@ -122,6 +122,20 @@
  ],
  "cast": [
   {
+   "name": "Ray Chase",
+   "role": "Cyclops / Weatherman",
+   "pic": "xeJKJnvIwItI90roo7mMUduBbbq",
+   "who": "cyclops",
+   "hero": "cyclops"
+  },
+  {
+   "name": "Jennifer Hale",
+   "role": "Jean Grey / Madelyne",
+   "pic": "oNQCrdiSm0mABCcE5YaHwuZQK8X",
+   "who": "jean-grey",
+   "hero": "jean-grey"
+  },
+  {
    "name": "George Buza",
    "role": "Beast",
    "pic": "dQ3auD3785T0o5kJK67HmocMQR2",
@@ -129,23 +143,9 @@
    "hero": "beast"
   },
   {
-   "name": "Ray Chase",
-   "role": "Cyclops / Cyclops / Russian Judge",
-   "pic": "xeJKJnvIwItI90roo7mMUduBbbq",
-   "who": "cyclops",
-   "hero": "cyclops"
-  },
-  {
    "name": "Holly Chou",
-   "role": "Jubilee / Chinese Judge",
+   "role": "Jubilee",
    "pic": "8sPU4zmJIwHk2qJ63wxOTnEcrS4"
-  },
-  {
-   "name": "Jennifer Hale",
-   "role": "Jean Grey / Madelyne / Jean Grey",
-   "pic": "oNQCrdiSm0mABCcE5YaHwuZQK8X",
-   "who": "jean-grey",
-   "hero": "jean-grey"
   },
   {
    "name": "Cal Dodd",
@@ -163,48 +163,56 @@
   },
   {
    "name": "Matthew Waterson",
-   "role": "Magneto / Magneto / Security Guard",
+   "role": "Magneto / Overeager Journalist",
    "pic": "eqL4KlMVQrL5yZrF1YDXKz5gHIj",
    "who": "magneto",
    "hero": "magneto"
   },
   {
-   "name": "Gui Agustini",
-   "role": "Roberto"
-  },
-  {
    "name": "Alison Sealy-Smith",
-   "role": "Storm / Storm / The Adversary",
+   "role": "Storm / The Adversary",
    "pic": "w4TSJBggA4c1YnXenKIOHYwuLla",
    "who": "storm",
    "hero": "storm"
   },
   {
    "name": "Ross Marquand",
-   "role": "Professor X / Professor X / Demonic Xavier",
+   "role": "Professor X / Demonic Xavier",
    "pic": "2CxkVPimin0c2v7fUK3MGjgEnLt",
    "who": "professor-x",
    "hero": "professor-x"
   },
   {
-   "name": "JP Karliak",
-   "role": "Morph / Mullet / Morph / Weasely Doctor (voice",
-   "pic": "7Rc3n8KmKUaztqfsIpddO1a2ggn"
+   "name": "Gui Agustini",
+   "role": "Roberto"
   },
   {
-   "name": "Catherine Disher",
-   "role": "Val Cooper",
-   "pic": "4KQR1ke8UdW4y0HMUCARIAG4Dwk"
+   "name": "Adrian Hough",
+   "role": "Nightcrawler",
+   "pic": "58REQAaSAbiAnCptqrhx6bDhTQc",
+   "who": "nightcrawler",
+   "hero": "nightcrawler"
   },
   {
-   "name": "Chris Britton",
-   "role": "Mr. Sinister / Mister Sinister",
-   "pic": "aglAvk5ctIPWVWsGHX5T41Cna2V"
+   "name": "Chris Potter",
+   "role": "Cable",
+   "pic": "buOqRGFZH26b3E9UnxFBphRg9ON"
   },
   {
    "name": "Gil Birmingham",
    "role": "Forge",
    "pic": "bWYOwtq0zUgpbEhTyiJHo2TmVju"
+  },
+  {
+   "name": "AJ LoCascio",
+   "role": "Gambit / Male Rioter",
+   "pic": "pHycR75zn1mnGzDTEbxwXj1728P",
+   "who": "gambit"
+  },
+  {
+   "name": "Isaac Robinson-Smith",
+   "role": "Bishop / King T'Chaka",
+   "pic": "ceNxqevAX7c9uAzl8IthjG3slqy"
   }
  ],
  "tagline": "New episodes. New era.",
@@ -213,7 +221,7 @@
   "Action & Adventure",
   "Sci-Fi & Fantasy"
  ],
- "trailer": "mp1Pax-QHlA",
+ "trailer": "pv3Ss8o9gGQ",
  "age": {
   "DE": "12",
   "US": "TV-14"

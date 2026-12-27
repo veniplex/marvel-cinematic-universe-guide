@@ -78,6 +78,13 @@
  ],
  "cast": [
   {
+   "name": "Sebastian Stan",
+   "role": "Bucky Barnes",
+   "pic": "v20RLWst39klatsqUgSrwHxhwee",
+   "who": "bucky-barnes",
+   "hero": "bucky-barnes"
+  },
+  {
    "name": "Anthony Mackie",
    "role": "Sam Wilson / Falcon",
    "pic": "vecvTm7SimizluJkyIwBxeLbvRm",
@@ -85,16 +92,9 @@
    "hero": "sam-wilson"
   },
   {
-   "name": "Sebastian Stan",
-   "role": "Bucky Barnes / Winter Soldier",
-   "pic": "v20RLWst39klatsqUgSrwHxhwee",
-   "who": "bucky-barnes",
-   "hero": "bucky-barnes"
-  },
-  {
    "name": "Wyatt Russell",
    "role": "John Walker",
-   "pic": "zIldBzXdBWskPZB7x35G2hYEVDo",
+   "pic": "tOodupCDElZitKwOy7NkmQaltDc",
    "who": "john-walker",
    "hero": "john-walker"
   },
@@ -102,16 +102,6 @@
    "name": "Erin Kellyman",
    "role": "Karli Morgenthau",
    "pic": "ngTdJIcwZ9YsyvXIR5PUzv9plwV"
-  },
-  {
-   "name": "Daniel Brühl",
-   "role": "Baron Zemo",
-   "pic": "3YlmTfiy5qZXkrdKGjaM1uMjGKP"
-  },
-  {
-   "name": "Emily VanCamp",
-   "role": "Sharon Carter",
-   "pic": "zTl2KVglr7D7jnBLjbqe1BbbJiV"
   },
   {
    "name": "Danny Ramirez",
@@ -124,6 +114,39 @@
    "pic": "w9axk9dSTVpZPnoDH08iClklmF4"
   },
   {
+   "name": "Daniel Brühl",
+   "role": "Baron Zemo",
+   "pic": "3YlmTfiy5qZXkrdKGjaM1uMjGKP"
+  },
+  {
+   "name": "Emily VanCamp",
+   "role": "Sharon Carter",
+   "pic": "zTl2KVglr7D7jnBLjbqe1BbbJiV"
+  },
+  {
+   "name": "Georges St-Pierre",
+   "role": "Georges Batroc",
+   "pic": "1gRSxCOOf9jxJdGtYNi5FPoXS9l"
+  },
+  {
+   "name": "Florence Kasumba",
+   "role": "Ayo",
+   "pic": "v7armAbV6haib0fTl6ZktTUMRmg"
+  },
+  {
+   "name": "Julia Louis-Dreyfus",
+   "role": "Contessa Valentina Allegra de Fontaine",
+   "pic": "iEfHQNrVbVFesDPjdySom9nqsFg",
+   "who": "valentina"
+  },
+  {
+   "name": "Don Cheadle",
+   "role": "James 'Rhodey' Rhodes / War Machine",
+   "pic": "umhTmcVF26qZKEpSfG1ZNpcbs9D",
+   "who": "war-machine",
+   "hero": "war-machine"
+  },
+  {
    "name": "Dani Deetté",
    "role": "Gigi",
    "pic": "dybihBxnoUcEDaryGrD72N8vstl"
@@ -132,26 +155,6 @@
    "name": "Indya Bussey",
    "role": "DeeDee",
    "pic": "eEyaO2ONSPyfodWVM1qHqKGE1wt"
-  },
-  {
-   "name": "Desmond Chiam",
-   "role": "Dovich",
-   "pic": "xoB4mLfJBXatE20Rgm83LzzSXHf"
-  },
-  {
-   "name": "Renes Rivera",
-   "role": "Lennox",
-   "pic": "seVu6tHKi2biPB3mVL9oS3UFgw2"
-  },
-  {
-   "name": "Tyler Dean Flores",
-   "role": "Diego",
-   "pic": "jewJi0MSWhlikln3hx7mKGGYmoW"
-  },
-  {
-   "name": "Clé Bennett",
-   "role": "Lemar Hoskins / Battlestar",
-   "pic": "1q3tnlfS56wuzjBDf9ahhG169aP"
   }
  ],
  "by": [
@@ -163,7 +166,7 @@
   "Sci-Fi & Fantasy",
   "Drama"
  ],
- "trailer": "ojGHE581lsM",
+ "trailer": "IWBsDaFWyTE",
  "age": {
   "DE": "12",
   "US": "TV-14"

@@ -17,6 +17,8 @@
 		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
 		"test": "vitest run",
 		"update:data": "node --env-file-if-exists=.env scripts/update.ts data",
+		"update:cast": "node --env-file-if-exists=.env scripts/update.ts cast && python scripts/people.py",
+		"update:trailers": "node --env-file-if-exists=.env scripts/update.ts trailers",
 		"update:ratings": "node --env-file-if-exists=.env scripts/update.ts ratings",
 		"update": "node --env-file-if-exists=.env scripts/update.ts",
 		"check:links": "node --env-file-if-exists=.env scripts/links.ts",

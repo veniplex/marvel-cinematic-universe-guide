@@ -85,7 +85,7 @@
 {"id":"shang-chi","name":"Shang-Chi and the Legend of the Ten Rings","setting":"2024","phase":4,"date":"2021-09-03","min":132,"need":[],"tmdb":"movie/566525","still":true,"focus":[0.5,0.72]},
 {"id":"the-falcon-and-the-winter-soldier","name":"The Falcon and the Winter Soldier","setting":"2024","phase":4,"date":"2021-03-19","min":330,"need":["captain-marvel","ant-man-and-the-wasp","avengers-infinity-war","avengers-endgame"],"seasons":[[1,6]],"tmdb":"tv/88396","still":true,"focus":[0.52,0.28],"mins":[51,52,55,56,62,54]},
 {"id":"spider-man-far-from-home","name":"Spider-Man: Far From Home","setting":"2024","phase":3,"date":"2019-07-02","min":129,"need":["captain-marvel","captain-america-civil-war","spider-man-homecoming","ant-man-and-the-wasp","avengers-infinity-war","avengers-endgame"],"tmdb":"movie/429617","still":true,"focus":[0.5,0.62]},
-{"id":"the-daily-bugle","name":"The Daily Bugle","setting":"2024","phase":3,"date":"2019-06-01","min":20,"need":[],"still":false},
+{"id":"the-daily-bugle","name":"The Daily Bugle","setting":"2024","phase":3,"date":"2019-10-23","min":21,"need":["spider-man-far-from-home"],"still":true,"focus":[0.48,0.3]},
 {"id":"eternals","name":"Eternals","setting":"2024","phase":4,"date":"2021-11-05","min":156,"need":[],"tmdb":"movie/524434","still":true,"focus":[0.52,0.38]},
 {"id":"spider-man","name":"Spider-Man","setting":"c. 2002","date":"2002-05-03","min":121,"need":[],"tmdb":"movie/557","still":true,"focus":[0.5,0.22]},
 {"id":"spider-man-2","name":"Spider-Man 2","setting":"c. 2004","date":"2004-06-30","min":127,"need":["spider-man"],"tmdb":"movie/558","still":true,"focus":[0.66,0.28]},

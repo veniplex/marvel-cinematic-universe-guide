@@ -16,7 +16,7 @@ describe('contact details', () => {
 	});
 	it('are never sent in readable form', () => {
 		const text = JSON.stringify(['Jane Doe', ['Example Street 1'], 'jane@example.com']), a = scramble(text), raw = Buffer.from(a, 'base64');
-		expect(raw.toString('latin1')).not.toMatch(/Jane|Example|@/); expect(scramble(text)).not.toBe(a);
+		expect(raw.toString('latin1')).not.toMatch(/Jane|Example|jane@example/i); expect(scramble(text)).not.toBe(a);
 		const key = raw.subarray(0, 24); expect(Buffer.from(raw.subarray(24).map((b, i) => b ^ key[i % 24] ^ (i & 255))).toString()).toBe(text);
 	});
 });

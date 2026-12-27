@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Preview from '#lib/components/Preview.svelte';
 	import { page } from '$app/state';
 	import { OUT, site } from '#lib/seo.ts';
 	const name = 'MCU Timeline: Every Marvel Movie and Series in Order';
@@ -9,8 +10,6 @@
 <svelte:head>
 	<title>{name}</title>
 	<meta name="description" content={about} />
-	<meta property="og:title" content={name} />
-	<meta property="og:description" content={about} />
-	<meta property="og:image" content="{page.url.origin}/og.jpg" />
 	{@html site(page.url.origin, about)}
 </svelte:head>
+<Preview title={name} {about} />

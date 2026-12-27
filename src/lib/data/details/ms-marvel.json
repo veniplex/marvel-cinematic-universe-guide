@@ -115,23 +115,9 @@
    "pic": "mxk7ArOC6QjtGitmLDqLvJn6Ra6"
   },
   {
-   "name": "Sophia Mahmud",
-   "role": "Auntie Zara"
-  },
-  {
-   "name": "Anjali Bhimani",
-   "role": "Auntie Ruby",
-   "pic": "eTqzTiQuykq7BCGfvxh6aLbJAJO"
-  },
-  {
    "name": "Alysia Reiner",
    "role": "Agent Deever",
    "pic": "eHtaKC4HSI2cz4kZF2pAYhPN74U"
-  },
-  {
-   "name": "Samina Ahmad",
-   "role": "Sana",
-   "pic": "lnRMtkhkBJl17OLsSwRJi1JS8nO"
   },
   {
    "name": "Nimra Bucha",
@@ -139,14 +125,66 @@
    "pic": "quVTaCakr1l00cZNhJq7L2TzfuU"
   },
   {
+   "name": "Samina Ahmad",
+   "role": "Sana",
+   "pic": "lnRMtkhkBJl17OLsSwRJi1JS8nO"
+  },
+  {
+   "name": "Laurel Marsden",
+   "role": "Zoe",
+   "pic": "9qXzNvaTevBkR0odMrRBsL1GQ35"
+  },
+  {
+   "name": "Azhar Usman",
+   "role": "Najaf",
+   "pic": "d9Fug3jnvbBeFfFFvLaAg60ixSI"
+  },
+  {
    "name": "Arian Moayed",
    "role": "Agent Cleary",
    "pic": "hYBqwt0HelUqgKSd1VDUAyvfDME"
   },
   {
-   "name": "Paul Kim",
-   "role": "Paul",
-   "pic": "acDzcUMVIgNlosYVYPDGmN1OMOX"
+   "name": "Laith Nakli",
+   "role": "Sheikh Abdullah",
+   "pic": "umgNyTk6yW5HIF15lZD27QdByc3"
+  },
+  {
+   "name": "Travina Springer",
+   "role": "Tyesha",
+   "pic": "gGnBcVztQauw5a9UzAB21TTinlR"
+  },
+  {
+   "name": "Adaku Ononogbo",
+   "role": "Fariha",
+   "pic": "z5kLHpRm6aeqD1rhJ0Mx5Ab4Yhn"
+  },
+  {
+   "name": "Aramis Knight",
+   "role": "Red Dagger",
+   "pic": "l1w7atqr6aJuxwzcM4soZ9ZWBJc"
+  },
+  {
+   "name": "Fawad Khan",
+   "role": "Hasan",
+   "pic": "zHvstgZfyb5AwEQfrWHV3bsjKV1"
+  },
+  {
+   "name": "Mehwish Hayat",
+   "role": "Aisha",
+   "pic": "uIIocsDjy4HKRJnSgmK6ENFP33G"
+  },
+  {
+   "name": "Farhan Akhtar",
+   "role": "Waleed",
+   "pic": "nYx5T3tkghBPvmI29J2iJlZOFyV"
+  },
+  {
+   "name": "Brie Larson",
+   "role": "Carol Danvers / Captain Marvel",
+   "pic": "xSGvMwNNJcEQvVcjiIUTyxyMfkZ",
+   "who": "captain-marvel",
+   "hero": "captain-marvel"
   }
  ],
  "by": [

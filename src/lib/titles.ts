@@ -3,11 +3,12 @@ import extra from './data/cards.json';
 import people from './data/characters.json';
 import raw from './data/titles.json';
 import type { Region } from './region.ts';
-import { ARCS, EVENTS, NO_PHASE, SHORTS, SORT_YEAR, STRANDS, UNIVERSES, universesOf, type Universe } from './universes.ts';
+import type { Ratings } from './score.ts';
+import { ARCS, EVENTS, ONE_SHOTS, PHASE_COLOR, SHORTS, SORT_YEAR, STRANDS, UNIVERSES, WEB_SERIES, nameIn, phaseOf, universesOf, type Universe } from './universes.ts';
 
 export type Order = 'story' | 'release';
 export type Group = 'film' | 'series' | 'special';
-export interface Character { id: string; name: string; pic?: string; /** There is a picture of the character in costume */ hero?: boolean; in: string[] }
+export interface Character { id: string; name: string; pic?: string; /** There is a picture of the character in costume */ hero?: boolean; /** Actors, most appearances first */ by?: string[]; in: string[] }
 /** Best-known characters, most appearances first */
 export const CHARACTERS: Character[] = [...(people as Character[])].sort((a, b) => b.in.length - a.in.length);
 interface RawTitle { id: string; name: string; season?: number; setting: string; phase?: number; /** Year, month or day, as exactly as it is announced */ date?: string; /** Television special */ special?: boolean; /** Whole length, and for series that of each episode, in the order of `units` */ min?: number; mins?: number[]; need: string[]; seasons?: number[][]; tmdb?: string; still: boolean; focus?: number[] }
@@ -23,14 +24,14 @@ export interface Title extends RawTitle {
 	/** Ids of the best-known characters in it */
 	characters: string[];
 	imdb?: number;
-	/** Hero pictures of the main characters, billing order */
-	who: string[];
+	/** 1 to 100: median of all ratings, see score.ts */
+	score?: number;
 	/** Phase as Marvel assigns it. Empty for everything that officially belongs to none. */
 	ownPhase?: number;
 }
 export interface Episode { season: number; number: number; title: string; date?: string; min?: number; rating?: string; imdb?: string; about?: string; still?: string }
 export interface Actor { name: string; role: string; pic?: string; who?: string; hero?: string }
-export interface Details { overview: string; imdb?: string; rt?: string; home?: string; watch?: string; where?: Partial<Record<Region, Services>>; ratings: { imdb?: string; rt?: string; mc?: string }; episodes: Episode[]; cast?: Actor[]; by?: string[]; tagline?: string; genres?: string[]; trailer?: string; mc?: string; age?: Partial<Record<Region, string>> }
+export interface Details { overview: string; imdb?: string; rt?: string; home?: string; watch?: string; where?: Partial<Record<Region, Services>>; ratings: Ratings; episodes: Episode[]; cast?: Actor[]; by?: string[]; tagline?: string; genres?: string[]; trailer?: string; mc?: string; age?: Partial<Record<Region, string>> }
 /** Where a title can be watched in one country: with a subscription or free, otherwise to rent or buy */
 export interface Services { on: string[]; buy?: string[]; link?: string }
 
@@ -49,8 +50,8 @@ export const TITLES: Title[] = (raw as RawTitle[]).map((t) => ({
 	group: (t.seasons || t.tmdb?.startsWith('tv')) && !t.special && !SHORTS.has(t.id) ? 'series' : t.tmdb?.startsWith('movie') && !SHORTS.has(t.id) && !(t.min && t.min < 75) ? 'film' : 'special',
 	characters: CHARACTERS.filter((c) => c.in.includes(t.id)).map((c) => c.id),
 	imdb: (extra as Record<string, { imdb?: number }>)[t.id]?.imdb,
-	who: (extra as Record<string, { who?: string[] }>)[t.id]?.who ?? [],
-	ownPhase: ['mcu', 'ff', 'other'].includes(universesOf(t.id)[0]) && !NO_PHASE.test(t.id) ? t.phase : undefined
+	score: (extra as Record<string, { score?: number }>)[t.id]?.score,
+	ownPhase: phaseOf(t.id, t.phase)
 }));
 export const BY_ID = new Map(TITLES.map((t) => [t.id, t]));
 export const get = (id: string) => BY_ID.get(id)!;
@@ -78,7 +79,9 @@ export const day = (d?: string) => (!d || d.length === 4 ? (d ?? '') : d.length 
 export const duration = (m: number) => (m < 60 ? `${m} min` : `${Math.floor(m / 60)} h${m % 60 ? ` ${m % 60} min` : ''}`);
 export const phaseLabel = (t: Title) => (t.ownPhase ? `Phase ${t.ownPhase}` : '');
 export const settingLabel = (t: Title) => (/^\D+$/.test(t.setting) ? t.setting : `Takes place ${t.setting.startsWith('c.') ? 'around ' + t.setting.slice(3) : (/\u2013|and/.test(t.setting) ? '' : 'in ') + t.setting}`);
-export const worldLabel = (t: Title, order: Order) => [t.universes.length > 1 ? `${t.universes.length} universes meet` : UNIVERSES[t.universes[0]].name, order === 'release' && phaseLabel(t)].filter(Boolean).join(', ');
+export const worldName = (t: Title, u: Universe) => nameIn(t.id, u);
+export const worldLabel = (t: Title) => (t.universes.length > 1 ? `${t.universes.length} universes meet` : worldName(t, t.universes[0]));
+export const typeLabel = (t: Title) => [ONE_SHOTS.has(t.id) ? 'One-Shot' : WEB_SERIES.has(t.id) ? 'Web series' : t.kind === 'short' ? (t.seasons ? 'Short series' : 'Short film') : t.group === 'series' ? 'Series' : t.group === 'film' ? 'Film' : 'Special', t.season && `Season ${t.season}`].filter(Boolean).join(', ');
 
 /* ---- Phases: how Marvel groups its releases, so they only appear in release order. Each begins with its first official title. ---- */
 export const SAGAS = [
@@ -86,9 +89,8 @@ export const SAGAS = [
 	{ name: 'The Multiverse Saga', phases: [4, 5, 6] }
 ];
 /** What Marvel calls the time after Secret Wars. Its phases have not been announced. */
-const NEXT_SAGA = { name: 'The Mutant Saga', from: 'x-men-2028' };
-/** Only to tell the phases apart where they stand side by side */
-export const PHASE_COLOR = ['', '#5aa2ff', '#35c4bd', '#7bcb62', '#efb53c', '#f0803f', '#cf70e6'];
+export const NEXT_SAGA = { name: 'The Mutant Saga', from: 'x-men-2028' };
+export { PHASE_COLOR };
 export const phaseTitles = (phase: number) => ORDERS.release.filter((t) => t.ownPhase === phase);
 
 /* ---- What stands on the line, top to bottom ---- */

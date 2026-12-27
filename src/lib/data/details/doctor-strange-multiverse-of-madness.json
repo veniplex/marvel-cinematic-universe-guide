@@ -90,6 +90,13 @@
    "pic": "ufqtnLh3JJjPbEgxEag3MM5nZyv",
    "who": "professor-x",
    "hero": "professor-x"
+  },
+  {
+   "name": "Ross Marquand",
+   "role": "Ultron",
+   "pic": "2CxkVPimin0c2v7fUK3MGjgEnLt",
+   "who": "ultron",
+   "hero": "ultron"
   }
  ],
  "by": [
@@ -101,7 +108,7 @@
   "Action",
   "Adventure"
  ],
- "trailer": "Rf8LAYJSOL8",
+ "trailer": "aWzlQ2N6qqg",
  "age": {
   "DE": "12",
   "US": "PG-13"
@@ -112,12 +119,29 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/453395-doctor-strange-in-the-multiverse-of-madness/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus",
     "YouTube TV"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/453395-doctor-strange-in-the-multiverse-of-madness/watch?locale=US"
   }

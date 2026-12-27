@@ -97,11 +97,6 @@
    "pic": "2iQXgOKkZobc93mMM4yDuYkuLA8"
   },
   {
-   "name": "Alaqua Cox",
-   "role": "Maya Lopez",
-   "pic": "gvIuoDFjWTQe8WwhU5CZ6qAQCuT"
-  },
-  {
    "name": "Fra Fee",
    "role": "Kazimierz 'Kazi' Kazimierczak",
    "pic": "1UnZxfqaRTpoqpafM9PEAvlHAc7"
@@ -122,34 +117,43 @@
    "pic": "5Vs7huBmTKftwlsc2BPAntyaQYj"
   },
   {
+   "name": "Alaqua Cox",
+   "role": "Maya Lopez",
+   "pic": "gvIuoDFjWTQe8WwhU5CZ6qAQCuT"
+  },
+  {
    "name": "Linda Cardellini",
    "role": "Laura Barton",
    "pic": "bcycvynDprC1rrhBNrnBjn5uOUd"
   },
   {
-   "name": "Cade Woodward",
-   "role": "Nathaniel Barton",
-   "pic": "6tXfrNe9ilHeAby6Eg5tNvq5MGY"
+   "name": "Florence Pugh",
+   "role": "Yelena Belova",
+   "pic": "qqDsryavx9rwSMhDAxW6OC7oNQg",
+   "who": "yelena-belova",
+   "hero": "yelena-belova"
   },
   {
-   "name": "Carlos Navarro",
-   "role": "Enrique",
-   "pic": "gY7QpsT6p7fV91AXaLjfJ1dKbIb"
+   "name": "Vincent D'Onofrio",
+   "role": "Wilson Fisk / Kingpin",
+   "pic": "qkyiLolEqYMGH25xD4sFIXAjZQB",
+   "who": "kingpin",
+   "hero": "kingpin"
   },
   {
-   "name": "Ava Russo",
-   "role": "Lila Barton",
-   "pic": "r4L5Uf97lENyZechQ5EWgtT9DIm"
+   "name": "Brian d'Arcy James",
+   "role": "Derek Bishop",
+   "pic": "2Gz3b0A20Vrq7aadGfjZekdgGFK"
   },
   {
-   "name": "Ben Sakamoto",
-   "role": "Cooper Barton",
-   "pic": "4hklkWgX9tvZoLVg8YYpMd2B1Pu"
+   "name": "Simon Callow",
+   "role": "Armand Duquesne III",
+   "pic": "no6qlnMrWeUzSt1FjD2Vf9x992e"
   },
   {
-   "name": "Clayton English",
-   "role": "Grills",
-   "pic": "6ge4bvnq28ET6hxH0GittFXaN8h"
+   "name": "Zahn McClarnon",
+   "role": "William Lopez",
+   "pic": "54M2t1gziirkDdvj4SxAl6dXaVO"
   }
  ],
  "by": [

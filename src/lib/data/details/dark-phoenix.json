@@ -39,7 +39,7 @@
   },
   {
    "name": "Michael Fassbender",
-   "role": "Erik Lensherr / Magneto",
+   "role": "Magneto / Erik Lensherr",
    "pic": "xvbnUiB2ZBR3QIt595OzNy657Vw",
    "who": "magneto",
    "hero": "magneto-2"
@@ -105,7 +105,7 @@
   "Action",
   "Adventure"
  ],
- "trailer": "azvR__GRQic",
+ "trailer": "1-q8C_c-nlM",
  "age": {
   "DE": "12",
   "US": "PG-13"
@@ -117,6 +117,16 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/320288-dark-phoenix/watch?locale=DE"
   },
   "US": {
@@ -125,6 +135,13 @@
     "fuboTV",
     "YouTube TV",
     "FXNow"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/320288-dark-phoenix/watch?locale=US"
   }

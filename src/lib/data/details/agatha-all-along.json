@@ -112,7 +112,7 @@
  "cast": [
   {
    "name": "Kathryn Hahn",
-   "role": "Agnes O'Connor / Agatha Harkness",
+   "role": "Agatha Harkness / Agnes O'Connor",
    "pic": "9sVllAKfEls3SJD3GoPm2JEZoa5",
    "who": "agatha-harkness",
    "hero": "agatha-harkness"
@@ -121,6 +121,16 @@
    "name": "Joe Locke",
    "role": "Teen",
    "pic": "h9yUwpFMoJhfCVZXzVmoNDDUhti"
+  },
+  {
+   "name": "Debra Jo Rupp",
+   "role": "Mrs. Hart",
+   "pic": "jVGXbJvfIoRI6PtKbwUYGNyiI67"
+  },
+  {
+   "name": "Aubrey Plaza",
+   "role": "Rio Vidal",
+   "pic": "ejtGfjOAvUHBdVc3xTIV1HtJBi9"
   },
   {
    "name": "Sasheer Zamata",
@@ -133,19 +143,34 @@
    "pic": "tK2JL02YuCInio9czdxT77R6i52"
   },
   {
-   "name": "Debra Jo Rupp",
-   "role": "Mrs. Hart",
-   "pic": "jVGXbJvfIoRI6PtKbwUYGNyiI67"
-  },
-  {
    "name": "Patti LuPone",
    "role": "Lilia Calderu",
    "pic": "mbNAKaSYSTGeigxeFwUQfvoUXW0"
   },
   {
-   "name": "Aubrey Plaza",
-   "role": "Rio Vidal",
-   "pic": "ejtGfjOAvUHBdVc3xTIV1HtJBi9"
+   "name": "Okwui Okpokwasili",
+   "role": "Salem Seven / Vertigo",
+   "pic": "jJIm1dBQ3yYztPrMCwnKSJl9F0U"
+  },
+  {
+   "name": "Maria Dizzia",
+   "role": "Rebecca Kaplan",
+   "pic": "sMsBH9o1kuFeVgjX2QoXvxccKJQ"
+  },
+  {
+   "name": "Paul Adelstein",
+   "role": "Jeff Kaplan",
+   "pic": "9qkGnEWPzGayZg9gaB4xbP8UL4g"
+  },
+  {
+   "name": "Evan Peters",
+   "role": "Ralph Bohner",
+   "pic": "m9okq20ca2Md38i2ekJeKs3vTwa"
+  },
+  {
+   "name": "Miles Gutierrez-Riley",
+   "role": "Eddie",
+   "pic": "22JmiXEKoIHTKAdZaxOiS5wVHnM"
   },
   {
    "name": "David A Payton",
@@ -153,34 +178,9 @@
    "pic": "x9CIWGa0VBRPFiidHQwveGa6AOS"
   },
   {
-   "name": "Chau Naumova",
-   "role": "Salem Seven / Coyote",
-   "pic": "af6cGs04pewtONokK7pimftTanK"
-  },
-  {
-   "name": "Bethany Curry",
-   "role": "Salem Seven / Crow",
-   "pic": "q7XlHLTILMQ5UxXvsNweUIGcqSu"
-  },
-  {
-   "name": "Athena Perample",
-   "role": "Salem Seven / Fox",
-   "pic": "7kTJUIJLTF1Hfdp8ZppOgai7jZg"
-  },
-  {
-   "name": "Alicia Vela-Bailey",
-   "role": "Salem Seven / Owl",
-   "pic": "avxkIPEgSMzTe6SloYSQAwDIDwj"
-  },
-  {
-   "name": "Britta Grant",
-   "role": "Salem Seven / Rat",
-   "pic": "9bmTyBWK4DabQepP1OuNcFW7DVd"
-  },
-  {
-   "name": "Marina Mazepa",
-   "role": "Salem Seven / Snake",
-   "pic": "5ehZVW7MX9nuR7e7NGIeUG05q0L"
+   "name": "David Lengel",
+   "role": "Jones",
+   "pic": "paRZPvkTXF3oc1UbHTFB2syEe9M"
   }
  ],
  "by": [

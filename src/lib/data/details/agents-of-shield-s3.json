@@ -5,8 +5,7 @@
  "home": "https://www.disneyplus.com/series/agents-of-shield/2UT4VQrwpVgi",
  "ratings": {
   "imdb": "7.5",
-  "rt": "100",
-  "mc": "0"
+  "rt": "100"
  },
  "episodes": [
   {
@@ -261,18 +260,6 @@
    "hero": "phil-coulson"
   },
   {
-   "name": "Chloe Bennet",
-   "role": "Daisy 'Skye' Johnson / Quake",
-   "pic": "xVBralOFNCG3sXTcrd4d0wgaB42",
-   "who": "quake",
-   "hero": "quake"
-  },
-  {
-   "name": "Elizabeth Henstridge",
-   "role": "Jemma Simmons",
-   "pic": "ohoSW1kYL3GMlFgGWuLEC1IzjmE"
-  },
-  {
    "name": "Ming-Na Wen",
    "role": "Melinda May",
    "pic": "eqCzFF83It56cUdjpskzvg8jgq",
@@ -280,19 +267,26 @@
    "hero": "melinda-may"
   },
   {
-   "name": "Henry Simmons",
-   "role": "Alphonso 'Mack' Mackenzie",
-   "pic": "mnjj5br0CGvYVdHrERhRHulLUfU"
-  },
-  {
    "name": "Brett Dalton",
    "role": "Grant Ward / Hive",
    "pic": "tetrTHW9QZoQRiuzPQa5JETQCJv"
   },
   {
+   "name": "Chloe Bennet",
+   "role": "Daisy 'Skye' Johnson / Quake",
+   "pic": "xVBralOFNCG3sXTcrd4d0wgaB42",
+   "who": "quake",
+   "hero": "quake"
+  },
+  {
    "name": "Iain De Caestecker",
    "role": "Leo Fitz",
    "pic": "1xYV3gY412Sy2f5LE2gi5is0GaV"
+  },
+  {
+   "name": "Elizabeth Henstridge",
+   "role": "Jemma Simmons",
+   "pic": "ohoSW1kYL3GMlFgGWuLEC1IzjmE"
   },
   {
    "name": "Nick Blood",
@@ -305,9 +299,24 @@
    "pic": "sh9s2GpNuaNdg7oNz9QN3L2jqs6"
   },
   {
+   "name": "Henry Simmons",
+   "role": "Alphonso 'Mack' Mackenzie",
+   "pic": "mnjj5br0CGvYVdHrERhRHulLUfU"
+  },
+  {
    "name": "Luke Mitchell",
    "role": "Lincoln Campbell",
    "pic": "gwG06fukGZ5BT7YoRQc0GT0CJeM"
+  },
+  {
+   "name": "John Hannah",
+   "role": "Holden Radcliffe",
+   "pic": "8GzJhaZrChZpv84SU4vAsvsR3cl"
+  },
+  {
+   "name": "Natalia Cordova-Buckley",
+   "role": "Elena 'Yo-Yo' Rodriguez / Slingshot",
+   "pic": "sWqzbY7xgw9dPhFQJOcging3QMu"
   },
   {
    "name": "Mark Dacascos",
@@ -318,16 +327,6 @@
    "name": "Powers Boothe",
    "role": "Gideon Malick",
    "pic": "xj3DBMqnEnyYfHEBcRHOxlpbQS4"
-  },
-  {
-   "name": "Constance Zimmer",
-   "role": "Rosalind Price",
-   "pic": "6lnaGnzw6ZBwomgdjN1cGqp7HNq"
-  },
-  {
-   "name": "Blair Underwood",
-   "role": "Andrew Garner",
-   "pic": "3e6my8gZYS3L2OP4ZTN1psQDYIT"
   }
  ],
  "by": [
@@ -341,7 +340,7 @@
   "Sci-Fi & Fantasy",
   "Action & Adventure"
  ],
- "trailer": "T3T-evQZiQo",
+ "trailer": "N4VoMgVN1O4",
  "age": {
   "DE": "16",
   "US": "TV-14"
@@ -352,11 +351,25 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "MagentaTV",
+    "maxdome Store",
+    "Videoload",
+    "Freenet meinVOD"
+   ],
    "link": "https://www.themoviedb.org/tv/1403-marvel-s-agents-of-s-h-i-e-l-d/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/tv/1403-marvel-s-agents-of-s-h-i-e-l-d/watch?locale=US"
   }

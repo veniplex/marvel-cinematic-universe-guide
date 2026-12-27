@@ -2,7 +2,7 @@
 	import { goto } from '$app/navigation';
 	import { tick } from '../actions.svelte.ts';
 	import { progress } from '../progress.svelte.ts';
-	import { CHARACTERS, ORDERS, day, duration, get, isSoon, plain, plural, search, yearText, type Character, type Title } from '../titles.ts';
+	import { CHARACTERS, ORDERS, day, duration, get, isSoon, plain, plural, search, worldName, yearText, type Character, type Title } from '../titles.ts';
 	import { UNIVERSES } from '../universes.ts';
 	import { view } from '../view.svelte.ts';
 	import Check from './Check.svelte';
@@ -37,10 +37,10 @@
 
 {#snippet name(text: string)}{const [a, b, c] = $derived(mark(text))}{a}{#if b}<mark>{b}</mark>{/if}{c}{/snippet}
 {#snippet row(t: Title)}
-	<li style:--u={UNIVERSES[t.universes[0]].color}><a href="/{t.id}"><span class={['mini', { name: t.id === 'the-daily-bugle' }]}>{#if t.id !== 'the-daily-bugle'}<Poster {t} sizes="60px" />{/if}</span><span><b>{@render name(t.name)}{#if t.season}<em>Season {t.season}</em>{/if}</b><small>{sub(t)}</small><small class="w">{UNIVERSES[t.universes[0]].name}</small></span></a>
+	<li style:--u={UNIVERSES[t.universes[0]].color}><a href="/{t.id}"><span class="mini"><Poster {t} sizes="60px" /></span><span><b>{@render name(t.name)}{#if t.season}<em>Season {t.season}</em>{/if}</b><small>{sub(t)}</small><small class="w">{worldName(t, t.universes[0])}</small></span></a>
 		{#if !isSoon(t)}<button class="tk" aria-pressed={progress.seen(t)} aria-label="{t.label} watched" onclick={() => tick(t)}><Check /></button>{/if}</li>
 {/snippet}
-{#snippet card(t: Title)}<a class="pc" href="/{t.id}" style:--u={UNIVERSES[t.universes[0]].color}><span class={{ name: t.id === 'the-daily-bugle' }}><Poster {t} sizes="110px" /></span><b>{t.short}</b><small>{isSoon(t) ? (t.date ? day(t.date) : 'No date yet') : progress.seen(t) ? 'Watched' : progress.count(t) ? `${progress.count(t)} of ${t.units.length}` : yearText(t, 'release')}</small></a>{/snippet}
+{#snippet card(t: Title)}<a class="pc" href="/{t.id}" style:--u={UNIVERSES[t.universes[0]].color}><span><Poster {t} sizes="110px" /></span><b>{t.short}</b><small>{isSoon(t) ? (t.date ? day(t.date) : 'No date yet') : progress.seen(t) ? 'Watched' : progress.count(t) ? `${progress.count(t)} of ${t.units.length}` : yearText(t, 'release')}</small></a>{/snippet}
 
 <!-- svelte-ignore a11y_no_noninteractive_element_interactions -->
 <dialog class="find" aria-label="Search" bind:this={dialog} closedby="any" onclose={() => (open = false)} onkeydown={keys}>

@@ -60,7 +60,7 @@
   },
   {
    "name": "Nicholas Hoult",
-   "role": "Hank / Beast",
+   "role": "Beast / Hank",
    "pic": "pXm8GWTm9eIA8pUGOjvmYjlxamu",
    "who": "beast",
    "hero": "beast"
@@ -96,6 +96,19 @@
    "name": "Evan Peters",
    "role": "Peter / Quicksilver",
    "pic": "m9okq20ca2Md38i2ekJeKs3vTwa"
+  },
+  {
+   "name": "Famke Janssen",
+   "role": "Jean Grey",
+   "pic": "uvZGwNsLqe9NyA57Qlt46IkO8Bd",
+   "who": "jean-grey",
+   "hero": "jean-grey"
+  },
+  {
+   "name": "James Marsden",
+   "role": "Scott Summers",
+   "pic": "gmM9kCBzMeSGmkVXJGAkm25i9pe",
+   "who": "cyclops"
   }
  ],
  "by": [
@@ -119,11 +132,28 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/127585-x-men-days-of-future-past/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/127585-x-men-days-of-future-past/watch?locale=US"
   }

@@ -172,14 +172,14 @@
    "pic": "7tNdST92WSTGHmEJbExaRlQHWcW"
   },
   {
-   "name": "Benjamin Walker",
-   "role": "Erik Gelden",
-   "pic": "jwM8BZ1hVcbzfs9jNndVmaocULF"
-  },
-  {
    "name": "Carrie-Anne Moss",
    "role": "Jeryn 'Jeri' Hogarth",
    "pic": "9zya72vRZYBQILfetACsnmCBgdj"
+  },
+  {
+   "name": "Benjamin Walker",
+   "role": "Erik Gelden",
+   "pic": "jwM8BZ1hVcbzfs9jNndVmaocULF"
   },
   {
    "name": "Jeremy Bobb",
@@ -190,6 +190,23 @@
    "name": "Tiffany Mack",
    "role": "Zaya Okonjo",
    "pic": "4jv78I2kH0XYO5El43qeqsMISXr"
+  },
+  {
+   "name": "Sarita Choudhury",
+   "role": "Kith Lyonne",
+   "pic": "pABEOxQAns54tHpxN2w73b7SiPB"
+  },
+  {
+   "name": "Mike Colter",
+   "role": "Luke Cage",
+   "pic": "9LG9AzoY2ak6M2kwhKlGkLOUUot",
+   "who": "luke-cage",
+   "hero": "luke-cage"
+  },
+  {
+   "name": "David Tennant",
+   "role": "Kilgrave",
+   "pic": "syFdcmvI86Pn5YYfZLZlbkvCsj3"
   },
   {
    "name": "John Ventimiglia",
@@ -207,24 +224,9 @@
    "pic": "mDszbi6mcnJDovSwdSqXrMApjam"
   },
   {
-   "name": "Sarita Choudhury",
-   "role": "Kith Lyonne",
-   "pic": "pABEOxQAns54tHpxN2w73b7SiPB"
-  },
-  {
    "name": "Jessica Frances Dukes",
    "role": "Grace",
    "pic": "k6HYprQZhTDw8pEkRN0KA9IywUw"
-  },
-  {
-   "name": "Rebecca De Mornay",
-   "role": "Dorothy Walker",
-   "pic": "zC2RrrdZv4UKUtHgCfKD6bJY1Qy"
-  },
-  {
-   "name": "Jamie Neumann",
-   "role": "Brianna 'Berry' Gelden",
-   "pic": "drIAR5meXajzLFUE0QkPx0dkLf2"
   }
  ],
  "by": [
@@ -235,7 +237,7 @@
   "Sci-Fi & Fantasy",
   "Drama"
  ],
- "trailer": "kxuPZOCFCd0",
+ "trailer": "7DBKS2qH51I",
  "age": {
   "DE": "16",
   "US": "TV-MA"
@@ -251,6 +253,12 @@
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/tv/38472-marvel-s-jessica-jones/watch?locale=US"
   }

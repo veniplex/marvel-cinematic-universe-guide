@@ -63,6 +63,13 @@
  ],
  "cast": [
   {
+   "name": "Paul Rudd",
+   "role": "Scott Lang",
+   "pic": "6jtwNOLKy0LdsRAKwZqgYMAfd5n",
+   "who": "ant-man",
+   "hero": "ant-man"
+  },
+  {
    "name": "Leslie Bibb",
    "role": "Christine Everhart",
    "pic": "g3a1O9lOTZvrwQupUtg4Fc3CdTd"
@@ -73,21 +80,9 @@
    "pic": "p4vN80EGGlzLb5J7G8Ss3n9K2pc"
   },
   {
-   "name": "Paul Rudd",
-   "role": "Scott Lang",
-   "pic": "6jtwNOLKy0LdsRAKwZqgYMAfd5n",
-   "who": "ant-man",
-   "hero": "ant-man"
-  },
-  {
    "name": "Corey Stoll",
    "role": "Darren Cross",
    "pic": "2eMxKecTZBiS60gPUVWcimYgGDp"
-  },
-  {
-   "name": "James Rondell",
-   "role": "James Rondell",
-   "pic": "j7030V1vwZgfp97DIuHYjKmZNze"
   },
   {
    "name": "Kris Mckee",

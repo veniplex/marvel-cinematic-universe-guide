@@ -79,20 +79,25 @@
  "cast": [
   {
    "name": "Oscar Isaac",
-   "role": "Marc Spector / Steven Grant / Moon Knight / Mr. Knight",
+   "role": "Marc Spector / Steven Grant",
    "pic": "dW5U5yrIIPmMjRThR9KT2xH6nTz",
    "who": "moon-knight",
    "hero": "moon-knight"
   },
   {
-   "name": "Ethan Hawke",
-   "role": "Arthur Harrow",
-   "pic": "oojD9jSshvUT4t6AUySsBxoekHk"
-  },
-  {
    "name": "May Calamawy",
    "role": "Layla El-Faouly",
    "pic": "i1yy5xxPE0bsvdJ3BgyLHGfk1c1"
+  },
+  {
+   "name": "F. Murray Abraham",
+   "role": "Khonshu",
+   "pic": "p2RYVGdrcP0m70BkkiKcwyrDeim"
+  },
+  {
+   "name": "Ethan Hawke",
+   "role": "Arthur Harrow",
+   "pic": "oojD9jSshvUT4t6AUySsBxoekHk"
   },
   {
    "name": "Ann Akinjirin",
@@ -105,28 +110,6 @@
    "pic": "e9NUAspQ306cmyhkl3gG5LU1LHi"
   },
   {
-   "name": "Karim El Hakim",
-   "role": "Khonshu Performer",
-   "pic": "2K3iP4pm6RFZ29kQxjXZQl40hCF"
-  },
-  {
-   "name": "F. Murray Abraham",
-   "role": "Khonshu",
-   "pic": "p2RYVGdrcP0m70BkkiKcwyrDeim"
-  },
-  {
-   "name": "Michael Benjamin Hernandez",
-   "role": "Marc Spector / Steven Grant Double",
-   "pic": "h3RLTHumdDTONJN5sJ9zUOk8suu",
-   "who": "moon-knight",
-   "hero": "moon-knight"
-  },
-  {
-   "name": "Shaun Scott",
-   "role": "Crawley",
-   "pic": "yA3zXU2UM0xIRtCx6tugiMb5Ahw"
-  },
-  {
    "name": "Khalid Abdalla",
    "role": "Selim",
    "pic": "iYRhheaol1T19Qy8a8pTIPk9COK"
@@ -137,19 +120,34 @@
    "pic": "84cvzx3jv1Cbf0HOug0QeRk8rWV"
   },
   {
+   "name": "Gaspard Ulliel",
+   "role": "Anton Mogart",
+   "pic": "fuZEtNbCzzQr2v4DhhCKo7YAsb0"
+  },
+  {
+   "name": "Fernanda Andrade",
+   "role": "Wendy Spector",
+   "pic": "tXbeS1OnVKwC2BxXl4rNQjH0rh4"
+  },
+  {
+   "name": "Rey Lucas",
+   "role": "Elias Spector",
+   "pic": "koj48GzgDCphxj35tEhgDBpE84Z"
+  },
+  {
+   "name": "Saba Mubarak",
+   "role": "Ammit",
+   "pic": "yo4cSaWK1cyQ4QznOeGdUkZgvC3"
+  },
+  {
+   "name": "Shaun Scott",
+   "role": "Crawley",
+   "pic": "yA3zXU2UM0xIRtCx6tugiMb5Ahw"
+  },
+  {
    "name": "Alexander Cobb",
    "role": "J.B.",
    "pic": "cptHEuoWuroWeMGVrq0BB3shaAU"
-  },
-  {
-   "name": "Lucy Thackeray",
-   "role": "Donna",
-   "pic": "xYgQ9b2EJsSYaoNgNklgB6NPsQC"
-  },
-  {
-   "name": "Díana Bermudez",
-   "role": "Yatzil",
-   "pic": "4g1J1lAjrH62nMB7BUEIlXZJ6UW"
   }
  ],
  "by": [

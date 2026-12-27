@@ -3,13 +3,13 @@ import os, math
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image, ImageDraw, ImageOps
 P, S, O = '.cache/posters', 'strand/img', 'static/img'
-for d in ('poster', 'still', 'og', 'on'): os.makedirs(f'{O}/{d}', exist_ok=True)
+for d in ('poster', 'still', 'on'): os.makedirs(f'{O}/{d}', exist_ok=True)
 def put(im, path, w, h, q):
     if not os.path.exists(path): ImageOps.fit(im, (w, h), Image.LANCZOS).save(path, quality=q, **({'speed': 6} if path.endswith('avif') else {'optimize': True, 'progressive': True}))
 def poster(f):
     n = f[:-4]; im = Image.open(f'{P}/{f}').convert('RGB'); put(im, f'{O}/poster/{n}-300.avif', 300, 450, 56); put(im, f'{O}/poster/{n}-600.avif', 600, 900, 56)
 def still(f):
-    n = f[:-5]; im = Image.open(f'{S}/{f}').convert('RGB'); put(im, f'{O}/still/{n}-640.avif', 640, 360, 56); put(im, f'{O}/still/{n}-1280.avif', 1280, 720, 56); put(im, f'{O}/og/{n}.jpg', 1000, 525, 72)
+    n = f[:-5]; im = Image.open(f'{S}/{f}').convert('RGB'); put(im, f'{O}/still/{n}-640.avif', 640, 360, 56); put(im, f'{O}/still/{n}-1280.avif', 1280, 720, 56)
 with ThreadPoolExecutor(8) as e:
     a = list(e.map(poster, [f for f in os.listdir(P) if f.endswith('.jpg')]))
     b = list(e.map(still, [f for f in os.listdir(S) if f.endswith('.webp') and not f.startswith('on-')]))
@@ -30,5 +30,4 @@ def icon(n, inset):
     g.rectangle((m - u * .55, 0, m + u * .55, w), fill='#f3f5fa'); g.ellipse((m - r, m - r, m + r, m + r), fill='#0a0e1a'); q = r * .8; g.ellipse((m - q, m - q, m + q, m + q), fill='#f3f5fa')
     return im.resize((n, n), Image.LANCZOS)
 icon(192, .04).save('static/icon-192.png'); icon(512, .04).save('static/icon-512.png'); icon(512, .16).save('static/icon-maskable-512.png'); icon(180, .06).save('static/apple-touch-icon.png'); icon(48, 0).save('static/favicon.png')
-og = Image.new('RGB', (1200, 630), '#0a0e1a'); og.paste(icon(630, .02), (285, 0)); og.save('static/og.jpg', quality=84)
 print(len(a), len(b))

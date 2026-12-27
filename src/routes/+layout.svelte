@@ -17,6 +17,7 @@
 	import { CHARACTERS, isSoon, plural, positionOf, type Order } from '#lib/titles.ts';
 	import { UNIVERSES } from '#lib/universes.ts';
 	import { view } from '#lib/view.svelte.ts';
+	import Face from '#lib/components/Face.svelte';
 	import Filter from '#lib/components/Filter.svelte';
 	import Search from '#lib/components/Search.svelte';
 	import Timeline from '#lib/components/Timeline.svelte';
@@ -25,6 +26,10 @@
 	const onLine = $derived(page.route.id === '/');
 	let visited = $state(false), line = $state<ReturnType<typeof Timeline>>(), search: ReturnType<typeof Search>, filter: ReturnType<typeof Filter>;
 	$effect(() => { if (onLine) visited = true; });
+	/** How far the header has shrunk to the progress bar and the buttons beside it: 0 at the very top, 1 after a short way down */
+	let small = $state(0);
+	const shrink = () => { if (onLine) small = Math.max(0, Math.min(1, scrollY / 64)); };
+	$effect(() => { if (onLine) shrink(); });
 
 	onMount(() => { clock.start(); progress.load(); view.load(); account.resume(); });
 
@@ -34,8 +39,9 @@
 		if (!progress.ready) return;
 		void progress.units; void progress.ratings;
 		const now = BADGES.filter(earned), fresh = now.filter((b) => !had?.includes(b.id));
-		if (had && whose === progress.owner && fresh.length && fresh.length < 6) untrack(() => toast.show({ text: fresh.length > 1 ? `${fresh.length} badges earned` : `Badge earned: ${fresh[0].name}`, action: 'See badges', run: () => { toast.hide(); goto('/progress/badges'); } }));
-		if (had && progress.owner && whose !== progress.owner && progress.total) { const n = now.length; untrack(() => toast.show({ text: `Welcome back: ${plural(progress.total, 'title')} watched, ${plural(n, 'badge')} unlocked`, action: 'See badges', run: () => { toast.hide(); goto('/progress/badges'); } }, 12000)); }
+		const quiet = progress.replaced; progress.replaced = false;
+		if (had && !quiet && whose === progress.owner && fresh.length && fresh.length < 6) untrack(() => toast.show({ text: fresh.length > 1 ? `${fresh.length} achievements unlocked` : `Achievement unlocked: ${fresh[0].name}`, action: 'Show', run: () => { toast.hide(); goto('/progress/achievements'); } }));
+		if (had && progress.owner && whose !== progress.owner && progress.total) { const n = now.length; untrack(() => toast.show({ text: `Welcome back: ${plural(progress.total, 'title')} watched, ${plural(n, 'achievement')} unlocked`, action: 'Show', run: () => { toast.hide(); goto('/progress/achievements'); } }, 12000)); }
 		had = now.map((b) => b.id); whose = progress.owner;
 	});
 
@@ -46,7 +52,9 @@
 	type Named = [HTMLElement | null | undefined, string][];
 	const name = (l: Named, on: boolean) => l.forEach(([e, n]) => { if (e) e.style.viewTransitionName = on ? n : ''; });
 	const controls = (): Named => [[find('.top'), 'top'], [find('.act'), 'act']];
-	const inPage = (): Named => [[find('#page'), 'card'], [find('#page .art'), 'art'], [find('#page .in'), 'text'], ...controls()];
+	/** The picture a card grows into: the poster beside the text on wide screens, or else the background */
+	const picture = () => { const c = find('#page .cover.art'); return c?.offsetParent ? c : find('#page .bg'); };
+	const inPage = (): Named => [[find('#page'), 'card'], [picture(), 'art'], [find('#page .in'), 'text'], ...controls()];
 	const inLine = (id: string): Named => { const r = line?.isShown(id) ? line.row(id) : null; return [[r?.querySelector<HTMLElement>('.card'), 'card'], [r?.querySelector<HTMLElement>('.pic'), 'art']]; };
 
 	onNavigate((nav) => {
@@ -55,7 +63,7 @@
 		let kind: string, before: () => Named, after: () => Named;
 		if (b && !a) { kind = 'in'; before = () => inLine(b); after = inPage; }
 		else if (a && b) {
-			if (link?.closest('.cuts')) { kind = 'swap'; before = () => [[link.querySelector('span'), 'art']]; after = () => [[find('#page .art'), 'art'], [find('#page .in'), 'text'], ...controls()]; }
+			if (link?.closest('.cuts')) { kind = 'swap'; before = () => [[link.querySelector('span'), 'art']]; after = () => [[picture(), 'art'], [find('#page .in'), 'text'], ...controls()]; }
 			else { kind = positionOf(progress.order, b) > positionOf(progress.order, a) ? 'later' : 'earlier'; before = after = () => [[find('.sheet'), 'side'], ...controls()]; }
 		} else if (a) { kind = 'out'; before = inPage; after = () => inLine(a); }
 		else return;
@@ -105,25 +113,27 @@
 	{#if PUBLIC_BING_SITE_VERIFICATION}<meta name="msvalidate.01" content={PUBLIC_BING_SITE_VERIFICATION} />{/if}
 	<meta name="twitter:card" content="summary_large_image" />
 </svelte:head>
-<svelte:window onclickcapture={(e) => (clicked = (e.target as Element).closest?.('a') ?? null)}
+<svelte:window onscroll={shrink} onclickcapture={(e) => (clicked = (e.target as Element).closest?.('a') ?? null)}
 	onkeydown={(e) => { if (onLine && (e.key === '/' || (e.key === 'k' && (e.ctrlKey || e.metaKey))) && !document.querySelector('dialog[open]')) { e.preventDefault(); search.show(); } }} />
 
 {#if onLine || visited}
 	<div hidden={!onLine} class={{ filtered: view.active }}>
-		<header id="bar">
-			<h1><button id="home" onclick={() => scrollTo({ top: 0, behavior: 'instant' })}>MCU<span> Timeline</span></button></h1>
-			<div id="order" role="radiogroup" aria-label="Order">
+		<header id="bar" style:--s={small}>
+			<h1 inert={small === 1}><button id="home" aria-label="MCU Timeline, to the top" onclick={() => scrollTo({ top: 0, behavior: 'instant' })}><b>MCU</b><span>Timeline</span></button></h1>
+			<div id="order" role="radiogroup" aria-label="Order" inert={small === 1}>
 				{#each orders as [o, n] (o)}<label><input type="radio" name="order" value={o} checked={progress.order === o} onchange={() => progress.setOrder(o)} /><span>{n}</span></label>{/each}
 			</div>
+			<div class="tools">
 			<button class={['ico', { some: view.active }]} aria-label="Filter{view.active ? `, ${view.active} active` : ''}" onclick={() => filter.show()}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9" /><circle cx="16" cy="7" r="2.500" /><circle cx="8" cy="17" r="2.500" /></svg></button>
 			<button class="ico" aria-label="Find a title" onclick={() => search.show()}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5L21 21" /></svg></button>
 			<a class="ico me" href="/progress" aria-label="Your progress, {progress.total} of {ALL()} watched">
-				<svg viewBox="0 0 40 40" aria-hidden="true"><circle class="ring" cx="20" cy="20" r="17" /><circle class="ring on" cx="20" cy="20" r="17" pathLength="100" stroke-dasharray="{part} 100" transform="rotate(-90 20 20)" opacity={part ? 1 : 0} />{#if !account.user?.photo && !view.settings.hero}<circle cx="20" cy="16" r="4.500" /><path d="M11.500 29c1.500-4 4.700-5.500 8.500-5.500s7 1.500 8.500 5.500" />{/if}</svg>
-				{#if view.settings.hero}<img src="/img/hero/{view.settings.hero}-s.avif" alt="" />{:else if account.user?.photo}<img src={account.user.photo} alt="" referrerpolicy="no-referrer" />{/if}
+				<svg viewBox="0 0 40 40" aria-hidden="true"><circle class="ring" cx="20" cy="20" r="17" /><circle class="ring on" cx="20" cy="20" r="17" pathLength="100" stroke-dasharray="{part} 100" transform="rotate(-90 20 20)" opacity={part ? 1 : 0} /></svg>
+				<Face size={28} />
 			</a>
-		</header>
+			</div>
 		<a id="count" href="/progress" aria-label="{seenIn(scope)} of {scope.length} watched"><i style:--part={scope.length ? seenIn(scope) / scope.length : 0}></i><span>{#if scope.length || !view.scope.length}<b>{seenIn(scope)}</b> of {scope.length}<em>&nbsp;watched, {hours(minutesLeft(scope))} to go</em>{:else}<b>{view.scope.length}</b> coming{/if}</span></a>
 		{#if view.active}<div id="active"><div>{#each chips as c (c.text)}<button aria-label="Remove filter {c.text}" onclick={c.off}>{c.text}<i></i></button>{/each}</div><p>{plural(view.now.length, 'title')}</p></div>{/if}
+		</header>
 		<Timeline bind:this={line} visible={onLine} />
 	</div>
 {/if}

@@ -261,18 +261,6 @@
    "hero": "phil-coulson"
   },
   {
-   "name": "Chloe Bennet",
-   "role": "Daisy 'Skye' Johnson / Quake",
-   "pic": "xVBralOFNCG3sXTcrd4d0wgaB42",
-   "who": "quake",
-   "hero": "quake"
-  },
-  {
-   "name": "Elizabeth Henstridge",
-   "role": "Jemma Simmons",
-   "pic": "ohoSW1kYL3GMlFgGWuLEC1IzjmE"
-  },
-  {
    "name": "Ming-Na Wen",
    "role": "Melinda May",
    "pic": "eqCzFF83It56cUdjpskzvg8jgq",
@@ -285,9 +273,34 @@
    "pic": "tetrTHW9QZoQRiuzPQa5JETQCJv"
   },
   {
+   "name": "Chloe Bennet",
+   "role": "Daisy 'Skye' Johnson / Quake",
+   "pic": "xVBralOFNCG3sXTcrd4d0wgaB42",
+   "who": "quake",
+   "hero": "quake"
+  },
+  {
    "name": "Iain De Caestecker",
    "role": "Leo Fitz",
    "pic": "1xYV3gY412Sy2f5LE2gi5is0GaV"
+  },
+  {
+   "name": "Elizabeth Henstridge",
+   "role": "Jemma Simmons",
+   "pic": "ohoSW1kYL3GMlFgGWuLEC1IzjmE"
+  },
+  {
+   "name": "Samuel L. Jackson",
+   "role": "Nick Fury",
+   "pic": "qdfRtvPCj51C9Uy5VEgjgj69JyV",
+   "who": "nick-fury",
+   "hero": "nick-fury"
+  },
+  {
+   "name": "Cobie Smulders",
+   "role": "Maria Hill",
+   "pic": "klOl0L9mSV74DRgVRgaY7pUnVXm",
+   "who": "maria-hill"
   },
   {
    "name": "B.J. Britt",
@@ -318,16 +331,6 @@
    "name": "Saffron Burrows",
    "role": "Victoria Hand",
    "pic": "2qMLZh9XWquBt7TZF9wmDiOtJdm"
-  },
-  {
-   "name": "Cullen Douglas",
-   "role": "Edison Po",
-   "pic": "kvLrnUvvSvEqe71GJaknrNvqIGc"
-  },
-  {
-   "name": "Maximiliano Hernández",
-   "role": "Jasper Sitwell",
-   "pic": "yZYUmF4t7Wu3CWjAcSANvTlSop9"
   }
  ],
  "by": [
@@ -352,11 +355,25 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "MagentaTV",
+    "maxdome Store",
+    "Videoload",
+    "Freenet meinVOD"
+   ],
    "link": "https://www.themoviedb.org/tv/1403-marvel-s-agents-of-s-h-i-e-l-d/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/tv/1403-marvel-s-agents-of-s-h-i-e-l-d/watch?locale=US"
   }

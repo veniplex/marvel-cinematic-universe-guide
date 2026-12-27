@@ -84,6 +84,13 @@
    "name": "Troye Sivan",
    "role": "James",
    "pic": "1iyqqmsflfSdmNzwRQH2PyazS3Z"
+  },
+  {
+   "name": "Patrick Stewart",
+   "role": "Charles Xavier / Professor X",
+   "pic": "ufqtnLh3JJjPbEgxEag3MM5nZyv",
+   "who": "professor-x",
+   "hero": "professor-x"
   }
  ],
  "by": [
@@ -107,11 +114,28 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/2080-x-men-origins-wolverine/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/2080-x-men-origins-wolverine/watch?locale=US"
   }

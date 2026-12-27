@@ -51,32 +51,13 @@
   },
   {
    "name": "Carey Jones",
-   "role": "Ted (Man-Thing)",
+   "role": "Man-Thing",
    "pic": "yZ3Fidqk7sU5TmdaubCMssJZxAR"
-  },
-  {
-   "name": "David Silverman",
-   "role": "The Flaming Tuba",
-   "pic": "4ia152M03hntrS7FBHveRx2VeuP"
-  },
-  {
-   "name": "Rick D. Wasserman",
-   "role": "Narrator",
-   "pic": "gjjsSK4WMvDQhComOC02ht1Yo26"
   },
   {
    "name": "Richard Dixon",
    "role": "Ulysses Bloodstone",
    "pic": "rhMlmS9dE6pyy4qnZGRzlRrGlhh"
-  },
-  {
-   "name": "Jeffrey Ford",
-   "role": "Additional Man-Thing Vocalizations",
-   "pic": "fJePTuHsOeT8z4D6LFZlSMkDEqF"
-  },
-  {
-   "name": "Erik Beck",
-   "role": "Puppeteer"
   }
  ],
  "by": [
@@ -88,7 +69,7 @@
   "Fantasy",
   "Horror"
  ],
- "trailer": "kyaCzFvWbdM",
+ "trailer": "bLEFqhS5WmI",
  "age": {
   "DE": "16",
   "US": "PG-13"

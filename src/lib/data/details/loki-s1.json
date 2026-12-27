@@ -85,11 +85,6 @@
    "hero": "loki"
   },
   {
-   "name": "Sophia Di Martino",
-   "role": "The Variant",
-   "pic": "lBOtTkMnpz3yMT1msq60aDLtMhs"
-  },
-  {
    "name": "Gugu Mbatha-Raw",
    "role": "Judge Renslayer",
    "pic": "sHAnv0kw5JHzWBOP7gAezwqgl8J"
@@ -107,7 +102,12 @@
   {
    "name": "Owen Wilson",
    "role": "Mobius",
-   "pic": "5A46lNOwmpX77jAdhyKxU7e2Hub"
+   "pic": "lFxHIlcywMlYpe6wkW39sfBrqag"
+  },
+  {
+   "name": "Sophia Di Martino",
+   "role": "Sylvie",
+   "pic": "lBOtTkMnpz3yMT1msq60aDLtMhs"
   },
   {
    "name": "Neil Ellice",
@@ -122,16 +122,6 @@
    "name": "Eugene Cordero",
    "role": "Casey / Hunter K-5E",
    "pic": "waruLSR8lXBjhAFL0J6ihuVY62d"
-  },
-  {
-   "name": "Jon Levine",
-   "role": "Paperwork Clerk",
-   "pic": "eeHUwEZ8VESvrX5ru1SNnkuakHA"
-  },
-  {
-   "name": "Aaron Beelner",
-   "role": "Scanner Clerk",
-   "pic": "q4C7R7eSqBNuPQ28kkfhXTMmlon"
   },
   {
    "name": "Jack Veal",
@@ -150,6 +140,11 @@
    "role": "Classic Loki",
    "pic": "92oaBntIXhndCxUXaGywUyILIIE",
    "who": "loki"
+  },
+  {
+   "name": "Jonathan Majors",
+   "role": "Time Keepers / He Who Remains",
+   "pic": "nsxnMbkl9Lpc12AmYwKi9SmsJ7e"
   }
  ],
  "by": [
@@ -160,7 +155,7 @@
   "Drama",
   "Sci-Fi & Fantasy"
  ],
- "trailer": "GgdWQBvS0_A",
+ "trailer": "nW948Va-l10",
  "age": {
   "DE": "12",
   "US": "TV-14"

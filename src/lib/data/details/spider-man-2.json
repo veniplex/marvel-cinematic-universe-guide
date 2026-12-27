@@ -28,7 +28,7 @@
   },
   {
    "name": "Alfred Molina",
-   "role": "Doc Ock / Otto Octavius",
+   "role": "Otto Octavius / Doc Ock",
    "pic": "nJo91Czesn6z0d0pkfbDoVZY3sg",
    "who": "doctor-octopus",
    "hero": "doctor-octopus"
@@ -108,6 +108,16 @@
    "on": [
     "Sony Pictures Core Amazon Channel"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/558-spider-man-2/watch?locale=DE"
   },
   "US": {
@@ -116,6 +126,15 @@
     "fuboTV",
     "YouTube TV",
     "FXNow"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home",
+    "Spectrum On Demand",
+    "Plex"
    ],
    "link": "https://www.themoviedb.org/movie/558-spider-man-2/watch?locale=US"
   }

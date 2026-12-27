@@ -162,19 +162,9 @@
    "hero": "punisher"
   },
   {
-   "name": "Ben Barnes",
-   "role": "Billy Russo",
-   "pic": "k0tAM9XK0s4n0VQq1jX5cGf9uAa"
-  },
-  {
    "name": "Amber Rose Revah",
    "role": "Dinah Madani",
    "pic": "cThPovs1j59Vs5iejgLqUZRBchv"
-  },
-  {
-   "name": "Josh Stewart",
-   "role": "John Pilgrim",
-   "pic": "prgoT9fq5Z2ZCGmC1rrSZkq4wH9"
   },
   {
    "name": "Jason R. Moore",
@@ -182,14 +172,31 @@
    "pic": "acAKyP5gCMaw4Hwdc8MFn53tZah"
   },
   {
-   "name": "Floriana Lima",
-   "role": "Dr. Krista Dumont",
-   "pic": "hiHqJwjzz6fT9QeTz0rG7MgdnOX"
+   "name": "Ben Barnes",
+   "role": "Billy Russo",
+   "pic": "k0tAM9XK0s4n0VQq1jX5cGf9uAa"
+  },
+  {
+   "name": "Josh Stewart",
+   "role": "John Pilgrim",
+   "pic": "prgoT9fq5Z2ZCGmC1rrSZkq4wH9"
   },
   {
    "name": "Giorgia Whigham",
    "role": "Amy Bendix",
    "pic": "yiCRUdLNsLkuNv9q2w47rzB0FBn"
+  },
+  {
+   "name": "Floriana Lima",
+   "role": "Dr. Krista Dumont",
+   "pic": "hiHqJwjzz6fT9QeTz0rG7MgdnOX"
+  },
+  {
+   "name": "Deborah Ann Woll",
+   "role": "Karen Page",
+   "pic": "e3gDBWyiGVeSQbVr66KGKC7PSkM",
+   "who": "karen-page",
+   "hero": "karen-page"
   },
   {
    "name": "Royce Johnson",
@@ -220,11 +227,6 @@
    "name": "Jordan Dean",
    "role": "Jake Nelson / Jake Campbell",
    "pic": "wPDVia3c0rMhiEl5xbRw6He2jrG"
-  },
-  {
-   "name": "Jimi Stanton",
-   "role": "Todd",
-   "pic": "2Ii5fMBs4saPCrVsDTQe3piLFYK"
   }
  ],
  "by": [
@@ -251,8 +253,13 @@
   },
   "US": {
    "on": [
-    "Disney Plus",
-    "Amazon MX Player"
+    "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/tv/67178-marvel-s-the-punisher/watch?locale=US"
   }

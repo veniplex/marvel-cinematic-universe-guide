@@ -80,11 +80,6 @@
    "pic": "sWqzbY7xgw9dPhFQJOcging3QMu"
   },
   {
-   "name": "Yancey Arias",
-   "role": "Colonel Victor Ramon",
-   "pic": "eiaSjMTZw4yB7QdjOm1sW57VC6t"
-  },
-  {
    "name": "Chloe Bennet",
    "role": "Daisy Johnson / Quake",
    "pic": "xVBralOFNCG3sXTcrd4d0wgaB42",
@@ -99,11 +94,6 @@
    "hero": "melinda-may"
   },
   {
-   "name": "Dale Pavinski",
-   "role": "Alpha Dog",
-   "pic": "rnIEL4LbYHPJGAtUnrEdMmhjxF8"
-  },
-  {
    "name": "Clark Gregg",
    "role": "Phil Coulson",
    "pic": "7t2uHG5m4CN2lyYnGfZO54Hn3O0",
@@ -111,19 +101,9 @@
    "hero": "phil-coulson"
   },
   {
-   "name": "Alexander Wraith",
-   "role": "Agent Anderson",
-   "pic": "yZ4j5eEebjJkrowhUvAK7UEtsFq"
-  },
-  {
    "name": "Jason O'Mara",
    "role": "Jeffrey Mace / The Patriot",
    "pic": "9Cs9PD5pwUkFQPLmpp5e6wkFQoY"
-  },
-  {
-   "name": "Deren Tadlock",
-   "role": "Agent Cecilio",
-   "pic": "dNRrrkwwMW1dbqNNPi3ADYFOZ9Z"
   },
   {
    "name": "Iain De Caestecker",
@@ -141,9 +121,19 @@
    "pic": "mnjj5br0CGvYVdHrERhRHulLUfU"
   },
   {
-   "name": "Marcus Jordan",
-   "role": "Quinjet Pilot",
-   "pic": "oB5G8Pw4cd2LaJVtkBevITtKy2I"
+   "name": "Yancey Arias",
+   "role": "Colonel Victor Ramon",
+   "pic": "eiaSjMTZw4yB7QdjOm1sW57VC6t"
+  },
+  {
+   "name": "Hiroo Minami",
+   "role": "Henchman",
+   "pic": "idi5Kq5yyNYsCNMFsvhK4us9ohU"
+  },
+  {
+   "name": "Dale Pavinski",
+   "role": "Alpha Dog",
+   "pic": "rnIEL4LbYHPJGAtUnrEdMmhjxF8"
   }
  ],
  "genres": [
@@ -151,13 +141,18 @@
   "Action & Adventure",
   "Drama"
  ],
- "trailer": "cW1fKV3TfNo",
  "where": {
   "DE": {
-   "on": []
+   "on": [
+    "YouTube"
+   ],
+   "link": "https://www.youtube.com/watch?v=1xgQUoVfiL8"
   },
   "US": {
-   "on": []
+   "on": [
+    "YouTube"
+   ],
+   "link": "https://www.youtube.com/watch?v=1xgQUoVfiL8"
   }
  }
 }

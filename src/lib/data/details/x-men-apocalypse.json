@@ -94,6 +94,18 @@
    "pic": "gGAh9UDh3C94yZlxb1uBWH9jMmw",
    "who": "storm",
    "hero": "storm-2"
+  },
+  {
+   "name": "Olivia Munn",
+   "role": "Psylocke",
+   "pic": "ha4W3WfxBopQK2FZmVochNrN1GT"
+  },
+  {
+   "name": "Hugh Jackman",
+   "role": "Logan / Weapon X",
+   "pic": "4Xujtewxqt6aU0Y81tsS9gkjizk",
+   "who": "wolverine",
+   "hero": "wolverine"
   }
  ],
  "by": [
@@ -105,7 +117,7 @@
   "Fantasy",
   "Action"
  ],
- "trailer": "Jer8XjMrUB4",
+ "trailer": "PfBVIHgQbYk",
  "age": {
   "DE": "12",
   "US": "PG-13"
@@ -117,11 +129,28 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videobuster"
+   ],
    "link": "https://www.themoviedb.org/movie/246655-x-men-apocalypse/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/246655-x-men-apocalypse/watch?locale=US"
   }

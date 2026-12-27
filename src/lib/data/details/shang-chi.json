@@ -12,7 +12,7 @@
  "cast": [
   {
    "name": "Simu Liu",
-   "role": "Shaun / Shang-Chi",
+   "role": "Shang-Chi / Shaun",
    "pic": "cCx2OghLj9KN73oyRZe92i2p3Ih",
    "who": "shang-chi",
    "hero": "shang-chi"
@@ -83,6 +83,27 @@
    "role": "Teen Shang-Chi",
    "pic": "eGiLC3QRUJTuemp3ziG9EPHe623",
    "who": "shang-chi"
+  },
+  {
+   "name": "Benedict Wong",
+   "role": "Wong",
+   "pic": "yYfLyrC2CE6vBWSJfkpuVKL2POM",
+   "who": "wong",
+   "hero": "wong"
+  },
+  {
+   "name": "Mark Ruffalo",
+   "role": "Bruce Banner / Hulk",
+   "pic": "iYzEb3Aaz294F9QwXjqwNfXjLiG",
+   "who": "hulk",
+   "hero": "hulk"
+  },
+  {
+   "name": "Brie Larson",
+   "role": "Carol Danvers / Captain Marvel",
+   "pic": "xSGvMwNNJcEQvVcjiIUTyxyMfkZ",
+   "who": "captain-marvel",
+   "hero": "captain-marvel"
   }
  ],
  "by": [
@@ -105,11 +126,28 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/566525-shang-chi-and-the-legend-of-the-ten-rings/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/566525-shang-chi-and-the-legend-of-the-ten-rings/watch?locale=US"
   }

@@ -64,14 +64,6 @@
    "pic": "hzAAtzS3NwmwPTqzmH3SSFRz3NS"
   },
   {
-   "name": "Nobutaka Aoyagi",
-   "role": "Security"
-  },
-  {
-   "name": "Seiji Funamoto",
-   "role": "Servant"
-  },
-  {
    "name": "Shinji Ikefuji",
    "role": "Pock-Face",
    "pic": "xq6gkUWJOZjTSJpcD6hXIexITay"
@@ -80,6 +72,20 @@
    "name": "Qyoko Kudo",
    "role": "Aya",
    "pic": "osfKJKYxLdf0v13MRcr20tvfG7e"
+  },
+  {
+   "name": "Patrick Stewart",
+   "role": "Charles Xavier / Professor X",
+   "pic": "ufqtnLh3JJjPbEgxEag3MM5nZyv",
+   "who": "professor-x",
+   "hero": "professor-x"
+  },
+  {
+   "name": "Ian McKellen",
+   "role": "Erik Lehnsherr / Magneto",
+   "pic": "5cnnnpnJG6TiYUSS7qgJheUZgnv",
+   "who": "magneto",
+   "hero": "magneto"
   }
  ],
  "by": [
@@ -91,7 +97,7 @@
   "Science Fiction",
   "Adventure"
  ],
- "trailer": "DwG56k6VGOE",
+ "trailer": "u1VCP3O8wG0",
  "age": {
   "DE": "12",
   "US": "PG-13"
@@ -103,6 +109,16 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/76170-the-wolverine/watch?locale=DE"
   },
   "US": {
@@ -110,6 +126,13 @@
     "Disney Plus",
     "HBO Max Amazon Channel",
     "HBO Max"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/76170-the-wolverine/watch?locale=US"
   }

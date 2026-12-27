@@ -81,6 +81,13 @@
    "name": "Rick Espaillat",
    "role": "French President",
    "pic": "rYdiMdBg7HDpr6RWRUIMWqlDuXz"
+  },
+  {
+   "name": "Sebastian Stan",
+   "role": "Bucky Barnes",
+   "pic": "v20RLWst39klatsqUgSrwHxhwee",
+   "who": "bucky-barnes",
+   "hero": "bucky-barnes"
   }
  ],
  "by": [
@@ -92,7 +99,7 @@
   "Thriller",
   "Science Fiction"
  ],
- "trailer": "5PSzFLV-EyQ",
+ "trailer": "1pHDWnXmK7Y",
  "age": {
   "DE": "12",
   "US": "PG-13"
@@ -103,11 +110,28 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/822119-captain-america-brave-new-world/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/822119-captain-america-brave-new-world/watch?locale=US"
   }

@@ -12,7 +12,7 @@
  "cast": [
   {
    "name": "Paul Rudd",
-   "role": "Scott Lang / Ant-Man",
+   "role": "Scott Lang",
    "pic": "6jtwNOLKy0LdsRAKwZqgYMAfd5n",
    "who": "ant-man",
    "hero": "ant-man"
@@ -80,9 +80,11 @@
    "pic": "u1QpbjVIKegk79DJG9HFmg9Ljv4"
   },
   {
-   "name": "Ross Mullan",
-   "role": "Axia Restaurant Maitre D'",
-   "pic": "zGMN6r58cOZMef3vLk8onxlOHwj"
+   "name": "Tom Hiddleston",
+   "role": "Loki",
+   "pic": "mclHxMm8aPlCPKptP67257F5GPo",
+   "who": "loki",
+   "hero": "loki"
   }
  ],
  "by": [
@@ -94,7 +96,7 @@
   "Adventure",
   "Science Fiction"
  ],
- "trailer": "5WfTEZJnv_8",
+ "trailer": "ZlNFpri-Y40",
  "age": {
   "DE": "12",
   "US": "PG-13"
@@ -105,11 +107,28 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/640146-ant-man-and-the-wasp-quantumania/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/640146-ant-man-and-the-wasp-quantumania/watch?locale=US"
   }

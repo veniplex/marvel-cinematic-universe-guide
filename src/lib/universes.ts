@@ -4,11 +4,14 @@ export const UNIVERSES = {
 	raimi: { color: '#e879b0', name: 'Spider-Man (2002\u20132007)' },
 	webb: { color: '#5b9bff', name: 'The Amazing Spider-Man' },
 	sony: { color: '#a08bff', name: 'Sony\u2019s Spider-Man Universe' },
-	fox: { color: '#f7be2e', name: 'X-Men universe' },
+	fox: { color: '#f7be2e', name: 'X-Men universes' },
 	ff: { color: '#3cc8f0', name: 'Fantastic Four universe' },
 	other: { color: '#48d0a0', name: 'Alternate worlds' }
 } as const;
 export type Universe = keyof typeof UNIVERSES;
+
+/** Only to tell the phases apart where they stand side by side */
+export const PHASE_COLOR = ['', '#5aa2ff', '#35c4bd', '#7bcb62', '#efb53c', '#f0803f', '#cf70e6'];
 
 export interface Strand { universe: Universe; side: -1 | 1; rank: number; color: string }
 /** The MCU is the line in the middle. The other universes run beside it, counted from the inside out. */
@@ -110,9 +113,16 @@ the-fantastic-four-first-steps avengers-doomsday`
 const words = (s: string) => new Set(s.split(' '));
 /** Short films and clips */
 export const SHORTS = words('agent-carter-one-shot a-funny-thing-happened-thors-hammer the-consultant item-47 all-hail-the-king i-am-groot-s1 i-am-groot-s2 whih-newsfront whih-newsfront-s2 team-thor team-thor-part-2 team-darryl aos-slingshot the-daily-bugle');
+/** Those Marvel released as "Marvel One-Shots" */
+export const ONE_SHOTS = words('the-consultant a-funny-thing-happened-thors-hammer item-47 agent-carter-one-shot all-hail-the-king');
+export const WEB_SERIES = words('whih-newsfront whih-newsfront-s2 aos-slingshot the-daily-bugle');
 /** The only titles in the middle: MCU films in which the heroes or whole universes come together, and the last film of each saga (Far From Home, Secret Wars) */
 export const EVENTS = words('the-avengers avengers-age-of-ultron captain-america-civil-war avengers-infinity-war avengers-endgame spider-man-far-from-home spider-man-no-way-home deadpool-and-wolverine avengers-doomsday avengers-secret-wars');
 /** Part of the MCU, but Marvel lists them in no phase: the older Marvel Television series, One-Shots and promotional clips */
 export const NO_PHASE = /^(agent-carter|agents-of-shield|aos-|inhumans|runaways|cloak|helstrom|daredevil-s|jessica|luke-cage|iron-fist|the-defenders|the-punisher|the-consultant|a-funny-thing|item-47|all-hail-the-king|team-thor|team-darryl|whih|the-daily-bugle)/;
 /** Sort year where the setting names no clear one */
 export const SORT_YEAR: Record<string, number> = { 'eyes-of-wakanda': -1, 'x-men-animated': 1992.5, 'x-men-97-s2': 1997.5, 'x-men-97-s3': 1997.6, 'x-men-97-s4': 1997.7, 'your-friendly-neighborhood-spider-man-s2': 2016.5, 'your-friendly-neighborhood-spider-man-s3': 2016.6, 'marvel-zombies-the-winter-soldier': 2023.36, 'marvel-zombies-the-fist-of-khonshu': 2023.37, 'marvel-zombies-the-last-guardian': 2023.38, 'avengers-endgame': 2018.9, 'agents-of-shield-s7': 2019.5, 'loki-s1': 2023.1, 'loki-s2': 2023.2, 'what-if-s1': 2023.3, 'marvel-zombies': 2023.35, 'what-if-s2': 2023.4, 'what-if-s3': 2023.5, helstrom: 2019.9, 'werewolf-by-night': 2025.5, 'daredevil-born-again-s3': 9998, 'avengers-secret-wars': 9999, 'x-men-2028': 10000, 'ghost-rider': 10000, 'black-panther-3': 10000, zodiac: 10000, 'armor-wars': 10000, 'shang-chi-2': 10000 };
+/** Phase as Marvel assigns it, only for titles that officially belong to one */
+export const phaseOf = (id: string, phase?: number) => (['mcu', 'ff', 'other'].includes(universesOf(id)[0]) && !NO_PHASE.test(id) ? phase : undefined);
+/** The X-Men strand holds two universes: that of the films and that of the animated series */
+export const nameIn = (id: string, u: Universe) => (u !== 'fox' ? UNIVERSES[u].name : /^x-men-(animated|97)/.test(id) ? 'Animated X-Men universe' : 'X-Men universe');

@@ -142,14 +142,14 @@
    "pic": "5fd8CwnL2YpWyq2G9WooejgnKiX"
   },
   {
-   "name": "June Carryl",
-   "role": "Louise Hastings",
-   "pic": "7p0lxKz4KGfUPc8r5q5j7N8vy5N"
-  },
-  {
    "name": "Ariana Guerra",
    "role": "Gabriella Rosetti",
    "pic": "1bZcu30gkzKkLHRKgz5b2dg59et"
+  },
+  {
+   "name": "June Carryl",
+   "role": "Louise Hastings",
+   "pic": "7p0lxKz4KGfUPc8r5q5j7N8vy5N"
   },
   {
    "name": "Alain Uy",
@@ -158,27 +158,27 @@
   },
   {
    "name": "Daniel Cudmore",
-   "role": "Keith Spivey / Keith Spivey / Basar",
+   "role": "Keith Spivey / Basar",
    "pic": "zX4bU9mIUNQqNqppF3GbvSzkNCo"
   },
   {
    "name": "Trevor Roberts",
-   "role": "Father Joshua Crow / Raum / Father Joshua Crow",
+   "role": "Father Joshua Crow / Raum",
    "pic": "vDMVg8qjuBJMKjtBYpFizHPm3MW"
   },
   {
    "name": "Erica Tremblay",
-   "role": "Young Ana / Young Ana",
+   "role": "Young Ana",
    "pic": "pUoqzce8NcRIUbDXZwmXYs3m7qr"
   },
   {
    "name": "Nolan Hupp",
-   "role": "Young Daimon / Young Daimon",
+   "role": "Young Daimon",
    "pic": "qEahuLNzg3Sj4kNJqQGdLEuoSY0"
   },
   {
    "name": "David Meunier",
-   "role": "Finn / Magoth / Finn Miller",
+   "role": "Finn / Magoth",
    "pic": "8gLRTQxeTUVtgGGb302f80peoMq"
   },
   {
@@ -188,7 +188,7 @@
   },
   {
    "name": "Zachary S. Williams",
-   "role": "Bryce/Magoth / Bryce",
+   "role": "Bryce / Magoth",
    "pic": "6sBPlRyryNlmVLIbQHKlI4uhWGI"
   }
  ],
@@ -217,6 +217,12 @@
   "US": {
    "on": [
     "Hulu"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/tv/88987-helstrom/watch?locale=US"
   }

@@ -12,7 +12,7 @@
  "cast": [
   {
    "name": "Paul Rudd",
-   "role": "Scott Lang / Ant-Man",
+   "role": "Scott Lang",
    "pic": "6jtwNOLKy0LdsRAKwZqgYMAfd5n",
    "who": "ant-man",
    "hero": "ant-man"
@@ -88,6 +88,20 @@
    "role": "Howard Stark",
    "pic": "tm7g84OWD5gQRoyfG4hduBphP1j",
    "who": "howard-stark"
+  },
+  {
+   "name": "Chris Evans",
+   "role": "Steve Rogers / Captain America",
+   "pic": "3bOGNsHlrswhyW79uvIHH1V43JI",
+   "who": "captain-america",
+   "hero": "captain-america"
+  },
+  {
+   "name": "Sebastian Stan",
+   "role": "James 'Bucky' Barnes",
+   "pic": "v20RLWst39klatsqUgSrwHxhwee",
+   "who": "bucky-barnes",
+   "hero": "bucky-barnes"
   }
  ],
  "by": [
@@ -110,6 +124,16 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videobuster"
+   ],
    "link": "https://www.themoviedb.org/movie/102899-ant-man/watch?locale=DE"
   },
   "US": {
@@ -120,6 +144,13 @@
     "Starz",
     "Starz Apple TV channel",
     "Starz Roku Premium Channel"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/102899-ant-man/watch?locale=US"
   }

@@ -82,11 +82,6 @@
    "hero": "shang-chi"
   },
   {
-   "name": "Awkwafina",
-   "role": "Katy Chen",
-   "pic": "l5AKkg3H1QhMuXmTTmq1EyjyiRb"
-  },
-  {
    "name": "Elizabeth Olsen",
    "role": "Wanda Maximoff / The Red Queen",
    "pic": "vXz0E5lQKZS1RnlmcHSGbdR0CzG",
@@ -99,6 +94,18 @@
    "pic": "qNVIcNloarEg7CnOg3MJf4nbWJQ",
    "who": "okoye",
    "hero": "okoye"
+  },
+  {
+   "name": "Dominique Thorne",
+   "role": "Riri Williams",
+   "pic": "tuLlp79SfYc4mLzzjdC2ekLI7qd"
+  },
+  {
+   "name": "Hailee Steinfeld",
+   "role": "Kate Bishop",
+   "pic": "qDInsG0cxWNxS1X4t59TBZ5S6x5",
+   "who": "kate-bishop",
+   "hero": "kate-bishop"
   },
   {
    "name": "Florence Pugh",
@@ -115,6 +122,20 @@
   {
    "name": "Rama Vallury",
    "role": "Baron Zemo"
+  },
+  {
+   "name": "Hudson Thames",
+   "role": "Peter Parker",
+   "pic": "7VpYPW62UlqwFhKyhN7tR1olv4X",
+   "who": "spider-man",
+   "hero": "spider-man"
+  },
+  {
+   "name": "Paul Rudd",
+   "role": "Scott Lang",
+   "pic": "6jtwNOLKy0LdsRAKwZqgYMAfd5n",
+   "who": "ant-man",
+   "hero": "ant-man"
   },
   {
    "name": "Adam Hugill",
@@ -137,6 +158,45 @@
    "pic": "19ze60jXlb2j7dXc2UpA3MujXA8",
    "who": "valkyrie",
    "hero": "valkyrie"
+  },
+  {
+   "name": "Kerry Condon",
+   "role": "F.R.I.D.A.Y.",
+   "pic": "bLP627Ar30kSqy5ZIYVJioCprOH"
+  },
+  {
+   "name": "Kari Wahlgren",
+   "role": "Melina Vostokoff",
+   "pic": "kc0BOnSdzCfq8w9qoNVEm5K12x1"
+  },
+  {
+   "name": "Feodor Chin",
+   "role": "Wenwu",
+   "pic": "fbyQN0Hjk640yny5ZWqUZDBa8xq"
+  },
+  {
+   "name": "Wyatt Russell",
+   "role": "John Walker",
+   "pic": "tOodupCDElZitKwOy7NkmQaltDc",
+   "who": "john-walker",
+   "hero": "john-walker"
+  },
+  {
+   "name": "Greg Furman",
+   "role": "Thor",
+   "pic": "tXjUhm4BmxZFWfXuHELTUbxltPB",
+   "who": "thor",
+   "hero": "thor"
+  },
+  {
+   "name": "F. Murray Abraham",
+   "role": "Khonshu",
+   "pic": "p2RYVGdrcP0m70BkkiKcwyrDeim"
+  },
+  {
+   "name": "Zenobia Shroff",
+   "role": "Muneeba Khan",
+   "pic": "fwU2vIUq9W9eXRKxx9r3papdOkS"
   }
  ],
  "tagline": "Who will save us from our heroes?",
@@ -145,7 +205,7 @@
   "Animation",
   "Action & Adventure"
  ],
- "trailer": "8VEmp_Ycjws",
+ "trailer": "twHYF506-9Y",
  "age": {
   "DE": "16",
   "US": "TV-MA"

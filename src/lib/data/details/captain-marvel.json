@@ -12,7 +12,7 @@
  "cast": [
   {
    "name": "Brie Larson",
-   "role": "Carol Danvers / Vers / Captain Marvel",
+   "role": "Carol Danvers / Vers",
    "pic": "xSGvMwNNJcEQvVcjiIUTyxyMfkZ",
    "who": "captain-marvel",
    "hero": "captain-marvel"
@@ -79,13 +79,41 @@
   {
    "name": "Mckenna Grace",
    "role": "Young Carol (13 Years Old)",
-   "pic": "xDu93HDRDCKuzotH1Ojz2gXPjmc"
+   "pic": "liUIubLxm7uaClq1ASwDOx0mwnq"
   },
   {
    "name": "Akira Akbar",
    "role": "Monica Rambeau (11 Years Old)",
    "pic": "4h4MsWOx5hFysgycsKfOn1z6DBJ",
    "who": "monica-rambeau"
+  },
+  {
+   "name": "Chris Evans",
+   "role": "Steve Rogers / Captain America",
+   "pic": "3bOGNsHlrswhyW79uvIHH1V43JI",
+   "who": "captain-america",
+   "hero": "captain-america"
+  },
+  {
+   "name": "Scarlett Johansson",
+   "role": "Natasha Romanoff / Black Widow",
+   "pic": "mjReG6rR7NPMEIWb1T4YWtV11ty",
+   "who": "black-widow",
+   "hero": "black-widow"
+  },
+  {
+   "name": "Don Cheadle",
+   "role": "James 'Rhodey' Rhodes / War Machine",
+   "pic": "umhTmcVF26qZKEpSfG1ZNpcbs9D",
+   "who": "war-machine",
+   "hero": "war-machine"
+  },
+  {
+   "name": "Mark Ruffalo",
+   "role": "Bruce Banner / The Hulk",
+   "pic": "iYzEb3Aaz294F9QwXjqwNfXjLiG",
+   "who": "hulk",
+   "hero": "hulk"
   }
  ],
  "by": [
@@ -98,7 +126,7 @@
   "Adventure",
   "Science Fiction"
  ],
- "trailer": "GX33bIOA5aA",
+ "trailer": "Z1BCujX3pw8",
  "age": {
   "DE": "12",
   "US": "PG-13"
@@ -109,11 +137,28 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videobuster"
+   ],
    "link": "https://www.themoviedb.org/movie/299537-captain-marvel/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/299537-captain-marvel/watch?locale=US"
   }

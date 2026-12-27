@@ -46,14 +46,14 @@
   },
   {
    "name": "Anna Paquin",
-   "role": "Marie / Rogue",
+   "role": "Rogue / Marie",
    "pic": "5FjBCsn3kujldP8LizoCrc3hsHp",
    "who": "rogue",
    "hero": "rogue"
   },
   {
    "name": "Kelsey Grammer",
-   "role": "Dr. Henry 'Hank' McCoy / Beast",
+   "role": "Beast / Dr. Henry 'Hank' McCoy",
    "pic": "qn38jJHEqRBsj50Gqo2uM38fgJx",
    "who": "beast"
   },
@@ -104,7 +104,7 @@
   "Action",
   "Science Fiction"
  ],
- "trailer": "X8ozc_dQprk",
+ "trailer": "ZQ0v5dXbw7M",
  "age": {
   "DE": "12",
   "US": "PG-13"
@@ -116,11 +116,28 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/36668-x-men-the-last-stand/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/36668-x-men-the-last-stand/watch?locale=US"
   }

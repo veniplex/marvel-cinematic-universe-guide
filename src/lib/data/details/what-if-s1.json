@@ -116,7 +116,7 @@
   },
   {
    "name": "Chadwick Boseman",
-   "role": "Star Lord T'Challa / T'Challa / Black Panther",
+   "role": "Star Lord T'Challa / Black Panther",
    "pic": "nL16SKfyP1b7Hk6LsuWiqMfbdb8",
    "who": "black-panther",
    "hero": "black-panther"
@@ -130,14 +130,14 @@
   },
   {
    "name": "Mick Wingert",
-   "role": "Tony Stark / Iron Man",
+   "role": "Tony Stark",
    "pic": "2Apga68BihekhCSPHNk5pXqC5Gq",
    "who": "iron-man",
    "hero": "iron-man"
   },
   {
    "name": "Josh Keaton",
-   "role": "Steve Rogers / Captain America / Skinny Steve Rogers",
+   "role": "Steve Rogers / Captain America",
    "pic": "9ss2EXbN0VarF1tM2Qotwxy6fJs",
    "who": "captain-america",
    "hero": "captain-america"
@@ -151,7 +151,7 @@
   },
   {
    "name": "Ross Marquand",
-   "role": "Johann Schmidt / Red Skull / Ultron / Sub-Ultron Sentries",
+   "role": "Ultron / Johann Schmidt",
    "pic": "2CxkVPimin0c2v7fUK3MGjgEnLt",
    "who": "ultron",
    "hero": "ultron"
@@ -171,11 +171,6 @@
    "hero": "captain-marvel"
   },
   {
-   "name": "Frank Grillo",
-   "role": "Brock Rumlow",
-   "pic": "kuEco4vo1xrsM8DyrNSZUEi593P"
-  },
-  {
    "name": "Lake Bell",
    "role": "Natasha Romanoff / Black Widow",
    "pic": "sITVdq39jtR1l3VohWYDyxorx1v",
@@ -190,16 +185,163 @@
    "hero": "loki"
   },
   {
-   "name": "Toby Jones",
-   "role": "Arnim Zola",
-   "pic": "1qNisdp4f1KstdfvAgYXMdrhwfk"
-  },
-  {
    "name": "Benedict Cumberbatch",
-   "role": "Doctor Strange / Doctor Strange / Strange Supreme",
+   "role": "Doctor Strange / Strange-Supreme",
    "pic": "wz3MRiMmoz6b5X3oSzMRC9nLxY1",
    "who": "doctor-strange",
    "hero": "doctor-strange"
+  },
+  {
+   "name": "Mark Ruffalo",
+   "role": "Bruce Banner / Hulk",
+   "pic": "iYzEb3Aaz294F9QwXjqwNfXjLiG",
+   "who": "hulk",
+   "hero": "hulk"
+  },
+  {
+   "name": "Sebastian Stan",
+   "role": "Bucky Barnes",
+   "pic": "v20RLWst39klatsqUgSrwHxhwee",
+   "who": "bucky-barnes",
+   "hero": "bucky-barnes"
+  },
+  {
+   "name": "Paul Bettany",
+   "role": "Vision / Jarvis",
+   "pic": "awlH20l93cgHOIDPNP6FCnGuIJy",
+   "who": "vision",
+   "hero": "vision"
+  },
+  {
+   "name": "Jon Favreau",
+   "role": "Happy Hogan / Zombie Happy",
+   "pic": "8MtRRnEHaBSw8Ztdl8saXiw1egP",
+   "who": "happy-hogan",
+   "hero": "happy-hogan"
+  },
+  {
+   "name": "Clark Gregg",
+   "role": "Agent Coulson",
+   "pic": "7t2uHG5m4CN2lyYnGfZO54Hn3O0",
+   "who": "phil-coulson",
+   "hero": "phil-coulson"
+  },
+  {
+   "name": "Karen Gillan",
+   "role": "Nebula",
+   "pic": "qYx8CflXVq48nGKX1IJsDrAj0sT",
+   "who": "nebula",
+   "hero": "nebula"
+  },
+  {
+   "name": "Hayley Atwell",
+   "role": "Peggy Carter / Captain Carter",
+   "pic": "nFgUcsA4j2NnMRLLtOLPahSXtPo",
+   "who": "peggy-carter",
+   "hero": "peggy-carter"
+  },
+  {
+   "name": "Brian T. Delaney",
+   "role": "Peter Quill",
+   "pic": "yn7tyXdk03iFdeNybAFDlCbH3di",
+   "who": "star-lord",
+   "hero": "star-lord"
+  },
+  {
+   "name": "Ozioma Akagha",
+   "role": "Shuri",
+   "pic": "ivYgNOjS7ZdsGvKeQHdPqIHKCxf",
+   "who": "shuri",
+   "hero": "shuri"
+  },
+  {
+   "name": "Chris Hemsworth",
+   "role": "Thor",
+   "pic": "piQGdoIQOF3C1EI5cbYZLAW1gfj",
+   "who": "thor",
+   "hero": "thor"
+  },
+  {
+   "name": "Dominic Cooper",
+   "role": "Howard Stark",
+   "pic": "wFPdARerxpaAaHucYGTSNqViWpn",
+   "who": "howard-stark"
+  },
+  {
+   "name": "Michael Rooker",
+   "role": "Yondu",
+   "pic": "ngOuHNIAGrKyY1O7F0f9C5Q9ONg",
+   "who": "yondu",
+   "hero": "yondu"
+  },
+  {
+   "name": "Josh Brolin",
+   "role": "Thanos",
+   "pic": "7QpneI3HoZCCDVPyWx3p3t7yeo7",
+   "who": "thanos",
+   "hero": "thanos"
+  },
+  {
+   "name": "Benedict Wong",
+   "role": "Wong",
+   "pic": "yYfLyrC2CE6vBWSJfkpuVKL2POM",
+   "who": "wong",
+   "hero": "wong"
+  },
+  {
+   "name": "Evangeline Lilly",
+   "role": "Hope Van Dyne / Wasp",
+   "pic": "pJHX2jd7ytre3NQbF9nlyWUqxH3",
+   "who": "wasp",
+   "hero": "wasp"
+  },
+  {
+   "name": "Paul Rudd",
+   "role": "Scott Lang",
+   "pic": "6jtwNOLKy0LdsRAKwZqgYMAfd5n",
+   "who": "ant-man",
+   "hero": "ant-man"
+  },
+  {
+   "name": "Hudson Thames",
+   "role": "Peter Parker",
+   "pic": "7VpYPW62UlqwFhKyhN7tR1olv4X",
+   "who": "spider-man",
+   "hero": "spider-man"
+  },
+  {
+   "name": "Don Cheadle",
+   "role": "Rhodey",
+   "pic": "umhTmcVF26qZKEpSfG1ZNpcbs9D",
+   "who": "war-machine",
+   "hero": "war-machine"
+  },
+  {
+   "name": "Beth Hoyt",
+   "role": "Pepper Potts",
+   "pic": "agmi6RGqbdHuRIKob4mUn6c4LEB",
+   "who": "pepper-potts",
+   "hero": "pepper-potts"
+  },
+  {
+   "name": "Cobie Smulders",
+   "role": "Maria Hill",
+   "pic": "klOl0L9mSV74DRgVRgaY7pUnVXm",
+   "who": "maria-hill"
+  },
+  {
+   "name": "Fred Tatasciore",
+   "role": "Drax / Corvus Glaive",
+   "pic": "8YCIAGSWcxeTmPfOWMtVjLSwGOH",
+   "who": "drax",
+   "hero": "drax"
+  },
+  {
+   "name": "Cynthia Kaye McWilliams",
+   "role": "Gamora",
+   "pic": "cHc9xD68PKvE20dJERcuK2Et2z3",
+   "who": "gamora",
+   "hero": "gamora"
   }
  ],
  "tagline": "One question changes everything.",
@@ -208,7 +350,7 @@
   "Action & Adventure",
   "Sci-Fi & Fantasy"
  ],
- "trailer": "1dOx38iLreg",
+ "trailer": "x9D0uUKJ5KI",
  "age": {
   "DE": "12",
   "US": "TV-14"

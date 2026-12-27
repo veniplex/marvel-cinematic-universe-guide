@@ -83,6 +83,13 @@
    "name": "Elizabeth Banks",
    "role": "Miss Brant",
    "pic": "wMDFt9PUdxJWBzTwixiBfNpeN89"
+  },
+  {
+   "name": "Willem Dafoe",
+   "role": "Green Goblin / Norman Osborn",
+   "pic": "ui8e4sgZAwMPi3hzEO53jyBJF9B",
+   "who": "green-goblin",
+   "hero": "green-goblin"
   }
  ],
  "by": [
@@ -110,7 +117,9 @@
     "YouTube",
     "MagentaTV",
     "maxdome Store",
-    "Sky Store"
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
    ],
    "link": "https://www.themoviedb.org/movie/559-spider-man-3/watch?locale=DE"
   },
@@ -120,6 +129,15 @@
     "fuboTV",
     "YouTube TV",
     "FXNow"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home",
+    "Spectrum On Demand",
+    "Plex"
    ],
    "link": "https://www.themoviedb.org/movie/559-spider-man-3/watch?locale=US"
   }

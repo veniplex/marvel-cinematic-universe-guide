@@ -43,11 +43,6 @@
    "pic": "mMxsNO6r966ut0sordYzj2iDOb6"
   },
   {
-   "name": "Melora Walters",
-   "role": "Homeless Woman Maria",
-   "pic": "FSxiDBekrKgmzow1j3UhmNHOhI"
-  },
-  {
    "name": "Woody Harrelson",
    "role": "Cletus Kasady / Carnage",
    "pic": "igxYDQBbTEdAqaJxaW6ffqswmUU"
@@ -71,16 +66,6 @@
    "name": "Wayne Péré",
    "role": "Dr. Emerson",
    "pic": "lwXHBf6Iy627B7wLgzIy43NKzRi"
-  },
-  {
-   "name": "Michelle Lee",
-   "role": "Malaysia EMT / Riot Host",
-   "pic": "r6QzFK8IBxO1Kp3zm3GJ3FUuwwR"
-  },
-  {
-   "name": "Kurt Yue",
-   "role": "Mission Control Translator",
-   "pic": "kPy0d5uUNiJJB18T55IdE01Ruru"
   }
  ],
  "by": [
@@ -103,6 +88,16 @@
     "RTL+",
     "RTL+ Max Amazon Channel"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videobuster"
+   ],
    "link": "https://www.themoviedb.org/movie/335983-venom/watch?locale=DE"
   },
   "US": {
@@ -110,6 +105,15 @@
     "Disney Plus",
     "fuboTV",
     "YouTube TV"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home",
+    "FlixFling",
+    "Plex"
    ],
    "link": "https://www.themoviedb.org/movie/335983-venom/watch?locale=US"
   }

@@ -1,14 +1,49 @@
 <script lang="ts">
 	import { goto } from '$app/navigation';
+	import Check from '#lib/components/Check.svelte';
 	import Hero from '#lib/components/Hero.svelte';
+	import Poster from '#lib/components/Poster.svelte';
+	import Rail from '#lib/components/Rail.svelte';
+	import { progress } from '#lib/progress.svelte.ts';
 	import { favourites } from '#lib/stats.ts';
+	import { TEAMS } from '#lib/teams.ts';
+	import { ORDERS, isSoon, plural, type Character } from '#lib/titles.ts';
 	import { view } from '#lib/view.svelte.ts';
-	const all = $derived(favourites().sort((a, b) => b.n - a.n || b.c.in.length - a.c.in.length)), met = $derived(all.filter((x) => x.n).length);
+
+	const all = $derived(favourites()), by = $derived(new Map(all.map((x) => [x.c.id, x]))), met = $derived(all.filter((x) => x.n).length);
+	const teams = $derived(TEAMS.map((t) => { const list = t.ids.map((id) => by.get(id)!); return { name: t.name, list, met: list.filter((x) => x.n).length }; }));
+	/** Those you have seen most of */
+	const close = $derived(met > 3 ? all.filter((x) => x.n > 1).sort((a, b) => b.n - a.n || b.n / b.c.in.length - a.n / a.c.in.length).slice(0, 3) : []);
+	let dialog: HTMLDialogElement, open = $state.raw<Character | null>(null);
+	const titles = $derived(open ? ORDERS.story.filter((t) => open!.in.includes(t.id)) : []), seen = $derived(titles.filter(progress.seen).length);
+	const show = (c: Character) => { open = c; dialog.showModal(); dialog.scrollTop = 0; };
 </script>
 
-<svelte:head><title>Heroes | MCU Timeline</title></svelte:head>
+<svelte:head><title>Heroes and villains | MCU Timeline</title></svelte:head>
 <h1 class="sr">Heroes and villains</h1>
-<section><h2>Heroes and villains<small>{met} of {all.length} met</small></h2>
-	<p class="lead">Everyone starts in the dark and gets their colours with the first title you watch. Tap one to see all their titles.</p>
-	<div class="wall crowd">{#each all as { c, n } (c.id)}<button class={['hero', { met: n, full: n === c.in.length }]} style:--part={n / c.in.length} aria-label="{c.name}, {n} of {c.in.length} titles watched" onclick={() => { view.only({ characters: [c.id] }); goto('/'); }}><Hero {c} /><i></i><small>{n} of {c.in.length}</small></button>{/each}</div>
-</section>
+
+{#snippet card({ c, n }: { c: Character; n: number })}
+	<button class={['hero', { met: n, full: n === c.in.length }]} style:--part={n / c.in.length} aria-label="{c.name}, {n} of {plural(c.in.length, 'title')} watched" onclick={() => show(c)}><Hero {c} /><small>{n} of {c.in.length}</small><i></i></button>
+{/snippet}
+
+<div class="gang">
+	{#if close.length}
+		<section><h2>Closest to you<small>{met} of {all.length} met so far</small></h2><div class="tops">{#each close as x (x.c.id)}{@render card(x)}{/each}</div></section>
+	{/if}
+	{#each teams as t (t.name)}
+		<section><h2>{t.name}<small>{t.met ? `${t.met} of ${t.list.length} met` : t.list.length}</small></h2><Rail label={t.name}>{#each t.list as x (x.c.id)}{@render card(x)}{/each}</Rail></section>
+	{/each}
+</div>
+
+<dialog class="panel one" aria-label={open?.name} bind:this={dialog} closedby="any" onclose={() => (open = null)}>
+	{#if open}
+		{const c = $derived(open)}
+		<button class="shut" aria-label="Close" onclick={() => dialog.close()}></button>
+		<header class="bio">
+			<img src="/img/{c.hero ? 'hero' : 'face'}/{c.hero ? c.id : c.pic}.avif" alt="" width="320" height="400" />
+			<div><h2>{c.name}</h2>{#if c.by?.length}<p>{c.by.join(', ')}</p>{/if}<p class="sum"><b>{seen}</b> of {plural(titles.length, 'title')} watched</p><i style:--part={seen / titles.length}></i></div>
+		</header>
+		<div class="row2"><button onclick={() => { view.only({ characters: [c.id] }); goto('/'); }}>Show on the timeline</button><button aria-pressed={view.settings.hero === c.id} onclick={() => view.set('hero', view.settings.hero === c.id ? '' : c.id)}>{view.settings.hero === c.id ? 'Your picture' : 'Use as my picture'}</button></div>
+		<ul class="minis">{#each titles as t (t.id)}<li class={{ got: progress.seen(t) }}><a href="/{t.id}"><span class="mini"><Poster {t} sizes="44px" /></span><span>{t.label}<small>{isSoon(t) ? 'Coming' : ''} {t.date?.slice(0, 4) ?? ''}</small></span>{#if progress.seen(t)}<Check />{/if}</a></li>{/each}</ul>
+	{/if}
+</dialog>

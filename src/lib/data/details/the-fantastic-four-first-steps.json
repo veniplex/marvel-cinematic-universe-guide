@@ -19,7 +19,7 @@
   },
   {
    "name": "Vanessa Kirby",
-   "role": "Sue Storm / Invisible Woman",
+   "role": "Sue Storm",
    "pic": "a8a9U00KL2JJkkekzhNnueIGKKF",
    "who": "invisible-woman",
    "hero": "invisible-woman"
@@ -46,11 +46,11 @@
   {
    "name": "Julia Garner",
    "role": "Shalla-Bal / Silver Surfer",
-   "pic": "ud1RXbvW70J89iqeic7no8olxvb"
+   "pic": "gpLpOBoHz5VF1IZhfWQNqJvDTWp"
   },
   {
    "name": "Paul Walter Hauser",
-   "role": "Harvey Elder / Mole Man",
+   "role": "Harvey Elder",
    "pic": "hXjjbYg1Ah8mFf5ZcaakyXzDKMx"
   },
   {
@@ -78,12 +78,15 @@
    "pic": "u1UjHLTeS5Dregg85A3GICf7Nkf"
   },
   {
-   "name": "Angela Jones",
-   "role": "Mole Man Attack Witness"
+   "name": "Maisie Shakman",
+   "role": "Donna"
   },
   {
-   "name": "Maisie Shakman",
-   "role": "Donna / Saved Girl"
+   "name": "Robert Downey Jr.",
+   "role": "Victor von Doom / Doctor Doom",
+   "pic": "5qHNjhtjMD4YWH3UP0rm4tKwxCL",
+   "who": "doctor-doom",
+   "hero": "doctor-doom"
   }
  ],
  "by": [
@@ -95,7 +98,7 @@
   "Adventure",
   "Action"
  ],
- "trailer": "LJa5wv93YGM",
+ "trailer": "pAsmrKyMqaA",
  "age": {
   "DE": "12",
   "US": "PG-13"
@@ -106,11 +109,28 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload",
+    "Freenet meinVOD"
+   ],
    "link": "https://www.themoviedb.org/movie/617126-the-fantastic-4-first-steps/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/617126-the-fantastic-4-first-steps/watch?locale=US"
   }

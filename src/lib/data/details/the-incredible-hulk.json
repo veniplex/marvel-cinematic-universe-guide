@@ -51,11 +51,6 @@
    "pic": "2MIJcPMn5JgtMKYaXmvxanoKAmD"
   },
   {
-   "name": "Lou Ferrigno",
-   "role": "Voice of The Incredible Hulk / Security Guard",
-   "pic": "obTtRrm8EbDzuiKpLjAd9s1i9v5"
-  },
-  {
    "name": "Paul Soles",
    "role": "Stanley",
    "pic": "96fdxpuz3gUUMWhvpPQXrsiUGmh"
@@ -66,19 +61,11 @@
    "pic": "W0chjQKQbMRBe3WQTfPWUS6D4g"
   },
   {
-   "name": "Greg Bryk",
-   "role": "Commando",
-   "pic": "1I3SxKFvQSam6KOMT4j5f0nFxRg"
-  },
-  {
-   "name": "Chris Owens",
-   "role": "Commando",
-   "pic": "hT55s8UvUyzqzaf4Y7bXQgbjiY7"
-  },
-  {
-   "name": "Al Vrkljan",
-   "role": "Commando",
-   "pic": "xDIZmQ1FfHQKhXbXkV87coOOfy6"
+   "name": "Robert Downey Jr.",
+   "role": "Tony Stark",
+   "pic": "5qHNjhtjMD4YWH3UP0rm4tKwxCL",
+   "who": "iron-man",
+   "hero": "iron-man"
   }
  ],
  "by": [
@@ -104,11 +91,28 @@
     "Filmtastic",
     "CineMix+ Amazon Channel"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload",
+    "Freenet meinVOD"
+   ],
    "link": "https://www.themoviedb.org/movie/1724-the-incredible-hulk/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/1724-the-incredible-hulk/watch?locale=US"
   }

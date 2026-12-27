@@ -12,7 +12,7 @@
  "cast": [
   {
    "name": "Tom Holland",
-   "role": "Peter Parker / Spider-Man",
+   "role": "Peter Parker",
    "pic": "5OK84Wn1bIEIThFKcVoaN087mLj",
    "who": "spider-man",
    "hero": "spider-man"
@@ -79,14 +79,14 @@
   },
   {
    "name": "Andrew Garfield",
-   "role": "Peter Parker / Spider-Man",
-   "pic": "beO5YvbTjrr5yy8hW26KVDMSr35",
+   "role": "Peter Parker",
+   "pic": "5ydZ6TluPtxlz5G8nlWMB7SGmow",
    "who": "spider-man",
    "hero": "spider-man"
   },
   {
    "name": "Tobey Maguire",
-   "role": "Peter Parker / Spider-Man",
+   "role": "Peter Parker",
    "pic": "s6PwSvq6gC7PGEjIku69tPbvR8M",
    "who": "spider-man",
    "hero": "spider-man"
@@ -95,6 +95,26 @@
    "name": "Angourie Rice",
    "role": "Betty Brant",
    "pic": "iHZzyhvIYW9CSsMSLnxm9FsJohL"
+  },
+  {
+   "name": "J.K. Simmons",
+   "role": "J. Jonah Jameson",
+   "pic": "ScmKoJ9eiSUOthAt1PDNLi8Fkw",
+   "who": "j-jonah-jameson"
+  },
+  {
+   "name": "Charlie Cox",
+   "role": "Matt Murdock",
+   "pic": "91fFBazOvuNjwjcES2b199Ukspn",
+   "who": "daredevil",
+   "hero": "daredevil"
+  },
+  {
+   "name": "Tom Hardy",
+   "role": "Eddie Brock / Venom",
+   "pic": "d81K0RH8UX7tZj49tZaQhZ9ewH",
+   "who": "venom",
+   "hero": "venom"
   }
  ],
  "by": [
@@ -106,7 +126,7 @@
   "Adventure",
   "Science Fiction"
  ],
- "trailer": "1mTjfMFyPi8",
+ "trailer": "JfVOs4VSpmA",
  "age": {
   "DE": "12",
   "US": "PG-13"
@@ -117,6 +137,16 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/634649-spider-man-no-way-home/watch?locale=DE"
   },
   "US": {
@@ -126,6 +156,15 @@
     "YouTube TV",
     "FXNow",
     "Starz Apple TV channel"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home",
+    "Spectrum On Demand",
+    "Plex"
    ],
    "link": "https://www.themoviedb.org/movie/634649-spider-man-no-way-home/watch?locale=US"
   }

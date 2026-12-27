@@ -11,7 +11,7 @@
  "cast": [
   {
    "name": "Hugh Jackman",
-   "role": "Logan / X-24",
+   "role": "Logan",
    "pic": "4Xujtewxqt6aU0Y81tsS9gkjizk",
    "who": "wolverine",
    "hero": "wolverine"
@@ -67,21 +67,6 @@
    "name": "Quincy Fouse",
    "role": "Nate Munson",
    "pic": "dhmAa34BkmKiPwvEthEYhOT4CSE"
-  },
-  {
-   "name": "Al Coronel",
-   "role": "Federale Commander",
-   "pic": "AqpiJNwIOgqULzpoTYWjKTY4plV"
-  },
-  {
-   "name": "Frank Gallegos",
-   "role": "Federale Lieutenant",
-   "pic": "afA26ruPKk3AXnpKCkESk0NHDAC"
-  },
-  {
-   "name": "Anthony Escobar",
-   "role": "Federale",
-   "pic": "ozL9LFKeTpJhutxFSwjr45En1Az"
   }
  ],
  "by": [
@@ -93,7 +78,7 @@
   "Drama",
   "Science Fiction"
  ],
- "trailer": "XaE_9pfybL4",
+ "trailer": "RH3OxVFvTeg",
  "age": {
   "DE": "16",
   "US": "R"
@@ -105,11 +90,28 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/263115-logan/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/263115-logan/watch?locale=US"
   }

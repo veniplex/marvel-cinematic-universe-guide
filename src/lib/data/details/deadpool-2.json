@@ -11,7 +11,7 @@
  "cast": [
   {
    "name": "Ryan Reynolds",
-   "role": "Wade Wilson / Deadpool / Juggernaut",
+   "role": "Wade Wilson / Deadpool",
    "pic": "trzgptffGvAlAT6MEu01fz47cLW",
    "who": "deadpool",
    "hero": "deadpool"
@@ -80,6 +80,41 @@
    "name": "Randal Reeder",
    "role": "Buck",
    "pic": "eJfW7w36Vl8dEnN9T2dnlkUReWG"
+  },
+  {
+   "name": "Nicholas Hoult",
+   "role": "Beast",
+   "pic": "pXm8GWTm9eIA8pUGOjvmYjlxamu",
+   "who": "beast",
+   "hero": "beast"
+  },
+  {
+   "name": "James McAvoy",
+   "role": "Charles Xavier",
+   "pic": "u4REKbm3zhFI2J5tVyqRovGRYUJ",
+   "who": "professor-x",
+   "hero": "professor-x-2"
+  },
+  {
+   "name": "Tye Sheridan",
+   "role": "Cyclops",
+   "pic": "d5ZS2fjqC98cIGkhEGX0fRYhku4",
+   "who": "cyclops",
+   "hero": "cyclops"
+  },
+  {
+   "name": "Alexandra Shipp",
+   "role": "Storm",
+   "pic": "gGAh9UDh3C94yZlxb1uBWH9jMmw",
+   "who": "storm",
+   "hero": "storm-2"
+  },
+  {
+   "name": "Kodi Smit-McPhee",
+   "role": "Nightcrawler",
+   "pic": "sesCWba9NwPDYDZzbVLs7OgLOti",
+   "who": "nightcrawler",
+   "hero": "nightcrawler"
   }
  ],
  "by": [
@@ -91,7 +126,7 @@
   "Comedy",
   "Adventure"
  ],
- "trailer": "20bpjtCbCz0",
+ "trailer": "D86RtevtfrA",
  "age": {
   "DE": "16",
   "US": "R"
@@ -103,6 +138,16 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/383498-deadpool-2/watch?locale=DE"
   },
   "US": {
@@ -110,6 +155,13 @@
     "Disney Plus",
     "HBO Max Amazon Channel",
     "HBO Max"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/383498-deadpool-2/watch?locale=US"
   }

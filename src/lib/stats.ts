@@ -19,7 +19,7 @@ export function builtOn(id: string): Title[] {
 	add(id); all.delete(id); return ORDERS.story.filter((t) => all.has(t.id));
 }
 
-/* ---- Badges: worked out from the progress, so there is nothing to store or sync ---- */
+/* ---- Achievements (badges in the code): worked out from the progress, so there is nothing to store or sync ---- */
 export interface Badge { id: string; name: string; text: string; mark: string; color: string; list?: Title[]; value?: () => number; goal: number }
 /** Titles a badge asks for: what was out when the last one of them was watched. So a badge stays earned when Marvel releases something new. */
 const due = (l: Title[]) => { const last = Math.max(0, ...l.map((t) => (progress.seen(t) ? progress.seenAt(t) : 0))), day = last ? new Date(last).toLocaleDateString('sv') : ''; const then = out(l).filter((t) => t.date! <= day); return then.length && then.every(progress.seen) ? then : out(l); };
@@ -41,7 +41,7 @@ export const BADGES: Badge[] = [
 	group('avengers', 'Assembled', 'Watch every Avengers film', '@team', '#ff4356', by((t) => /^avengers-|^the-avengers$/.test(t.id))),
 	group('events', 'The big moments', 'Watch all ten films in the middle of the timeline', '@star', '#ff4356', by((t) => EVENTS.has(t.id))),
 	growing(group('spider', 'Friendly neighbour', 'Watch every Spider-Man film', '@web', '#5b9bff', by((t) => films(t) && /spider-man/.test(t.id)))),
-	growing(group('xmen', 'Gifted', 'Watch everything in the X-Men universe', '@claws', '#f7be2e', by((t) => t.universes[0] === 'fox'))),
+	growing(group('xmen', 'Gifted', 'Watch everything in the X-Men universes', '@claws', '#f7be2e', by((t) => t.universes[0] === 'fox'))),
 	growing(group('sony', 'Not a hero', 'Watch everything in Sony\u2019s Spider-Man Universe', '@fangs', '#a08bff', by((t) => t.universes[0] === 'sony'))),
 	growing(group('other', 'What if\u2026', 'Watch everything in the alternate worlds', '@split', '#48d0a0', by((t) => t.universes[0] === 'other'))),
 	group('street', 'Street level', 'Watch Daredevil, Jessica Jones, Luke Cage, Iron Fist, The Defenders and The Punisher', '@city', '#ff4356', by((t) => /^(daredevil-s|jessica|luke-cage|iron-fist|the-defenders|the-punisher-s)/.test(t.id))),
@@ -52,8 +52,6 @@ export const BADGES: Badge[] = [
 export const badgeAt = (b: Badge) => Math.min(b.goal, b.list ? seenIn(b.list) : b.value!());
 export const earned = (b: Badge) => badgeAt(b) >= b.goal;
 
-/** Where to get ready for: coming titles first, then the big films that are still open */
-export const GOALS = ['spider-man-brand-new-day', 'avengers-doomsday', 'avengers-secret-wars', 'avengers-endgame', 'spider-man-no-way-home', 'deadpool-and-wolverine'].map(get);
 /** Released titles in total */
 export const ALL = () => out(TITLES).length;
 export const favourites = () => CHARACTERS.map((c) => ({ c, n: seenIn(c.in.map(get)) }));

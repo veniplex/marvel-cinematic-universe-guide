@@ -114,9 +114,9 @@
    "hero": "kingpin"
   },
   {
-   "name": "Wilson Bethel",
-   "role": "Benjamin Poindexter / Bullseye",
-   "pic": "xHLjGi9onJXwHoZALZ9pLBVnH5x"
+   "name": "Margarita Levieva",
+   "role": "Heather Glenn",
+   "pic": "7rSf7C5oKuvjgEBfe2GVv064Le"
   },
   {
    "name": "Deborah Ann Woll",
@@ -126,9 +126,39 @@
    "hero": "karen-page"
   },
   {
-   "name": "Margarita Levieva",
-   "role": "Heather Glenn",
-   "pic": "7rSf7C5oKuvjgEBfe2GVv064Le"
+   "name": "Wilson Bethel",
+   "role": "Benjamin Poindexter / Bullseye",
+   "pic": "xHLjGi9onJXwHoZALZ9pLBVnH5x"
+  },
+  {
+   "name": "Zabryna Guevara",
+   "role": "Sheila Rivera",
+   "pic": "7NlCmTZoauvyqjNdzTZv2auwOXg"
+  },
+  {
+   "name": "Nikki M. James",
+   "role": "Kirsten Mcduffie",
+   "pic": "p8QNdGGulI8RPWP5L0V4egWvsXM"
+  },
+  {
+   "name": "Genneya Walton",
+   "role": "BB Urich",
+   "pic": "eP3wMmU1drxDHW54t5hvDcIxs05"
+  },
+  {
+   "name": "Arty Froushan",
+   "role": "Buck Cashman",
+   "pic": "zYNvzONSgyfnC4efHXh6zcrVj4d"
+  },
+  {
+   "name": "Michael Gandolfini",
+   "role": "Daniel Blake",
+   "pic": "949lN8eoD3oXx1TmpjzmPQvt2TI"
+  },
+  {
+   "name": "Ayelet Zurer",
+   "role": "Vanessa Fisk",
+   "pic": "wSDtipN1Ew19x7duWaNEP8kPMCx"
   },
   {
    "name": "Matthew Lillard",
@@ -141,39 +171,40 @@
    "pic": "vWcMUi3QyvCr3QuFbjtwyPx7WtU"
   },
   {
-   "name": "Michael Gandolfini",
-   "role": "Daniel Blake",
-   "pic": "949lN8eoD3oXx1TmpjzmPQvt2TI"
+   "name": "Clark Johnson",
+   "role": "Cherry",
+   "pic": "k4EcCKRI7lqxrqYqVuffdSe9JBN"
   },
   {
-   "name": "Nikki M. James",
-   "role": "Kirsten Mcduffie",
-   "pic": "p8QNdGGulI8RPWP5L0V4egWvsXM"
+   "name": "Tony Dalton",
+   "role": "Jack Duquesne",
+   "pic": "2iQXgOKkZobc93mMM4yDuYkuLA8"
   },
   {
-   "name": "Arty Froushan",
-   "role": "Buck Cashman",
-   "pic": "zYNvzONSgyfnC4efHXh6zcrVj4d"
+   "name": "Krysten Ritter",
+   "role": "Jessica Jones",
+   "pic": "sOlFqP13d3GFp7ccCHgcfTgWIWu",
+   "who": "jessica-jones",
+   "hero": "jessica-jones"
   },
   {
-   "name": "Genneya Walton",
-   "role": "BB Urich",
-   "pic": "eP3wMmU1drxDHW54t5hvDcIxs05"
+   "name": "Elden Henson",
+   "role": "Foggy Nelson",
+   "pic": "8U5g30U76UJe0erbJdWjGLVz7NF",
+   "who": "foggy-nelson",
+   "hero": "foggy-nelson"
   },
   {
-   "name": "Zabryna Guevara",
-   "role": "Sheila Rivera",
-   "pic": "7NlCmTZoauvyqjNdzTZv2auwOXg"
+   "name": "Toby Leonard Moore",
+   "role": "Wesley",
+   "pic": "7GiM5k3T7QfvOOuXvrjNqduhIK4"
   },
   {
-   "name": "Ayelet Zurer",
-   "role": "Vanessa Fisk",
-   "pic": "wSDtipN1Ew19x7duWaNEP8kPMCx"
-  },
-  {
-   "name": "Hamish Allan-Headley",
-   "role": "Powell",
-   "pic": "wUi5ldLGBg9zjxFnh46EdulABUV"
+   "name": "Mike Colter",
+   "role": "Luke Cage",
+   "pic": "9LG9AzoY2ak6M2kwhKlGkLOUUot",
+   "who": "luke-cage",
+   "hero": "luke-cage"
   }
  ],
  "by": [

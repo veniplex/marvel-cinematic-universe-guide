@@ -13,11 +13,12 @@ const all = (q: string, r: ParentNode) => [...r.querySelectorAll<HTMLElement>(q)
 /** Side titles sit staggered on both sides of the axis (`one`: small screens, everything in one column on it), the big events and headings take the full width. */
 function place(list: HTMLElement, stag: number, one: boolean) {
 	const els = [...list.children] as HTMLElement[], hs = els.map((e) => e.offsetHeight), mids = els.map((e) => (e.querySelector<HTMLElement>('.pic')?.offsetHeight ?? 0) / 2);
-	let l = 0, r = 0, prev = -999;
+	/* Titles below each other on one side get more air, so the strands can swing back between them */
+	const air = 34; let l = 0, r = 0, prev = -999;
 	const ys = els.map((e, i) => {
 		let y: number;
-		if (!one && e.classList.contains('lt')) { y = Math.max(l, prev + stag - mids[i]); l = y + hs[i]; prev = y + mids[i]; }
-		else if (!one && e.classList.contains('rt')) { y = Math.max(r, prev + stag - mids[i]); r = y + hs[i]; prev = y + mids[i]; }
+		if (!one && e.classList.contains('lt')) { y = Math.max(l && l + air, prev + stag - mids[i]); l = y + hs[i]; prev = y + mids[i]; }
+		else if (!one && e.classList.contains('rt')) { y = Math.max(r && r + air, prev + stag - mids[i]); r = y + hs[i]; prev = y + mids[i]; }
 		else { y = Math.max(l, r); l = r = y + hs[i]; prev = -999; }
 		return y;
 	});
@@ -46,11 +47,11 @@ export function draw(box: HTMLElement, titles: TitleRow[]): Drawing {
 			if (!t.side || !big) touch.push({ i, z: (cards[i].t + cards[i].b) / 2 });
 			else if (mcu || t.side === s.side) touch.push({ i, z: dots[i], x: t.side < 0 ? cards[i].r : cards[i].l });
 		});
-		/* Out to a title and back. Two titles of the middle line that face each other are joined by one long curve instead of two hooks. */
+		/* Out to a title and back. Two titles of the middle line that face each other are joined by one long curve instead of two hooks. On the same side it always comes back to the middle in between. */
 		const outs = touch.filter((t) => t.x !== undefined).map((t) => ({ z: t.z, d: t.x! - base })), bends: { a: number; z: number; d: number; f: (y: number) => number }[] = [];
 		const free = (a: number, z: number) => !heads.some((h) => h.b > a && h.t < z) && !touch.some((t) => t.x === undefined && t.z > a && t.z < z);
 		outs.forEach((t, n) => {
-			const p = outs[n - 1], q = outs[n + 1], joined = (a: typeof t, c: typeof t) => mcu && c.z - a.z < link && free(a.z, c.z);
+			const p = outs[n - 1], q = outs[n + 1], joined = (a: typeof t, c: typeof t) => mcu && a.d * c.d < 0 && c.z - a.z < link && free(a.z, c.z);
 			if (p && joined(p, t)) bends.push({ a: p.z, z: t.z, d: 1, f: (y) => p.d + (t.d - p.d) * ease((y - p.z) / (t.z - p.z)) });
 			else { const l = p ? Math.min(bend, (t.z - p.z) / 2) : bend; bends.push({ a: t.z - l, z: t.z, d: t.d, f: (y) => ease((y - t.z + l) / l) }); }
 			if (!q || !joined(t, q)) { const l = q ? Math.min(bend, (q.z - t.z) / 2) : bend; bends.push({ a: t.z, z: t.z + l, d: t.d, f: (y) => ease((t.z + l - y) / l) }); }

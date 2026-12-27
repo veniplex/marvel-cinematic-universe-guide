@@ -79,7 +79,7 @@
   {
    "name": "Elizabeth Debicki",
    "role": "Ayesha",
-   "pic": "sJxj44aKdY0pjSIgnxBgMWLrQmw"
+   "pic": "rQfaJSFkOWDrANc1G6liK9O4wy3"
   },
   {
    "name": "Chris Sullivan",
@@ -87,14 +87,14 @@
    "pic": "gKZ9xSFrDzUPv27iAkMpH6Qf0Sk"
   },
   {
+   "name": "Sean Gunn",
+   "role": "Kraglin",
+   "pic": "tiolBlPytndQVGHO9vLnBKWWenq"
+  },
+  {
    "name": "Tommy Flanagan",
    "role": "Tullk",
    "pic": "cwLJNAezwtCPHTq5YnWhtb8htLn"
-  },
-  {
-   "name": "Laura Haddock",
-   "role": "Meredith Quill",
-   "pic": "6kRUvA7N3pMzznG9PdiqCOvxhGQ"
   }
  ],
  "by": [
@@ -117,11 +117,28 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videobuster"
+   ],
    "link": "https://www.themoviedb.org/movie/283995-guardians-of-the-galaxy-vol-2/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/283995-guardians-of-the-galaxy-vol-2/watch?locale=US"
   }

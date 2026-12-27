@@ -53,20 +53,6 @@
    "pic": "9YExcxouY26QQHzuH7jZ4qR2GXl"
   },
   {
-   "name": "Michelle Greenidge",
-   "role": "Mugging Victim",
-   "pic": "to5tGfkCVdVnl49vZXOUhbJkAxV"
-  },
-  {
-   "name": "Rob Bowen",
-   "role": "Beaten Mugger"
-  },
-  {
-   "name": "Laurence Spellman",
-   "role": "Patient",
-   "pic": "47xoUxleCv94VQnkzkAoa1xRS5Z"
-  },
-  {
    "name": "Little Simz",
    "role": "Little Simz",
    "pic": "8bZMkswwbkFfm0Lj84xSiTvgIiS"
@@ -80,6 +66,19 @@
    "name": "Olumide Olorunfemi",
    "role": "Young Shirek",
    "pic": "i8VSGkFdQ0PC3OgCAyaiak8oK1A"
+  },
+  {
+   "name": "J.K. Simmons",
+   "role": "J. Jonah Jameson",
+   "pic": "ScmKoJ9eiSUOthAt1PDNLi8Fkw",
+   "who": "j-jonah-jameson"
+  },
+  {
+   "name": "Tom Holland",
+   "role": "Peter Parker",
+   "pic": "5OK84Wn1bIEIThFKcVoaN087mLj",
+   "who": "spider-man",
+   "hero": "spider-man"
   }
  ],
  "by": [
@@ -91,7 +90,7 @@
   "Action",
   "Adventure"
  ],
- "trailer": "GVwq2HlKYpE",
+ "trailer": "-FmWuCgJmxo",
  "age": {
   "DE": "12",
   "US": "PG-13"
@@ -103,6 +102,16 @@
     "RTL+",
     "RTL+ Max Amazon Channel"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/580489-venom-let-there-be-carnage/watch?locale=DE"
   },
   "US": {
@@ -112,6 +121,14 @@
     "YouTube TV",
     "FXNow",
     "Starz Apple TV channel"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home",
+    "FlixFling"
    ],
    "link": "https://www.themoviedb.org/movie/580489-venom-let-there-be-carnage/watch?locale=US"
   }

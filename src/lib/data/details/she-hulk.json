@@ -118,19 +118,14 @@
    "hero": "she-hulk"
   },
   {
-   "name": "Ginger Gonzaga",
-   "role": "Nikki Ramos",
-   "pic": "4YMXflYscHwrDBrrPfWEndwyNsB"
-  },
-  {
    "name": "Jameela Jamil",
    "role": "Mary MacPherran / Titania",
    "pic": "e9RviCItpPoSwD79y4YYlDbIwM6"
   },
   {
-   "name": "Renée Elise Goldsberry",
-   "role": "Mallory Book",
-   "pic": "xlcw1r2ieUlaDLK6CIs5MQ9HIgK"
+   "name": "Ginger Gonzaga",
+   "role": "Nikki Ramos",
+   "pic": "4YMXflYscHwrDBrrPfWEndwyNsB"
   },
   {
    "name": "Josh Segarra",
@@ -138,14 +133,14 @@
    "pic": "vXhukEBgpI8jmCUCSGcpJCNzXHV"
   },
   {
+   "name": "Renée Elise Goldsberry",
+   "role": "Mallory Book",
+   "pic": "xlcw1r2ieUlaDLK6CIs5MQ9HIgK"
+  },
+  {
    "name": "Steve Coulter",
    "role": "Holden Holliway",
    "pic": "ng01ren9pCYPIsIwRqC1xHzD5IG"
-  },
-  {
-   "name": "Drew Matthews",
-   "role": "Dennis Bukowski",
-   "pic": "zGBa6aQ08Qcp2n2gxXhx7Yxpv40"
   },
   {
    "name": "Mark Linn-Baker",
@@ -153,19 +148,19 @@
    "pic": "rKoMxk0LsmTCZy2R47VMuQwQJEz"
   },
   {
-   "name": "Nicholas Cirillo",
-   "role": "Cousin Ched",
-   "pic": "wjZRcdKRqJ7Lod2rSTYlrdQxIOl"
-  },
-  {
-   "name": "Jon Bass",
-   "role": "Todd Phelps / Todd Phelps / Hulk Todd",
-   "pic": "2eo9pMyPhA9mBaSrNlD6UP3Nkyw"
-  },
-  {
    "name": "Tim Roth",
    "role": "Emil Blonsky / Abomination",
    "pic": "qSizF2i9gz6c6DbAC5RoIq8sVqX"
+  },
+  {
+   "name": "Jon Bass",
+   "role": "Todd Phelps / Hulk Todd",
+   "pic": "2eo9pMyPhA9mBaSrNlD6UP3Nkyw"
+  },
+  {
+   "name": "Drew Matthews",
+   "role": "Dennis Bukowski",
+   "pic": "zGBa6aQ08Qcp2n2gxXhx7Yxpv40"
   },
   {
    "name": "Mark Ruffalo",
@@ -180,8 +175,38 @@
    "pic": "vzZH2WrWNPmOywT3TX2DSCVzeuy"
   },
   {
-   "name": "David Kronawitter",
-   "role": "Local News Reporter"
+   "name": "Benedict Wong",
+   "role": "Wong",
+   "pic": "yYfLyrC2CE6vBWSJfkpuVKL2POM",
+   "who": "wong",
+   "hero": "wong"
+  },
+  {
+   "name": "Griffin Matthews",
+   "role": "Luke Jacobson",
+   "pic": "qM2cgMy0J5NKsa05s1ZvkWwqcI6"
+  },
+  {
+   "name": "Charlie Cox",
+   "role": "Matt Murdock / Daredevil",
+   "pic": "91fFBazOvuNjwjcES2b199Ukspn",
+   "who": "daredevil",
+   "hero": "daredevil"
+  },
+  {
+   "name": "Brandon Stanley",
+   "role": "Eugene Patilio / Leapfrog",
+   "pic": "26wYqLBknyVfXQoLw1RSbhPeDV"
+  },
+  {
+   "name": "Rhys Coiro",
+   "role": "Donny Blaze",
+   "pic": "pjPbrZHU0kJUiMOPYfxK8FeBwWQ"
+  },
+  {
+   "name": "Patti Harrison",
+   "role": "Lulu",
+   "pic": "n9h4QmVkRzdOVqKTQoQESIbDjuX"
   }
  ],
  "by": [

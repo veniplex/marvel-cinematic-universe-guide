@@ -198,6 +198,16 @@
    "pic": "dhzNVhMFvwxYgkyaxKI92g46e4l"
   },
   {
+   "name": "Stephen Rider",
+   "role": "Blake Tower",
+   "pic": "hiBXBuspgPCsvX5jHJbxQUBZu8D"
+  },
+  {
+   "name": "Ayelet Zurer",
+   "role": "Vanessa Marianna",
+   "pic": "wSDtipN1Ew19x7duWaNEP8kPMCx"
+  },
+  {
    "name": "Kate Udall",
    "role": "SAC Tammy Hattley",
    "pic": "ksA3OkyXsSIzopphbLDZshySNq3"
@@ -221,16 +231,6 @@
    "name": "Geoffrey Cantor",
    "role": "Mitchell Ellison",
    "pic": "z9yI8sMuqx0vM2BYFadPKue3GsV"
-  },
-  {
-   "name": "Matthew McCurdy",
-   "role": "Agent Wellers",
-   "pic": "ihs78PBGCG6PQRzEPiut8v2A9kQ"
-  },
-  {
-   "name": "Stephen Rowe",
-   "role": "Nicholas Lee",
-   "pic": "140AKjFOAoYchbMGy9pOkLfaAfE"
   }
  ],
  "by": [
@@ -253,11 +253,23 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "MagentaTV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/tv/61889-marvel-s-daredevil/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/tv/61889-marvel-s-daredevil/watch?locale=US"
   }

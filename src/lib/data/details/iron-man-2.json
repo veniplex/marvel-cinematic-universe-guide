@@ -33,7 +33,7 @@
   },
   {
    "name": "Scarlett Johansson",
-   "role": "Natalie Rushman / Natasha Romanoff",
+   "role": "Natasha Romanoff / Natalie Rushman",
    "pic": "mjReG6rR7NPMEIWb1T4YWtV11ty",
    "who": "black-widow",
    "hero": "black-widow"
@@ -94,6 +94,13 @@
    "pic": "8MtRRnEHaBSw8Ztdl8saXiw1egP",
    "who": "happy-hogan",
    "hero": "happy-hogan"
+  },
+  {
+   "name": "Max Favreau",
+   "role": "Peter Parker",
+   "pic": "sgmhqF0kJ1ZrqG4Eabkn9iyTouq",
+   "who": "spider-man",
+   "hero": "spider-man"
   }
  ],
  "by": [
@@ -105,7 +112,7 @@
   "Action",
   "Science Fiction"
  ],
- "trailer": "5fUQkLdJ2kE",
+ "trailer": "BoohRoVA9WQ",
  "age": {
   "DE": "12",
   "US": "PG-13"
@@ -119,11 +126,28 @@
     "ProSieben Fun Amazon Channel",
     "Seven Entertainment Amazon Channel"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/10138-iron-man-2/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/10138-iron-man-2/watch?locale=US"
   }

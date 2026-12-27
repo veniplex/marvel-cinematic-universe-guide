@@ -134,14 +134,14 @@
    "pic": "ayMJbMeg68uJyirPKmcAtHYML8r"
   },
   {
-   "name": "Jessica Stroup",
-   "role": "Joy Meachum",
-   "pic": "wZcYo2LWjSvrlMncHCAkIRCV2oY"
-  },
-  {
    "name": "Tom Pelphrey",
    "role": "Ward Meachum",
    "pic": "eRmK7HvM5FK1Czx9oQspRERbf0o"
+  },
+  {
+   "name": "Jessica Stroup",
+   "role": "Joy Meachum",
+   "pic": "wZcYo2LWjSvrlMncHCAkIRCV2oY"
   },
   {
    "name": "Sacha Dhawan",
@@ -152,6 +152,11 @@
    "name": "Alice Eve",
    "role": "Mary Walker",
    "pic": "tJUSx0Cw7pCnRsCWbGTX2POiTKM"
+  },
+  {
+   "name": "Simone Missick",
+   "role": "Misty Knight",
+   "pic": "15IVj29u7NJgRoVnulCgbb9c8FA"
   },
   {
    "name": "Giullian Yao Gioiello",
@@ -172,11 +177,6 @@
    "name": "Natalie Smith",
    "role": "Bethany",
    "pic": "hEj4dnumxTn8HwHIuz8vRGuaNzj"
-  },
-  {
-   "name": "Simone Missick",
-   "role": "Misty Knight",
-   "pic": "15IVj29u7NJgRoVnulCgbb9c8FA"
   },
   {
    "name": "Jowin Marie Batoon",
@@ -201,7 +201,7 @@
   "Drama",
   "Sci-Fi & Fantasy"
  ],
- "trailer": "LS9jlm9kxbI",
+ "trailer": "kvvWB0GwCek",
  "age": {
   "DE": "16",
   "US": "TV-MA"
@@ -212,11 +212,25 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "MagentaTV",
+    "maxdome Store",
+    "Videoload",
+    "Freenet meinVOD"
+   ],
    "link": "https://www.themoviedb.org/tv/62127-marvel-s-iron-fist/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/tv/62127-marvel-s-iron-fist/watch?locale=US"
   }

@@ -1,10 +1,58 @@
 {
- "overview": "",
- "ratings": {},
+ "overview": "J. Jonah Jameson takes his war on Spider-Man online. In 29 short news clips he blames him for everything that goes wrong in New York, while his unpaid intern Betty Brant looks after the TikTok account and interviews her classmates.",
+ "imdb": "tt15450042",
+ "ratings": {
+  "imdb": "5.8"
+ },
  "episodes": [],
+ "cast": [
+  {
+   "name": "J. K. Simmons",
+   "role": "J. Jonah Jameson",
+   "pic": "ScmKoJ9eiSUOthAt1PDNLi8Fkw",
+   "who": "j-jonah-jameson"
+  },
+  {
+   "name": "Angourie Rice",
+   "role": "Betty Brant",
+   "pic": "iHZzyhvIYW9CSsMSLnxm9FsJohL"
+  },
+  {
+   "name": "Jacob Batalon",
+   "role": "Ned Leeds",
+   "pic": "53YhaL4xw4Sb1ssoHkeSSBaO29c"
+  },
+  {
+   "name": "Tony Revolori",
+   "role": "Flash Thompson",
+   "pic": "tSF6XmXDikrKZbFUeoDnafXxKjT"
+  },
+  {
+   "name": "Hannibal Buress",
+   "role": "Coach Wilson",
+   "pic": "mcw3Orbg4vbALXTVG4hriZjH1sj"
+  }
+ ],
+ "by": [
+  "Heather Traska",
+  "Jon Watts"
+ ],
+ "genres": [
+  "Comedy",
+  "Science Fiction"
+ ],
  "where": {
   "DE": {
-   "on": []
+   "on": [
+    "YouTube"
+   ],
+   "link": "https://www.youtube.com/@thedailybugle"
+  },
+  "US": {
+   "on": [
+    "YouTube"
+   ],
+   "link": "https://www.youtube.com/@thedailybugle"
   }
  }
 }

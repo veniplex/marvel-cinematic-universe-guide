@@ -85,6 +85,20 @@
    "name": "Rene Russo",
    "role": "Frigga",
    "pic": "yWPSqrv3nfPPKC6I2S0sRTWZ5Yi"
+  },
+  {
+   "name": "Jeremy Renner",
+   "role": "Clint Barton / Hawkeye",
+   "pic": "yB84D1neTYXfWBaV0QOE9RF2VCu",
+   "who": "hawkeye",
+   "hero": "hawkeye"
+  },
+  {
+   "name": "Samuel L. Jackson",
+   "role": "Nick Fury",
+   "pic": "qdfRtvPCj51C9Uy5VEgjgj69JyV",
+   "who": "nick-fury",
+   "hero": "nick-fury"
   }
  ],
  "by": [
@@ -107,11 +121,28 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/10195-thor/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/10195-thor/watch?locale=US"
   }

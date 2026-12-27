@@ -69,15 +69,6 @@
    "name": "Murat Seven",
    "role": "Ömer Ozdemir",
    "pic": "7QkAmLKoS6SbtS8p3hLdHaOIln8"
-  },
-  {
-   "name": "Greg Kolpakchi",
-   "role": "Transport Guard",
-   "pic": "dFsUvUUkasOu1iN2r2D0VZX3y5i"
-  },
-  {
-   "name": "Mark Arden",
-   "role": "Oligarch"
   }
  ],
  "by": [
@@ -101,12 +92,31 @@
     "RTL+ Max Amazon Channel",
     "Joyn Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/539972-kraven-the-hunter/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus",
     "fuboTV"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home",
+    "FlixFling",
+    "Plex"
    ],
    "link": "https://www.themoviedb.org/movie/539972-kraven-the-hunter/watch?locale=US"
   }

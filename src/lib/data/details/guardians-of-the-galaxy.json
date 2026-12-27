@@ -91,8 +91,15 @@
   },
   {
    "name": "Sean Gunn",
-   "role": "Kraglin / On Set Rocket",
+   "role": "Kraglin",
    "pic": "tiolBlPytndQVGHO9vLnBKWWenq"
+  },
+  {
+   "name": "Josh Brolin",
+   "role": "Thanos",
+   "pic": "7QpneI3HoZCCDVPyWx3p3t7yeo7",
+   "who": "thanos",
+   "hero": "thanos"
   }
  ],
  "by": [
@@ -115,11 +122,28 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videobuster"
+   ],
    "link": "https://www.themoviedb.org/movie/118340-guardians-of-the-galaxy/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/118340-guardians-of-the-galaxy/watch?locale=US"
   }

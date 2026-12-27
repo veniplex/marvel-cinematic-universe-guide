@@ -3,7 +3,7 @@
  "imdb": "tt21357150",
  "home": "https://movies.disney.com/avengers-doomsday",
  "ratings": {
-  "imdb": "6.7",
+  "imdb": "6.6",
   "mc": "38",
   "rt": "39"
  },
@@ -39,7 +39,7 @@
   },
   {
    "name": "Paul Rudd",
-   "role": "Scott Lang / Ant-Man",
+   "role": "Scott Lang",
    "pic": "6jtwNOLKy0LdsRAKwZqgYMAfd5n",
    "who": "ant-man",
    "hero": "ant-man"
@@ -60,7 +60,7 @@
   },
   {
    "name": "Vanessa Kirby",
-   "role": "Sue Storm / Invisible Woman",
+   "role": "Sue Storm",
    "pic": "a8a9U00KL2JJkkekzhNnueIGKKF",
    "who": "invisible-woman",
    "hero": "invisible-woman"
@@ -75,9 +75,95 @@
   {
    "name": "Wyatt Russell",
    "role": "John Walker",
-   "pic": "zIldBzXdBWskPZB7x35G2hYEVDo",
+   "pic": "tOodupCDElZitKwOy7NkmQaltDc",
    "who": "john-walker",
    "hero": "john-walker"
+  },
+  {
+   "name": "Channing Tatum",
+   "role": "Remy LaBeau / Gambit",
+   "pic": "4TpgnS6l8YUXSne9Av9nda6mjxY",
+   "who": "gambit"
+  },
+  {
+   "name": "Simu Liu",
+   "role": "Shang-Chi",
+   "pic": "cCx2OghLj9KN73oyRZe92i2p3Ih",
+   "who": "shang-chi",
+   "hero": "shang-chi"
+  },
+  {
+   "name": "James Marsden",
+   "role": "Scott Summers / Cyclops",
+   "pic": "gmM9kCBzMeSGmkVXJGAkm25i9pe",
+   "who": "cyclops"
+  },
+  {
+   "name": "Joseph Quinn",
+   "role": "Johnny Storm / Human Torch",
+   "pic": "zshhuioZaH8S5ZKdMcojzWi1ntl",
+   "who": "human-torch",
+   "hero": "human-torch"
+  },
+  {
+   "name": "Sebastian Stan",
+   "role": "Bucky Barnes",
+   "pic": "v20RLWst39klatsqUgSrwHxhwee",
+   "who": "bucky-barnes",
+   "hero": "bucky-barnes"
+  },
+  {
+   "name": "David Harbour",
+   "role": "Alexei Shostakov / Red Guardian",
+   "pic": "qMFtMWlYVtFVyBoBhX5IoA5sN5a",
+   "who": "red-guardian",
+   "hero": "red-guardian"
+  },
+  {
+   "name": "Letitia Wright",
+   "role": "Shuri",
+   "pic": "f7PevpEeBqwzACPhoZ8K3ktrKvE",
+   "who": "shuri",
+   "hero": "shuri"
+  },
+  {
+   "name": "Ian McKellen",
+   "role": "Erik Lehnsherr / Magneto",
+   "pic": "5cnnnpnJG6TiYUSS7qgJheUZgnv",
+   "who": "magneto",
+   "hero": "magneto"
+  },
+  {
+   "name": "Patrick Stewart",
+   "role": "Professor Charles Xavier / Professor X",
+   "pic": "ufqtnLh3JJjPbEgxEag3MM5nZyv",
+   "who": "professor-x",
+   "hero": "professor-x"
+  },
+  {
+   "name": "Tom Hiddleston",
+   "role": "Loki",
+   "pic": "mclHxMm8aPlCPKptP67257F5GPo",
+   "who": "loki",
+   "hero": "loki"
+  },
+  {
+   "name": "Kelsey Grammer",
+   "role": "Hank McCoy / Beast",
+   "pic": "qn38jJHEqRBsj50Gqo2uM38fgJx",
+   "who": "beast"
+  },
+  {
+   "name": "Alan Cumming",
+   "role": "Kurt Wagner / Nightcrawler",
+   "pic": "axil8ufunARfqyU4ceZNh36fkVQ",
+   "who": "nightcrawler"
+  },
+  {
+   "name": "Rebecca Romijn",
+   "role": "Mystique",
+   "pic": "doqFBHNbNhoLF9RX9SYPqwu1mvd",
+   "who": "mystique"
   }
  ],
  "by": [
@@ -90,7 +176,7 @@
   "Action",
   "Adventure"
  ],
- "trailer": "Wb8Tq_HD4E8",
+ "trailer": "irVNGjRFZGk",
  "age": {
   "DE": "12",
   "US": "PG-13"

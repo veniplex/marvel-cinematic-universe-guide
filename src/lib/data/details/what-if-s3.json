@@ -4,8 +4,7 @@
  "home": "https://www.disneyplus.com/series/what-if/7672ZVj1ZxU9",
  "ratings": {
   "imdb": "7.3",
-  "rt": "80",
-  "mc": "0"
+  "rt": "80"
  },
  "episodes": [
   {
@@ -104,41 +103,11 @@
    "pic": "yGcuHGW4glqRpOPxgiCvjcren7F"
   },
   {
-   "name": "Darin De Paul",
-   "role": "The Executioner / Zeus",
-   "pic": "vGzewVsLWtXyEU7X3iNdjWEd6y9"
-  },
-  {
-   "name": "Jason Isaacs",
-   "role": "The Eminence",
-   "pic": "s6XRFjqUsrDJfDQuXPOoExAYPmb"
-  },
-  {
-   "name": "D. C. Douglas",
-   "role": "The Incarnate",
-   "pic": "suXu7UYETw3LINlZjedvpxbwtnD"
-  },
-  {
-   "name": "Kat Dennings",
-   "role": "Darcy",
-   "pic": "nJHGtedRCIeAdysg18oJngUZmL3"
-  },
-  {
-   "name": "Seth Green",
-   "role": "Howard the Duck",
-   "pic": "l4No5Eu6j0U80hCIkaSn17AOWrj"
-  },
-  {
    "name": "Sebastian Stan",
-   "role": "Bucky Barnes / Bucky Barnes / Winter Soldier",
+   "role": "Bucky Barnes",
    "pic": "v20RLWst39klatsqUgSrwHxhwee",
    "who": "bucky-barnes",
    "hero": "bucky-barnes"
-  },
-  {
-   "name": "Devery Jacobs",
-   "role": "Kahhori",
-   "pic": "74QH7KCW6ZI2ekIYYCV4NyGet4X"
   },
   {
    "name": "Simu Liu",
@@ -149,7 +118,7 @@
   },
   {
    "name": "David Harbour",
-   "role": "Alexei Shostakov / Alexei Shostakov / Red Guardian",
+   "role": "Alexei Shostakov / Red Guardian",
    "pic": "qMFtMWlYVtFVyBoBhX5IoA5sN5a",
    "who": "red-guardian",
    "hero": "red-guardian"
@@ -169,16 +138,150 @@
    "hero": "storm"
   },
   {
-   "name": "Natasha Lyonne",
-   "role": "Byrdie",
-   "pic": "2QJoTBEIeYyjGSDot9qxv2ayPH3"
-  },
-  {
    "name": "Ross Marquand",
    "role": "Infinity Ultron",
    "pic": "2CxkVPimin0c2v7fUK3MGjgEnLt",
    "who": "ultron",
    "hero": "ultron"
+  },
+  {
+   "name": "Dominic Cooper",
+   "role": "Howard Stark",
+   "pic": "wFPdARerxpaAaHucYGTSNqViWpn",
+   "who": "howard-stark"
+  },
+  {
+   "name": "Michael Rooker",
+   "role": "Yondu",
+   "pic": "ngOuHNIAGrKyY1O7F0f9C5Q9ONg",
+   "who": "yondu",
+   "hero": "yondu"
+  },
+  {
+   "name": "Josh Brolin",
+   "role": "Thanos",
+   "pic": "7QpneI3HoZCCDVPyWx3p3t7yeo7",
+   "who": "thanos",
+   "hero": "thanos"
+  },
+  {
+   "name": "Karen Gillan",
+   "role": "Nebula",
+   "pic": "qYx8CflXVq48nGKX1IJsDrAj0sT",
+   "who": "nebula",
+   "hero": "nebula"
+  },
+  {
+   "name": "Alexandra Daniels",
+   "role": "Carol Danvers / Captain Marvel",
+   "pic": "wnrZb1wBTkaTO3VraPWWV5bPuOX",
+   "who": "captain-marvel",
+   "hero": "captain-marvel"
+  },
+  {
+   "name": "Samuel L. Jackson",
+   "role": "Nick Fury",
+   "pic": "qdfRtvPCj51C9Uy5VEgjgj69JyV",
+   "who": "nick-fury",
+   "hero": "nick-fury"
+  },
+  {
+   "name": "Fred Tatasciore",
+   "role": "Groot",
+   "pic": "8YCIAGSWcxeTmPfOWMtVjLSwGOH",
+   "who": "groot",
+   "hero": "groot"
+  },
+  {
+   "name": "Chris Hemsworth",
+   "role": "Thor",
+   "pic": "piQGdoIQOF3C1EI5cbYZLAW1gfj",
+   "who": "thor",
+   "hero": "thor"
+  },
+  {
+   "name": "Tessa Thompson",
+   "role": "Valkyrie",
+   "pic": "19ze60jXlb2j7dXc2UpA3MujXA8",
+   "who": "valkyrie",
+   "hero": "valkyrie"
+  },
+  {
+   "name": "Anthony Mackie",
+   "role": "Sam Wilson",
+   "pic": "vecvTm7SimizluJkyIwBxeLbvRm",
+   "who": "sam-wilson",
+   "hero": "sam-wilson"
+  },
+  {
+   "name": "Mark Ruffalo",
+   "role": "Bruce Banner / Mega-Hulk",
+   "pic": "iYzEb3Aaz294F9QwXjqwNfXjLiG",
+   "who": "hulk",
+   "hero": "hulk"
+  },
+  {
+   "name": "Teyonah Parris",
+   "role": "Monica Rambeau",
+   "pic": "mArqi5mGbKvfrNsrEEkdy0gDvGu",
+   "who": "monica-rambeau",
+   "hero": "monica-rambeau"
+  },
+  {
+   "name": "Oscar Isaac",
+   "role": "Moon Knight",
+   "pic": "dW5U5yrIIPmMjRThR9KT2xH6nTz",
+   "who": "moon-knight",
+   "hero": "moon-knight"
+  },
+  {
+   "name": "Kathryn Hahn",
+   "role": "Agatha Harkness",
+   "pic": "9sVllAKfEls3SJD3GoPm2JEZoa5",
+   "who": "agatha-harkness",
+   "hero": "agatha-harkness"
+  },
+  {
+   "name": "Tom Hiddleston",
+   "role": "Frost Giant Loki",
+   "pic": "mclHxMm8aPlCPKptP67257F5GPo",
+   "who": "loki",
+   "hero": "loki"
+  },
+  {
+   "name": "Clark Gregg",
+   "role": "Agent Phil Coulson",
+   "pic": "7t2uHG5m4CN2lyYnGfZO54Hn3O0",
+   "who": "phil-coulson",
+   "hero": "phil-coulson"
+  },
+  {
+   "name": "Kenna J. Ramsey",
+   "role": "Okoye",
+   "pic": "qNVIcNloarEg7CnOg3MJf4nbWJQ",
+   "who": "okoye",
+   "hero": "okoye"
+  },
+  {
+   "name": "Hailee Steinfeld",
+   "role": "Kate Bishop",
+   "pic": "qDInsG0cxWNxS1X4t59TBZ5S6x5",
+   "who": "kate-bishop",
+   "hero": "kate-bishop"
+  },
+  {
+   "name": "Wyatt Russell",
+   "role": "John Walker",
+   "pic": "tOodupCDElZitKwOy7NkmQaltDc",
+   "who": "john-walker",
+   "hero": "john-walker"
+  },
+  {
+   "name": "David Chen",
+   "role": "Wong",
+   "pic": "l5qgAuMKDwfCYtL2ULcxK1IWdqd",
+   "who": "wong",
+   "hero": "wong"
   }
  ],
  "tagline": "One question changes everything.",
@@ -196,8 +299,7 @@
  "where": {
   "DE": {
    "on": [
-    "Disney Plus",
-    "NFL Game Pass Amazon Channel"
+    "Disney Plus"
    ],
    "link": "https://www.themoviedb.org/tv/91363-what-if/watch?locale=DE"
   },

@@ -50,15 +50,6 @@
    "pic": "xdkUre1Yr9F0B40tFhhwbCJoE7c"
   },
   {
-   "name": "Dustin Ceithamer",
-   "role": "Smiling Man"
-  },
-  {
-   "name": "Marilyn Manson",
-   "role": "Smiling Man",
-   "pic": "7LtxWnlvhOwNuiCgckh1ppNhmub"
-  },
-  {
    "name": "Thomas Kee",
    "role": "Sam's Father",
    "pic": "2KKOhmwMELOhLFybbt9mi3EiMSW"
@@ -94,6 +85,16 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload",
+    "Freenet meinVOD"
+   ],
    "link": "https://www.themoviedb.org/movie/340102-the-new-mutants/watch?locale=DE"
   },
   "US": {
@@ -102,6 +103,13 @@
     "fuboTV",
     "YouTube TV",
     "FXNow"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/340102-the-new-mutants/watch?locale=US"
   }

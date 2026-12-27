@@ -6,6 +6,7 @@ import { CHARACTERS, ORDERS, isSoon, type Group, type Title } from './titles.ts'
 import { UNIVERSES, type Universe } from './universes.ts';
 
 const KEY = 'mcu-view-1';
+export const MOST_HOURS = 40;
 export type Status = 'all' | 'open' | 'started' | 'seen';
 interface Filters { status: Status; groups: Group[]; universes: Universe[]; phases: number[]; characters: string[]; packs: string[] }
 interface Settings { hideSpoilers: boolean; hideSkipped: boolean; hours: number; /** Character on the profile */ hero: string; /** Country for streaming links, empty: found out by itself */ region: Region | '' }
@@ -23,7 +24,7 @@ class View {
 	stamp = $state(0);
 
 	active = $derived.by(() => (this.filters.status !== 'all' ? 1 : 0) + this.filters.groups.length + this.filters.universes.length + this.filters.phases.length + this.filters.characters.length + this.filters.packs.length);
-	list = $derived.by(() => { void this.stamp; void progress.ready; const all = ORDERS[progress.order], f = this.filters, hide = this.settings.hideSkipped; return this.active || hide ? all.filter((t) => matches(t, f) && untrack(() => fits(t, f.status) && !(hide && progress.skipped[t.id]))) : all; });
+	list = $derived.by(() => { void this.stamp; void progress.ready; const all = ORDERS[progress.order], f = this.filters, hide = this.settings.hideSkipped; return this.active || hide ? all.filter((t) => matches(t, f) && !(hide && progress.skipped[t.id]) && untrack(() => fits(t, f.status))) : all; });
 	positions = $derived.by(() => new Map(this.list.map((t, i) => [t.id, i])));
 	next = $derived.by(() => this.list.find(progress.open) ?? null);
 
@@ -35,8 +36,7 @@ class View {
 	count(change: Partial<Filters>) { const f = { ...this.filters, ...change }; return ORDERS.story.filter((t) => matches(t, f) && fits(t, f.status) && !(this.settings.hideSkipped && progress.skipped[t.id])).length; }
 
 	load() {
-		try { const s = JSON.parse(localStorage.getItem(KEY) ?? '{}'); this.filters = known({ ...none(), ...s.filters }); this.settings = { ...this.settings, ...s.settings }; } catch { /* unreadable: defaults */ }
-		if (!(this.settings.region in REGIONS)) this.settings.region = '';
+		try { const s = JSON.parse(localStorage.getItem(KEY) ?? '{}'); this.filters = known({ ...none(), ...s.filters }); this.settings = valid({ ...this.settings, ...s.settings }); } catch { /* unreadable: defaults */ }
 		try { this.guessed = guessRegion(Intl.DateTimeFormat().resolvedOptions().timeZone, navigator.languages); } catch { /* stays as it is */ }
 		this.ready = true; this.stamp++;
 	}
@@ -47,9 +47,13 @@ class View {
 	only(f: Partial<Filters>) { this.filters = { ...none(), ...f }; this.save(); }
 	clear() { this.only({}); }
 	set<K extends keyof Settings>(key: K, value: Settings[K]) { this.settings[key] = value; this.save(); }
+	/** Settings from a backup */
+	restore(s: Record<string, unknown>) { this.settings = valid({ ...this.settings, ...s }); this.save(); }
 	/** Released, still open titles before this one, among those on screen */
 	earlier(t: Title) { const i = this.list.indexOf(t); return i < 0 ? [] : this.list.slice(0, i).filter(progress.open); }
 }
+/** Only settings that exist, with values that make sense */
+const valid = (s: Settings): Settings => ({ hideSpoilers: s.hideSpoilers === true, hideSkipped: s.hideSkipped === true, hours: Math.min(MOST_HOURS, Math.max(1, Math.round(+s.hours) || 5)), hero: CHARACTERS.some((c) => c.id === s.hero) ? s.hero : '', region: Object.hasOwn(REGIONS, s.region) ? s.region : '' });
 /** Saved choices that no longer exist would leave the timeline empty */
 const known = (f: Filters): Filters => ({ ...f, status: ['open', 'started', 'seen'].includes(f.status) ? f.status : 'all', groups: f.groups.filter((g) => ['film', 'series', 'special'].includes(g)), universes: f.universes.filter((u) => u in UNIVERSES), phases: f.phases.filter((p) => p >= 1 && p <= 6), characters: f.characters.filter((c) => CHARACTERS.some((x) => x.id === c)), packs: f.packs.filter((p) => PACKS.some((x) => x.id === p)) });
 /** Within one group any choice will do, all groups have to fit. */

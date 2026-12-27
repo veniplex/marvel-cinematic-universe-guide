@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { PACKS } from '../packs.ts';
+	import { progress } from '../progress.svelte.ts';
 	import { hours, minutesLeft } from '../stats.ts';
 	import { CHARACTERS, PHASE_COLOR, SAGAS, isSoon, plural, type Group } from '../titles.ts';
 	import { STRANDS, UNIVERSES, type Universe } from '../universes.ts';
@@ -27,6 +28,7 @@
 	<header><h2 id="filter-title">Filter</h2>{#if view.active}<button class="plain" onclick={() => view.clear()}>Clear all</button>{/if}<button class="shut" aria-label="Close" onclick={close}></button></header>
 	{#if open}
 		<div class="body">
+			<div class="seg" role="group" aria-label="Order"><button aria-pressed={progress.order === 'story'} onclick={() => progress.setOrder('story')}>Story order</button><button aria-pressed={progress.order === 'release'} onclick={() => progress.setOrder('release')}>Release order</button></div>
 			<div class="seg" role="group" aria-label="Progress">{#each statuses as [s, name] (s)}<button aria-pressed={f.status === s} onclick={() => view.setStatus(s)}>{name}<small>{n({ status: s })}</small></button>{/each}</div>
 
 			<h3>Quick picks</h3>

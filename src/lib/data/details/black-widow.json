@@ -83,9 +83,17 @@
    "pic": "r6QzFK8IBxO1Kp3zm3GJ3FUuwwR"
   },
   {
-   "name": "Lewis Young",
-   "role": "Scientist Morocco 1",
-   "pic": "te6OwBPLWZlQuVKxxff3dcwHM7a"
+   "name": "Julia Louis-Dreyfus",
+   "role": "Contessa Valentina Allegra de Fontaine",
+   "pic": "iEfHQNrVbVFesDPjdySom9nqsFg",
+   "who": "valentina"
+  },
+  {
+   "name": "Jeremy Renner",
+   "role": "Clint Barton / Hawkeye",
+   "pic": "yB84D1neTYXfWBaV0QOE9RF2VCu",
+   "who": "hawkeye",
+   "hero": "hawkeye"
   }
  ],
  "by": [
@@ -97,7 +105,7 @@
   "Adventure",
   "Science Fiction"
  ],
- "trailer": "Fp9pNPdNwjI",
+ "trailer": "ybji16u608U",
  "age": {
   "DE": "12",
   "US": "PG-13"
@@ -108,11 +116,28 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/497698-black-widow/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/497698-black-widow/watch?locale=US"
   }

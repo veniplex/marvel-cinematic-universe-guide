@@ -85,11 +85,6 @@
    "hero": "loki"
   },
   {
-   "name": "Sophia Di Martino",
-   "role": "The Variant",
-   "pic": "lBOtTkMnpz3yMT1msq60aDLtMhs"
-  },
-  {
    "name": "Wunmi Mosaku",
    "role": "Hunter B-15",
    "pic": "vp7qDA7cYZj0MDYk1k4wysmznnN"
@@ -100,23 +95,28 @@
    "pic": "waruLSR8lXBjhAFL0J6ihuVY62d"
   },
   {
-   "name": "Ke Huy Quan",
-   "role": "OB",
-   "pic": "iestHyn7PLuVowj5Jaa1SGPboQ4"
-  },
-  {
    "name": "Owen Wilson",
    "role": "Mobius",
-   "pic": "5A46lNOwmpX77jAdhyKxU7e2Hub"
+   "pic": "lFxHIlcywMlYpe6wkW39sfBrqag"
   },
   {
-   "name": "Neil Ellice",
-   "role": "Hunter D-90"
+   "name": "Sophia Di Martino",
+   "role": "Sylvie",
+   "pic": "lBOtTkMnpz3yMT1msq60aDLtMhs"
+  },
+  {
+   "name": "Ke Huy Quan",
+   "role": "Ouroboros",
+   "pic": "iestHyn7PLuVowj5Jaa1SGPboQ4"
   },
   {
    "name": "Rafael Casal",
    "role": "Hunter X-5 / Brad Wolfe",
    "pic": "9PaSpVV6aU3rtFXG7oOpnEu92gv"
+  },
+  {
+   "name": "Neil Ellice",
+   "role": "Hunter D-90"
   },
   {
    "name": "Gugu Mbatha-Raw",
@@ -129,6 +129,11 @@
    "pic": "Cm3X7CCSuYbjW1ZKJ8vxCj4SI7"
   },
   {
+   "name": "Jonathan Majors",
+   "role": "Victor Timely / He Who Remains",
+   "pic": "nsxnMbkl9Lpc12AmYwKi9SmsJ7e"
+  },
+  {
    "name": "Kate Dickie",
    "role": "General Dox",
    "pic": "mlFYUmZycpRa7TGgDTfP0xanE1Q"
@@ -139,13 +144,9 @@
    "pic": "6BT2hgkSAPO7ceBT2VDcQT4pVSc"
   },
   {
-   "name": "Jonathan Majors",
-   "role": "Victor Timely / He Who Remains",
-   "pic": "nsxnMbkl9Lpc12AmYwKi9SmsJ7e"
-  },
-  {
-   "name": "Nasri Thompson",
-   "role": "Young Victor Timely"
+   "name": "Richard Dixon",
+   "role": "Robber Baron",
+   "pic": "rhMlmS9dE6pyy4qnZGRzlRrGlhh"
   }
  ],
  "by": [
@@ -156,7 +157,7 @@
   "Drama",
   "Sci-Fi & Fantasy"
  ],
- "trailer": "vwSKatRviQo",
+ "trailer": "dug56u8NN7g",
  "age": {
   "DE": "12",
   "US": "TV-14"

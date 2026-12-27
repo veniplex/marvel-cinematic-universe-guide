@@ -130,9 +130,9 @@
    "pic": "7rSf7C5oKuvjgEBfe2GVv064Le"
   },
   {
-   "name": "Michael Gandolfini",
-   "role": "Daniel Blake",
-   "pic": "949lN8eoD3oXx1TmpjzmPQvt2TI"
+   "name": "Zabryna Guevara",
+   "role": "Sheila Rivera",
+   "pic": "7NlCmTZoauvyqjNdzTZv2auwOXg"
   },
   {
    "name": "Nikki M. James",
@@ -140,19 +140,14 @@
    "pic": "p8QNdGGulI8RPWP5L0V4egWvsXM"
   },
   {
-   "name": "Arty Froushan",
-   "role": "Buck Cashman",
-   "pic": "zYNvzONSgyfnC4efHXh6zcrVj4d"
-  },
-  {
    "name": "Genneya Walton",
    "role": "BB Urich",
    "pic": "eP3wMmU1drxDHW54t5hvDcIxs05"
   },
   {
-   "name": "Zabryna Guevara",
-   "role": "Sheila Rivera",
-   "pic": "7NlCmTZoauvyqjNdzTZv2auwOXg"
+   "name": "Arty Froushan",
+   "role": "Buck Cashman",
+   "pic": "zYNvzONSgyfnC4efHXh6zcrVj4d"
   },
   {
    "name": "Clark Johnson",
@@ -160,29 +155,55 @@
    "pic": "k4EcCKRI7lqxrqYqVuffdSe9JBN"
   },
   {
+   "name": "Michael Gandolfini",
+   "role": "Daniel Blake",
+   "pic": "949lN8eoD3oXx1TmpjzmPQvt2TI"
+  },
+  {
    "name": "Ayelet Zurer",
    "role": "Vanessa Fisk",
    "pic": "wSDtipN1Ew19x7duWaNEP8kPMCx"
   },
   {
-   "name": "Hamish Allan-Headley",
-   "role": "Powell",
-   "pic": "wUi5ldLGBg9zjxFnh46EdulABUV"
+   "name": "Wilson Bethel",
+   "role": "Benjamin Poindexter / Bullseye",
+   "pic": "xHLjGi9onJXwHoZALZ9pLBVnH5x"
   },
   {
-   "name": "Ruibo Qian",
-   "role": "Detective Angie Kim",
-   "pic": "cizeDQOD92B4qFs4IkQy9FKdn9P"
+   "name": "Tony Dalton",
+   "role": "Jack Duquesne",
+   "pic": "2iQXgOKkZobc93mMM4yDuYkuLA8"
   },
   {
-   "name": "Michael Gaston",
-   "role": "Chief Gallo",
-   "pic": "lXhqiW4J1n9bnbfwz0Kdf2sjGLU"
+   "name": "Deborah Ann Woll",
+   "role": "Karen Page",
+   "pic": "e3gDBWyiGVeSQbVr66KGKC7PSkM",
+   "who": "karen-page",
+   "hero": "karen-page"
   },
   {
-   "name": "Patrick Murney",
-   "role": "Luca",
-   "pic": "fKYWvwkfsQpDeCjF0jV0HKQxrUp"
+   "name": "Kamar de los Reyes",
+   "role": "Hector Ayala",
+   "pic": "hGV6gbyeEYjh9PwZDKjJO8vHyDA"
+  },
+  {
+   "name": "Jon Bernthal",
+   "role": "Frank Castle / Punisher",
+   "pic": "aSH27tGD4PJoCO54RQnARSSSIQy",
+   "who": "punisher",
+   "hero": "punisher"
+  },
+  {
+   "name": "Elden Henson",
+   "role": "Foggy Nelson",
+   "pic": "8U5g30U76UJe0erbJdWjGLVz7NF",
+   "who": "foggy-nelson",
+   "hero": "foggy-nelson"
+  },
+  {
+   "name": "Mohan Kapur",
+   "role": "Yusuf Khan",
+   "pic": "lL0J5DBOwN1pwLCvuo7uQ0ApjF"
   }
  ],
  "by": [
@@ -196,7 +217,7 @@
   "Action & Adventure",
   "Crime"
  ],
- "trailer": "_5yR6UZjkyY",
+ "trailer": "7xALolZzhSM",
  "age": {
   "DE": "18",
   "US": "TV-MA"

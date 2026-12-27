@@ -22,6 +22,9 @@ export function gem(s: Stone) {
 	return { outline: path(out), top: path(top), facets: out.map((p, i) => { const j = (i + 1) % out.length, a = Math.atan2((p[1] + out[j][1]) / 2 - 24, (p[0] + out[j][0]) / 2 - 20); return { d: path([p, out[j], top[j], top[i]]), light: Math.cos(a + Math.PI * 0.68) }; }) };
 }
 
+/** A score from 0 to 100 on the same scale: each stone stands for a sixth of it */
+export const stonesFor = (score: number) => Math.max(1, Math.min(MOST, Math.ceil((score / 100) * MOST)));
+
 /** Before the stones, ratings went from 1 to 10 */
 export const fromTen = (v: number) => (v > 0 ? Math.max(1, Math.min(MOST, Math.round((v / 10) * MOST))) : 0);
 export const allFromTen = (m: Record<string, number> = {}) => Object.fromEntries(Object.entries(m).map(([k, v]) => [k, fromTen(v)]));

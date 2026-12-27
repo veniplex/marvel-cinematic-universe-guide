@@ -1,4 +1,4 @@
-import { MOST, allFromTen } from './stones.ts';
+import { allFromTen } from './stones.ts';
 import { TITLES, isSoon, type Order, type Title } from './titles.ts';
 
 const KEY = 'mcu-timeline-1';
@@ -21,6 +21,8 @@ export class Progress {
 	ready = $state(false);
 	/** Chosen on this page view: the account's older choice must not flip it back */
 	orderPicked = false;
+	/** Just replaced by a backup: nothing in it was earned now */
+	replaced = false;
 	owner: string | null = null;
 	pending: Units = {};
 	pendingRatings: Record<string, number> = {};
@@ -73,16 +75,14 @@ export class Progress {
 		this.changed();
 	}
 	setOrder(order: Order) { this.orderPicked = true; this.order = order; this.changed(); }
-	/** From a backup file: adds to what is here, takes nothing away */
-	import(s: { units?: Units; stones?: Record<string, number>; ratings?: Record<string, number>; skipped?: Record<string, number> }) {
-		const good = (m: unknown): [string, number][] => Object.entries(m && typeof m === 'object' ? m : {}).filter((e): e is [string, number] => typeof e[1] === 'number' && e[1] > 0);
-		const known = new Set(TITLES.flatMap((t) => [t.id, ...t.units])); let n = 0;
-		for (const [u, at] of good(s.units)) if (known.has(u) && !this.units[u]) { this.units[u] = at; n++; if (this.owner) this.pending[u] = at; }
-		for (const [id, v] of good(s.stones ?? allFromTen(s.ratings))) if (known.has(id) && v <= MOST && !this.ratings[id]) { this.ratings[id] = v; n++; if (this.owner) this.pendingRatings[id] = v; }
-		for (const [id] of good(s.skipped)) if (known.has(id) && !this.skipped[id]) { this.skipped[id] = 1; n++; if (this.owner) this.pendingSkipped[id] = 1; }
-		this.changed(); return n;
+	/** Takes the place of everything that is here, also in the account */
+	replace(b: { units: Units; stones: Record<string, number>; skipped: Record<string, number>; order?: Order }) {
+		if (this.owner) for (const [old, now, wait] of [[this.units, b.units, this.pending], [this.ratings, b.stones, this.pendingRatings], [this.skipped, b.skipped, this.pendingSkipped]])
+			for (const k of new Set([...Object.keys(old), ...Object.keys(now)])) if (old[k] !== now[k]) wait[k] = now[k] ?? 0;
+		this.replaced = true; this.units = { ...b.units }; this.ratings = { ...b.stones }; this.skipped = { ...b.skipped };
+		if (b.order) { this.orderPicked = true; this.order = b.order; }
+		this.changed();
 	}
-	reset() { this.set(Object.keys(this.units), false); }
 
 	/** The account has answered. What was ticked here before signing in joins it; another account's leftovers do not. */
 	adopt(uid: string, units: Units, ratings: Record<string, number>, skipped: Record<string, number> = {}) {

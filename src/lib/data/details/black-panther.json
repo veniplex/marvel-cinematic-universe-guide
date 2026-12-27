@@ -85,6 +85,13 @@
    "name": "John Kani",
    "role": "T'Chaka",
    "pic": "g7tqg3q128a5O2qXMCwVnXsow9I"
+  },
+  {
+   "name": "Sebastian Stan",
+   "role": "James 'Bucky' Barnes",
+   "pic": "v20RLWst39klatsqUgSrwHxhwee",
+   "who": "bucky-barnes",
+   "hero": "bucky-barnes"
   }
  ],
  "by": [
@@ -107,11 +114,28 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videobuster"
+   ],
    "link": "https://www.themoviedb.org/movie/284054-black-panther/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/284054-black-panther/watch?locale=US"
   }

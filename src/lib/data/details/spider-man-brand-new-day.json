@@ -11,7 +11,7 @@
  "cast": [
   {
    "name": "Tom Holland",
-   "role": "Peter Parker / Spider-Man",
+   "role": "Peter Parker",
    "pic": "5OK84Wn1bIEIThFKcVoaN087mLj",
    "who": "spider-man",
    "hero": "spider-man"
@@ -78,7 +78,7 @@
   "Action",
   "Adventure"
  ],
- "trailer": "P3uI5sLosKU",
+ "trailer": "8TZMtslA3UY",
  "age": {
   "DE": "12",
   "US": "PG-13"
@@ -91,6 +91,15 @@
     "Netflix",
     "Netflix Standard with Ads"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=DE"
   },
   "US": {
@@ -101,7 +110,8 @@
     "Google Play Movies",
     "YouTube",
     "Fandango At Home",
-    "FlixFling"
+    "FlixFling",
+    "Plex"
    ],
    "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=US"
   }

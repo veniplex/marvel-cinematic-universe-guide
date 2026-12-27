@@ -47,7 +47,7 @@
   },
   {
    "name": "Nicholas Hoult",
-   "role": "Hank / Beast",
+   "role": "Beast / Hank",
    "pic": "pXm8GWTm9eIA8pUGOjvmYjlxamu",
    "who": "beast",
    "hero": "beast"
@@ -86,6 +86,13 @@
    "name": "Matt Craven",
    "role": "CIA Director McCone",
    "pic": "tWF8B3Dj7zvKRmkTplp7ice6Wo9"
+  },
+  {
+   "name": "Hugh Jackman",
+   "role": "Logan / Wolverine",
+   "pic": "4Xujtewxqt6aU0Y81tsS9gkjizk",
+   "who": "wolverine",
+   "hero": "wolverine"
   }
  ],
  "by": [
@@ -97,7 +104,7 @@
   "Science Fiction",
   "Adventure"
  ],
- "trailer": "2BAYQD_j6Xc",
+ "trailer": "kyQKi5-k0UU",
  "age": {
   "DE": "12",
   "US": "PG-13"
@@ -109,6 +116,16 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/49538-x-men-first-class/watch?locale=DE"
   },
   "US": {
@@ -117,6 +134,13 @@
     "HBO Max Amazon Channel",
     "Cinemax Amazon Channel",
     "Cinemax Apple TV channel"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/49538-x-men-first-class/watch?locale=US"
   }

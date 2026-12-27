@@ -29,9 +29,26 @@
 	/** Phase on screen, once its heading has scrolled away */
 	const now = $derived.by(() => { if (order !== 'release') return 0; let p = 0; for (let i = 0; i <= from && i < list.length; i++) p = Math.max(p, list[i].ownPhase ?? 0); return from > list.findLastIndex((t) => t.ownPhase) ? 0 : p; });
 
+	/** Every heading turns into a label at the top, driven by scrolling alone: the year in the middle, in release order its phase to the left and its saga to the right */
+	type Kind = 'year' | 'phase' | 'saga';
+	interface Mark { kind: Kind; text: string; phase: number; head: HTMLElement; /** Middle of the heading */ mid: number; /** Way it shrinks on */ way: number; /** How far it has become the label */ m: number }
+	/** The ones that have arrived, and how visible they still are */
+	let marks: Mark[] = [], tops = $state.raw<Partial<Record<Kind, { mark: Mark; fade: number }>>>({}), middle = $state(66);
+	/** From the bar down to the middle of the labels, letter sizes in the labels, space around the letters, gap between labels */
+	const LABEL = 26, SIZE = { year: 24, phase: 20, saga: 17 }, AIR = 24, GAP = 5;
+	const turn = (y: Mark, m: number) => { if (y.m === m) return; y.m = m; y.head.classList.toggle('turn', m > 0 && m < 1); y.head.classList.toggle('gone', m === 1); y.head.style.setProperty('--m', m.toFixed(4)); if (y.kind === 'phase') y.head.parentElement!.style.setProperty('--pm', m.toFixed(4)); };
+
 	function measure() {
 		if (!box.clientWidth) return;
-		box.dataset.ready = ''; box.dataset.still = ''; art = draw(box, titles); delete box.dataset.still; signature = sizes(); scrolled();
+		for (const y of marks) turn(y, 0);
+		box.dataset.ready = ''; box.dataset.still = ''; art = draw(box, titles); delete box.dataset.still; signature = sizes();
+		const zero = box.getBoundingClientRect().top, small = box.clientWidth < 360 ? 0.84 : 1;
+		marks = [...box.querySelectorAll<HTMLElement>('.yr h2, .phase b, .phase span')].map((head) => {
+			const r = head.getBoundingClientRect(), kind: Kind = head.tagName === 'H2' ? 'year' : head.tagName === 'B' ? 'saga' : 'phase', k = (SIZE[kind] * (kind === 'year' ? 1 : small)) / parseFloat(getComputedStyle(head).fontSize);
+			if (kind === 'year' && head.textContent!.length === 4) middle = Math.round((r.width - 12) * k + 28);
+			head.style.setProperty('--k', k.toFixed(4)); if (kind !== 'year') head.style.setProperty('--dx', `${((kind === 'saga' ? 1 : -1) * (middle / 2 + GAP + (r.width * k + AIR * small) / 2)).toFixed(1)}px`);
+			return { kind, text: head.textContent!, phase: +(head.closest<HTMLElement>('.phase')?.dataset.phase ?? 0), head, mid: r.top + r.height / 2 - zero, way: r.height + (kind === 'year' ? 20 : 56), m: 0 };
+		}); scrolled();
 	}
 	/** Redraw only if something really changed its height */
 	const sizes = () => [...box.querySelector('#items')!.children].map((e) => (e as HTMLElement).offsetHeight).join() + box.clientWidth;
@@ -42,6 +59,11 @@
 		if (!art || !visible || !titles.length) return;
 		bar = parseFloat(getComputedStyle(box).marginTop);
 		const d = art.dots, top = scrollY - box.offsetTop + bar, end = top + room(), mid = (top + end) / 2;
+		const still = calm(), gone = (y: Mark) => Math.max(0, Math.min(1, 1 - (y.mid - top - LABEL) / y.way)); for (const y of marks) { const m = gone(y); turn(y, still && m < 1 ? 0 : m); }
+		/* The old label leaves as soon as the next of its kind starts to shrink */
+		const now: typeof tops = {};
+		for (const kind of ['year', 'phase', 'saga'] as const) { const all = marks.filter((y) => y.kind === kind), h = all.findLastIndex((y) => y.m === 1), after = all[h + 1]; if (h >= 0) now[kind] = { mark: all[h], fade: after ? Math.max(0, 1 - gone(after) * 3) : 1 }; }
+		tops = now;
 		let a = d.findIndex((y) => y >= top), z = d.length - 1; if (a < 0) a = z; while (z > a && d[z] > end) z--;
 		from = a; to = z; let m = a; for (let i = a; i <= z; i++) if (Math.abs(d[i] - mid) < Math.abs(d[m] - mid)) m = i; at = m;
 		const n = d.findIndex((y) => y >= mid); spot = n < 0 ? d.length - 1 : n && d[n] > d[n - 1] ? n - (d[n] - mid) / (d[n] - d[n - 1]) : n;
@@ -54,7 +76,10 @@
 		const far = Math.abs(i - at) > 24; to_y(art.dots[i], 0.45, smooth && !far && !calm());
 		if (smooth && far) box.animate([{ opacity: 0.2 }, { opacity: 1 }], { duration: 260, easing: 'ease-out' });
 	}
-	function toPhase(p: number) { const e = box.querySelector(`[data-phase="${p}"]`); if (e) { to_y(e.getBoundingClientRect().top - box.getBoundingClientRect().top, 0.06); box.animate([{ opacity: 0.2 }, { opacity: 1 }], { duration: 260, easing: 'ease-out' }); } }
+	function toHead(y: number, part = 0.06) { to_y(y, part); box.animate([{ opacity: 0.2 }, { opacity: 1 }], { duration: 260, easing: 'ease-out' }); }
+	/** To a heading, just before it starts to shrink */
+	function toMark(y: Mark) { toHead(y.mid - LABEL - y.way - 8, 0); }
+	function toPhase(p: number) { const e = box.querySelector(`[data-phase="${p}"]`); if (e) toHead(e.getBoundingClientRect().top - box.getBoundingClientRect().top); }
 
 	export const goTo = (id: string, smooth = false) => { check(); if (place(id) >= 0) go(place(id), smooth); };
 	/** Back to where it was, after another page took its place */
@@ -133,5 +158,12 @@
 {#if art && nextIndex >= 0 && (nextIndex < from || nextIndex > to)}
 	<button id="jump" onclick={() => goNext(true)}><i class={{ up: nextIndex < from }}></i><span>Next up: {view.next?.short}</span></button>
 {/if}
-{#if now && visible}<button id="now" style:--p={PHASE_COLOR[now]} onclick={() => toPhase(now)}><b>Phase {now}</b> {seenIn(inPhase[now - 1])} of {inPhase[now - 1].length}</button>{/if}
+{#if visible && (tops.year || tops.phase)}
+	<div id="now" style:--mid="{middle}px">
+		{#each ['phase', 'year', 'saga'] as const as kind (kind)}
+			{const top = $derived(tops[kind])}
+			<span>{#if top?.fade && (kind === 'year' || now || (kind === 'saga' && !top.mark.phase))}<button class={{ yy: kind === 'year', pp: kind === 'phase' }} style:opacity={top.fade} style:--p={PHASE_COLOR[top.mark.phase]} aria-label="{top.mark.text}, go to its start" onclick={() => toMark(top.mark)}>{top.mark.text}</button>{/if}</span>
+		{/each}
+	</div>
+{/if}
 <footer id="foot" bind:this={foot}><Strip {order} {list} next={nextIndex} {from} {to} phase={now} {spot} onscrub={scrub} /></footer>

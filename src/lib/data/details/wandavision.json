@@ -126,7 +126,7 @@
   },
   {
    "name": "Kathryn Hahn",
-   "role": "Agnes / Agatha Harkness",
+   "role": "Agatha Harkness / Agnes",
    "pic": "9sVllAKfEls3SJD3GoPm2JEZoa5",
    "who": "agatha-harkness",
    "hero": "agatha-harkness"
@@ -149,6 +149,21 @@
    "pic": "nJHGtedRCIeAdysg18oJngUZmL3"
   },
   {
+   "name": "Debra Jo Rupp",
+   "role": "Mrs. Hart / Sharon Davis",
+   "pic": "jVGXbJvfIoRI6PtKbwUYGNyiI67"
+  },
+  {
+   "name": "Evan Peters",
+   "role": "Pietro Maximoff / Ralph Bohner",
+   "pic": "m9okq20ca2Md38i2ekJeKs3vTwa"
+  },
+  {
+   "name": "Fred Melamed",
+   "role": "Mr. Hart / Todd Davis",
+   "pic": "cb5HSNuu6n4OVuxxQCDd5CfEocb"
+  },
+  {
    "name": "Selena Anduze",
    "role": "Agent Rodriguez",
    "pic": "15m6yIUm9NxFIwkVLR92Thri7nf"
@@ -160,32 +175,18 @@
   },
   {
    "name": "David Lengel",
-   "role": "Phil Jones / Harold Proctor / Phil Jones",
+   "role": "Phil Jones / Harold Proctor",
    "pic": "paRZPvkTXF3oc1UbHTFB2syEe9M"
   },
   {
    "name": "David A Payton",
-   "role": "Herb / John Collins / Herb",
+   "role": "Herb / John Collins",
    "pic": "x9CIWGa0VBRPFiidHQwveGa6AOS"
   },
   {
    "name": "Amos Glick",
-   "role": "Dennis the Mailman / Dennis the Delivery Man",
+   "role": "Dennis the Mailman",
    "pic": "t15BfK1o0yHKYILihju5vKv1wNz"
-  },
-  {
-   "name": "Ithamar Enriquez",
-   "role": "Commercial Man"
-  },
-  {
-   "name": "Victoria Blade",
-   "role": "Commercial Woman",
-   "pic": "m0r3iCd2ClWDjYMzAZDaUJe1Oop"
-  },
-  {
-   "name": "Jett Klyne",
-   "role": "Tommy",
-   "pic": "6F7fGR6iQFzKNFfHCCYZbg82Alk"
   }
  ],
  "by": [

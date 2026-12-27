@@ -187,11 +187,6 @@
    "pic": "eRSOrXdXqDGcVoVMOEKjLWpJoJa"
   },
   {
-   "name": "Susie Abromeit",
-   "role": "Pam",
-   "pic": "7tMmET3hW1q1l78jDvQJd4XQGlo"
-  },
-  {
    "name": "Mike Colter",
    "role": "Luke Cage",
    "pic": "9LG9AzoY2ak6M2kwhKlGkLOUUot",
@@ -202,6 +197,18 @@
    "name": "Erin Moriarty",
    "role": "Hope Shlottman",
    "pic": "2tFblvjBRUYwcVT1V1i79Ppd6wG"
+  },
+  {
+   "name": "Rosario Dawson",
+   "role": "Claire Temple",
+   "pic": "siTzOI810a0K46wv1TORXMw5N7J",
+   "who": "claire-temple",
+   "hero": "claire-temple"
+  },
+  {
+   "name": "Susie Abromeit",
+   "role": "Pam",
+   "pic": "7tMmET3hW1q1l78jDvQJd4XQGlo"
   },
   {
    "name": "Robin Weigert",
@@ -220,13 +227,8 @@
   },
   {
    "name": "Ryan Farrell",
-   "role": "Jackson / Trendy Guy",
+   "role": "Jackson",
    "pic": "wLPq7Vz3xAWBAxlqHfWPY5Dy04f"
-  },
-  {
-   "name": "Paul Pryce",
-   "role": "Donald",
-   "pic": "rc8K4EoJmZkXHn3Rp3lJpe30VPa"
   }
  ],
  "by": [
@@ -248,11 +250,25 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "MagentaTV",
+    "maxdome Store",
+    "Videoload",
+    "Freenet meinVOD"
+   ],
    "link": "https://www.themoviedb.org/tv/38472-marvel-s-jessica-jones/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/tv/38472-marvel-s-jessica-jones/watch?locale=US"
   }

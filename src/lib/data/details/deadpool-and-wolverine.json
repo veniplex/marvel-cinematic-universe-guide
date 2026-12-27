@@ -12,7 +12,7 @@
  "cast": [
   {
    "name": "Ryan Reynolds",
-   "role": "Wade Wilson / Deadpool / Nicepool",
+   "role": "Wade Wilson / Deadpool",
    "pic": "trzgptffGvAlAT6MEu01fz47cLW",
    "who": "deadpool",
    "hero": "deadpool"
@@ -36,7 +36,7 @@
   },
   {
    "name": "Dafne Keen",
-   "role": "Laura / X-23",
+   "role": "Laura",
    "pic": "34BhddK5z2YHjfppOleezVrQ7Jt"
   },
   {
@@ -87,6 +87,11 @@
    "name": "Henry Cavill",
    "role": "The Cavillrine",
    "pic": "kN3A5oLgtKYAxa9lAkpsIGYKYVo"
+  },
+  {
+   "name": "Aaron Stanford",
+   "role": "Pyro",
+   "pic": "xt2c0vdTb6UmSFq6fl09iCcIFve"
   }
  ],
  "by": [
@@ -98,7 +103,7 @@
   "Comedy",
   "Science Fiction"
  ],
- "trailer": "Idh8n5XuYIA",
+ "trailer": "73_1biulkYk",
  "age": {
   "DE": "16",
   "US": "R"
@@ -108,12 +113,29 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/533535-deadpool-wolverine/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus",
     "fuboTV"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/533535-deadpool-wolverine/watch?locale=US"
   }

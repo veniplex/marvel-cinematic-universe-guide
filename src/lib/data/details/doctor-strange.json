@@ -56,23 +56,8 @@
   },
   {
    "name": "Scott Adkins",
-   "role": "Lucian / Strong Zealot",
+   "role": "Lucian",
    "pic": "9NRr2a1riIn5CWn5McZLJlk4vxR"
-  },
-  {
-   "name": "Zara Phythian",
-   "role": "Brunette Zealot",
-   "pic": "dCYA8TFgY2s7kc7SHwk2Y7smMAn"
-  },
-  {
-   "name": "Alaa Safi",
-   "role": "Tall Zealot",
-   "pic": "vL4qtdTEzGvHM0RtNq61ntuBD7A"
-  },
-  {
-   "name": "Katrina Durden",
-   "role": "Blonde Zealot",
-   "pic": "8QNoD9AyHu4fn1AfMIfvLNZU1h4"
   },
   {
    "name": "Topo Wresniwiro",
@@ -83,6 +68,13 @@
    "name": "Umit Ulgen",
    "role": "Sol Rama",
    "pic": "lXREVtAsMSTFlVzf7KyE1HjGKnz"
+  },
+  {
+   "name": "Chris Hemsworth",
+   "role": "Thor",
+   "pic": "piQGdoIQOF3C1EI5cbYZLAW1gfj",
+   "who": "thor",
+   "hero": "thor"
   }
  ],
  "by": [
@@ -105,12 +97,29 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videobuster"
+   ],
    "link": "https://www.themoviedb.org/movie/284052-doctor-strange/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus",
     "YouTube TV"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/284052-doctor-strange/watch?locale=US"
   }

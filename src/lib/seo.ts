@@ -31,7 +31,7 @@ export const orderList = (origin: string, order: Order, name: string, path: stri
 
 export function work(origin: string, t: Title, d: Details) {
 	const people = d.by?.map((name) => ({ '@type': 'Person', name })), series = t.group === 'series';
-	const common = { url: `${origin}/${t.id}`, image: `${origin}${t.still ? `/img/og/${t.id}.jpg` : '/og.jpg'}`, description: d.overview || undefined, datePublished: t.date, genre: d.genres, actor: d.cast?.slice(0, 10).map((c) => ({ '@type': 'Person', name: c.name })), sameAs: [d.imdb && `https://www.imdb.com/title/${d.imdb}/`, t.tmdb && `https://www.themoviedb.org/${t.tmdb}`].filter(Boolean) };
+	const common = { url: `${origin}/${t.id}`, image: `${origin}/img/og/${t.id}.jpg`, description: d.overview || undefined, datePublished: t.date, genre: d.genres, actor: d.cast?.slice(0, 10).map((c) => ({ '@type': 'Person', name: c.name })), sameAs: [d.imdb && `https://www.imdb.com/title/${d.imdb}/`, t.tmdb && `https://www.themoviedb.org/${t.tmdb}`].filter(Boolean) };
 	return ld({ '@graph': [
 		!series ? { '@type': 'Movie', name: t.name, ...common, director: people, duration: t.min ? `PT${t.min}M` : undefined }
 			: t.season ? { '@type': 'TVSeason', name: t.label, seasonNumber: t.season, numberOfEpisodes: t.seasons ? t.units.length : undefined, partOfSeries: { '@type': 'TVSeries', name: t.name }, ...common }

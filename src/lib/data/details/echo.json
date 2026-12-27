@@ -104,6 +104,18 @@
    "hero": "kingpin"
   },
   {
+   "name": "Charlie Cox",
+   "role": "Daredevil / Matt Murdock",
+   "pic": "91fFBazOvuNjwjcES2b199Ukspn",
+   "who": "daredevil",
+   "hero": "daredevil"
+  },
+  {
+   "name": "Zahn McClarnon",
+   "role": "William Lopez",
+   "pic": "54M2t1gziirkDdvj4SxAl6dXaVO"
+  },
+  {
    "name": "MorningStar Angeline",
    "role": "Lowak",
    "pic": "nB1PCopniuETacJofZ254Cr4CFo"
@@ -112,11 +124,6 @@
    "name": "Dannie McCallum",
    "role": "Tuklo",
    "pic": "rKPuH69QMdhXpbU0Dn0lghk0Wr"
-  },
-  {
-   "name": "Braydee Cardinal",
-   "role": "Ancestor",
-   "pic": "vEn40ny4MNKnyNTBjlJNMJkHsa9"
   },
   {
    "name": "Katarina Ziervogel",
@@ -132,10 +139,6 @@
    "name": "Wren Zhawenim Gotts",
    "role": "Young Bonnie",
    "pic": "tcVUHM3n8turx1LUUjbQERP8Ad2"
-  },
-  {
-   "name": "Panther Tiwa",
-   "role": "Ancestor"
   }
  ],
  "tagline": "No bad deed goes unpunished.",
@@ -144,7 +147,7 @@
   "Crime",
   "Drama"
  ],
- "trailer": "g0f1o-KGWPM",
+ "trailer": "AFUKnherhuw",
  "age": {
   "DE": "16",
   "US": "TV-MA"

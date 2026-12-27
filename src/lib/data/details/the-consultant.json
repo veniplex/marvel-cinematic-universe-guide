@@ -19,18 +19,6 @@
    "hero": "phil-coulson"
   },
   {
-   "name": "Robert Downey Jr.",
-   "role": "Tony Stark",
-   "pic": "5qHNjhtjMD4YWH3UP0rm4tKwxCL",
-   "who": "iron-man",
-   "hero": "iron-man"
-  },
-  {
-   "name": "William Hurt",
-   "role": "Thaddeus 'Thunderbolt' Ross",
-   "pic": "j3mjmuHLBW4XQSw53C8Sh0Lh3ZQ"
-  },
-  {
    "name": "Deborah Knox",
    "role": "Night Waitress"
   }
@@ -43,7 +31,7 @@
   "Fantasy",
   "Science Fiction"
  ],
- "trailer": "5fqkhw1jiZI",
+ "trailer": "TBJMq-isHU4",
  "age": {
   "DE": "12",
   "US": "PG-13"

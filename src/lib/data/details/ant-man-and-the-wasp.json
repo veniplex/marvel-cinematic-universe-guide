@@ -12,7 +12,7 @@
  "cast": [
   {
    "name": "Paul Rudd",
-   "role": "Scott Lang / Ant-Man",
+   "role": "Scott Lang",
    "pic": "6jtwNOLKy0LdsRAKwZqgYMAfd5n",
    "who": "ant-man",
    "hero": "ant-man"
@@ -105,11 +105,28 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videobuster"
+   ],
    "link": "https://www.themoviedb.org/movie/363088-ant-man-and-the-wasp/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/363088-ant-man-and-the-wasp/watch?locale=US"
   }

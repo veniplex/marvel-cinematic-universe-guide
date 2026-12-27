@@ -38,7 +38,7 @@
   },
   {
    "name": "Sebastian Stan",
-   "role": "Bucky Barnes / Winter Soldier",
+   "role": "Bucky Barnes",
    "pic": "v20RLWst39klatsqUgSrwHxhwee",
    "who": "bucky-barnes",
    "hero": "bucky-barnes"
@@ -68,7 +68,7 @@
   },
   {
    "name": "Emily VanCamp",
-   "role": "Kate / Agent 13",
+   "role": "Kate",
    "pic": "zTl2KVglr7D7jnBLjbqe1BbbJiV"
   },
   {
@@ -84,14 +84,21 @@
    "pic": "1qNisdp4f1KstdfvAgYXMdrhwfk"
   },
   {
-   "name": "Stan Lee",
-   "role": "Smithsonian Guard",
-   "pic": "kKeyWoFtTqOPsbmwylNHmuB3En9"
-  },
-  {
    "name": "Callan Mulvey",
    "role": "Jack Rollins",
    "pic": "wJ8P1yNVmkx1PS1mc6Pi48tphfG"
+  },
+  {
+   "name": "Jenny Agutter",
+   "role": "Councilwoman Hawley",
+   "pic": "hxroyCTMk54hesfCRo4g6Jwc8dT"
+  },
+  {
+   "name": "Elizabeth Olsen",
+   "role": "Wanda Maximoff / Scarlet Witch",
+   "pic": "vXz0E5lQKZS1RnlmcHSGbdR0CzG",
+   "who": "scarlet-witch",
+   "hero": "scarlet-witch"
   }
  ],
  "by": [
@@ -115,11 +122,28 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videobuster"
+   ],
    "link": "https://www.themoviedb.org/movie/100402-captain-america-the-winter-soldier/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/100402-captain-america-the-winter-soldier/watch?locale=US"
   }

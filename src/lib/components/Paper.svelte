@@ -16,5 +16,5 @@
 	<article {lang}><h1>{title[lang]}</h1>{#if lang === 'en'}{@render en()}{:else}{@render de()}{/if}
 		{#if changed}<p class="fine">{lang === 'en' ? 'Last changed' : 'Zuletzt ge\u00e4ndert'}: {new Date(changed).toLocaleDateString(lang === 'en' ? 'en-GB' : 'de-DE', { day: 'numeric', month: 'long', year: 'numeric' })}</p>{/if}
 	</article>
-	<Legal />
+	<Legal slim />
 </main>

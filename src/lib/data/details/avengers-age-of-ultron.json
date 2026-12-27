@@ -12,7 +12,7 @@
  "cast": [
   {
    "name": "Robert Downey Jr.",
-   "role": "Tony Stark / Iron Man",
+   "role": "Tony Stark",
    "pic": "5qHNjhtjMD4YWH3UP0rm4tKwxCL",
    "who": "iron-man",
    "hero": "iron-man"
@@ -87,7 +87,7 @@
   },
   {
    "name": "Paul Bettany",
-   "role": "Jarvis / Vision",
+   "role": "Vision / Jarvis",
    "pic": "awlH20l93cgHOIDPNP6FCnGuIJy",
    "who": "vision",
    "hero": "vision"
@@ -104,6 +104,35 @@
    "pic": "vecvTm7SimizluJkyIwBxeLbvRm",
    "who": "sam-wilson",
    "hero": "sam-wilson"
+  },
+  {
+   "name": "Hayley Atwell",
+   "role": "Peggy Carter",
+   "pic": "nFgUcsA4j2NnMRLLtOLPahSXtPo",
+   "who": "peggy-carter",
+   "hero": "peggy-carter"
+  },
+  {
+   "name": "Idris Elba",
+   "role": "Heimdall",
+   "pic": "be1bVF7qGX91a6c5WeRPs5pKXln"
+  },
+  {
+   "name": "Linda Cardellini",
+   "role": "Laura Barton",
+   "pic": "bcycvynDprC1rrhBNrnBjn5uOUd"
+  },
+  {
+   "name": "Stellan Skarsgård",
+   "role": "Erik Selvig",
+   "pic": "mW7xmtGV4y79kQGn0zkKVGDMAmw"
+  },
+  {
+   "name": "Josh Brolin",
+   "role": "Thanos",
+   "pic": "7QpneI3HoZCCDVPyWx3p3t7yeo7",
+   "who": "thanos",
+   "hero": "thanos"
   }
  ],
  "by": [
@@ -126,6 +155,16 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videobuster"
+   ],
    "link": "https://www.themoviedb.org/movie/99861-avengers-age-of-ultron/watch?locale=DE"
   },
   "US": {
@@ -136,6 +175,13 @@
     "Starz",
     "Starz Apple TV channel",
     "Starz Roku Premium Channel"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/99861-avengers-age-of-ultron/watch?locale=US"
   }

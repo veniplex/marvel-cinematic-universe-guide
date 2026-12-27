@@ -167,11 +167,6 @@
    "pic": "bpynXAyo75U5c3nkPHAEGv37OXK"
   },
   {
-   "name": "Ben Barnes",
-   "role": "Billy Russo",
-   "pic": "k0tAM9XK0s4n0VQq1jX5cGf9uAa"
-  },
-  {
    "name": "Amber Rose Revah",
    "role": "Dinah Madani",
    "pic": "cThPovs1j59Vs5iejgLqUZRBchv"
@@ -180,11 +175,6 @@
    "name": "Daniel Webber",
    "role": "Lewis Wilson",
    "pic": "ldOZipwbPQP7AXoQTQHXQymwu9q"
-  },
-  {
-   "name": "Paul Schulze",
-   "role": "William Rawlins",
-   "pic": "rT7RXbJ89XwIKmSkymEE4BhyIlk"
   },
   {
    "name": "Jason R. Moore",
@@ -197,9 +187,26 @@
    "pic": "9FFOLrNBSG944HSi5WUBhxr8niM"
   },
   {
+   "name": "Ben Barnes",
+   "role": "Billy Russo",
+   "pic": "k0tAM9XK0s4n0VQq1jX5cGf9uAa"
+  },
+  {
+   "name": "Paul Schulze",
+   "role": "William Rawlins",
+   "pic": "rT7RXbJ89XwIKmSkymEE4BhyIlk"
+  },
+  {
    "name": "Jaime Ray Newman",
    "role": "Sarah Lieberman",
    "pic": "xrTaoWaftWLxZnlDHwDFDvzSOBv"
+  },
+  {
+   "name": "Deborah Ann Woll",
+   "role": "Karen Page",
+   "pic": "e3gDBWyiGVeSQbVr66KGKC7PSkM",
+   "who": "karen-page",
+   "hero": "karen-page"
   },
   {
    "name": "Ripley Sobo",
@@ -220,11 +227,6 @@
    "name": "Tony Plana",
    "role": "Rafael Hernandez",
    "pic": "oiJaRVl9vvq7nqoGDNlymxpvJ0a"
-  },
-  {
-   "name": "Jordan Mahome",
-   "role": "Isaac",
-   "pic": "eM74YBgHI8ruOLE0MejKIVEhh3h"
   }
  ],
  "by": [
@@ -247,12 +249,26 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "MagentaTV",
+    "maxdome Store",
+    "Videoload",
+    "Freenet meinVOD"
+   ],
    "link": "https://www.themoviedb.org/tv/67178-marvel-s-the-punisher/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus",
     "Amazon MX Player"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/tv/67178-marvel-s-the-punisher/watch?locale=US"
   }

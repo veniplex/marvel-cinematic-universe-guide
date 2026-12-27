@@ -12,7 +12,7 @@
   {
    "name": "Andrew Garfield",
    "role": "Spider-Man / Peter Parker",
-   "pic": "beO5YvbTjrr5yy8hW26KVDMSr35",
+   "pic": "5ydZ6TluPtxlz5G8nlWMB7SGmow",
    "who": "spider-man",
    "hero": "spider-man"
   },
@@ -93,7 +93,7 @@
   "Adventure",
   "Science Fiction"
  ],
- "trailer": "WLxul0Vzuhk",
+ "trailer": "-tnxzJ0SSOw",
  "age": {
   "DE": "12",
   "US": "PG-13"
@@ -105,6 +105,16 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videobuster"
+   ],
    "link": "https://www.themoviedb.org/movie/1930-the-amazing-spider-man/watch?locale=DE"
   },
   "US": {
@@ -113,6 +123,15 @@
     "fuboTV",
     "YouTube TV",
     "FXNow"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home",
+    "FlixFling",
+    "Spectrum On Demand"
    ],
    "link": "https://www.themoviedb.org/movie/1930-the-amazing-spider-man/watch?locale=US"
   }

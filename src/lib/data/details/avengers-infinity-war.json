@@ -12,7 +12,7 @@
  "cast": [
   {
    "name": "Robert Downey Jr.",
-   "role": "Tony Stark / Iron Man",
+   "role": "Tony Stark",
    "pic": "5qHNjhtjMD4YWH3UP0rm4tKwxCL",
    "who": "iron-man",
    "hero": "iron-man"
@@ -68,7 +68,7 @@
   },
   {
    "name": "Tom Holland",
-   "role": "Peter Parker / Spider-Man",
+   "role": "Peter Parker",
    "pic": "5OK84Wn1bIEIThFKcVoaN087mLj",
    "who": "spider-man",
    "hero": "spider-man"
@@ -107,6 +107,103 @@
    "pic": "awlH20l93cgHOIDPNP6FCnGuIJy",
    "who": "vision",
    "hero": "vision"
+  },
+  {
+   "name": "Elizabeth Olsen",
+   "role": "Wanda Maximoff / Scarlet Witch",
+   "pic": "vXz0E5lQKZS1RnlmcHSGbdR0CzG",
+   "who": "scarlet-witch",
+   "hero": "scarlet-witch"
+  },
+  {
+   "name": "Anthony Mackie",
+   "role": "Sam Wilson / Falcon",
+   "pic": "vecvTm7SimizluJkyIwBxeLbvRm",
+   "who": "sam-wilson",
+   "hero": "sam-wilson"
+  },
+  {
+   "name": "Sebastian Stan",
+   "role": "Bucky Barnes",
+   "pic": "v20RLWst39klatsqUgSrwHxhwee",
+   "who": "bucky-barnes",
+   "hero": "bucky-barnes"
+  },
+  {
+   "name": "Danai Gurira",
+   "role": "Okoye",
+   "pic": "AQXXQ6Uc0L0keDIlesC5NybBuE",
+   "who": "okoye",
+   "hero": "okoye"
+  },
+  {
+   "name": "Benedict Wong",
+   "role": "Wong",
+   "pic": "yYfLyrC2CE6vBWSJfkpuVKL2POM",
+   "who": "wong",
+   "hero": "wong"
+  },
+  {
+   "name": "Pom Klementieff",
+   "role": "Mantis",
+   "pic": "6Jih1fz178231Ne1eg3WNBQ9vnJ",
+   "who": "mantis",
+   "hero": "mantis"
+  },
+  {
+   "name": "Dave Bautista",
+   "role": "Drax",
+   "pic": "snk6JiXOOoRjPtHU5VMoy6qbd32",
+   "who": "drax",
+   "hero": "drax"
+  },
+  {
+   "name": "Vin Diesel",
+   "role": "Groot",
+   "pic": "nZdVry7lnUkE24PnXakok9okvL4",
+   "who": "groot",
+   "hero": "groot"
+  },
+  {
+   "name": "Bradley Cooper",
+   "role": "Rocket",
+   "pic": "vRjKkbaH5ZARDnflEyVLY966J5I",
+   "who": "rocket",
+   "hero": "rocket"
+  },
+  {
+   "name": "Chris Pratt",
+   "role": "Peter Quill / Star-Lord",
+   "pic": "cRH6HPAQ98PlOwwEvhYO4CM9lwu",
+   "who": "star-lord",
+   "hero": "star-lord"
+  },
+  {
+   "name": "Gwyneth Paltrow",
+   "role": "Pepper Potts",
+   "pic": "r4wbWWEEjmtRFZ0GU10XbLTgp47",
+   "who": "pepper-potts",
+   "hero": "pepper-potts"
+  },
+  {
+   "name": "Letitia Wright",
+   "role": "Shuri",
+   "pic": "f7PevpEeBqwzACPhoZ8K3ktrKvE",
+   "who": "shuri",
+   "hero": "shuri"
+  },
+  {
+   "name": "Samuel L. Jackson",
+   "role": "Nick Fury",
+   "pic": "qdfRtvPCj51C9Uy5VEgjgj69JyV",
+   "who": "nick-fury",
+   "hero": "nick-fury"
+  },
+  {
+   "name": "Cobie Smulders",
+   "role": "Maria Hill",
+   "pic": "klOl0L9mSV74DRgVRgaY7pUnVXm",
+   "who": "maria-hill"
   }
  ],
  "by": [
@@ -130,6 +227,16 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videobuster"
+   ],
    "link": "https://www.themoviedb.org/movie/299536-avengers-infinity-war/watch?locale=DE"
   },
   "US": {
@@ -137,6 +244,13 @@
     "Disney Plus",
     "fuboTV",
     "FXNow"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/299536-avengers-infinity-war/watch?locale=US"
   }

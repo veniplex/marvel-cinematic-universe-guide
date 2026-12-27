@@ -188,14 +188,28 @@
    "pic": "oRs65jexRkX8D4GRsHj5sb7E9Mx"
   },
   {
-   "name": "Royce Johnson",
-   "role": "Sgt. Brett Mahoney",
-   "pic": "4okawO40v1qfTMJCUm9adg150MQ"
-  },
-  {
    "name": "Stephen Rider",
    "role": "Blake Tower",
    "pic": "hiBXBuspgPCsvX5jHJbxQUBZu8D"
+  },
+  {
+   "name": "Rosario Dawson",
+   "role": "Claire Temple",
+   "pic": "siTzOI810a0K46wv1TORXMw5N7J",
+   "who": "claire-temple",
+   "hero": "claire-temple"
+  },
+  {
+   "name": "Vincent D'Onofrio",
+   "role": "Wilson Fisk / Kingpin",
+   "pic": "qkyiLolEqYMGH25xD4sFIXAjZQB",
+   "who": "kingpin",
+   "hero": "kingpin"
+  },
+  {
+   "name": "Royce Johnson",
+   "role": "Sgt. Brett Mahoney",
+   "pic": "4okawO40v1qfTMJCUm9adg150MQ"
   },
   {
    "name": "Michelle Hurd",
@@ -221,16 +235,6 @@
    "name": "Susan Varon",
    "role": "Josie",
    "pic": "vZksgxU5BMSYif3G1PPBg3gC6S0"
-  },
-  {
-   "name": "Scott Glenn",
-   "role": "Stick",
-   "pic": "8DHORod2l6ZFS9KR0gNAAM3WZfI"
-  },
-  {
-   "name": "Peter Shinkoda",
-   "role": "Nobu",
-   "pic": "lCQl28poQr4bLwqZjhryGkV73jO"
   }
  ],
  "by": [
@@ -242,7 +246,7 @@
   "Drama",
   "Action & Adventure"
  ],
- "trailer": "IMC7H23-sMs",
+ "trailer": "2Cn3DVV0LHY",
  "age": {
   "DE": "18",
   "US": "TV-MA"
@@ -253,11 +257,23 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "MagentaTV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/tv/61889-marvel-s-daredevil/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/tv/61889-marvel-s-daredevil/watch?locale=US"
   }

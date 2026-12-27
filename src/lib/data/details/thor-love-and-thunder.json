@@ -83,6 +83,11 @@
    "hero": "mantis"
   },
   {
+   "name": "Sean Gunn",
+   "role": "Kraglin",
+   "pic": "tiolBlPytndQVGHO9vLnBKWWenq"
+  },
+  {
    "name": "Vin Diesel",
    "role": "Groot",
    "pic": "nZdVry7lnUkE24PnXakok9okvL4",
@@ -117,11 +122,28 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/616037-thor-love-and-thunder/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/616037-thor-love-and-thunder/watch?locale=US"
   }

@@ -13,7 +13,7 @@
 		<h2>Where the data comes from</h2>
 		<p class="tmdb"><a href="https://www.themoviedb.org" target="_blank" rel="noopener"><img src="/img/tmdb.svg" alt="The Movie Database" width="185" height="24" /></a></p>
 		<ul>
-			<li>Posters, pictures, casts and descriptions: TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB.</li>
+			<li>Posters, pictures, casts and descriptions: TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB. The Daily Bugle is not listed there; its picture is from its official YouTube channel.</li>
 			<li>Streaming services: JustWatch, by way of TMDB.</li>
 			<li>IMDb ratings: Information courtesy of IMDb (<a href="https://www.imdb.com" target="_blank" rel="noopener">imdb.com</a>). Used with permission.</li>
 			<li>Critics' scores: Rotten Tomatoes and Metacritic. The names, logos and scores belong to them.</li>
@@ -31,7 +31,7 @@
 		<h2>Woher die Daten stammen</h2>
 		<p class="tmdb"><a href="https://www.themoviedb.org" target="_blank" rel="noopener"><img src="/img/tmdb.svg" alt="The Movie Database" width="185" height="24" /></a></p>
 		<ul>
-			<li>Poster, Bilder, Besetzung und Beschreibungen: TMDB. Dieses Produkt verwendet die TMDB-API, wird aber von TMDB weder unterstützt noch zertifiziert.</li>
+			<li>Poster, Bilder, Besetzung und Beschreibungen: TMDB. Dieses Produkt verwendet die TMDB-API, wird aber von TMDB weder unterstützt noch zertifiziert. The Daily Bugle fehlt dort; das Bild stammt vom offiziellen YouTube-Kanal der Serie.</li>
 			<li>Streamingdienste: JustWatch, über TMDB.</li>
 			<li>IMDb-Bewertungen: Information courtesy of IMDb (<a href="https://www.imdb.com" target="_blank" rel="noopener">imdb.com</a>). Used with permission.</li>
 			<li>Kritikerwertungen: Rotten Tomatoes und Metacritic. Namen, Logos und Wertungen gehören den jeweiligen Anbietern.</li>

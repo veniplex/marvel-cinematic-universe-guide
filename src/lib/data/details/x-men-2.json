@@ -52,7 +52,7 @@
   },
   {
    "name": "Rebecca Romijn",
-   "role": "Raven Darkholme / Mystique / Grace",
+   "role": "Raven Darkholme / Mystique",
    "pic": "doqFBHNbNhoLF9RX9SYPqwu1mvd",
    "who": "mystique"
   },
@@ -74,7 +74,7 @@
   },
   {
    "name": "Shawn Ashmore",
-   "role": "Bobby Drake / Ice Man",
+   "role": "Bobby Drake",
    "pic": "tXA1gFtsp9HWnzlQsaZSoZC8L4r"
   },
   {
@@ -93,6 +93,12 @@
    "pic": "5FjBCsn3kujldP8LizoCrc3hsHp",
    "who": "rogue",
    "hero": "rogue"
+  },
+  {
+   "name": "Steve Bacic",
+   "role": "Dr. Hank McCoy",
+   "pic": "aGEGpzzXuggaLCU0wTaVHbBdYYu",
+   "who": "beast"
   }
  ],
  "by": [
@@ -104,7 +110,7 @@
   "Action",
   "Science Fiction"
  ],
- "trailer": "yVzqz_zpP20",
+ "trailer": "KNIdceH7XOw",
  "age": {
   "DE": "12",
   "US": "PG-13"
@@ -115,11 +121,28 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/36658-x2/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/36658-x2/watch?locale=US"
   }

@@ -123,15 +123,10 @@
  "cast": [
   {
    "name": "Hudson Thames",
-   "role": "Peter Parker / Spider-Man",
+   "role": "Peter Parker",
    "pic": "7VpYPW62UlqwFhKyhN7tR1olv4X",
    "who": "spider-man",
    "hero": "spider-man"
-  },
-  {
-   "name": "Cathy Ang",
-   "role": "Pearl Pangan",
-   "pic": "nF4MFh0ds8gbuJV9OaxodhUIfTN"
   },
   {
    "name": "Kari Wahlgren",
@@ -151,9 +146,9 @@
    "hero": "green-goblin"
   },
   {
-   "name": "Erica Luttrell",
-   "role": "Asha / Emma / Mrs. Lincoln",
-   "pic": "qRsIqCvNf2uUDoKYxNxtW0FxX8r"
+   "name": "Cathy Ang",
+   "role": "Pearl Pangan",
+   "pic": "nF4MFh0ds8gbuJV9OaxodhUIfTN"
   },
   {
    "name": "Grace Song",
@@ -161,17 +156,13 @@
    "pic": "5QQQSk8BfZfepGUwxeiLBJtFJcV"
   },
   {
-   "name": "Leilani Barrett",
-   "role": "Big Donovan / Big Donavan"
-  },
-  {
-   "name": "Roger Craig Smith",
-   "role": "Coach Grayfield / James Sanders",
-   "pic": "6oE356GbRHAf91Llw7LDpvsAf5L"
+   "name": "Erica Luttrell",
+   "role": "Asha / Emma",
+   "pic": "qRsIqCvNf2uUDoKYxNxtW0FxX8r"
   },
   {
    "name": "Zeno Robinson",
-   "role": "Harry Osborn / Harry Osborn / Mr. Campbell",
+   "role": "Harry Osborn / Mr. Campbell",
    "pic": "PyoUSDPm4AiGcp6W2WTBD2zSMt"
   },
   {
@@ -180,19 +171,41 @@
    "pic": "7NAWUhr7FCwvBpJKVBnqtY32oRu"
   },
   {
-   "name": "Zehra Fazal",
-   "role": "Dr. Connors / Hot Rod / Susan O'Hara",
-   "pic": "gEL0hqxcckQth8ogIEByxirXa7f"
+   "name": "Hugh Dancy",
+   "role": "Dr. Otto Octavius",
+   "pic": "6UIiS3nxdNTbIo0G2kFNXpcDKhE",
+   "who": "doctor-octopus",
+   "hero": "doctor-octopus"
   },
   {
-   "name": "Paul F. Tompkins",
-   "role": "Bentley Wittman",
-   "pic": "pL9v2aubEAOSW0lgrWyP0vvGr34"
+   "name": "Anjali Kunapaneni",
+   "role": "Jeanne Foucault / Finesse"
   },
   {
-   "name": "Phil LaMarr",
-   "role": "Mr. Taylor / Mr. Lincoln / Mr. Taylor",
-   "pic": "xP2kNlsmXtzXq0geutflO4K9mSE"
+   "name": "Charlie Cox",
+   "role": "Daredevil",
+   "pic": "91fFBazOvuNjwjcES2b199Ukspn",
+   "who": "daredevil",
+   "hero": "daredevil"
+  },
+  {
+   "name": "Robin Atkin Downes",
+   "role": "Doctor Strange",
+   "pic": "qb4xPIJGiKyiQ2MhSDQzFWxN0jS",
+   "who": "doctor-strange",
+   "hero": "doctor-strange"
+  },
+  {
+   "name": "Josh Keaton",
+   "role": "Richard Parker",
+   "pic": "9ss2EXbN0VarF1tM2Qotwxy6fJs"
+  },
+  {
+   "name": "Mick Wingert",
+   "role": "Tony Stark",
+   "pic": "2Apga68BihekhCSPHNk5pXqC5Gq",
+   "who": "iron-man",
+   "hero": "iron-man"
   }
  ],
  "tagline": "Brand new season.",

@@ -56,46 +56,19 @@
  ],
  "cast": [
   {
-   "name": "Henri Lubatti",
-   "role": "Lion Guard 1",
-   "pic": "ufSV247nC0JOrGmOzIbqsLwUqbO"
+   "name": "Winnie Harlow",
+   "role": "Noni",
+   "pic": "gW2RPaNOPcOl3PksCjE8twDsiDd"
   },
   {
-   "name": "Pej Vahdat",
-   "role": "Lion Guard 2",
-   "pic": "aFxI4rU0m2XuLHp9ZqAzuYMLIRQ"
+   "name": "Cress Williams",
+   "role": "The Lion",
+   "pic": "pIOyAg9U0eAUvs8N2Xca7uRKlOe"
   },
   {
-   "name": "Wally Hammond",
-   "role": "Lion Guard 3 / Guardian 1"
-  },
-  {
-   "name": "Charles Fathy",
-   "role": "Lion Guard 4 / Guardian 2",
-   "pic": "9Xj8isssKGMoMLtfVcaNXeiO6Q4"
-  },
-  {
-   "name": "Christie Bahna",
-   "role": "Lio Guard 5 / Young Woman"
-  },
-  {
-   "name": "Stephanie Hayes",
-   "role": "Shieldmaiden"
-  },
-  {
-   "name": "Shadon Meredith",
-   "role": "Samoan Warrior",
-   "pic": "8GBtVDUy2Uo8GvbAOkDs3HxTOuI"
-  },
-  {
-   "name": "Brent Mukai",
-   "role": "Ronin Swordsman",
-   "pic": "2i4RPM659pvrhtYG9Wr30OcEDqX"
-  },
-  {
-   "name": "Aidan Bristow",
-   "role": "Defender / Prisoner",
-   "pic": "ilCwCIuN3EDXn2UQYioa1oOpYlN"
+   "name": "Larry Herron",
+   "role": "Memnon / B'Kai",
+   "pic": "t00pW9cQ50OEuivE8QDYmEXHI5A"
   },
   {
    "name": "Adam Michael Gold",
@@ -103,24 +76,49 @@
    "pic": "8MNqU2IeoSojqrgVHPqLPf6LSxS"
   },
   {
+   "name": "Jacques Colimon",
+   "role": "Basha",
+   "pic": "uZchGUV6IcM7HI0sYmTbJMqbLnx"
+  },
+  {
+   "name": "Jona Xiao",
+   "role": "Jorani / Iron Fist",
+   "pic": "bEd5FvgkrZloJ0Vb9A3ijEwEV5f"
+  },
+  {
+   "name": "Zeke Alton",
+   "role": "Tafari",
+   "pic": "2IfNJa7QPwGun8vj0lNyNTzL8MS"
+  },
+  {
+   "name": "Steve Toussaint",
+   "role": "Kuda",
+   "pic": "9rJafPDkQP8YuLy9iY5v19ZfMIW"
+  },
+  {
+   "name": "Anika Noni Rose",
+   "role": "The Intruder / Black Panther",
+   "pic": "d7aLtuNXBqVtqNnZl8wXsFV4ML5"
+  },
+  {
+   "name": "Patricia Belcher",
+   "role": "Akeya",
+   "pic": "q7n5henTgVmioJSQOXMyC4fN0rV"
+  },
+  {
    "name": "Lynn Whitfield",
    "role": "Older Noni",
    "pic": "eZEXQw3N6bNYx5vJRUayhkTibjj"
   },
   {
-   "name": "Jason Konopisos-Alvarez",
-   "role": "Ferro",
-   "pic": "vWunN0rdthwvaX3FOj1tmQIMylD"
+   "name": "Isaac Robinson-Smith",
+   "role": "Ebo",
+   "pic": "ceNxqevAX7c9uAzl8IthjG3slqy"
   },
   {
-   "name": "Kiff VandenHeuvel",
-   "role": "Odysseus / Nicos",
-   "pic": "5vf1cIWjqH3xgbHWPhyIIEKDgdN"
-  },
-  {
-   "name": "Yerman Gur",
-   "role": "Paris / Guard 2 / Trojan Watchman",
-   "pic": "bw6RWOCTVnkXVTBd09qyrn9Akrz"
+   "name": "Gary Anthony Williams",
+   "role": "High Councilman Rakim",
+   "pic": "96BbiV8rQOeGyoDxgrepRd6lUjm"
   }
  ],
  "tagline": "Every mission shapes a legacy.",

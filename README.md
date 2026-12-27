@@ -38,11 +38,12 @@ This stops automatic collection, not a person who opens the page: the law requir
 
 ## Data
 
-`.github/workflows/update-data.yml` refreshes ratings every day and everything else on Mondays, runs the tests and commits. By hand:
+`.github/workflows/update-data.yml` refreshes everything every day, runs the tests and commits. A trailer stays until it goes offline; those checked by hand are in `scripts/trailers.ts`. By hand:
 
 ```
+npm run update:trailers  # chooses every trailer again
 npm run update:ratings   # IMDb, Rotten Tomatoes, Metacritic
-npm run update:data      # dates, episodes, running times, age ratings, streaming services, trailers
+npm run update:data      # dates, episodes, running times, age ratings, streaming services, missing and dead trailers
 npm run check:links      # opens every link and checks that it leads to the right title
 ```
 
@@ -66,10 +67,11 @@ Copy `.env.example` to `.env` and fill in the Firebase web config. Without it th
 - `src/lib/universes.ts`: universes and story arcs
 - `src/lib/strands.ts`: placement of the titles and drawing of the strands
 - `src/lib/view.svelte.ts`: filters and settings, saved on this device only
-- `src/lib/stats.ts`: time left, badges, what a title builds on
+- `src/lib/stats.ts`: time left, achievements, what a title builds on
 - `src/lib/progress.svelte.ts`, `sync.ts`, `account.svelte.ts`: progress on the device and in the account
 - `src/lib/data/`: titles and one file of details per title
 - `scripts/images.py`: builds pictures and icons
+- `scripts/share.py`: builds the preview pictures for shared links (1200 x 630), one per title and one for the timeline. Run it after adding or renaming a title
 - `scripts/tmdb.ts`, then `characters.ts`, then `people.py`: cast, credits, episode texts, characters and their pictures (needs a TMDB key: `npm run add`)
 - `scripts/heroes.json`: which poster each character picture is cut from, picked by hand. `heroes.py` builds the pictures, `cards.ts` links them to the cast and collects what cards and search need (`scripts/heroes.ts` fetches small posters to pick from)
 

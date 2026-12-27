@@ -89,6 +89,19 @@
    "pic": "19ze60jXlb2j7dXc2UpA3MujXA8",
    "who": "valkyrie",
    "hero": "valkyrie"
+  },
+  {
+   "name": "Hailee Steinfeld",
+   "role": "Kate Bishop",
+   "pic": "qDInsG0cxWNxS1X4t59TBZ5S6x5",
+   "who": "kate-bishop",
+   "hero": "kate-bishop"
+  },
+  {
+   "name": "Kelsey Grammer",
+   "role": "Beast / Dr. Henry 'Hank' McCoy",
+   "pic": "qn38jJHEqRBsj50Gqo2uM38fgJx",
+   "who": "beast"
   }
  ],
  "by": [
@@ -100,7 +113,7 @@
   "Adventure",
   "Action"
  ],
- "trailer": "uwmDH12MAA4",
+ "trailer": "wS_qbDztgVY",
  "age": {
   "DE": "12",
   "US": "PG-13"
@@ -111,11 +124,29 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/609681-the-marvels/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home",
+    "Spectrum On Demand"
    ],
    "link": "https://www.themoviedb.org/movie/609681-the-marvels/watch?locale=US"
   }

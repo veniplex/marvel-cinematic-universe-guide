@@ -121,14 +121,14 @@
  ],
  "cast": [
   {
-   "name": "Aubrey Joseph",
-   "role": "Tyrone Johnson / Cloak",
-   "pic": "cUdkKvjf9JzgRKvA4snH2sdTbhP"
-  },
-  {
    "name": "Olivia Holt",
    "role": "Tandy Bowen / Dagger",
    "pic": "gOYenPpic8MJnfzszGyUWgsYHSC"
+  },
+  {
+   "name": "Aubrey Joseph",
+   "role": "Tyrone Johnson / Cloak",
+   "pic": "cUdkKvjf9JzgRKvA4snH2sdTbhP"
   },
   {
    "name": "Gloria Reuben",
@@ -141,14 +141,29 @@
    "pic": "xkxB0LETefC9t91sgNhw5xfJTvA"
   },
   {
-   "name": "J.D. Evermore",
-   "role": "Detective Connors",
-   "pic": "bTLrDTIj9DNnYP8afZXPTo31CJA"
-  },
-  {
    "name": "Emma Lahana",
    "role": "Brigid O'Reilly / Mayhem",
    "pic": "5kG7w7xdLJCI1u0lCHags3446Q1"
+  },
+  {
+   "name": "Miles Mussenden",
+   "role": "Michael Johnson",
+   "pic": "vigfa905Yp6q6XgyVxrFzFlIqmr"
+  },
+  {
+   "name": "Jaime Zevallos",
+   "role": "Father Delgado",
+   "pic": "BAbo8u4hvNA6jRSWu78r6kBhp8"
+  },
+  {
+   "name": "Carl Lundstedt",
+   "role": "Liam",
+   "pic": "f2AGpZHxYoJthRIIahMx80NYcrc"
+  },
+  {
+   "name": "J.D. Evermore",
+   "role": "Detective Connors",
+   "pic": "bTLrDTIj9DNnYP8afZXPTo31CJA"
   },
   {
    "name": "Brooklyn McLinn",
@@ -171,23 +186,9 @@
    "pic": "xDflpfkiziWPJyC2rDoM6afCOHf"
   },
   {
-   "name": "Miles Mussenden",
-   "role": "Michael Johnson",
-   "pic": "vigfa905Yp6q6XgyVxrFzFlIqmr"
-  },
-  {
    "name": "Joshua J. Williams",
    "role": "Solomon",
    "pic": "vok65xb521Cl33lRrNCrtg8gLF0"
-  },
-  {
-   "name": "Angela Davis",
-   "role": "Auntie Chantelle",
-   "pic": "wgVbQQMJywbIhVIOZ3fGYb3tg9w"
-  },
-  {
-   "name": "John P. Fertitta",
-   "role": "State Senator Asa Henderson"
   }
  ],
  "by": [
@@ -198,7 +199,7 @@
   "Drama",
   "Sci-Fi & Fantasy"
  ],
- "trailer": "6kay8vAp-S8",
+ "trailer": "_lgkZV2oRT8",
  "age": {
   "DE": "12",
   "US": "TV-14"

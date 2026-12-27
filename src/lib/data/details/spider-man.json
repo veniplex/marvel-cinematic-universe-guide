@@ -104,6 +104,16 @@
    "on": [
     "Sony Pictures Core Amazon Channel"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/557-spider-man/watch?locale=DE"
   },
   "US": {
@@ -112,6 +122,14 @@
     "fuboTV",
     "YouTube TV",
     "FXNow"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home",
+    "Plex"
    ],
    "link": "https://www.themoviedb.org/movie/557-spider-man/watch?locale=US"
   }

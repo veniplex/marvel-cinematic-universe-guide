@@ -19,7 +19,7 @@
   },
   {
    "name": "Robert Downey Jr.",
-   "role": "Tony Stark / Iron Man",
+   "role": "Tony Stark",
    "pic": "5qHNjhtjMD4YWH3UP0rm4tKwxCL",
    "who": "iron-man",
    "hero": "iron-man"
@@ -33,7 +33,7 @@
   },
   {
    "name": "Sebastian Stan",
-   "role": "Bucky Barnes / Winter Soldier",
+   "role": "Bucky Barnes",
    "pic": "v20RLWst39klatsqUgSrwHxhwee",
    "who": "bucky-barnes",
    "hero": "bucky-barnes"
@@ -82,7 +82,7 @@
   },
   {
    "name": "Paul Rudd",
-   "role": "Scott Lang / Ant-Man",
+   "role": "Scott Lang",
    "pic": "6jtwNOLKy0LdsRAKwZqgYMAfd5n",
    "who": "ant-man",
    "hero": "ant-man"
@@ -94,7 +94,7 @@
   },
   {
    "name": "Tom Holland",
-   "role": "Peter Parker / Spider-Man",
+   "role": "Peter Parker",
    "pic": "5OK84Wn1bIEIThFKcVoaN087mLj",
    "who": "spider-man",
    "hero": "spider-man"
@@ -103,6 +103,32 @@
    "name": "Daniel Brühl",
    "role": "Zemo",
    "pic": "3YlmTfiy5qZXkrdKGjaM1uMjGKP"
+  },
+  {
+   "name": "Frank Grillo",
+   "role": "Brock Rumlow / Crossbones",
+   "pic": "kuEco4vo1xrsM8DyrNSZUEi593P"
+  },
+  {
+   "name": "William Hurt",
+   "role": "Secretary of State Thaddeus Ross",
+   "pic": "j3mjmuHLBW4XQSw53C8Sh0Lh3ZQ"
+  },
+  {
+   "name": "Martin Freeman",
+   "role": "Everett K. Ross",
+   "pic": "nrO54AzrxiNgCjBUOSz6ebyxDZY"
+  },
+  {
+   "name": "Marisa Tomei",
+   "role": "May Parker",
+   "pic": "fj6t3XEXFTfA3mxicQAK3uZDdow"
+  },
+  {
+   "name": "John Slattery",
+   "role": "Howard Stark",
+   "pic": "tm7g84OWD5gQRoyfG4hduBphP1j",
+   "who": "howard-stark"
   }
  ],
  "by": [
@@ -126,11 +152,28 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videobuster"
+   ],
    "link": "https://www.themoviedb.org/movie/271110-captain-america-civil-war/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/271110-captain-america-civil-war/watch?locale=US"
   }

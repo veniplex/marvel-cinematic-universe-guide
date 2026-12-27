@@ -104,7 +104,7 @@
   "Action",
   "Science Fiction"
  ],
- "trailer": "s4Wqw8tqgdM",
+ "trailer": "VNxwlx6etXI",
  "age": {
   "DE": "12",
   "US": "PG-13"
@@ -116,11 +116,28 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/36657-x-men/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/36657-x-men/watch?locale=US"
   }

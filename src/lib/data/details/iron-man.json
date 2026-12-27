@@ -88,6 +88,19 @@
    "name": "Tim Guinee",
    "role": "Major Allen",
    "pic": "4ceLJK0hD8DhRBARGxfodluK8Bh"
+  },
+  {
+   "name": "Gerard Sanders",
+   "role": "Howard Stark",
+   "pic": "njDdG1Jji5CkrPSsSrNZuNmtEn0",
+   "who": "howard-stark"
+  },
+  {
+   "name": "Samuel L. Jackson",
+   "role": "Nick Fury",
+   "pic": "qdfRtvPCj51C9Uy5VEgjgj69JyV",
+   "who": "nick-fury",
+   "hero": "nick-fury"
   }
  ],
  "by": [
@@ -113,11 +126,28 @@
     "ProSieben Fun Amazon Channel",
     "Seven Entertainment Amazon Channel"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/1726-iron-man/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/1726-iron-man/watch?locale=US"
   }

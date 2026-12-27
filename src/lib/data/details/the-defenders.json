@@ -133,9 +133,9 @@
    "pic": "oRs65jexRkX8D4GRsHj5sb7E9Mx"
   },
   {
-   "name": "Wai Ching Ho",
-   "role": "Madame Gao",
-   "pic": "hgPvheRhKwhx98c1vK29JztF5rB"
+   "name": "Jessica Henwick",
+   "role": "Colleen Wing",
+   "pic": "ayMJbMeg68uJyirPKmcAtHYML8r"
   },
   {
    "name": "Rosario Dawson",
@@ -145,24 +145,14 @@
    "hero": "claire-temple"
   },
   {
-   "name": "Jessica Henwick",
-   "role": "Colleen Wing",
-   "pic": "ayMJbMeg68uJyirPKmcAtHYML8r"
-  },
-  {
-   "name": "Scott Glenn",
-   "role": "Stick",
-   "pic": "8DHORod2l6ZFS9KR0gNAAM3WZfI"
-  },
-  {
    "name": "Sigourney Weaver",
    "role": "Alexandra Reid",
    "pic": "wTSnfktNBLd6kwQxgvkqYw6vEon"
   },
   {
-   "name": "Yutaka Takeuchi",
-   "role": "Murakami",
-   "pic": "z8jCaZnVGWrex0FTgmOHdiQSf28"
+   "name": "Scott Glenn",
+   "role": "Stick",
+   "pic": "8DHORod2l6ZFS9KR0gNAAM3WZfI"
   },
   {
    "name": "Elden Henson",
@@ -177,9 +167,26 @@
    "pic": "15IVj29u7NJgRoVnulCgbb9c8FA"
   },
   {
-   "name": "Babs Olusanmokun",
-   "role": "Sowande",
-   "pic": "bqycmpUrpISeLzQniiYwAZ5X1RN"
+   "name": "Eka Darville",
+   "role": "Malcolm Ducasse",
+   "pic": "7tNdST92WSTGHmEJbExaRlQHWcW"
+  },
+  {
+   "name": "Rachael Taylor",
+   "role": "Patricia \"Trish\" Walker",
+   "pic": "9K3u4xM3fnyzulvqT0cVg8s2mKt"
+  },
+  {
+   "name": "Deborah Ann Woll",
+   "role": "Karen Page",
+   "pic": "e3gDBWyiGVeSQbVr66KGKC7PSkM",
+   "who": "karen-page",
+   "hero": "karen-page"
+  },
+  {
+   "name": "Ramón Rodríguez",
+   "role": "Bakuto",
+   "pic": "1gobmVevxCWVhV7s6J2B0oWPDZj"
   }
  ],
  "by": [
@@ -192,7 +199,7 @@
   "Action & Adventure",
   "Crime"
  ],
- "trailer": "MAbjq7ydKDI",
+ "trailer": "jYvHxEEgrPA",
  "age": {
   "DE": "16",
   "US": "TV-MA"
@@ -202,11 +209,25 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "MagentaTV",
+    "maxdome Store",
+    "Videoload",
+    "Freenet meinVOD"
+   ],
    "link": "https://www.themoviedb.org/tv/62285-marvel-s-the-defenders/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/tv/62285-marvel-s-the-defenders/watch?locale=US"
   }

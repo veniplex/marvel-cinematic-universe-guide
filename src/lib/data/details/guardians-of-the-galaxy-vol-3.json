@@ -82,7 +82,7 @@
   {
    "name": "Elizabeth Debicki",
    "role": "Ayesha",
-   "pic": "sJxj44aKdY0pjSIgnxBgMWLrQmw"
+   "pic": "rQfaJSFkOWDrANc1G6liK9O4wy3"
   },
   {
    "name": "Sylvester Stallone",
@@ -90,9 +90,21 @@
    "pic": "Aprx4oBGwdTPHqlfcYbjWlCK3aI"
   },
   {
-   "name": "Stephen Blackehart",
-   "role": "Steemie Blueliver",
-   "pic": "v5niazocH1HjyCIxrnbrf93P1dK"
+   "name": "Linda Cardellini",
+   "role": "Lylla",
+   "pic": "bcycvynDprC1rrhBNrnBjn5uOUd"
+  },
+  {
+   "name": "Nathan Fillion",
+   "role": "Master Karja",
+   "pic": "aW6vCxkUZtwb6iH2Wf88Uq0XNVv"
+  },
+  {
+   "name": "Michael Rooker",
+   "role": "Yondu",
+   "pic": "ngOuHNIAGrKyY1O7F0f9C5Q9ONg",
+   "who": "yondu",
+   "hero": "yondu"
   }
  ],
  "by": [
@@ -104,7 +116,7 @@
   "Adventure",
   "Action"
  ],
- "trailer": "AAE5VZktooM",
+ "trailer": "u3V5KDHRQvk",
  "age": {
   "DE": "12",
   "US": "PG-13"
@@ -115,11 +127,28 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videoload"
+   ],
    "link": "https://www.themoviedb.org/movie/447365-guardians-of-the-galaxy-vol-3/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/movie/447365-guardians-of-the-galaxy-vol-3/watch?locale=US"
   }

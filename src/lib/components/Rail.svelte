@@ -7,7 +7,7 @@
 	const look = () => { before = el.scrollLeft > 4; after = el.scrollLeft < el.scrollWidth - el.clientWidth - 4; };
 	const go = (side: number) => el.scrollBy({ left: side * el.clientWidth * 0.75, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
 	const setup: Attachment<HTMLElement> = (box) => {
-		el = box; const me = focus && box.querySelector<HTMLElement>(focus); if (me) box.scrollLeft = me.offsetLeft + me.offsetWidth / 2 - box.clientWidth / 2;
+		el = box; const me = focus && box.querySelector<HTMLElement>(focus); if (me) { const r = me.getBoundingClientRect(); box.scrollLeft += r.left + r.width / 2 - box.getBoundingClientRect().left - box.clientWidth / 2; }
 		look(); const o = new ResizeObserver(look); o.observe(box); for (const c of box.children) o.observe(c);
 		let from = 0, left = 0, down = false, moved = false;
 		const start = (e: PointerEvent) => { if (e.pointerType !== 'mouse' || e.button) return; down = true; moved = false; from = e.clientX; left = box.scrollLeft; };

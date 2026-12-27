@@ -182,11 +182,6 @@
    "pic": "qOKAI6aunD4J5MXiwwomAhI3jI2"
   },
   {
-   "name": "J.R. Ramirez",
-   "role": "Oscar Arocho",
-   "pic": "nNSMr1fuFjRFTu6QcxPCZGkyyI9"
-  },
-  {
    "name": "Leah Gibson",
    "role": "Inez Green",
    "pic": "pOZ3ILnzADt7KX3xowz4KWIbloK"
@@ -195,6 +190,28 @@
    "name": "Terry Chen",
    "role": "Pryce Cheng",
    "pic": "wiDljcnEIuw3XiHKw2qPf0gL5HY"
+  },
+  {
+   "name": "Wil Traval",
+   "role": "Will Simpson",
+   "pic": "eRSOrXdXqDGcVoVMOEKjLWpJoJa"
+  },
+  {
+   "name": "David Tennant",
+   "role": "Kilgrave",
+   "pic": "syFdcmvI86Pn5YYfZLZlbkvCsj3"
+  },
+  {
+   "name": "Elden Henson",
+   "role": "Foggy Nelson",
+   "pic": "8U5g30U76UJe0erbJdWjGLVz7NF",
+   "who": "foggy-nelson",
+   "hero": "foggy-nelson"
+  },
+  {
+   "name": "J.R. Ramirez",
+   "role": "Oscar Arocho",
+   "pic": "nNSMr1fuFjRFTu6QcxPCZGkyyI9"
   },
   {
    "name": "Hal Ozsan",
@@ -210,21 +227,6 @@
    "name": "Kevin Chacon",
    "role": "Vido Arocho",
    "pic": "2Fjp73IyOUNqL1ZtutrUbLWHeE0"
-  },
-  {
-   "name": "John Ventimiglia",
-   "role": "Detective Eddy Costa",
-   "pic": "1KSrI47Q3mdb3XXoEpiNaZoWsGp"
-  },
-  {
-   "name": "Lisa B. Tharps",
-   "role": "Detective Ruth Sunday",
-   "pic": "6OMfEyWbRiPzn6hN5irv07DQe7L"
-  },
-  {
-   "name": "Rebecca De Mornay",
-   "role": "Dorothy Walker",
-   "pic": "zC2RrrdZv4UKUtHgCfKD6bJY1Qy"
   }
  ],
  "by": [
@@ -235,7 +237,7 @@
   "Sci-Fi & Fantasy",
   "Drama"
  ],
- "trailer": "nWHUjuJ8zxE",
+ "trailer": "-u2AV8z_CX0",
  "age": {
   "DE": "16",
   "US": "TV-MA"
@@ -246,11 +248,25 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "MagentaTV",
+    "maxdome Store",
+    "Videoload",
+    "Freenet meinVOD"
+   ],
    "link": "https://www.themoviedb.org/tv/38472-marvel-s-jessica-jones/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/tv/38472-marvel-s-jessica-jones/watch?locale=US"
   }

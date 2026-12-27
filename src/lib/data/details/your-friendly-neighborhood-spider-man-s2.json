@@ -35,7 +35,8 @@
   {
    "season": 2,
    "number": 6,
-   "title": "Episode 6"
+   "title": "Episode 6",
+   "still": "oSix7jfjmpy5ipq7mOBsgQmiwSx"
   },
   {
    "season": 2,
@@ -64,7 +65,7 @@
  "cast": [
   {
    "name": "Hudson Thames",
-   "role": "Peter Parker / Spider-Man",
+   "role": "Peter Parker",
    "pic": "7VpYPW62UlqwFhKyhN7tR1olv4X",
    "who": "spider-man",
    "hero": "spider-man"

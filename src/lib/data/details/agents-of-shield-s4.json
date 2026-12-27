@@ -5,8 +5,7 @@
  "home": "https://www.disneyplus.com/series/agents-of-shield/2UT4VQrwpVgi",
  "ratings": {
   "imdb": "7.5",
-  "rt": "96",
-  "mc": "0"
+  "rt": "96"
  },
  "episodes": [
   {
@@ -261,18 +260,6 @@
    "hero": "phil-coulson"
   },
   {
-   "name": "Chloe Bennet",
-   "role": "Daisy 'Skye' Johnson / Quake",
-   "pic": "xVBralOFNCG3sXTcrd4d0wgaB42",
-   "who": "quake",
-   "hero": "quake"
-  },
-  {
-   "name": "Elizabeth Henstridge",
-   "role": "Jemma Simmons",
-   "pic": "ohoSW1kYL3GMlFgGWuLEC1IzjmE"
-  },
-  {
    "name": "Ming-Na Wen",
    "role": "Melinda May",
    "pic": "eqCzFF83It56cUdjpskzvg8jgq",
@@ -280,9 +267,11 @@
    "hero": "melinda-may"
   },
   {
-   "name": "Henry Simmons",
-   "role": "Alphonso 'Mack' Mackenzie",
-   "pic": "mnjj5br0CGvYVdHrERhRHulLUfU"
+   "name": "Chloe Bennet",
+   "role": "Daisy 'Skye' Johnson / Quake",
+   "pic": "xVBralOFNCG3sXTcrd4d0wgaB42",
+   "who": "quake",
+   "hero": "quake"
   },
   {
    "name": "Iain De Caestecker",
@@ -290,9 +279,14 @@
    "pic": "1xYV3gY412Sy2f5LE2gi5is0GaV"
   },
   {
-   "name": "Gabriel Luna",
-   "role": "Robbie Reyes / Ghost Rider",
-   "pic": "wZ39o38IaEJIfQglF5ovI7lO3ba"
+   "name": "Elizabeth Henstridge",
+   "role": "Jemma Simmons",
+   "pic": "ohoSW1kYL3GMlFgGWuLEC1IzjmE"
+  },
+  {
+   "name": "Henry Simmons",
+   "role": "Alphonso 'Mack' Mackenzie",
+   "pic": "mnjj5br0CGvYVdHrERhRHulLUfU"
   },
   {
    "name": "John Hannah",
@@ -300,8 +294,23 @@
    "pic": "8GzJhaZrChZpv84SU4vAsvsR3cl"
   },
   {
+   "name": "Natalia Cordova-Buckley",
+   "role": "Elena 'Yo-Yo' Rodriguez / Slingshot",
+   "pic": "sWqzbY7xgw9dPhFQJOcging3QMu"
+  },
+  {
+   "name": "Brett Dalton",
+   "role": "Grant Ward",
+   "pic": "tetrTHW9QZoQRiuzPQa5JETQCJv"
+  },
+  {
+   "name": "Gabriel Luna",
+   "role": "Robbie Reyes / Ghost Rider",
+   "pic": "wZ39o38IaEJIfQglF5ovI7lO3ba"
+  },
+  {
    "name": "Mallory Jansen",
-   "role": "Aida / Aida / Agnes Kitworth",
+   "role": "Aida / Agnes Kitworth",
    "pic": "azShNsfOJnAf0MN3FaqBpxks7uP"
   },
   {
@@ -318,16 +327,6 @@
    "name": "Maximilian Osinski",
    "role": "Davis",
    "pic": "wMRtFsZSR9FvYj1wzsziKQqpZ0C"
-  },
-  {
-   "name": "Natalia Cordova-Buckley",
-   "role": "Elena 'Yo-Yo' Rodriguez / Slingshot",
-   "pic": "sWqzbY7xgw9dPhFQJOcging3QMu"
-  },
-  {
-   "name": "Zach McGowan",
-   "role": "Anton Ivanov",
-   "pic": "hX7UXULOo6PBALjUgl2gYKx9ZNw"
   }
  ],
  "by": [
@@ -341,7 +340,7 @@
   "Sci-Fi & Fantasy",
   "Action & Adventure"
  ],
- "trailer": "T3T-evQZiQo",
+ "trailer": "BEvkbtJAFIY",
  "age": {
   "DE": "16",
   "US": "TV-14"
@@ -352,11 +351,25 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "MagentaTV",
+    "maxdome Store",
+    "Videoload",
+    "Freenet meinVOD"
+   ],
    "link": "https://www.themoviedb.org/tv/1403-marvel-s-agents-of-s-h-i-e-l-d/watch?locale=DE"
   },
   "US": {
    "on": [
     "Disney Plus"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "Fandango At Home"
    ],
    "link": "https://www.themoviedb.org/tv/1403-marvel-s-agents-of-s-h-i-e-l-d/watch?locale=US"
   }

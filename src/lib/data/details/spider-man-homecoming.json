@@ -12,7 +12,7 @@
  "cast": [
   {
    "name": "Tom Holland",
-   "role": "Peter Parker / Spider-Man",
+   "role": "Peter Parker",
    "pic": "5OK84Wn1bIEIThFKcVoaN087mLj",
    "who": "spider-man",
    "hero": "spider-man"
@@ -24,7 +24,7 @@
   },
   {
    "name": "Robert Downey Jr.",
-   "role": "Tony Stark / Iron Man",
+   "role": "Tony Stark",
    "pic": "5qHNjhtjMD4YWH3UP0rm4tKwxCL",
    "who": "iron-man",
    "hero": "iron-man"
@@ -74,6 +74,11 @@
    "pic": "tSF6XmXDikrKZbFUeoDnafXxKjT"
   },
   {
+   "name": "Bokeem Woodbine",
+   "role": "Herman Schultz / Shocker",
+   "pic": "pnPyA5pJn94zUzuLWTNkGBNZxza"
+  },
+  {
    "name": "Tyne Daly",
    "role": "Anne Marie Hoag",
    "pic": "uR0nx2bniih1Kdhst5R3LH59smk"
@@ -84,9 +89,11 @@
    "pic": "8r5GdE98NDuj8hMJktXtFWVtxxl"
   },
   {
-   "name": "Hannibal Buress",
-   "role": "Coach Wilson",
-   "pic": "mcw3Orbg4vbALXTVG4hriZjH1sj"
+   "name": "Chris Evans",
+   "role": "Steve Rogers / Captain America",
+   "pic": "3bOGNsHlrswhyW79uvIHH1V43JI",
+   "who": "captain-america",
+   "hero": "captain-america"
   }
  ],
  "by": [
@@ -109,6 +116,16 @@
    "on": [
     "Disney Plus"
    ],
+   "buy": [
+    "Apple TV Store",
+    "Amazon Video",
+    "YouTube",
+    "MagentaTV",
+    "maxdome Store",
+    "Sky Store",
+    "Rakuten TV",
+    "Videobuster"
+   ],
    "link": "https://www.themoviedb.org/movie/315635-spider-man-homecoming/watch?locale=DE"
   },
   "US": {
@@ -117,6 +134,14 @@
     "fuboTV",
     "YouTube TV",
     "FXNow"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube",
+    "Fandango At Home",
+    "Plex"
    ],
    "link": "https://www.themoviedb.org/movie/315635-spider-man-homecoming/watch?locale=US"
   }
