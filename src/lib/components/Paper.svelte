@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { getContext, type Snippet } from 'svelte';
-	import { T, lang as site, type Lang } from '../lang.svelte.ts';
+	import { T, lang as site } from '../lang.svelte.ts';
 	import Legal from './Legal.svelte';
 	import Tongue from './Tongue.svelte';
-	/** A legal page in both languages */
+	/** A legal page. There are two versions: German, and English for everybody else. */
 	let { title, en, de, changed }: { title: { en: string; de: string }; en: Snippet; de: Snippet; changed?: string } = $props();
 	const back = getContext<() => void>('home');
-	const lang = $derived<Lang>(site.now);
+	const lang = $derived(site.now === 'de' ? 'de' : 'en');
 </script>
 
 <!-- Holds personal data: not for search results, copies or AI training -->

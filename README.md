@@ -1,84 +1,72 @@
-# MCU Guide
+<p align="center"><a href="https://www.mcu.guide"><img src="static/og.jpg" alt="MCU Guide, every Marvel film and series in order" width="860"></a></p>
 
-All 149 Marvel films, series, specials and shorts on one timeline, in story order or release order, with watch tracking. 15 of them are announced and still to come.
+<p align="center">
+  <a href="https://www.mcu.guide"><img src="https://img.shields.io/badge/open-mcu.guide-ed1d24" alt="Open mcu.guide"></a>
+  <a href="https://github.com/veniplex/marvel-cinematic-universe-guide/actions/workflows/update-data.yml"><img src="https://img.shields.io/github/actions/workflow/status/veniplex/marvel-cinematic-universe-guide/update-data.yml?label=daily%20update" alt="Daily update"></a>
+  <img src="https://img.shields.io/badge/languages-English%20%7C%20Deutsch-151c2e" alt="English and German">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-non--commercial-151c2e" alt="License: non-commercial"></a>
+</p>
 
-Built with SvelteKit 3, Svelte 5, Vite 8, TypeScript 7 and Firebase 13. Every page is prerendered.
+"Just watch them in order," they said. Which order? There are two, about 150 titles, several universes and one very angry raccoon.
 
-```
+This is the timeline that sorts it out. Pick story order or release order, tick off what you have seen, and always know what comes next.
+
+**[Open mcu.guide](https://www.mcu.guide)**. No download, no account needed.
+
+<img src="docs/images/timeline.webp" alt="The timeline with Iron Man 3 and Thor: The Dark World on both sides of the universes">
+
+## What it does
+
+- **Story order and release order.** One tap switches between them. Release order also shows the phases and sagas.
+- **Every universe is a strand.** Fox's X-Men, Sony's Spider-Men and the rest run next to the MCU and meet where the stories do.
+- **What to watch first.** Every title shows what it builds on and where it leads.
+- **Progress down to the episode.** With the hours you have left. Yes, all of them. Sorry.
+- **Ratings in Infinity Stones.** One to six. Perfectly balanced.
+- **Trailers, casts, ratings** and a link to where it is streaming.
+- **Spoiler protection.** Hides what you have not seen yet, characters included.
+- **Achievements, a diary and your heroes.** For those who take this seriously.
+
+<img src="docs/images/title.webp" alt="The page of Avengers: Endgame with its place in the story">
+
+## What it does not do
+
+- **Ads, tracking, analytics.** None.
+- **Force you to sign in.** Your progress stays in your browser. If you want it on all your devices, sign in with Google or GitHub.
+
+It works on phones too, and you can add it to your home screen like an app.
+
+<p align="center"><img src="docs/images/phone.webp" alt="The timeline and a title on a phone" width="560"></p>
+
+## Something is wrong?
+
+Fans disagree about the order. We noticed. If you have a source, we want to hear it:
+
+- [A title is in the wrong place](https://github.com/veniplex/marvel-cinematic-universe-guide/issues/new?template=order.yml)
+- [A title is missing](https://github.com/veniplex/marvel-cinematic-universe-guide/issues/new?template=missing-title.yml)
+- [Something is broken](https://github.com/veniplex/marvel-cinematic-universe-guide/issues/new?template=bug.yml)
+- [An idea](https://github.com/veniplex/marvel-cinematic-universe-guide/issues/new?template=feature.yml) or [a text that sounds odd](https://github.com/veniplex/marvel-cinematic-universe-guide/issues/new?template=translation.yml)
+
+Found a security hole? Please [tell us quietly](SECURITY.md).
+
+## Run it yourself
+
+With [Node 24](https://nodejs.org):
+
+```bash
+git clone https://github.com/veniplex/marvel-cinematic-universe-guide.git
+cd marvel-cinematic-universe-guide
 npm install
-npm run dev       # http://localhost:4190
-npm run check     # types
-npm test          # data, progress and account sync
-npm run build
+npm run dev
 ```
 
-## Going online
+Then open http://localhost:4190. It runs without any keys, only the sign-in is missing then. [CONTRIBUTING.md](CONTRIBUTING.md) explains how to change something, [docs/technical.md](docs/technical.md) how it all works.
 
-1. Fill in `.env` from `.env.example` (on Vercel: project settings, Environment Variables). Every value is explained there.
-2. `npm run release:check` says what is still missing.
-3. Add the TMDB and OMDb keys as GitHub secrets `TMDB_API_KEY` and `OMDB_API_KEY` for the automatic updates.
-4. Firebase console: the address must be under Authentication > Settings > Authorized domains.
+## AI disclosure
 
-Put it online under the address of the earlier version and nobody notices the change: accounts, sign-ins and the chosen order carry over, and the new service worker replaces the old one.
+This site was built with the help of AI. You may use AI too when you contribute, as long as you understand the change and can explain it. The rules for agents are in [AGENTS.md](AGENTS.md).
 
-5. Optional: prove to Google Search Console and Bing Webmaster Tools that the site is yours (see `.env.example`) and submit `/sitemap.xml` there.
+## License and rights
 
-On Windows, `npm run build` leaves out the output for Vercel, which needs symbolic links. Vercel builds it itself.
+You may use, change and share the code for [non-commercial purposes](LICENSE), with a visible link back to this project.
 
-## Search engines, AI assistants and personal data
-
-The timeline is meant to be found: every page is complete HTML with structured data (`src/lib/seo.ts`), `/chronological-order` and `/release-order` are plain lists, `/llms.txt` is the whole timeline as text, and `/sitemap.xml` lists it all.
-
-The operator's personal data is not. Name, address and email (`OPERATOR_…`) stay on the server and are in no page, script or public file:
-
-- `src/routes/operator` hands them out scrambled, and only to a request a real browser makes from the open page. Known crawlers, AI agents and tools are turned away (`src/lib/server/visitor.ts`).
-- `/legal` and `/privacy` are `noindex` in the page and in the response header, blocked in `robots.txt`, and missing from the sitemap. Google, Bing and other search engines may open them only because they would not see the `noindex` otherwise. They still get no contact details.
-
-This stops automatic collection, not a person who opens the page: the law requires the details to be readable there.
-
-## Data
-
-`.github/workflows/update-data.yml` refreshes everything every day, runs the tests and commits. A trailer stays until it goes offline; those checked by hand are in `scripts/trailers.ts`. By hand:
-
-```
-npm run update:trailers  # chooses every trailer again
-npm run update:ratings   # IMDb, Rotten Tomatoes, Metacritic
-npm run update:data      # English and German texts, dates, episodes, running times, age ratings, missing and dead trailers
-npm run update:justwatch # JustWatch pages that are still missing (part of update:data)
-npm run check:links      # opens every link and checks that it leads to the right title
-```
-
-A failed answer never removes a known value, and a finished season never changes its number of episodes. Countries with age ratings and JustWatch links are listed in `src/lib/region.ts`.
-
-New title: add a line to `titles.json` in story order, its universe and arcs to `universes.ts`, its poster to `.cache/posters/<id>.jpg`, then `npm run update:data`, `npm run add -- <id>`, `node scripts/characters.ts`, `node scripts/cards.ts`, `python scripts/images.py`, `python scripts/people.py`. A date may be a day, a month (`2027-10`) or a year (`2028`).
-
-## Accounts
-
-Copy `.env.example` to `.env` and fill in the Firebase web config. Without it the app works fully, but only saves on the device.
-
-- Sign-in: Google and GitHub. New hosts must be added in the Firebase console under Authentication > Settings > Authorized domains.
-- `users/{uid}/watched/{unit}`: one document per watched title or episode, same keys as mcu.guide.
-- `users/{uid}`: `sortMode`, `stones` (own rating, one to six Infinity Stones, see `src/lib/stones.ts`), `skipped`; accounts of the earlier version also hold `locale`, `theme` and `filters`, which stay untouched. Rules: `firestore.rules`.
-
-`SITE_URL` sets the address used in share images (on Vercel the production address is used).
-
-## Where things are
-
-- `src/lib/titles.ts`: data, both orders, phases, search
-- `src/lib/universes.ts`: universes and story arcs
-- `src/lib/strands.ts`: placement of the titles and drawing of the strands
-- `src/lib/view.svelte.ts`: filters and settings, saved on this device only
-- `src/lib/stats.ts`: time left, achievements, what a title builds on
-- `src/lib/progress.svelte.ts`, `sync.ts`, `account.svelte.ts`: progress on the device and in the account
-- `src/lib/data/`: titles and one file of details per title
-- `scripts/images.py`: builds pictures
-- `src/lib/de.ts`: German for every text of the site, by its English. In the code a text is written as `T('Next up')`; `tests/lang.test.ts` fails when a translation is missing.
-- `src/lib/data/de`: descriptions, taglines, episode plots and episode names in German, from TMDB with every `update:data`. Texts TMDB does not have in German are translated from the English ones until it does; what is missing altogether shows in English.
-- `scripts/icons.py`: draws the app icons from `scripts/app-icon.svg` (the logo in the header, `Logo.svelte`, is the same drawing) and the small icon for browser tabs, without the letters, from `static/favicon.svg`
-- `scripts/share.py`: builds the preview pictures for shared links (1200 x 630), one per title and one for the timeline. Run it after adding or renaming a title
-- `scripts/tmdb.ts`, then `characters.ts`, then `people.py`: cast, credits, episode texts, characters and their pictures (needs a TMDB key: `npm run add`)
-- `scripts/heroes.json`: which poster each character picture is cut from, picked by hand. `heroes.py` builds the pictures, `cards.ts` links them to the cast and collects what cards and search need (`scripts/heroes.ts` fetches small posters to pick from)
-
-## License
-
-Non-commercial, attribution required, see `LICENSE`. Unofficial fan project. Images and data from TMDB, not endorsed or certified by TMDB.
+<sub>This is an unofficial fan project. It is not made, supported or approved by The Walt Disney Company, Marvel, Sony Pictures, Netflix or anyone else who owns the films and series. All titles, characters, posters and logos belong to their owners. This product uses the TMDB API but is not endorsed or certified by TMDB. Ratings: IMDb, Rotten Tomatoes and Metacritic.</sub>

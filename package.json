@@ -35,12 +35,12 @@
 		"svelte": "^5.63.0",
 		"svelte-check": "^4.8.2",
 		"typescript": "^7.1.2",
-		"vite": "^8.4.5",
+		"vite": "^8.4.6",
 		"vitest": "^5.1.2"
 	},
 	"dependencies": {
-		"@fontsource-variable/sofia-sans": "^5.3.1",
-		"@fontsource-variable/sofia-sans-extra-condensed": "^5.3.1",
+		"@fontsource-variable/sofia-sans": "^6.0.0",
+		"@fontsource-variable/sofia-sans-extra-condensed": "^6.0.0",
 		"firebase": "^13.5.1"
 	},
 	"overrides": {

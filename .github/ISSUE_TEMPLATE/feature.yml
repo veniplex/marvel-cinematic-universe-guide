@@ -1,0 +1,23 @@
+name: 💡 Idea
+description: Something the site should be able to do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes: { label: What do you want to do?, description: One wish for each issue. }
+    validations: { required: true }
+  - type: textarea
+    id: solution
+    attributes: { label: How could it look? }
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checked
+      options:
+        - { label: "There is no [issue](https://github.com/veniplex/marvel-cinematic-universe-guide/issues?q=is%3Aissue) for it yet", required: true }
+  - type: checkboxes
+    id: self
+    attributes:
+      label: Help
+      options:
+        - { label: I would like to build it myself }

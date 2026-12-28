@@ -22,7 +22,7 @@ export default {
 	'Road to Doomsday': 'Weg zu Doomsday', 'What the film builds on': 'Worauf der Film aufbaut', 'The ten big films': 'Die zehn großen Filme', 'Where everyone meets': 'Wo sich alle treffen', 'Fan favourites': 'Fan-Lieblinge', 'IMDb 8.0 and up': 'IMDb ab 8,0', 'Spider-Man films': 'Spider-Man-Filme', 'All three Peter Parkers': 'Alle drei Peter Parker',
 
 	/* ---- Search ---- */
-	'Title, hero, episode or year': 'Titel, Figur, Folge, Jahr', Coming: 'Geplant', 'Watched lately': 'Zuletzt gesehen', Titles: 'Titel', 'Not watched yet': 'Noch nicht gesehen', Episodes: 'Folgen', 'season {s}, episode {n}': 'Staffel {s}, Folge {n}',
+	'Title, hero, episode or year': 'Titel, Figur, Folge, Jahr', Coming: 'Geplant', 'Coming titles': 'Kommende Titel', 'Watched lately': 'Zuletzt gesehen', Titles: 'Titel', 'Not watched yet': 'Noch nicht gesehen', Episodes: 'Folgen', 'season {s}, episode {n}': 'Staffel {s}, Folge {n}',
 	'Nothing left to watch here.': 'Hier ist nichts mehr offen.', 'Nothing found for “{q}”.': 'Nichts gefunden für „{q}“.', 'No date yet': 'Noch kein Termin', 'Out {date}': 'Ab {date}', 'Not out yet': 'Noch nicht erschienen',
 
 	/* ---- What a title is ---- */

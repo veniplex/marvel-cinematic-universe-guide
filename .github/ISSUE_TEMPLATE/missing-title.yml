@@ -1,0 +1,21 @@
+name: ➕ Missing title
+description: A film, series, special or short is not in the timeline
+labels: [missing-title]
+body:
+  - type: input
+    id: title
+    attributes: { label: Title and year, placeholder: "Agent Carter, 2015" }
+    validations: { required: true }
+  - type: input
+    id: tmdb
+    attributes: { label: Link to TMDB, placeholder: "https://www.themoviedb.org/tv/61550" }
+  - type: textarea
+    id: place
+    attributes: { label: Where does it belong in the story?, description: "Between which two titles, and how it is connected to the MCU or one of the other universes. With a source." }
+    validations: { required: true }
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checked
+      options:
+        - { label: "There is no [issue](https://github.com/veniplex/marvel-cinematic-universe-guide/issues?q=is%3Aissue) for it yet", required: true }

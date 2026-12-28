@@ -16,9 +16,10 @@
 	/** A window in the middle of the screen, from every page. The keys for it are in the layout. */
 	let box: HTMLDialogElement, input: HTMLInputElement, list: HTMLElement, q = $state(''), open = $state(false), openOnly = $state(false);
 	type Entry = [string, number, number, string];
-	let episodes = $state.raw<Entry[]>([]), german = $state.raw<Record<string, string>>({});
-	const nameOf = ([id, s, n, name]: Entry) => (lang.now === 'de' && german[`${id} ${s}.${n}`]) || name;
-	export function show() { if (box.open) return; box.showModal(); nav.hold('find', true); q = ''; openOnly = false; open = true; list.scrollTop = 0; input.focus(); if (!episodes.length) import('../data/episodes.json').then((m) => (episodes = m.default as Entry[])).catch(() => {}); if (lang.now === 'de') import('../data/episodes-de.json').then((m) => (german = m.default)).catch(() => {}); }
+	let episodes = $state.raw<Entry[]>([]), local = $state.raw<Record<string, string>>({});
+	const names = import.meta.glob<Record<string, string>>('../data/episodes-*.json', { import: 'default' });
+	const nameOf = ([id, s, n, name]: Entry) => local[`${id} ${s}.${n}`] ?? name;
+	export function show() { if (box.open) return; box.showModal(); nav.hold('find', true); q = ''; openOnly = false; open = true; list.scrollTop = 0; input.focus(); if (!episodes.length) import('../data/episodes.json').then((m) => (episodes = m.default as Entry[])).catch(() => {}); (names[`../data/episodes-${lang.now}.json`]?.() ?? Promise.resolve({})).then((m) => (local = m)).catch(() => {}); }
 	/** Before it opens: the pictures at its top */
 	export const ready = () => warm([...(view.next?.still ? [{ src: `/img/still/${view.next.id}-640.avif` }] : []), ...CHARACTERS.slice(0, 5).map(heroPic)]);
 	export const close = () => { if (box?.open) box.close(); };
@@ -65,7 +66,7 @@
 			<h3>{T('Heroes and villains')}</h3>
 			<Rail label={T('Characters')}>{#each CHARACTERS.slice(0, 20) as c (c.id)}<button class="hero" onclick={() => meet(c)}><Hero {c} /></button>{/each}</Rail>
 			{#if begun.length}<h3>{T('Started')}</h3><Rail label={T('Started')}>{#each begun as t (t.id)}{@render card(t)}{/each}</Rail>{/if}
-			{#if ahead.length}<h3>{T('Coming')}</h3><Rail label={T('Coming')}>{#each ahead as t (t.id)}{@render card(t)}{/each}</Rail>{/if}
+			{#if ahead.length}<h3>{T('Coming titles')}</h3><Rail label={T('Coming titles')}>{#each ahead as t (t.id)}{@render card(t)}{/each}</Rail>{/if}
 			{#if lately.length}<h3>{T('Watched lately')}</h3><Rail label={T('Watched lately')}>{#each lately as t (t.id)}{@render card(t)}{/each}</Rail>{/if}
 		{:else if open}
 			{#if people.length}<h3>{T('Heroes and villains')}</h3><Rail label={T('Characters')}>{#each people as c (c.id)}<button class="hero" onclick={() => meet(c)}><Hero {c} /></button>{/each}</Rail>{/if}

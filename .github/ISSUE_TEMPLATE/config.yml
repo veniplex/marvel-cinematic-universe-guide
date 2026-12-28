@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🔒 Security problem
+    url: https://github.com/veniplex/marvel-cinematic-universe-guide/security/advisories/new
+    about: Only the maintainer can read it.

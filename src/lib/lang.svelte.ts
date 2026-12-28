@@ -1,27 +1,29 @@
-/** Languages of the site. The English text in the code is the key, `de.ts` holds the German for it. Where one English word needs two German ones, a hint follows after a bar: "Series|many". */
-export const LANGS = { de: 'Deutsch', en: 'English' } as const;
+/** Languages of the site: name, how it writes dates and numbers, and its texts. One more language is one more line here, a file like `de.ts`, and texts from TMDB in `data/<language>`, which are optional.
+ * The English text in the code is the key, `de.ts` holds the German for it. Where one English word needs two German ones, a hint follows after a bar: "Series|many". */
+interface Tongue { name: string; locale: string; words?: () => Promise<{ default: Record<string, string> }> }
+export const LANGS = { de: { name: 'Deutsch', locale: 'de-DE', words: () => import('./de.ts') }, en: { name: 'English', locale: 'en-GB' } } satisfies Record<string, Tongue>;
 export type Lang = keyof typeof LANGS;
-const KEY = 'mcu-lang';
+const KEY = 'mcu-lang', known = (l?: string | null): l is Lang => !!l && Object.hasOwn(LANGS, l);
 
 class Language {
 	now = $state<Lang>('en');
 	private words = $state.raw<Record<string, string>>({});
 	/** For dates and numbers */
-	locale = $derived(this.now === 'de' ? 'de-DE' : 'en-GB');
+	locale = $derived(LANGS[this.now].locale);
 	/** Before the page comes to life: what was chosen here, or else the language of the browser */
 	async load() {
 		let l: Lang = 'en';
-		try { const s = localStorage.getItem(KEY); l = s === 'de' || s === 'en' ? s : navigator.language.startsWith('de') ? 'de' : 'en'; } catch { /* no storage: English */ }
+		try { l = [localStorage.getItem(KEY), navigator.language.slice(0, 2)].find(known) ?? 'en'; } catch { /* no storage: English */ }
 		if (l !== this.now) await this.turn(l);
 	}
 	/** The person chooses */
 	async set(l: Lang) { if (await this.turn(l)) try { localStorage.setItem(KEY, l); } catch { /* private mode */ } }
-	/** The German texts are only loaded for those who read them */
+	/** Other languages are only loaded for those who read them */
 	private async turn(l: Lang) {
-		try { if (l === 'de' && !this.words.Timeline) this.words = (await import('./de.ts')).default; } catch { return false; /* offline: stays as it is */ }
+		try { this.words = (await (LANGS[l] as Tongue).words?.())?.default ?? {}; } catch { return false; /* offline: stays as it is */ }
 		this.now = l; if (typeof document !== 'undefined') document.documentElement.lang = l; return true;
 	}
-	find(text: string) { return (this.now === 'en' ? undefined : this.words[text]) ?? text.split('|')[0]; }
+	find(text: string) { return this.words[text] ?? text.split('|')[0]; }
 }
 export const lang = new Language();
 

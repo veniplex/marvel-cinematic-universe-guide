@@ -15,7 +15,7 @@
 	const month = (t: Title) => new Date(progress.seenAt(t)).toLocaleDateString(lang.locale, { month: 'long', year: 'numeric' });
 	const groups = $derived.by(() => {
 		const all: [string, Title[]][] = [], add = (k: string, t: Title) => { const last = all.at(-1); if (last?.[0] === k) last[1].push(t); else all.push([k, [t]]); };
-		if (by === 'date') for (const t of seen) add(month(t), t); else for (const [id, v] of rated) add(`${plural(v, 'stone')}, ${lang.now === 'de' ? T(WORDS[v]) : WORDS[v].toLowerCase()}`, get(id));
+		if (by === 'date') for (const t of seen) add(month(t), t); else for (const [id, v] of rated) add(`${plural(v, 'stone')}, ${lang.now === 'en' ? WORDS[v].toLowerCase() : T(WORDS[v])}`, get(id));
 		return all;
 	});
 	const spread = $derived(Array.from({ length: MOST }, (_, i) => rated.filter(([, v]) => v === i + 1).length)), most = $derived(Math.max(1, ...spread));

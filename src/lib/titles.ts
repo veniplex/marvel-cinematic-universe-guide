@@ -31,8 +31,8 @@ export interface Title extends RawTitle {
 	ownPhase?: number;
 }
 export interface Episode { season: number; number: number; title: string; date?: string; min?: number; rating?: string; imdb?: string; about?: string; still?: string }
-/** The texts of a title in German, plots (episodes) and names (titles) of episodes by "season.number" */
-export interface German { overview?: string; tagline?: string; episodes?: Record<string, string>; titles?: Record<string, string> }
+/** The texts of a title in another language, plots (episodes) and names (titles) of episodes by "season.number" */
+export interface Local { overview?: string; tagline?: string; episodes?: Record<string, string>; titles?: Record<string, string> }
 export interface Actor { name: string; role: string; pic?: string; who?: string; hero?: string }
 export interface Details { overview: string; imdb?: string; rt?: string; /** Free on the official channel, which TMDB does not list */ watch?: string; /** Page on JustWatch for each country */ jw?: Partial<Record<Region, string>>; ratings: Ratings; episodes: Episode[]; cast?: Actor[]; by?: string[]; tagline?: string; genres?: string[]; trailer?: string; mc?: string; age?: Partial<Record<Region, string>> }
 

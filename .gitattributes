@@ -1,0 +1,6 @@
+* text=auto
+*.avif binary
+*.webp binary
+*.png binary
+*.jpg binary
+*.woff2 binary

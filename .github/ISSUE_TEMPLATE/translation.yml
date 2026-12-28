@@ -1,0 +1,18 @@
+name: 🌍 Translation
+description: A text sounds strange, or you want to add a language
+labels: [translation]
+body:
+  - type: input
+    id: language
+    attributes: { label: Language }
+    validations: { required: true }
+  - type: textarea
+    id: text
+    attributes: { label: "Which text, and what would be better?", description: Descriptions of films and episodes come from TMDB. They are best corrected there and arrive here by themselves. }
+    validations: { required: true }
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checked
+      options:
+        - { label: "There is no [issue](https://github.com/veniplex/marvel-cinematic-universe-guide/issues?q=is%3Aissue) for it yet", required: true }

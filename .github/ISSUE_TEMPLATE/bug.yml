@@ -1,0 +1,27 @@
+name: 🐞 Bug report
+description: Something on the site is broken
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What happens?, description: And what did you expect instead? Pictures help. One bug for each issue. }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: How can we make it happen?, placeholder: "1. Open …\n2. Press …" }
+    validations: { required: true }
+  - type: input
+    id: device
+    attributes: { label: Device and browser, placeholder: "iPhone 16 with Safari, or Windows 11 with Firefox" }
+    validations: { required: true }
+  - type: dropdown
+    id: account
+    attributes: { label: Are you signed in?, options: ["No", "Yes, with Google", "Yes, with GitHub"] }
+    validations: { required: true }
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checked
+      options:
+        - { label: "There is no [issue](https://github.com/veniplex/marvel-cinematic-universe-guide/issues?q=is%3Aissue) for it yet", required: true }
+        - { label: "It is not a security problem ([how to report those](https://github.com/veniplex/marvel-cinematic-universe-guide/security/policy))", required: true }
