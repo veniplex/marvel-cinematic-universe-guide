@@ -40,7 +40,8 @@
 	},
 	"dependencies": {
 		"@fontsource-variable/sofia-sans": "^6.0.0",
-		"@fontsource-variable/sofia-sans-extra-condensed": "^6.0.0"
+		"@fontsource-variable/sofia-sans-extra-condensed": "^6.0.0",
+		"firebase": "^13.5.1"
 	},
 	"overrides": {
 		"tar": "^8.1.0"

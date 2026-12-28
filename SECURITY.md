@@ -10,7 +10,10 @@ Only the version on [mcu.guide](https://www.mcu.guide) gets fixes.
 
 ## How the site protects you
 
-- There are no accounts and no server that stores anything about you. Your progress stays in your browser.
-- Every page is a finished file. Pictures and fonts come from the site itself, so your browser talks to nobody else until you follow a link.
+- Without an account, your progress stays in your browser.
+- Sign-in runs through Firebase Authentication. The site never sees a password.
+- The database rules ([firestore.rules](firestore.rules)) let every account read and change only its own data.
+- The browser talks to Google only after you press a sign-in button, or if you are signed in already.
+- The Firebase values in the pages are meant to be public. They say which project is asking and open nothing.
 
-Not a vulnerability: things that need an attacker who already controls your browser.
+Not a vulnerability: the public Firebase values, or things that need an attacker who already controls your browser.

@@ -14,6 +14,10 @@ body:
     id: device
     attributes: { label: Device and browser, placeholder: "iPhone 16 with Safari, or Windows 11 with Firefox" }
     validations: { required: true }
+  - type: dropdown
+    id: account
+    attributes: { label: Are you signed in?, options: ["No", "Yes, with Google", "Yes, with GitHub"] }
+    validations: { required: true }
   - type: checkboxes
     id: checks
     attributes:

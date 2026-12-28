@@ -166,6 +166,8 @@ async function ratings() {
 
 if (!jobs.length || jobs.includes('data') || jobs.includes('trailers') || jobs.includes('cast')) await data();
 if (!jobs.length || jobs.includes('ratings')) await ratings();
+/* Counted here, so that visitors' browsers need not ask GitHub */
+if (!jobs.length || jobs.includes('data')) { const github = read(`${DATA}/github.json`); put(github, 'stars', (await get('https://api.github.com/repos/veniplex/marvel-cinematic-universe-guide'))?.stargazers_count, 'GitHub'); writeFileSync(`${DATA}/github.json`, JSON.stringify(github) + '\n'); }
 if (!jobs.length || jobs.includes('data') || jobs.includes('justwatch')) await each(titles.filter((t) => t.date?.length === 10 && t.date <= today && !details.get(t.id).watch && !details.get(t.id).jw), 3, async (t) => { const d = details.get(t.id), jw = await justwatchOf(t, d, get); if (jw) { d.jw = jw; changes.push(`${t.id} on JustWatch: ${Object.values(jw).join(', ')}`); } else problems.push(`no JustWatch page: ${t.id}`); });
 
 /* ---- Save, with what the cards and the search need ---- */

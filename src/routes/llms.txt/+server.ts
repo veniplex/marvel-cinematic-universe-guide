@@ -7,7 +7,7 @@ export const GET = ({ url: { origin } }: { url: URL }) => new Response(`# MCU Gu
 
 > Every Marvel film, series, special and short in one timeline, in story order and in release order: ${OUT} released titles and ${COMING} announced ones. Free, without ads, and an unofficial fan project.
 
-The site answers in which order to watch Marvel, what to watch before a title, where a title sits in the story and how long everything takes. Every title links to JustWatch for where it is streaming. Visitors can tick off what they have watched. There are no accounts, it is saved in their browser.
+The site answers in which order to watch Marvel, what to watch before a title, where a title sits in the story and how long everything takes. Every title links to JustWatch for where it is streaming. Visitors can tick off what they have watched, with or without an account.
 
 "Story order" is the order in which the events take place. "Release order" is the order in which the titles came out. Phases and sagas are Marvel's grouping of releases, so they only make sense in release order. Titles outside the main MCU line (the X-Men films by Fox, the Spider-Man films by Sony, older series) are named with their own universe. Dates are US releases.
 

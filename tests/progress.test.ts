@@ -11,14 +11,24 @@ const { view } = await import('../src/lib/view.svelte.ts');
 const { read, restore, write } = await import('../src/lib/backup.ts');
 const { BADGES, badgeAt, builtOn, earned, minutesLeft, partsIn, seenIn } = await import('../src/lib/stats.ts');
 
-beforeEach(() => { progress.replace({ units: {}, stones: {}, skipped: {} }); progress.setOrder('story'); view.clear(); });
+beforeEach(() => { progress.release(); progress.setOrder('story'); view.clear(); });
 describe('progress', () => {
 	it('ticks films and whole series', () => {
 		const s = get('daredevil-s1'); progress.toggle(s); expect(progress.seen(s)).toBe(true); expect(progress.count(s)).toBe(13);
 		progress.set([s.units[3]], false); expect(progress.seen(s)).toBe(false); expect(progress.count(s)).toBe(12);
 	});
 	it('next follows the chosen order', () => { expect(view.next?.id).toBe('eyes-of-wakanda'); progress.setOrder('release'); expect(view.next?.id).toBe('x-men-animated'); });
+	it('queues nothing without an account', () => { progress.toggle(get('thor')); expect(progress.pending).toEqual({}); });
+	it('joins guest progress with the account on first sign-in', () => {
+		progress.toggle(get('thor')); progress.rate('thor', 8); progress.adopt('me', { 'iron-man': 5 }, { thor: 3, 'iron-man': 9 });
+		expect(Object.keys(progress.units).sort()).toEqual(['iron-man', 'thor']); expect(progress.pending).toHaveProperty('thor'); expect(progress.pending).not.toHaveProperty('iron-man'); expect(progress.ratings).toEqual({ thor: 3, 'iron-man': 9 });
+	});
+	it('afterwards the account wins, except for changes still on their way', () => {
+		progress.adopt('me', { thor: 1, 'iron-man': 1 }, {}); progress.set(['thor'], false); progress.adopt('me', { thor: 1 }, {});
+		expect(progress.units).toEqual({}); expect(progress.pending).toEqual({ thor: 0 });
+	});
 	it('leaves skipped titles out of next', () => { progress.skip(['eyes-of-wakanda'], true); expect(view.next?.id).toBe('captain-america-the-first-avenger'); progress.skip(['eyes-of-wakanda'], false); expect(view.next?.id).toBe('eyes-of-wakanda'); });
+	it('never mixes two accounts', () => { progress.adopt('a', { thor: 1 }, {}); progress.set(['iron-man'], true); progress.adopt('b', {}, {}); expect(progress.units).toEqual({}); expect(progress.pending).toEqual({}); });
 	it('offers earlier open titles only', () => { expect(view.earlier(get('iron-man')).length).toBeGreaterThan(3); progress.set(view.earlier(get('iron-man')).flatMap((t) => t.units), true); expect(view.earlier(get('iron-man'))).toEqual([]); });
 });
 describe('filters', () => {
@@ -85,12 +95,16 @@ describe('overview', () => {
 		expect(b).toMatchObject({ units: { 'iron-man': 5 }, stones: { thor: 5 }, order: undefined }); restore(b); expect(view.settings).toMatchObject({ hours: 40, hero: '' }); expect(view.settings).not.toHaveProperty('region');
 		expect(read(JSON.stringify({ app: 'mcu-timeline', ratings: { thor: 10 } }))!.stones).toEqual({ thor: 6 });
 	});
+	it('tells the account what a backup takes away', () => {
+		progress.toggle(get('thor')); progress.adopt('me', { thor: 1 }, { thor: 3 }); progress.replace({ units: { 'iron-man': 7 }, stones: {}, skipped: { venom: 1 } });
+		expect(progress.pending).toMatchObject({ thor: 0, 'iron-man': 7 }); expect(progress.pendingRatings).toEqual({ thor: 0 }); expect(progress.pendingSkipped).toEqual({ venom: 1 });
+	});
 	it('takes a title off the timeline as soon as it is skipped, if skipped ones are hidden', () => {
 		view.set('hideSkipped', true); progress.skip(['thor'], true); expect(view.list.some((t) => t.id === 'thor')).toBe(false); progress.skip(['thor'], false); expect(view.list.some((t) => t.id === 'thor')).toBe(true); view.set('hideSkipped', false);
 	});
 	it('turns ratings from 1 to 10 into Infinity Stones, once', async () => {
 		const { fromTen, STONES, stonesFor } = await import('../src/lib/stones.ts'); expect([0, 16, 17, 33, 34, 50, 51, 66, 67, 83, 84, 100].map(stonesFor)).toEqual([1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6]); expect(STONES).toHaveLength(6); expect([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(fromTen)).toEqual([0, 1, 1, 2, 2, 3, 4, 4, 5, 5, 6]);
-		const { Progress } = await import('../src/lib/progress.svelte.ts'); store.set('mcu-timeline-1', JSON.stringify({ units: {}, ratings: { thor: 10, 'iron-man': 5 }, owner: 'me', pending: { hulk: 1 } }));
+		const { Progress } = await import('../src/lib/progress.svelte.ts'); store.set('mcu-timeline-1', JSON.stringify({ units: {}, ratings: { thor: 10, 'iron-man': 5 }, owner: null }));
 		const a = new Progress(); a.load(); expect(a.ratings).toEqual({ thor: 6, 'iron-man': 3 }); a.save(); const b = new Progress(); b.load(); expect(b.ratings).toEqual({ thor: 6, 'iron-man': 3 });
 	});
 });
