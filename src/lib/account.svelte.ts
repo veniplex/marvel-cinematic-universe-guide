@@ -8,11 +8,14 @@ export const accountsEnabled = !!(PUBLIC_FIREBASE_API_KEY && PUBLIC_FIREBASE_PRO
 export type Provider = 'google' | 'github';
 type Sync = typeof import('./sync.ts');
 const PHOTO = 'mcu-photo', AWAY = 'mcu-away';
+/** On the home screen of an iPhone or iPad. A window opened from there can never report back, so the sign-in has to run under this address. */
+const installed = () => (navigator as { standalone?: boolean }).standalone === true;
+const domain = () => (installed() ? location.host : PUBLIC_FIREBASE_AUTH_DOMAIN);
 /**
  * On phones and tablets the page itself goes to Google or GitHub, there a window on top is often blocked or lost.
  * Browsers only let the sign-in come back if it runs under this address, see vercel.json. Otherwise the window it is.
  */
-const direct = () => PUBLIC_FIREBASE_AUTH_DOMAIN === location.host && matchMedia('(hover: none) and (pointer: coarse)').matches;
+const direct = () => domain() === location.host && matchMedia('(hover: none) and (pointer: coarse)').matches;
 
 const ERRORS: Record<string, string> = {
 	'auth/popup-blocked': 'Your browser blocked the sign-in window. Press the button once more, or allow pop-ups for this site.',
@@ -44,7 +47,7 @@ class Account {
 		if (!accountsEnabled) return null;
 		return (this.sync ??= this.fetch()!.then((s) => {
 			s.start(
-				{ apiKey: PUBLIC_FIREBASE_API_KEY, authDomain: PUBLIC_FIREBASE_AUTH_DOMAIN, projectId: PUBLIC_FIREBASE_PROJECT_ID, storageBucket: PUBLIC_FIREBASE_STORAGE_BUCKET, messagingSenderId: PUBLIC_FIREBASE_MESSAGING_SENDER_ID, appId: PUBLIC_FIREBASE_APP_ID },
+				{ apiKey: PUBLIC_FIREBASE_API_KEY, authDomain: domain(), projectId: PUBLIC_FIREBASE_PROJECT_ID, storageBucket: PUBLIC_FIREBASE_STORAGE_BUCKET, messagingSenderId: PUBLIC_FIREBASE_MESSAGING_SENDER_ID, appId: PUBLIC_FIREBASE_APP_ID },
 				{ user: (u) => { this.user = u; this.loaded = true; this.remember(u?.photo ?? ''); }, hero: (id) => { if (id !== undefined) view.take(id); else if (view.settings.hero) view.pick(view.settings.hero); }, error: (m) => (this.error = m && T(m)), order: (o: Order) => { if (!progress.orderPicked && o !== progress.order) { progress.order = o; progress.save(); } } }
 			);
 			return s;

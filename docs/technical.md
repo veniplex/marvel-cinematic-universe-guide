@@ -8,7 +8,7 @@ Built with SvelteKit 3, Svelte 5, Vite 8, TypeScript 7 and Firebase 13. Every pa
 2. `npm run release:check` says what is still missing.
 3. Add the TMDB and OMDb keys as GitHub secrets `TMDB_API_KEY` and `OMDB_API_KEY` for the automatic updates.
 4. Firebase console: the address must be under Authentication > Settings > Authorized domains.
-- On phones the page itself goes to Google or GitHub instead of opening a window. That needs `PUBLIC_FIREBASE_AUTH_DOMAIN` to be the address of the site: `vercel.json` passes `/__/auth/` on to Firebase, and `https://<address>/__/auth/handler` has to be an allowed return address at Google and GitHub. With any other value everybody gets the window.
+- On phones the page itself goes to Google or GitHub instead of opening a window. That needs `PUBLIC_FIREBASE_AUTH_DOMAIN` to be the address of the site: `vercel.json` passes `/__/auth/` on to Firebase, and `https://<address>/__/auth/handler` has to be an allowed return address at Google and GitHub. With any other value everybody gets the window, except the app on the home screen of an iPhone: it always takes the way without one.
 
 Put it online under the address of the earlier version and nobody notices the change: accounts, sign-ins and the chosen order carry over, and the new service worker replaces the old one.
 
