@@ -1,1 +1,34 @@
-{"overview":"In der letzten Staffel sprang das Team in eine düstere Zukunft, die es verhindern musste. Zwischen mehreren Zeitlinien und neuen Feinden von fernen Planeten fanden sie Familie, Freunde und den Mut für ihre bisher größte Aufgabe. Die nächste? Damit klarzukommen, dass sie die Gesetze von Raum und Zeit zwar beugen und so den Planeten retten konnten, aber nicht Fitz oder Coulson.","tagline":"Nicht alle Helden sind super.","episodes":{"6.1":"Über die ganze Galaxis verstreut versucht das Team, nach dem Verlust von Coulson wieder Halt zu finden.","6.2":"Fitz und Enoch schlagen sich im Weltall durch. Sarge und sein Team treiben auf der Erde ihre rätselhafte Mission voran.","6.3":"Auf dem Planeten Kitson erleben die Agenten eine wilde Nacht. Leo und Enoch versuchen ihr Glück im Casino. Ganz in der Nähe geraten Daisy und Simmons in eine viel … entspanntere Lage.","6.4":"Yo-Yo und Keller machen es offiziell, parasitische Außerirdische bedrohen die Menschheit, und jemand braucht dringend Bubble Tea.","6.5":"Sarge hat May. Atarah hat Daisy, Enoch und Simmons. Und jetzt müssen zwei Planeten gerettet werden.","6.6":"Durch Raum, Zeit und andere Wirklichkeiten haben sie sich zueinander durchgekämpft. Jetzt können nur noch ihre eigenen Dämonen verhindern, dass Fitz und Simmons wieder zusammenfinden.","6.7":"Nach dem nächsten Ärger beim Glücksspiel bietet jemand Fremdes Enoch, Fitz und Simmons eine Mitfahrgelegenheit nach Hause an. Dort zeigt sich, dass zwei Shrikes nicht besser sind als einer.","6.8":"Gegen die „von Galaxis zu Galaxis hüpfende Hassbestie, die Planeten frisst“ sucht das Team auf der Erde an den völlig falschen Stellen Hilfe. Auf der Lazy Comet geht mit Izels Crew etwas Seltsames vor, und das liegt nicht nur an den Puffies.","6.9":"Das Team hat keine Zeit, sich alles zu erzählen, denn ein Planet muss gerettet werden.","6.10":"Die Feier ist vorbei. Nun muss das Team einander vertrauen, denn der Untergang droht, und der Feind ist näher, als sie denken.","6.11":"Die Agenten haben keine Antworten mehr, und die Zeit läuft ab. Um weiterzukommen, müssen sie sich den Geistern ihrer Vergangenheit stellen.","6.12":"Die Zeit wird knapp. Das Team muss durch die Hölle und zurück, um das Ende von allem aufzuhalten.","6.13":"Wer wird überleben? Jetzt entscheidet sich alles."}}
+{
+ "overview": "In der vergangenen Saison machte das Team rechtzeitig einen Sprung nach vorne in eine dystopische Zukunft, von der sie bald erkannten, dass sie verhindert werden musste. Während sie sich mehreren Zeitlinien und neuen Feinden von weit entfernten Planeten gegenübersahen, fanden sie Familie, Freunde, Teamkollegen und den Mut, ihre bisher größte Herausforderung zu meistern. Ihre nächste Herausforderung? Sich mit dem Wissen auseinandersetzen, dass die Umgehung der Gesetze von Raum und Zeit vielleicht den Planeten gerettet hat, Fitz oder Coulson jedoch nicht retten konnte.",
+ "tagline": "Nicht alle Helden sind super.",
+ "episodes": {
+  "6.1": "Das Team ist in der ganzen Galaxie verstreut und versucht, wieder als Einheit auch ohne Coulson klarzukommen.",
+  "6.2": "Während Fitz und Enoch im All auf Probleme stoßen, gehen Sarge und sein Team auf der Erde weiterhin ihrer geheimen Mission nach.",
+  "6.3": "Während Fitz und Enoch ihr Glück im Kasino versuchen, finden sich Daisy und Simmons in einer viel ausgelasseneren Situation wieder.",
+  "6.4": "Yo-Yo und Keller machen ihre Beziehung öffentlich, parasitäre Außeriridische bedrohen die Menschheit, und jemand hat dringend einen Boba Tee nötig.",
+  "6.5": "Sarge hat May in seiner Gewalt und Atarah Daisy, Enoch und Simmons. Nun müssen zwei Planeten gerettet werden.",
+  "6.6": "Sie haben sich durch Raum, Zeit und verschiedene Realitäten gekämpft, um sich zu finden. Jetzt sind sie sich näher denn je und nur ihre eigenen Dämonen können Fitz-Simmons' Wiedersehen verhindern.",
+  "6.7": "Nachdem Enoch und Fitz-Simmons erneut in einer schwierigen Situation beim Glücksspiel landen, bietet ihnen eine geheimnisvolle Fremde an, sie mitzunehmen. Auf der Erde stellt sich heraus, dass zwei Shrike nicht unbedingt besser sind als einer.",
+  "6.8": "Das Team muss sich dem fiesen Monster stellen, dass durch die Galaxie springt und Planeten verschlingt, sucht sich dafür aber auf der Erde Hilfe bei den Falschen. Auf der Lazy Comet spielen sich derweil seltsame Dinge mit Izels Crew ab, und nicht nur die Puffies sind schuld.",
+  "6.9": "Das Team hat keine Zeit für einen netten Plausch; die Gang ist vereint und es gibt einen Planeten zu retten.",
+  "6.10": "Vielleicht ist auch der Kater schuld. Aber es scheint so, als hätten alle eine Identitätskrise.",
+  "6.11": "Mit dem Rücken zur Wand müssen sich die Agenten mit den Geistern ihrer Vergangenheit auseinandersetzen, bevor es weitergehen kann.",
+  "6.12": "Dem Team rennt die Zeit davon. Sie müssen durch Himmel und Hölle gehen, um das Ende aller Tage zu verhindern.",
+  "6.13": "Wer wird überleben? Alles entscheidet sich hier und jetzt."
+ },
+ "titles": {
+  "6.1": "Ein neues Team",
+  "6.2": "Neuronale Fenster",
+  "6.3": "Angst und Schrecken auf dem Planeten Kitson",
+  "6.4": "Code Gelb",
+  "6.5": "Die andere Sache",
+  "6.6": "Unvermeidlich",
+  "6.7": "Sagte ich doch",
+  "6.8": "Kollisionskurs (1)",
+  "6.9": "Kollisionskurs (2)",
+  "6.10": "Schleife",
+  "6.11": "Aus der Asche",
+  "6.12": "Das Zeichen",
+  "6.13": "Ein neues Leben"
+ }
+}

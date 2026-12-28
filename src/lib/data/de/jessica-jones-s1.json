@@ -1,1 +1,34 @@
-{"overview":"Jessica Jones wird von einer traumatischen Vergangenheit verfolgt. Als Privatdetektivin nutzt sie ihre Fähigkeiten, um ihren Peiniger zu finden, bevor er in Hell’s Kitchen noch jemandem schaden kann.","tagline":"Deine Kräfte können dich nicht retten.","episodes":{"1.1":"Jessica Jones soll eine hübsche Studentin finden, die verschwunden ist. Doch dahinter steckt mehr als ein einfacher Vermisstenfall.","1.2":"Jessica will unbedingt Hopes Unschuld beweisen, auch wenn sie dafür einen furchterregenden Mann aus ihrer eigenen Vergangenheit aufspüren muss.","1.3":"Jessica glaubt, eine Waffe gegen Kilgrave gefunden zu haben, auch wenn sie schwer zu beschaffen und einzusetzen ist. Luke und Jessica entdecken, wie ähnlich sie sich sind.","1.4":"Jessica will herausfinden, wer sie für Kilgrave ausspioniert, da braucht ein neuer Fall ihre Aufmerksamkeit. Trishs Radiosendung hat unerwartete Folgen.","1.5":"Gegen Jessicas Willen beteiligt sich Trishs neuer Freund Simpson an der Jagd auf Kilgrave. Jessica erinnert sich an einen entscheidenden Moment ihres Lebens.","1.6":"Luke beauftragt Jessica, jemanden zu finden, der vielleicht aus der Stadt geflohen ist. Sie fürchtet, dass er dabei zu viel über ihre Vergangenheit erfährt.","1.7":"Malcolm, Simpson und Trish handeln auf eigene Faust, um Jessica von einem extremen Plan gegen Kilgrave abzuhalten.","1.8":"Kilgrave sorgt für eine seltsame Heimkehr von Jessica. Hogarths Streit mit ihrer Frau, von der sie getrennt lebt, spitzt sich zu.","1.9":"Jessica hat Kilgrave genau da, wo sie ihn haben will. Doch Hogarth mischt sich ein und macht alles komplizierter. Einzelheiten aus Kilgraves Vergangenheit kommen ans Licht.","1.10":"Eine Entdeckung könnte alles verändern, wenn Jessica Kilgraves Angebot widerstehen kann.","1.11":"Jessica sucht in Leichenhallen nach Hinweisen. Trish tut alles, damit Simpson Jessica nicht in die Quere kommt. Malcolm geht ein Licht auf.","1.12":"Die Jagd auf Kilgrave bringt Jessica und Luke wieder zusammen. Trish erfährt Unerwartetes über Simpson und Jessica.","1.13":"Jessica und Luke bekommen Hilfe aus der Nachbarschaft. Kilgrave bereitet sich auf eine große Kraftprobe mit Jessica vor."}}
+{
+ "overview": "Die Privatdetektivin Jessica Jones ist schlagfertig, hart im Nehmen und im Begriff, sich ein neues Leben aufzubauen. Doch dann wird sie von ihrer Vergangenheit eingeholt.",
+ "tagline": "Deine Kräfte können dich nicht retten.",
+ "episodes": {
+  "1.1": "Die Privatdetektivin Jessica Jones wird angeheuert, eine gutaussehende Studentin der NYU zu finden, die plötzlich verschwunden ist. Bald stellt sich jedoch heraus, dass dahinter mehr steckt als ein gewöhnlicher Vermisstenfall.",
+  "1.2": "Jessica schwört sich, die Unschuld von Hope zu beweisen - auch wenn dies bedeutet, einen furchteinflößenden Bekannten aus ihrer eigenen Vergangenheit zu jagen.",
+  "1.3": "Jessica glaubt, eine Waffe gefunden zu haben, die sie gegen Kilgrave einsetzen kann. Jedoch wird diese weder einfach zu finden noch einzusetzen sein. Luke und Jessica finden indes über ihre Gemeinsamkeiten zueinander.",
+  "1.4": "Ein neuer Fall erfordert ihre Aufmerksamkeit, während Jessica versucht, herauszufinden, wer sie für Kilgrave ausspioniert. Trish muss indes wegen ihrer Radiosendung mit unerwarteten Konsequenzen zurechtkommen.",
+  "1.5": "Trotz der Vorbehalte von Jessica beteiligt sich Simpson, der neue Freund von Trish, an der Jagd auf Kilgrave. Jessica erinnert sich derweil an einen einschneidenden Moment ihres Lebens.",
+  "1.6": "Jessica soll für Luke eine Person aufspüren, die möglicherweise die Stadt verlassen hat. Doch sie befürchtet, dass er dabei zu viel über ihre Vergangenheit erfahren wird.",
+  "1.7": "Malcolm, Simpson und Trish müssen Jessica auf unkonventionelle Weise davon abhalten, Kilgrave mithilfe drastischer Maßnahmen zu überlisten.",
+  "1.8": "Kilgrave heißt Jessica auf merkwürdige Weise zu Hause willkommen. Hogarths Konflikt mit ihrer Noch-Ehefrau erreicht einen Wendepunkt.",
+  "1.9": "Nun hat Jessica Kilgrave dort, wo sie ihn haben möchte, doch die Situation wird durch Hogarth verkompliziert. Einzelheiten aus Kilgraves Vergangenheit tauchen auf.",
+  "1.10": "Eine neue Entdeckung könnte alles verändern – solange Jessica Kilgraves Angebot ablehnen kann.",
+  "1.11": "Jessica durchsucht die Leichenhallen nach Hinweisen. Trish gibt ihr Äußerstes, um Simpson von Jessica fernzuhalten. Malcolm trifft eine Offenbarung.",
+  "1.12": "Die Suche nach Kilgrave bringt Jessica und Luke wieder zusammen. Trish erhält indes überraschende Informationen über Simpson und Jessica.",
+  "1.13": "Jessica und Luke erhalten Hilfe aus der Nachbarschaft. Kilgrave bereitet sich indes auf ein Kräftemessen mit Jessica vor."
+ },
+ "titles": {
+  "1.1": "Ladies’ Night",
+  "1.2": "Crush-Syndrom",
+  "1.3": "Es heißt Whisky",
+  "1.4": "99 Freunde",
+  "1.5": "Das Sandwich hat mich gerettet",
+  "1.6": "Du bist ein Gewinner!",
+  "1.7": "Die schlimmsten Perversen",
+  "1.8": "W.W.J.D.",
+  "1.9": "Die Strafecke",
+  "1.10": "1000 Schnitte",
+  "1.11": "Die Blauen",
+  "1.12": "Hinten anstellen",
+  "1.13": "Lächeln"
+ }
+}

@@ -1,1 +1,28 @@
-{"overview":"Alle Jugendlichen halten ihre Eltern für böse. Aber was, wenn sie es wirklich sind? Sechs ganz verschiedene Teenager, die sich kaum ausstehen können, müssen gegen einen gemeinsamen Feind zusammenhalten: ihre Eltern.","tagline":"Dunkle Tage stehen bevor.","episodes":{"1.1":"Ein tragischer Verlust hat sechs Jugendliche aus Los Angeles auseinandergebracht. Sie finden wieder zusammen und entdecken, dass ihre Eltern wohl ein schreckliches Geheimnis verbergen, das ihre Welt auf den Kopf stellt.","1.2":"Dieselben Ereignisse wie in der ersten Folge, diesmal aus Sicht der Eltern. Alle sind angespannt. Doch wenn heute Nacht alles nach Plan läuft, sind sie ihre Pflichten für immer los.","1.3":"Die Jugendlichen haben die letzte Nacht noch nicht verkraftet. Eine Untersuchung beginnt, und ihre Eltern verbergen offenbar mehr, als sie sich je vorstellen konnten.","1.4":"Die Eltern suchen eine Lösung für das Problem von PRIDE. Die Jugendlichen machen eine Entdeckung, die mehr Fragen aufwirft als beantwortet.","1.5":"Ihr nicht ganz so furchtloser Anführer wird entführt, und die Jugendlichen greifen ein. Alex entdeckt lang begrabene Geheimnisse über seinen Vater, und alle erfahren Neues über sich selbst.","1.6":"Bei der Gala von PRIDE starten die Jugendlichen einen neuen Plan, um ihre Eltern endgültig zu überführen. Im Laufe des Abends droht er an all den persönlichen Dramen zu scheitern.","1.7":"Beim Tag der offenen Tür der Atlas Academy treffen Eltern und Kinder nach den Enthüllungen der Gala aufeinander. Für eine Familie fängt das Drama hier erst an.","1.8":"PRIDE will das jüngste Schlamassel unbedingt ohne Jonah beseitigen. Aber schaffen sie das allein?","1.9":"Die Runaways sind zerstrittener denn je. Da bringt Molly eine erschütternde Botschaft ihrer Eltern. Nun müssen sie ihre Eltern aufhalten, bevor es zu spät ist.","1.10":"Die Runaways stellen sich ihren Eltern. Doch dann taucht unerwartet Jonah mit einem neuen Plan auf, und sie merken, dass sie sich übernommen haben."}}
+{
+ "overview": "Sechs unterschiedliche Teenager, die sich gegenseitig kaum riechen können, nehmen darin Reißaus und verschwören sich gegen ihre Eltern, die allesamt zur Verbrecherorganisation The Pride gehören.",
+ "tagline": "Dunkle Tage stehen bevor.",
+ "episodes": {
+  "1.1": "In Los Angeles tun sich sechs Teenager zusammen, die von einem tragischen Verlust gezeichnet sind. Dabei entdecken sie, dass ihr Eltern ein furchtbares Geheimnis vor ihnen verstecken, das ihre ganze Welt auf den Kopf stellt.",
+  "1.2": "Die Ereignisse der ersten Episode werden hier nochmals aus der Perspektive der Eltern erzählt. Alle sind höchst angespannt, aber wenn an diesem Abend alles gut geht, müssen sie sich nie wieder Gedanken über ihre Verpflichtungen machen.",
+  "1.3": "Die Kids befinden sich noch im Taumel der Ereignisse der letzten Nacht.",
+  "1.4": "Die Eltern versuchen, eine Lösung für das Problem von „Pride“ zu finden, während die Kids mit einer neuen Entdeckung klarkommen müssen, die mehr Fragen aufwirft, als sie beantwortet.",
+  "1.5": "Nachdem ihr nicht wirklich furchtloser Anführer entführt wurde, werden die Teenager aktiv. Alex entdeckt lange verborgene Geheimnisse über seinen Vater, und die Kids enthüllen neue Erkenntnisse über sich selbst.",
+  "1.6": "Während der „Pride“-Gala setzen die Jugendlichen einen neuen Plan in Gang, um ihren Eltern endgültig das Handwerk zu legen. Im Laufe des Abends drohen jedoch persönliche Probleme, die Pläne scheitern zu lassen.",
+  "1.7": "Beim Tag der Offenen Tür in der Atlas Academy müssen die Eltern und die Kinder trotz der Enthüllungen der Gala-Nacht miteinander auskommen. Für eine der Familien ist die Schulveranstaltung jedoch erst der Anfang eines Dramas.",
+  "1.8": "„Pride“ versucht verzweifelt, den jüngsten Schlamassel zu beseitigen, ohne Jonah miteinzubeziehen. Es fragt sich jedoch, ob sie allein mit der Situation fertigwerden.",
+  "1.9": "Die Runaways fühlen sich gespaltener als je zuvor, als Molly mit einer verheerenden Nachricht von ihren Eltern eintrifft. Jetzt müssen die Jugendlichen ihre Eltern aufhalten, bevor es zu spät ist.",
+  "1.10": "Die Teenager müssen ihren Eltern gegenübertreten. Als jedoch Jonah unerwartet mit einem neuen Plan eintrifft, wird den Kids klar, dass sie total überfordert sind."
+ },
+ "titles": {
+  "1.1": "Alte Freunde",
+  "1.2": "Böses Erwachen",
+  "1.3": "Destiny",
+  "1.4": "Fünfzehn",
+  "1.5": "Ein alter Deal",
+  "1.6": "Die Verwandlung",
+  "1.7": "Nebenwirkungen",
+  "1.8": "Tsunami",
+  "1.9": "Der letzte Tag auf Erden?",
+  "1.10": "Verfeindet"
+ }
+}

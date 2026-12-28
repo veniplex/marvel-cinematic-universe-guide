@@ -1,1 +1,18 @@
-{"overview":"Maya wird von Wilson Fisks Verbrecherimperium verfolgt. Ihre Reise führt sie nach Hause, wo sie sich ihrer Familie und ihrem Erbe stellen muss.","tagline":"Keine böse Tat bleibt ungestraft.","episodes":{"1.1":"Nach dem tragischen Tod ihrer Mutter muss die junge Maya ihre Heimatstadt Tamaha in Oklahoma verlassen. In New York macht Wilson Fisk alias Kingpin sie zu einer skrupellosen Killerin. Als sie erfährt, dass Fisk ihren Vater töten ließ, erschießt Maya den Kingpin und flieht aus der Stadt.","1.2":"Maya bittet ihre Familie um Hilfe gegen Fisks Armee, doch die ist nicht gut auf sie zu sprechen. Zugleich bekommt sie seltsame Visionen.","1.3":"Fisks skrupellose Armee kommt nach Tamaha in Oklahoma, und Maya lernt, was es heißt, wenn Unbeteiligte leiden.","1.4":"Maya steht am Scheideweg. Sie stellt sich den Schatten ihrer Vergangenheit und denkt über ihre Zukunft nach.","1.5":"Fisks Armee fällt beim Powwow der Choctaw Nation ein, und das Leben von Mayas Familie steht auf dem Spiel."}}
+{
+ "overview": "Maya Lopez wird von Wilson Fisks Verbrecherbande verfolgt. Der Weg führt sie in ihre Heimatstadt, wo sie sich ihrer Familie und deren Vermächtnis stellen muss.",
+ "tagline": "Es geht Schlag auf Schlag.",
+ "episodes": {
+  "1.1": "Nach dem tragischen Tod ihrer Mutter ist die junge Maya gezwungen, ihre Heimatstadt Tamaha in Oklahoma zu verlassen und nach New York City zu ziehen, wo sie auf Wilson Fisk trifft, auch bekannt als Kingpin. Er erzieht sie zu einer skrupellosen Killerin. Nachdem sie erfährt, dass Fisk ihren Vater töten ließ, erschießt Maya Kingpin und flieht aus New York City.",
+  "1.2": "Maya nimmt die Hilfe ihrer missbilligenden Familie in Anspruch, um Fisks Armee auszuschalten. Währenddessen beginnt sie, seltsame Visionen zu haben.",
+  "1.3": "Maya lernt was Kollateralschaden bedeutet, als Fisks skrupellose Armee in Tamaha, Oklahoma, eintrifft.",
+  "1.4": "Maya befindet sich an einem Scheideweg. Einerseits wird sie mit den Schatten ihrer Vergangenheit konfrontiert, andererseits denkt sie über ihre Zukunft nach.",
+  "1.5": "Das Leben von Mayas Familie steht auf dem Spiel, als Fisks Armee beim Powwow der Choctaw Nation einfällt."
+ },
+ "titles": {
+  "1.1": "Chafa",
+  "1.2": "Lowak",
+  "1.3": "Tuklo",
+  "1.4": "Taloa",
+  "1.5": "Maya"
+ }
+}

@@ -1,1 +1,23 @@
-{"overview":"Der neu gestartete Vision ist denen entkommen, die ihn als Waffe benutzen wollten, und lebt im Verborgenen. Auf der Suche nach einem neuen Sinn befragt er die KI-Persönlichkeiten in seinem Programm, darunter Friday, Edith, Jarvis und den berüchtigten Ultron. Mit der Ruhe ist es vorbei, als ein Kopfgeld auf ihn ausgesetzt wird. Er flieht mit Thomas Shepherd, einem rätselhaften Jungen, der vielleicht sein wiedergeborener Sohn ist. Um zu überleben, muss Vision sich seiner Natur stellen, Ultrons Einfluss widerstehen und das Rätsel um seinen jungen Begleiter lösen.","episodes":{"1.1":"Vision macht sich auf die Suche nach sich selbst und wird von einer tödlichen Macht verfolgt.","1.2":"Vision will herausfinden, ob Tommy Shepherd sein Sohn ist, und steht plötzlich seinem Angreifer gegenüber.","1.3":"Um zu überleben, tun sich Vision und Tommy Shepherd zusammen, während ein furchterregender Killer wieder zuschlägt.","1.4":"Vision stellt sich einem neuen Feind, und Ultron und Tommy Shepherd stehen sich gegenüber.","1.5":"Ultron und Jocasta verbünden sich. Lisa hilft Vision, nicht gefasst zu werden.","1.6":"Vision und Paladin schließen ein unsicheres Bündnis. Thomas erfährt endlich die Wahrheit über seine Vergangenheit.","1.7":"Die verdrehte Beziehung zwischen Vision und Ultron zerbricht.","1.8":"Visions Suche nach seinem wahren Ich geht zu Ende."}}
+{
+ "overview": "Nach Visions Flucht vor jenen, die ihn als Waffe missbrauchen wollten, führt er ein Leben im Verborgenen. Auf der Suche nach einer neuen Bestimmung zieht er auch die diversen KIs zu Rate, die innerhalb seiner Programmierung ein neues Zuhause gefunden haben. Unter ihnen befinden sich nicht nur Friday, Edith und Jarvis, sondern auch der berüchtigte Ultron. Doch Visions unauffällige Existenz findet ein abruptes Ende, als ein Kopfgeld auf ihn ausgesetzt wird. Auf der Flucht schließt er sich Thomas Shepherd an, einem geheimnisvollen Jungen, bei dem es sich um Visions wiedergeborenen Sohn handeln könnte. Dabei sieht sich Vision zunehmend gezwungen, sich seiner eigenen Natur zu stellen, Ultrons Einfluss zu widerstehen und das Rätsel um seinen jungen Begleiter zu entschlüsseln.",
+ "episodes": {
+  "1.1": "Vision begibt sich auf eine Reise der Selbstfindung und gerät ins Visier einer tödlichen Gefahr.",
+  "1.2": "Vision stellt sich seinem Angreifer und geht der Frage nach, ob Tommy tatsächlich sein Sohn ist.",
+  "1.3": "Vision und Tommy müssen zusammenarbeiten, während ein grausamer Killer ein weiteres Opfer fordert.",
+  "1.4": "Vision stellt sich einem neuen Gegner und Ultron und Tommy treffen zum ersten Mal aufeinander.",
+  "1.5": "Ultron verbündet sich mit Jocasta. Lisa hilft Vision, seiner Gefangennahme zu entgehen.",
+  "1.6": "Vision und Paladin bilden eine unerwartete Allianz, während Tommy von seiner Vergangenheit erfährt.",
+  "1.7": "Die vertrackte Beziehung zwischen Vision und Ultron beginnt sich aufzulösen.",
+  "1.8": "Visions Suche nach seiner wahren Identität findet schließlich ihren Abschluss."
+ },
+ "titles": {
+  "1.1": "Keine Fäden",
+  "1.2": "Theseus",
+  "1.3": "Neustart",
+  "1.4": "Malware",
+  "1.5": "Firewall",
+  "1.6": "Sackgasse",
+  "1.7": "Opferung",
+  "1.8": "Für immer"
+ }
+}

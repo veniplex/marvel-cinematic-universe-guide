@@ -1,1 +1,20 @@
-{"overview":"Kamala Khan ist eine gute Schülerin, spielt gern Videospiele und schreibt begeistert Fan-Geschichten. Sie liebt Superhelden, vor allem Captain Marvel. Zu Hause und in der Schule fühlt sie sich aber fehl am Platz, bis sie selbst Superkräfte bekommt wie ihre Vorbilder. Mit Superkräften ist das Leben leichter, oder?","tagline":"Die Zukunft liegt in ihren Händen.","episodes":{"1.1":"Kamala Khan geht zur AvengerCon und entdeckt, dass sie vielleicht selbst Superkräfte hat.","1.2":"Kamala und Bruno erforschen, woher ihre neuen Kräfte kommen, gerade rechtzeitig für ein gefährliches Abenteuer.","1.3":"Kurz vor Aamirs Hochzeit trifft Kamala eine wichtige Entscheidung, die schlimme Folgen haben kann.","1.4":"Kamala reist um die Welt, um das Geheimnis des Armreifs und ihrer Familie zu lüften.","1.5":"Der Armreif zeigt Kamala Geheimnisse über die Herkunft ihrer Familie und die Wahrheit hinter dem Schleier.","1.6":"Zurück in Jersey findet Kamala Kamran und beschützt ihn vor Damage Control, die ihn um jeden Preis festnehmen will."}}
+{
+ "overview": "Kamala Khan ist eine großartige Schülerin, begeisterte Spielerin und unersättliche Fan-Fiction-Autorin. Sie hat eine besondere Vorliebe für Superhelden, insbesondere Captain Marvel. Allerdings fällt es ihr schwer, sich zu Hause und in der Schule einzufügen – zumindest bis sie Superkräfte bekommt wie die Helden, zu denen sie immer aufgeschaut hat. Das Leben ist einfacher mit Superkräften, oder?",
+ "tagline": "Die Zukunft liegt in ihren Händen.",
+ "episodes": {
+  "1.1": "Kamala Khan, eine Teenagerin aus Jersey-City und ein Mega-Fan der Avengers, fühlt sich in der Schule und manchmal sogar zu Hause ein wenig fehl am Platz. Sie ist fest entschlossen, an der Averngercon teilzunehmen, auch gegen den Willen ihrer Eltern. Doch was als Captain-Marvel-Cosplay-Wettbewerb beginnt, nimmt eine unerwartete Wendung. Ist sie selbst eine Superheldin?",
+  "1.2": "Kamala und Bruno versuchen herauszufinden, woher Kamalas neue Kräfte kommen und wie sie sie am besten kontrollieren kann. Doch Kamala wird schon kurz darauf von ihrem Superheldentraining abgelenkt, als sie Kamran kennenlernt, einen neuen Schüler. Ihre Kräfte werden bei einer gefährlichen Situation auf die Probe gestellt.",
+  "1.3": "Mit dem Department of Damage Control auf den Fersen, versucht Kamala nicht weiter aufzufallen vor der Hochzeit ihres Bruders. Sie trifft auf eine Gruppe von Leuten die Informationen über die Mysterien, die Kamalas Familie umgeben, zu haben scheinen. Diese freundlichen Fremden bitten sie um Hilfe, was weitreichende Konsequenzen haben könnte.",
+  "1.4": "In dem Bemühen, die Quelle ihrer Kräfte und das Geheimnis ihres Armreifs besser zu verstehen, reist Kamala zu ihrer Großmutter. In dieser neuen Stadt trifft Kamala auf einen mysteriösen Fremden, der sie auf ein unerwartetes Abenteuer entführt. Sie entdeckt, dass ihre Familiengeschichte komplizierter ist, als sie dachte.",
+  "1.5": "Der Armreif enthüllt Kamala die Geheimnisse ihrer Vorfahren und die Wahrheit über den Schleier.",
+  "1.6": "Kamala ist wieder in New Jersey, wo sie Kamran findet und ihn vor Damage Control beschützen muss, die vor nichts Halt machen würden, um ihn festzunehmen."
+ },
+ "titles": {
+  "1.1": "Avengercon",
+  "1.2": "Volltreffer",
+  "1.3": "Bestimmung",
+  "1.4": "Rot sehen",
+  "1.5": "Aber und abermals",
+  "1.6": "Nicht normal"
+ }
+}

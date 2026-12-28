@@ -1,1 +1,24 @@
-{"overview":"Daredevil, Jessica Jones, Luke Cage und Iron Fist schließen sich gegen gemeinsame Feinde zusammen, als eine finstere Verschwörung New York bedroht.","tagline":"Der Teufel von Hell’s Kitchen, die vorlaute Detektivin, der Held von Harlem und der Junge mit der leuchtenden Faust.","episodes":{"1.1":"Matt Murdock, Jessica Jones, Luke Cage und Danny Rand jagen Verbrecher und kämpfen gegen Unrecht. Sie ahnen nicht, dass sich ihre Wege bald kreuzen.","1.2":"Eine neue Verschwörung nimmt Gestalt an. Matt wird alte Gewohnheiten nicht los, Jessica übernimmt sich, Luke folgt einer Spur, und Danny findet einen ebenbürtigen Gegner.","1.3":"Elektras Geheimnisse kommen ans Licht. Danny ändert seine Taktik. Matt gibt Jessica rechtlichen Rat. Luke sucht den Mann mit dem weißen Hut.","1.4":"Beim Abendessen lernen sich die Defenders kennen. Dann tauchen immer mehr ungebetene Gäste auf, und keiner davon ist freundlich.","1.5":"Elektras Treue wird angezweifelt, Colleen gerät mit einem alten Bekannten aneinander, und Luke beweist, dass er einstecken kann.","1.6":"Stick hat eine Theorie, Danny wird kaltgestellt, und Alexandra merkt, dass Anführen nicht leicht ist.","1.7":"Matt, Jessica und Luke machen sich auf eine verzweifelte Suche. Colleen und Claire streiten darüber, was Heldentum ist. Elektra will einen entscheidenden Verbündeten gewinnen.","1.8":"New York steht kurz vor der Katastrophe. Elektra sieht, was hinter der Wand liegt, und die Defenders wagen einen letzten Versuch, die Stadt zu retten."}}
+{
+ "overview": "New York City wird von einer bösen Verschwörung in Atem gehalten. Doch Daredevil, Jessica Jones, Luke Cage und Iron Fist stellen sich der Bedrohung mit vereinten Kräften.",
+ "tagline": "Der Teufel von Hell’s Kitchen, die vorlaute Detektivin, der Held von Harlem und der Junge mit der leuchtenden Faust.",
+ "episodes": {
+  "1.1": "Matt Murdock, Jessica Jones, Luke Cage und Danny Rand bekämpfen Verbrecher und Ungerechtigkeit. Noch ahnen sie nicht, dass sich ihre Wege demnächst kreuzen werden.",
+  "1.2": "Eine Verschwörung braut sich zusammen, doch Matt hält an alten Gewohnheiten fest, Jessica sieht kein Land mehr, Luke ermittelt und Danny hat eine interessante Begegnung.",
+  "1.3": "Elektras Geheimnisse werden enthüllt. Danny ändert seine Taktik. Matt erteilt Jessica rechtliche Ratschläge. Luke sucht nach dem White Hat.",
+  "1.4": "Die Defenders lernen sich bei einem Abendessen besser kennen, werden jedoch plötzlich von uneingeladenen Gästen überrascht, die ihnen nicht gerade wohlgesonnen sind.",
+  "1.5": "Elektras Loyalität wird in Frage gestellt, Colleen gerät mit einer alten Bekanntschaft aneinander und Luke stellt seine Standfestigkeit unter Beweis.",
+  "1.6": "Stick hat eine Theorie, Danny wird kaltgestellt und Alexandra muss einsehen, dass eine Führungsposition auch Herausforderungen mit sich bringt.",
+  "1.7": "Matt, Jessica und Luke beginnen eine verzweifelte Suche. Colleen und Claire diskutieren, was es bedeutet, Helden zu sein. Elektra fasst ein bedeutendes Bündnis ins Auge.",
+  "1.8": "New York steuert immer näher auf den Abgrund zu, Elektra blickt hinter die Fassade und die Defenders starten einen letzten Versuch, die Stadt zu retten."
+ },
+ "titles": {
+  "1.1": "Das H-Wort",
+  "1.2": "Fieser rechter Haken",
+  "1.3": "Schlechtestes Benehmen",
+  "1.4": "Royal Dragon",
+  "1.5": "Schutzsuche",
+  "1.6": "Der Schlüssel",
+  "1.7": "Fish in the Jailhouse",
+  "1.8": "The Defenders"
+ }
+}

@@ -1,1 +1,20 @@
-{"overview":"Nach den Ereignissen von „Avengers: Endgame“ tun sich Sam Wilson, der Falcon, und Bucky Barnes, der Winter Soldier, zusammen. Ihr Abenteuer rund um den Globus stellt ihre Fähigkeiten auf die Probe, und ihre Geduld.","tagline":"Ehre den Schild.","episodes":{"1.1":"Sam Wilson und Bucky Barnes merken, dass ihre Zukunft alles andere als normal wird.","1.2":"John Walker wird zum neuen Captain America ernannt. Sam und Bucky tun sich gegen eine Rebellengruppe zusammen.","1.3":"Sam und Bucky suchen in einer Verbrecherhochburg nach Informationen über das Supersoldaten-Serum.","1.4":"John Walker verliert die Geduld mit Sam und Bucky, während die beiden mehr über Karli Morgenthau erfahren.","1.5":"John Walker muss die Folgen seiner Taten tragen, und Sam und Bucky kehren in die USA zurück.","1.6":"Die Flag Smashers gehen immer weiter, und Sam und Bucky greifen ein."}}
+{
+ "overview": "Sam Wilson aka Falcon und Bucky Barnes aka Winter Soldier waren beide auf unterschiedliche Weise Freunde von Steve Rogers, dem Captain America. Nachdem dieser seine Rolle als heldenhaftes Vorbild der amerikanischen Nation nicht mehr ausführen kann, liegt es an den beiden, sein Schild hochzuhalten – im wahrsten Sinn des Wortes. An Herausforderungen mangelt es für die ungleichen Verbündeten nicht: Der aus Sokovian stammende Helmut Zemo sinnt nach dem Tod seiner Familie im Kampf zwischen Avengers und Ultron in seiner Heimat weiterhin auf die Auslöschung aller Superhelden.",
+ "tagline": "Ehre den Schild.",
+ "episodes": {
+  "1.1": "Während Sam Wilson alias Falcon zu Hause in Louisiana mit Herausforderungen jongliert, erfährt er von einer neuen Bedrohung. Bucky Barnes versucht verzweifelt, sich wieder in die Gesellschaft zu integrieren, kämpft jedoch mit Albträumen, in denen er als Winter Soldier furchtbare Dinge tut und die möglicherweise gar keine Albträume sind.",
+  "1.2": "John Walker nimmt seine neue Rolle als Captain America an. Eine Neuigkeit, die bei Sam Wilson und Bucky Barnes nicht gut ankommt. Unterdessen beschließen die beiden, sich einer Gruppe Rebellen, angeführt von Karli Morgenthau, entgegenzustellen.",
+  "1.3": "Sam, Bucky und ein unerwarteter Verbündeter wagen sich auf der Suche nach Informationen über das Supersoldatenserum an einen Zufluchtsort für Kriminelle im indonesischen Archipel.",
+  "1.4": "Bucky alias Winter Soldier und Sam alias Falcon finden mehr über Karli Morgenthau heraus und brechen auf eine globale Mission auf. Derweil verliert John Walker, der neue Captain America, allmählich die Geduld mit Sam und Bucky.",
+  "1.5": "John Walker befasst sich mit den Folgen seines Handelns. Sam und Bucky kehren in die USA zurück, um sich persönlichen Herausforderungen zu stellen, während sie versuchen herauszufinden, was Karli Morgenthau als Nächstes vorhat.",
+  "1.6": "Sam und Bucky verschlägt es nach New York City zur Abstimmung des Global Repatriation Council. Joaquin Torres hat die Flag-Smasher-Aktivitäten per App aufgespürt. Dabei brauchen sie etwas Hilfe, um die Pläne von Karli Morgenthau aufzuhalten, deren Methoden immer radikaler werden, denn sie macht auch vor Mord längst keinen Halt mehr, wenn das ihrem Ziel behilflich ist."
+ },
+ "titles": {
+  "1.1": "Eine neue Welt",
+  "1.2": "Der Sternenbanner-Mann",
+  "1.3": "Power Broker",
+  "1.4": "Die gesamte Welt sieht zu",
+  "1.5": "Wahrheit",
+  "1.6": "Eine Welt, alle geeint"
+ }
+}

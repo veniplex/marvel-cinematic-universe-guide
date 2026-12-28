@@ -1,1 +1,27 @@
-{"overview":"Nach dem Zweiten Weltkrieg kämpft Peggy gegen die neuen Gefahren des Atomzeitalters. Dafür muss sie von New York nach Los Angeles reisen. Dort merkt sie bald, dass sich hinter den hellen Lichtern Hollywoods eine finstere Bedrohung für alle verbirgt, die sie zu schützen geschworen hat.","episodes":{"2.1":"Peggy zieht nach Los Angeles, um Chef Daniel Sousa bei der SSR an der Westküste zu helfen. Sie untersuchen einen bizarren Mordfall um einen mutmaßlichen Mörder und Isodyne Energy. Dabei trifft sie auch ein paar bekannte Gesichter wieder.","2.2":"Peggy merkt, dass ihre Mordermittlung gewaltige Folgen hat. Sie könnten ihre Karriere zerstören und alle treffen, die ihr nahestehen.","2.3":"Auf der Suche nach der Wahrheit über die Zero Matter gerät Peggy mit ihren Vorgesetzten aneinander. Und dann stürmt auch noch Howard Stark herein.","2.4":"Agentin Carter und die SSR erfahren, dass hinter dem Hollywoodstar Whitney Frost mehr steckt als ein hübsches Gesicht: Sie ist Peggys bisher gefährlichste Gegnerin.","2.5":"Jarvis’ Genauigkeit und schnelles Denken werden auf die härteste Probe gestellt. Peggy muss eine Atomexplosion verhindern, die ganz Kalifornien zerstören könnte.","2.6":"Peggy erkennt, dass sie Wilkes nicht allein retten kann, und bittet ausgerechnet ihre unwahrscheinlichste Gegnerin um Hilfe. Whitney will unterdessen die tödliche Zero Matter beherrschen.","2.7":"Agentin Carter plant eine Rettungsmission, Whitney Frost sucht noch mehr dunkle Macht, und Jarvis lernt, nichts zu versprechen, was er nicht halten kann.","2.8":"Peggy und Sousa schlagen Whitney Frost einen Tausch vor. Howard Stark hilft der SSR mit etwas, das die Zero Matter vielleicht beseitigen kann.","2.9":"Mit einem gefährlichen Plan will Peggy verzweifelt Dr. Wilkes retten und Whitney Frost stoppen. Doch Thompson tut etwas Überraschendes, das sie alle vernichten könnte.","2.10":"Peggy braucht Howard Stark, um die Zero Matter zu beseitigen. Von dieser Mission kommt vielleicht niemand zurück."}}
+{
+ "overview": "Nach dem Zweiten Weltkrieg kämpft Peggy gegen die neuen Gefahren des Atomzeitalters. Dafür muss sie von New York nach Los Angeles reisen. Dort merkt sie bald, dass sich hinter den hellen Lichtern Hollywoods eine finstere Bedrohung für alle verbirgt, die sie zu schützen geschworen hat.",
+ "episodes": {
+  "2.1": "Peggy Carter begibt sich von New York City nach Los Angeles, da der neue SSR-Chef Daniel Sousa um Verstärkung gebeten hat. Agent Carter soll ihm bei der Aufklärung eines mysteriösen Todesfalls helfen. Eine weibliche Leiche wurde in einem See gefunden, der während der Hitzewelle ausgetrocknet ist. Bei der Autopsie zeigt sich, dass der Körper in der Dunkelheit leuchtet. Agent Carter vermutet eine Verbindung zu einem früheren Fall rund um das Unternehmen „Isodyne Energy“ hin.",
+  "2.2": "Jason Wilkes ist bereit, Agent Peggy Carter bei der Aufklärung des mysteriösen Todes einer Frau zu helfen, deren Leiche in einem See gefunden wurde. Wilkes erklärt Agent Carter, dass die Firma Isodyne versucht hatte, den Erfolg des Manhattan Projects zu wiederholen. Die Frau muss vor ihrem Tod mit gefährlichem Material in Berührung gekommen sein. Diese Entdeckungen könnten sowohl Agent Carters Karriere zerstören als auch fatale Folgen für alle Menschen in ihrem Umfeld haben.",
+  "2.3": "Peggy (Hayley Atwell) sucht weiter nach der Wahrheit über Zero Matter und stößt in ihrem Mordfall auf zahlreiche Ungereimtheiten und Lügen, was sie auf einen Kollisionskurs mit ihren Vorgesetzten  führt - und das erst recht, als auch noch Howard Stark (Dominic Cooper) dazwischenfunkt.",
+  "2.4": "Agent Peggy Carter und ihre Kollegen von der SSR kommen dahinter, dass der Hollywood-Star Whitney Frost ein gefährliches Geheimnis versteckt und sie begreift, dass sie die gefährlichste Widersacherin ist, die sie je hatte.",
+  "2.5": "Während die präzise Vorgehensweise von Edwin Jarvis und seine Fähigkeit, schnell zu denken, einer ultimativen Prüfung unterzogen werden, ist Peggy Carter vollauf damit beschäftigt, eine Atomexplosion zu verhindern, die ganz Kalifornien zerstören könnte.",
+  "2.6": "Peggy Carter sieht ein, dass sie Wilkes ohne fremde Hilfe nicht retten kann.",
+  "2.7": "Jarvis muss lernen, dass man keine zu großen Versprechen machen sollte.",
+  "2.8": "Die SSR bekommt bei der Bekämpfung von „Zero Matter“ Schützenhilfe von Howard Stark, der auch daran arbeitet, diese Bedrohung ein für alle Mal aus der Welt zu schaffen. Währenddessen versuchen Agent Peggy Carter und Daniel Sousa, Whitney Frost zu einem Deal zu bewegen.",
+  "2.9": "Peggy Carter versucht verzweifelt, Dr. Wilkes zu retten und Whitney Frost aufzuhalten. Jack verfolgt derweil einen eigenen Plan, um Whitney und Vernon Masters zur Strecke zu bringen. Allerdings funktioniert dies nicht wie erwartet. Jarvis macht Peggy ein überraschendes Geständnis. Schließlich ist es Thompson, der eine Wende vollführt, die zum Untergang aller beitragen könnte.",
+  "2.10": "Um Zero Matter ein für alle Mal auszuschalten, braucht Agent Peggy Carter unbedingt Howard Stark als Verbündeten. Auf die beiden wartet eine Mission, die so gefährlich ist, dass es durchaus sein könnte, dass sie beide nicht mehr lebend daraus zurückkehren."
+ },
+ "titles": {
+  "2.1": "Die Dame im See",
+  "2.2": "Nullmaterie",
+  "2.3": "Der Arena Club",
+  "2.4": "Was immer du willst",
+  "2.5": "Ein explosiver Job",
+  "2.6": "Der Feind muss helfen",
+  "2.7": "Monster",
+  "2.8": "Seitenwechsel",
+  "2.9": "Schwere Entscheidungen",
+  "2.10": "Der Riss in der Welt"
+ }
+}

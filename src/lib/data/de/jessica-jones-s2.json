@@ -1,1 +1,34 @@
-{"overview":"Voller Wut muss sich Jessica Jones mit ihrer Vergangenheit, ihren Kräften und ihrem neuen Ruhm auseinandersetzen, während sie auf ihre eigene, chaotische Art für Gerechtigkeit sorgt. Sie sucht den Ursprung ihrer Kräfte und stößt auf eine Verbindung zu einem rätselhaften Killer, der die Stadt in Angst versetzt.","tagline":"Deine Kräfte können dich nicht retten.","episodes":{"2.1":"Jessica hat es mit einem konkurrierenden Detektiv und einem paranoiden Mandanten zu tun. Trish findet eine Krankenakte, die das Rätsel um Jessicas Kräfte lösen könnte.","2.2":"Jessica sucht Dr. Kozlov und macht eine erstaunliche Entdeckung. Trish besucht jemanden aus ihrer Vergangenheit und nimmt Malcolm zur Verstärkung mit.","2.3":"Jessicas Visionen werden stärker. In einer verlassenen Klinik stößt sie auf eine neue Spur. Jeris Geheimnis kommt heraus, und man stellt ihr ein Ultimatum.","2.4":"Zwischen Kursen zur Wutbewältigung und Schlagzeilen der Boulevardpresse finden Jessica und Trish eine dritte Person, die bei IGH behandelt wurde. Oscar reicht Jessica die Hand zur Versöhnung.","2.5":"In die Enge getrieben muss Jessica verraten, was sie über den Killer weiß. Die benommene Trish will sich vor einem wichtigen Termin zusammenreißen.","2.6":"Auf der Jagd nach dem Killer platzt Jessica in einen vornehmen Country Club. Trishs neue Sucht gerät außer Kontrolle.","2.7":"Rückblenden zeigen, was nach dem Autounfall der Familie geschah, und einen schmerzhaften Wendepunkt in Jessicas Leben.","2.8":"Jessica überlegt ihren nächsten Schritt. Malcolm spricht Trish auf ihr seltsames Verhalten an, und Jeri nimmt Kontakt zu einem Heiler auf.","2.9":"Die Schießerei zwingt Jessica, ihre Pläne zu überdenken. Oscar bittet um Hilfe bei einer Familienkrise, und Trish platzt endgültig der Kragen.","2.10":"Jeri handelt für ihre neue Mandantin einen Deal aus: Straferlass gegen Karls Aufenthaltsort. Trish ermittelt allein weiter. Eine Gefängniswache geht zu weit.","2.11":"Jessica ist entsetzt über ihre eigene Tat, sieht Kilgrave vor sich und fürchtet, zum Monster zu werden. Was Trish mit Karl vorhat, wird deutlich.","2.12":"Jessica und Dorothy warten angespannt auf Neuigkeiten über Trish. Dann ruft Costa mit einer alarmierenden Nachricht an. Jeri plant ihre Rache.","2.13":"Jessica wacht in fremder Umgebung auf. Wieder ist sie zwischen zwei Welten hin- und hergerissen und steht vor einer unmöglichen Wahl."}}
+{
+ "overview": "Auf der Suche nach dem Ursprung ihrer Kräfte muss sich Jessica den Dämonen ihrer Vergangenheit stellen und es mit einem mysteriösen und beeindruckenden Mörder aufnehmen.",
+ "tagline": "Deine Kräfte können dich nicht retten.",
+ "episodes": {
+  "2.1": "Während sich Jessica mit Konkurrenz und paranoider Kundschaft herumschlägt, findet Trish eine Patientenakte, die das Geheimnis um Jessicas Superkräfte lüften könnte.",
+  "2.2": "Jessica begibt sich auf die Suche nach Dr. Kozlov und macht eine schockierende Entdeckung. Trish lässt sich bei einem schwierigen Treffen von Malcolm unterstützen.",
+  "2.3": "Jessicas Visionen werden stärker. In einer verlassenen Klinik stößt sie auf einen neuen Hinweis. Jeri steht nach der Enthüllung ihres Geheimnisses vor einem Ultimatum.",
+  "2.4": "Zwischen Aggressionstherapie und Skandalen in der Klatschpresse finden Jessica und Trish eine dritte Patientin von IGH. Oscar macht ein Friedensangebot.",
+  "2.5": "Jessica steckt in der Klemme und muss ihr Wissen über den Mörder preisgeben. Trish muss sich trotz ihrer schlechten Verfassung für ein wichtiges Treffen aufraffen.",
+  "2.6": "Jessica stürmt auf der Suche nach dem Mörder einen exklusiven Country Club. Trishs neues Suchtproblem gerät außer Kontrolle.",
+  "2.7": "Rückblenden geben Aufschluss über die Folgen des Autounfalls der Familie und enthüllen einen schmerzlichen Wendepunkt in Jessicas Erwachsenenleben.",
+  "2.8": "Während Jessica ihren nächsten Schritt plant, stellt Malcolm Trish wegen ihres unberechenbaren Verhaltens zur Rede. Jeri nimmt indes mit einem Heiler Kontakt auf.",
+  "2.9": "Nach der Schießerei muss Jessica ihre Pläne überdenken. Oscar bittet derweil bei einer Familienkrise um Hilfe. Trishs Frustration gerät endgültig außer Kontrolle.",
+  "2.10": "Jeri schließt im Gegenzug für Karls Aufenthaltsort einen Deal für ihren neuen Kunden. Trish setzt ihre eigenen Ermittlungen fort. Eine Gefängniswache geht zu weit.",
+  "2.11": "Schockiert über ihr Verhalten und mit Visionen von Kilgrave befürchtet Jessica, sich allmählich in ein Monster zu verwandeln. Trishs Pläne für Karl werden deutlich.",
+  "2.12": "Während Jessica und Dorothy verzweifelt hoffen, Neuigkeiten über Trish zu hören, bringt ein Anruf von Costa beunruhigende Nachrichten. Jeri plant Rache.",
+  "2.13": "Jessica erwacht in einer unbekannten Umgebung und ist wieder einmal zwischen zwei Welten hin- und hergerissen. Jetzt muss sie eine schier unmögliche Entscheidung treffen."
+ },
+ "titles": {
+  "2.1": "Fangen Sie ganz am Anfang an",
+  "2.2": "Ein Unfall",
+  "2.3": "Überlebt",
+  "2.4": "Gnade Gott dem Penner",
+  "2.5": "Der Oktopus",
+  "2.6": "Konfrontation",
+  "2.7": "I Want Your Cray Cray",
+  "2.8": "Ain't We Got Fun",
+  "2.9": "Ein Hai in der Badewanne, ein Monster im Bett",
+  "2.10": "Schweinekotelett",
+  "2.11": "Drei Leichen sind erst der Anfang",
+  "2.12": "Betet für meine Patsy",
+  "2.13": "Freizeitpark"
+ }
+}

@@ -1,1 +1,26 @@
-{"overview":"Jennifer Walters ist Anwältin, Single und in den Dreißigern. Das ist schon kompliziert genug, aber sie ist auch noch ein grüner Hulk mit Superkräften und zwei Meter groß.","tagline":"Wenn sie wütend ist, wirst du sie mögen.","episodes":{"1.1":"Nach einem verrückten Unfall hat Jen Walters Superkräfte, und ihre Welt steht kopf.","1.2":"Eine angesehene Kanzlei stellt Jen ein. Doch sie muss dort als She-Hulk arbeiten und einen schwierigen Mandanten vertreten.","1.3":"She-Hulk vertritt Emil Blonsky alias Abomination, aber die Anhörung zu seiner Bewährung läuft nicht wie geplant.","1.4":"She-Hulks neuer Mandant Wong verklagt einen Zauberkünstler, weil der ohne Erlaubnis die mystischen Künste nutzt.","1.5":"She-Hulk erfährt, dass Titania die Rechte am Namen „She-Hulk“ hat und sie wegen Markenverletzung verklagt.","1.6":"Jen ist bei einer Hochzeit Brautjungfer. Das ist schon stressig genug, und dann kommen noch Probleme dazu, die nur eine She-Hulk hat.","1.7":"Jen besucht Blonskys Wellness-Refugium, findet neue Freunde und kommt ihrer inneren She-Hulk näher.","1.8":"She-Hulk vertritt Leap-Frog, der sich verletzt hat, weil sein maßgefertigter Superanzug versagte.","1.9":"Jen bekommt Ärger mit dem Gesetz und versucht, ihr Leben wieder in den Griff zu bekommen."}}
+{
+ "overview": "Als die Anwältin Jennifer Walters (Tatiana Maslany) bei einem Unfall das Blut ihres bekannten Cousins Bruce Banner (Mark Ruffalo) in ihren Körper gelangt, verändert sich ihr Leben schlagartig. Fortan kann sie sich ebenfalls in einen grünen Hulk verwandeln, allerdings hat sie ihre Kräfte viel schneller unter Kontrolle als ihr männlicher Gegenpart. Aufgrund ihrer neuen Identität als She-Hulk macht sie der Chef ihrer Kanzlei zur Leiterin einer Abteilung, die sich ausschließlich Menschen mit Superkräften vertritt. Doch damit fangen die Probleme erst an.",
+ "tagline": "Wenn sie wütend ist, wirst du sie mögen.",
+ "episodes": {
+  "1.1": "Durch einen Unfall erhält Jen Walters Superkräfte, die ihr gesamtes Leben auf den Kopf stellen.",
+  "1.2": "Jen fängt bei einer renommierten Kanzlei an, muss jedoch einen schwierigen Mandanten vertreten.",
+  "1.3": "She-Hulk vertritt Emil Blonsky alias Abomination, doch seine Anhörung verläuft anders als geplant.",
+  "1.4": "Wong verklagt mit She-Hulks Hilfe einen Magier, der sich unerlaubt der mystischen Mächte bedient.",
+  "1.5": "Jen wird von Titiana wegen der Nutzung des von ihr geschützten Namens „She-Hulk“ verklagt.",
+  "1.6": "Jen ist auf die Hochzeit einer Freundin eingeladen, was auch ohne She-Hulk schon stressig genug ist.",
+  "1.7": "Jen besucht Blonskys Retreat, lernt neue Freunde kennen und findet zu ihrer inneren She-Hulk.",
+  "1.8": "She-Hulk vertritt Leap-Frog, der aufgrund einer Fehlfunktion seines Anzugs verletzt wurde.",
+  "1.9": "Jen gerät mit dem Gesetz in Konflikt und versucht ihr Leben wieder in die richtige Bahn zu lenken."
+ },
+ "titles": {
+  "1.1": "'Ne normale Menge an Wut",
+  "1.2": "Supermenschenrecht",
+  "1.3": "Das Volk gegen Emil Blonsky",
+  "1.4": "Ist das keine echte Magie?",
+  "1.5": "Grün, fies, und der Hammer in 'ner Jeans",
+  "1.6": "Nur Jen",
+  "1.7": "Das Retreat",
+  "1.8": "Quak und zack",
+  "1.9": "Wessen Serie ist das nochmal?"
+ }
+}

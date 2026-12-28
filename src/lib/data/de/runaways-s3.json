@@ -1,1 +1,28 @@
-{"overview":"Verzweifelt suchen die Runaways nach ihren gefangenen Freunden Chase, Gert und Karolina. Sie treten gegen einen Feind an, der nicht aufzuhalten ist und es auf Leslie abgesehen hat, genauer gesagt auf ihr ungeborenes Kind. Nico zieht alle in ein dunkles Reich, dessen Herrscherin Morgan le Fay gefährlicher ist als alles, was sie bisher kannten.","tagline":"Dunkle Tage stehen bevor.","episodes":{"3.1":"Die Runaways stellen eine Falle, um ihre verschwundenen Freunde vor Jonah und seiner Familie zu retten.","3.2":"Karolina, Chase und Janet planen ihre Flucht aus dem Algorithmus. In der echten Welt kämpft der Rest der Runaways gegen Jonah, um sie zu befreien.","3.3":"Unter den Runaways ist ein Verräter, und jeder misstraut jedem. Catherine steht zu ihrer Vergangenheit. Leslie sucht Hilfe, um ihr ungeborenes Kind zu schützen.","3.4":"Die Jugendlichen suchen Leslie und den Alien-Alex. Leslie bekommt ihr Kind, und Xavin erfüllt ihre Prophezeiung. Es kommt zum letzten Kampf gegen die Außerirdischen.","3.5":"Die Jugendlichen landen in einer anderen Dimension voller Bilder aus ihrer Vergangenheit. Sie müssen ihre Eltern und Alex finden, bevor die Zeit abläuft. Jemand bleibt zurück.","3.6":"Sechs Monate waren die Jugendlichen in der Dark Dimension gefangen. Nun ist die ganze Stadt verrückt nach den neuen Wizard-Handys, und das könnte auf noch Dunkleres hindeuten.","3.7":"Die Jugendlichen wollen vor Morgans Handys warnen, und Molly verliebt sich in einen Jungen. Die Minorus halten als Familie zusammen, um Morgans wertvollsten Besitz zu stehlen.","3.8":"Nico überredet Cloak und Dagger, die Runaways in die Dark Dimension zu bringen, um Alex zu retten. Doch am Ende ist es Alex, der sie alle rettet.","3.9":"Die verbliebenen Mitglieder von PRIDE tun sich mit den Jugendlichen gegen Morgan zusammen. Im Hostel tobt der Kampf, und jemand von den Runaways zahlt für den Sieg den höchsten Preis.","3.10":"Zwei Jahre nach dem Sieg über Morgan schicken Besucher aus der Zukunft die Runaways durch die Zeit zurück. Sie sollen ihre eigene Ermordung verhindern und können vielleicht sogar jemanden retten, den sie für immer verloren glaubten."}}
+{
+ "overview": "Die Ausreißer suchen verzweifelt nach ihren gefangenen Freunden Chase, Gert und Karolina. Die Kinder liefern sich ein Kopf-an-Kopf-Rennen mit einem unaufhaltsamen Feind, der es auf Leslie abgesehen hat – oder genauer gesagt, auf das Kind, das sie trägt. Nico entführt sie alle in ein dunkles Reich, in dem der Herrscher Morgan le Fay viel ruchloser ist als alle anderen, mit denen die Kinder bisher konfrontiert wurden.",
+ "tagline": "Dunkle Tage stehen bevor.",
+ "episodes": {
+  "3.1": "Nachdem das Team voneinander getrennt wurde und Jonah (Julian McMahon) und seine Familie auf dem Kriegspfad sind, müssen sich die Runaways jeweils möglichst schnell neu organisieren und wieder zueinander finden.",
+  "3.2": "Die Runaways entwickeln eine spezielle Falle, um ihre vermissten Freunde vor Jonah (Julian McMahon) und dessen Familie zu retten.",
+  "3.3": "Die Runaways beginnen, einander zu misstrauen, weil sie wissen, dass sich ein Verräter unter ihnen befindet. Catherine (Angel Parker) übernimmt die Verantwortung für ihre Vergangenheit, während Leslie (Annie Wersching) Hilfe sucht, um das Kind zu beschützen, das in ihr heranwächst.",
+  "3.4": "Während bei Leslie (Annie Wersching) die Wehen einsetzen und Xavin (Clarissa Thibeaux) ihre Prophezeiung erfüllt, müssen sich die Runaways in einem alles entscheidendem Kampf den außerirdischen Angreifern stellen.",
+  "3.5": "Die Runaways finden sich in einer anderen Dimension wieder, in der ihre Freundschaft untereinander stark auf die Probe gestellt wird. Nicht jeder von ihnen schafft es, dort wieder herauszukommen.",
+  "3.6": "Als die Runaways nach sechs Monaten wieder nach Hause kommen, fällt ihnen auf, wie viel sie in der Zwischenzeit versäumt haben. Robert (James Yaegashi) ist aus dem Koma erwacht und hat Morgan (Elizabeth Hurley) angeheuert, um die Firma zu retten. Diese hat ein neues Handy auf den Markt gebracht, das eine seltsame Wirkung auf seinen Besitzer ausübt.",
+  "3.7": "Die Runaways erfahren, wie gefährlich die neue Bedrohung ist, mit der sie und der Rest der Welt seitens ihrer neuen Nemesis Morgan (Elizabeth Hurley) rechnen müssen. Unterdessen sucht Nico (Lyrica Okano) weiter nach einem Weg, um Alex (Rhenzy Feliz) zu retten.",
+  "3.8": "Als zwei Fremde (Aubrey Joseph und Olivia Holt aus „Cloak & Dagger“) in die Stadt kommen, nutzt Nico (Lyrica Okano) deren Fähigkeiten, um den vermissten Alex (Rhenzy Feliz) aus der Dunklen Dimension zu retten.",
+  "3.9": "Während Morgans (Elizabeth Hurley) Pläne sich zuspitzen, finden die Runaways unerwartete Verbündete und müssen sich jedoch gleichzeitig mit einer unvorstellbaren Tragödie auseinandersetzen.",
+  "3.10": "Zwei Jahre nach dem Sieg über Morgan senden Besucher aus der Zukunft die Runaways durch die Zeit zurück, um ihre eigene Ermordung zu verhindern und sogar eine Freundin retten zu können, die sie für immer verloren geglaubt hatten."
+ },
+ "titles": {
+  "3.1": "Rauch und Spiegel",
+  "3.2": "Die Flucht",
+  "3.3": "Der Herr der Lügen",
+  "3.4": "Die Geburt",
+  "3.5": "Im Land der Träume",
+  "3.6": "Willkommen Daheim",
+  "3.7": "Der Pfad zur linken Hand",
+  "3.8": "Des Teufels Folterkammer",
+  "3.9": "Der zerbrochene Kreis",
+  "3.10": "Dem Tod entgangen"
+ }
+}

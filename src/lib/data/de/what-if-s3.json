@@ -1,1 +1,24 @@
-{"overview":"In der dritten Staffel treffen bekannte Figuren unerwartete Entscheidungen und verwandeln ihre Welten in spektakuläre andere Versionen des MCU.","tagline":"Eine Frage verändert alles.","episodes":{"3.1":"Bruce Banner will sich vom Hulk heilen, doch das geht furchtbar schief. Captain America Sam Wilson muss in einem riesigen Roboteranzug gegen ihn kämpfen. Bucky Barnes, Monica Rambeau, Moon Knight und andere bilden mit ihm das neue Team der Mech Avengers.","3.2":"Am Set des ersten Films von Stark Pictures verfällt der Playboy und Regisseur schnell seiner bezaubernden Hauptdarstellerin Agatha Harkness. Sie ahnt nicht, dass noch jemand mit Superkräften mitspielt … Kingo.","3.3":"Es ist 1991, und der Red Guardian mischt sich in eine wichtige Mission ein, um seine Vorgesetzten im Red Room zu beeindrucken. Damit stört er den Winter Soldier, der Howard Stark töten soll. Die beiden sowjetischen Supersoldaten müssen sich verbünden, um aus den USA zu entkommen.","3.4":"Howard the Duck und Darcy Lewis sind auf einer intergalaktischen Kreuzfahrt. Als gefährliche Gruppen aus der ganzen Galaxis ihre Reise bedrohen, müssen sie ihre eigenen kosmischen Kräfte entdecken, um den Angriff zu überstehen.","3.5":"In diesem Universum haben die Eternals das Erwachen nie verhindert, und die Geburt eines Celestials hat die Erde zerschmettert. Auf den Felsresten lebt die Menschheit unter der Diktatur von Quentin Beck, bis Freiheitskämpfer Riri Williams für eine tödliche Mission gegen ihn gewinnen.","3.6":"In diesem Universum leben die Helden des MCU im Wilden Westen. Shang-Chi und seine Partnerin Kate Bishop ziehen mit gezogenem Revolver durchs Land und beschützen Unschuldige vor The Hood.","3.7":"Der Watcher muss sich für seine vielen Eingriffe vor Gericht verantworten.","3.8":"Das Ende vom Anfang …"}}
+{
+ "overview": "In der dritten Staffel treffen bekannte Figuren unerwartete Entscheidungen und verwandeln ihre Welten in spektakuläre andere Versionen des MCU.",
+ "tagline": "Eine Frage verändert alles.",
+ "episodes": {
+  "3.1": "Das neue Mech-Avengers-Team stellt sich einem versehentlich weiterentwickelten Hulk.",
+  "3.2": "Hollywood Filmstar Agatha Harkness bekommt in Howard Starks erster Produktion einen Gegenspieler.",
+  "3.3": "Der Red Guardian vereitelt die Mission des Winter Soldiers, Howard Stark zu töten.",
+  "3.4": "Die Ente Howard und Darcy Lewis stellen sich gefährlichen Mächten der Galaxie - und das im Urlaub!",
+  "3.5": "Riri Williams macht sich in einer tödlichen Mission auf, um den Diktator Quentin Beck zu stürzen.",
+  "3.6": "Der legendäre Shang-Chi und Kate Bishop suchen im Wilden Westen nach The Hood.",
+  "3.7": "Der Watcher wird für sein Eingreifen zur Rechenschaft gezogen.",
+  "3.8": "Das Ende des Anfangs..."
+ },
+ "titles": {
+  "3.1": "Was wäre, wenn Hulk die Mech-Avengers besiegt hätte?",
+  "3.2": "Was wäre, wenn Agatha nach Hollywood gegangen wäre?",
+  "3.3": "Was wäre, wenn Red Guardian den Winter Soldier aufgehalten hätte?",
+  "3.4": "Was wäre, wenn die Ente Howard verheiratet wäre?",
+  "3.5": "Was wäre, wenn die Emergenz die Erde zerstört hätte?",
+  "3.6": "Was wäre 1872?",
+  "3.7": "Was wäre, wenn der Watcher verschwinden würde?",
+  "3.8": "Was wäre, wenn?"
+ }
+}

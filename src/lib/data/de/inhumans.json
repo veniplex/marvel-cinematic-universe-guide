@@ -1,1 +1,23 @@
-{"overview":"Ein Militärputsch reißt die Königsfamilie der Inhumans auseinander. Nur knapp entkommen sie nach Hawaii. Ihre überraschenden Begegnungen mit der üppigen Natur und den Menschen dort retten am Ende vielleicht nicht nur sie, sondern die ganze Erde.","episodes":{"1.1":"Nach einem Militärputsch strandet die Königsfamilie auf Hawaii. Sie muss wieder zusammenfinden und nach Hause zurückkehren, bevor ihre Lebensweise für immer zerstört wird.","1.2":"Nach einem Militärputsch strandet die Königsfamilie auf Hawaii. Sie muss wieder zusammenfinden und nach Hause zurückkehren, bevor ihre Lebensweise für immer zerstört wird.","1.3":"Nach Maximus’ Putsch sind die Inhumans aus ihrer Heimat geflohen und suchen verzweifelt nacheinander. Nun müssen sie lernen, wem sie auf der Erde trauen können.","1.4":"Auf der Erde geht die Suche nach Black Bolt weiter. Maximus festigt mit kühnen Schritten seine Stellung als neuer Herrscher von Attilan.","1.5":"Black Bolt und Medusa fliehen vor Aurans Truppen und arbeiten widerwillig mit Louise zusammen, um den Rest ihrer Familie zu finden. In Attilan verändert Maximus alles.","1.6":"Gorgon und Karnak stellen sich Auran und ihrer Armee aus Inhumans, mit verheerenden Folgen.","1.7":"Die Königsfamilie kehrt nach Attilan zurück und steht Maximus gegenüber.","1.8":"Bruder gegen Bruder: Der letzte Kampf zwischen Black Bolt und Maximus nimmt eine unerwartete Wendung, mit bleibenden Folgen für alle Inhumans."}}
+{
+ "overview": "Die Handlung dreht sich um eine Superhelden-Gruppe, die königliche Inhumans-Familie, die ihren Heimatplaneten verlassen muss und den Kampf gegen die bösen Mächte der Finsternis aufnimmt.",
+ "episodes": {
+  "1.1": "Marvels Inhumans entführt uns in die Welt der Königsfamilie und ihrer internen Streitigkeiten. Im Mittelpunkt steht dabei der spaltende Konflikt zwischen zwei Brüdern - Black Bolt und Maximus - und ihre Visionen für die Zukunft ihres Volkes.",
+  "1.2": "Nachdem ein Putsch die Königsfamilie auf Hawaii stranden lässt, müssen sie einen Weg finden, sich wieder zu vereinen und in ihre Heimat zurückzukehren, bevor ihre Lebensweise für immer zerstört wird.",
+  "1.3": "Nach der Flucht aus ihrer Heimat suchen die Inhumans nach Maximus' Staatsstreich verzweifelt nach einander. Sie müssen lernen, wem sie auf der Erde vertrauen können.",
+  "1.4": "Die Suche nach Black Bolt geht auf der Erde weiter. Unterdessen unternimmt Maximus kühne Schritte, seinen Status als neuer Herrscher von Attilan zu zementieren.",
+  "1.5": "Auf der Flucht vor Aurans Kämpfern hilft Louise Black Bolt und Medusa den Rest ihrer Familie aufzuspüren. Auf Attilan unterdessen schaffen Maximus' Taten eine vollkommen neue Situation.",
+  "1.6": "Gorgon und Karnak stellen sich mit katastrophalen Folgen Auran und ihrer Armee aus Inhumans in den Weg, während die Königsfamilie von einer tödlichen Tragödie heimgesucht wird.",
+  "1.7": "Die Königsfamilie kehrt nach Attilan zurück und sucht die Konfrontation mit Maximus. Kann eine Waffenruhe erreicht werden - oder ist ein Krieg unausweichlich?",
+  "1.8": "Es heißt Bruder gegen Bruder in der finalen Konfrontation zwischen Black Bolt und Maximus, in der es zu einer unerwarteten Wendung mit folgenreichen Konsequenzen für alle Inhumans kommt."
+ },
+ "titles": {
+  "1.1": "Putsch in Attilan",
+  "1.2": "Der Neuanfang",
+  "1.3": "Teile und herrsche",
+  "1.4": "Macht Platz für... Medusa",
+  "1.5": "Böse Vorahnungen",
+  "1.6": "Sein Name ist Gorgon",
+  "1.7": "Auferstanden von den Toten",
+  "1.8": "Der König von Attilan"
+ }
+}

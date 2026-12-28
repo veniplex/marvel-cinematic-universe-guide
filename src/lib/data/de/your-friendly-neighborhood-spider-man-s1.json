@@ -1,1 +1,28 @@
-{"overview":"Peter Parker ist auf dem Weg, ein Held zu werden, doch dieser Weg ist alles andere als gewöhnlich.","tagline":"Eine ganz neue Staffel.","episodes":{"1.1":"Am Einführungstag der Highschool ändert sich Peters Leben für immer. Hier beginnt eine neue Ära von Spider-Man!","1.2":"Peter beginnt ein begehrtes Praktikum, doch der erste Tag ist viel komplizierter als erwartet.","1.3":"Peters Geheimnis ist aufgeflogen, und er muss mit den Folgen klarkommen. Lonnies perfektes Leben zerbricht.","1.4":"Peter und Norman haben verschiedene Vorstellungen und raufen sich zusammen. Lonnie muss seine Treue beweisen.","1.5":"Peter findet einen neuen Freund. Lonnie gerät ins Visier einer gefährlichen Gang.","1.6":"Peters freier Abend ist dahin, als er in den Anzug steigen und einen rätselhaften Eindringling stoppen muss.","1.7":"Peter und Lonnie spüren die Folgen ihres Doppellebens. Spider-Man steht vor seiner bisher größten Bedrohung.","1.8":"Norman stellt Spider-Man ein Ultimatum, und Peter geht in sich.","1.9":"Spider-Man schwingt sich in den Einsatz. Lonnie will eine Rechnung begleichen, und Norman besucht einen alten Freund.","1.10":"Peters Praktikum nimmt eine dunkle Wendung, als unerwarteter Besuch auftaucht."}}
+{
+ "overview": "Peter Parker ist auf dem Weg, ein Held zu werden. Aber dieser Weg ist alles andere als gewöhnlich.",
+ "tagline": "Eine ganz neue Staffel.",
+ "episodes": {
+  "1.1": "Peters Leben ändert sich zum Highschool-Start für immer. Eine neue Ära von Spider-Man beginnt!",
+  "1.2": "Peter beginnt ein Praktikum, aber der erste Tag ist viel komplizierter, als er erwartet hat.",
+  "1.3": "Die Enthüllung von Peters Geheimnis hat Folgen. Lonnies Leben gerät aus den Fugen.",
+  "1.4": "Peter und Norman überwinden kreative Differenzen. Lonnies Loyalität wird auf die Probe gestellt.",
+  "1.5": "Peter gewinnt einen neuen Freund. Lonnie gerät in das Visier einer gefährlichen Gang.",
+  "1.6": "Peters freier Abend wird gestört, als er sich maskieren muss, um einen Eindringling aufzuhalten.",
+  "1.7": "Peter und Lonnie tragen die Folgen ihrer Geheimnisse. Spider-Man trifft auf seine größte Gefahr.",
+  "1.8": "Norman stellt Spider-Man ein Ultimatum, was Peter dazu veranlasst, über sein Leben nachzudenken.",
+  "1.9": "Spider-Man tritt in Aktion, Lonnie sucht Vergeltung und Norman besucht einen alten Freund.",
+  "1.10": "Peters Praktikum nimmt eine düstere Wendung, als ein unerwarteter Besucher auftaucht."
+ },
+ "titles": {
+  "1.1": "Eine unglaubliche Fantasie",
+  "1.2": "Das Parker-Glück",
+  "1.3": "Die geheime Identitätskrise",
+  "1.4": "Das große Los",
+  "1.5": "Das ungezügelte Einhorn",
+  "1.6": "Das Duell mit dem Teufel",
+  "1.7": "Der Aufstieg des Skorpions",
+  "1.8": "Das verworrene Netz",
+  "1.9": "Held oder Bedrohung",
+  "1.10": "Wenn dies mein Schicksal ist..."
+ }
+}

@@ -1,1 +1,34 @@
-{"overview":"Als kugelsicherer Beschützer von Harlem kämpft Luke Cage gegen korrupte Politiker, skrupellose Gangster und Dämonen aus seiner eigenen Vergangenheit.","tagline":"Held ist dein Wort, nicht meins.","episodes":{"1.1":"Der skrupellose Clubbesitzer Cottonmouth heizt die Stimmung in den Straßen von Harlem an. Für Luke wird es immer schwerer, ein ruhiges Leben zu führen.","1.2":"Einem alten Freund zuliebe will Luke einem Jungen helfen, der Ärger mit Cottonmouth hat. Dadurch gerät er tiefer in den Kampf um sein Viertel.","1.3":"Nach den chaotischen Ereignissen an einem beliebten Treffpunkt in Harlem greift Luke ein und trifft Cottonmouth dort, wo es ihm am meisten wehtut.","1.4":"Luke rettet ein Opfer von Cottonmouths Rache. Dabei erinnert er sich an sein früheres Leben und die Verschwörung, durch die er seine übermenschliche Kraft bekam.","1.5":"Cottonmouth schlägt zurück und rächt sich an den Menschen in Harlem. Die Ermittler Knight und Scarfe stehen vor einer unerwarteten Bedrohung.","1.6":"Nach dem blutigen Streit zwischen Cottonmouth und Scarfe merkt Luke: Wer das Viertel retten will, macht sich Verbündete zu Feinden und Feinde zu Verbündeten.","1.7":"Mariahs politische Karriere gerät unter Beschuss. Cottonmouth erfährt etwas, das Luke in die Flucht treiben könnte.","1.8":"Mariah hetzt die Stadt und die Polizei gegen Luke auf. Vielleicht können ihn nicht einmal Misty und Claire retten.","1.9":"Luke ist verwundet und auf der Flucht. Misty wird in einem Verhör auf Herz und Nieren geprüft. Mariahs Aufstieg nimmt eine dunkle Wendung.","1.10":"Luke kommt der Wahrheit über Reva und ihre Rolle in seinem Schicksal näher. Mariah hadert mit der Moral ihrer neuen Rolle. Misty sucht Luke.","1.11":"Mit einem kühnen Zug bringt ein Freund aus der Vergangenheit Luke in Bedrängnis, Misty in höchste Not und Harlem in Gefahr.","1.12":"Misty sucht tiefer nach der Wahrheit, während die Mächtigen des Viertels die Stadt durcheinanderbringen.","1.13":"Vor den Augen von ganz Harlem stellt sich Luke dem Kampf seines Lebens. Er will der Beschützer werden, den seine Stadt braucht."}}
+{
+ "overview": "Als kugelsicherer Beschützer von Harlem kämpft Luke Cage gegen korrupte Politiker, skrupellose Gangster und die Dämonen aus seiner eigenen Vergangenheit.",
+ "tagline": "Held ist dein Wort, nicht meins.",
+ "episodes": {
+  "1.1": "Inmitten steigender Spannungen in Harlem, die dem skrupellosen Club-Besitzer Cottonmouth zu verdanken sind, fällt es Luke zunehmend schwer, ein ruhiges Leben zu führen.",
+  "1.2": "Um jemandem einen Gefallen zu tun, hilft Luke einem Jugendlichen im Zwist mit Cottonmouth und wird so nur noch tiefer in den Kampf um sein Viertel hineingezogen.",
+  "1.3": "Nach einem chaotischen Vorfall an einem beliebten Treffpunkt in Harlem kommt Luke seiner Berufung nach und trifft Cottonmouth da, wo es am meisten wehtut.",
+  "1.4": "Die Rettung eines potenziellen Racheopfers von Cottonmouth erinnert Luke an sein früheres Leben und die Verschwörung, die zu seinen übermenschlichen Kräften führte.",
+  "1.5": "Cottonmouth zahlt es Luke heim, indem er sich an den Bewohnern von Harlem rächt. Die Kommissare Knight und Scarfe müssen indes eine unerwartete Bedrohung meistern.",
+  "1.6": "Nach dem blutigen Konflikt zwischen Cottonmouth und Scarfe wird Luke klar, dass seine Rettungsaktion einstige Freunde in Feinde und Feinde in Freunde verwandeln könnte.",
+  "1.7": "Mariahs politische Laufbahn gerät unter Beschuss und Cottonmouth erhält Informationen, die Luke möglicherweise zur Flucht zwingen könnten.",
+  "1.8": "Als Teil ihres Wahlkampfes versucht Mariah, die Stadt und die Polizei gegen Luke aufzuhetzen. Möglicherweise können ihn dieses Mal nicht einmal Misty oder Claire retten.",
+  "1.9": "Luke ist verwundet und auf der Flucht. Misty wird einer eingehenden Befragung unterzogen. Mariahs Machtaufstieg nimmt eine unschöne Wendung.",
+  "1.10": "Luke kommt Reva und ihrer Mitwirkung an seinem Dilemma auf die Spur. Mariah hat indes mit den moralischen Aspekten ihrer neuen Position zu kämpfen. Misty sucht nach Luke.",
+  "1.11": "Durch einen mutigen Schritt zwingt ein alter Freund Luke in die Defensive, wobei Misty in eine Notlage gerät und die Sicherheit Harlems auf dem Spiel steht.",
+  "1.12": "Während einflussreiche Einwohner in der Stadt für Verwirrung sorgen, ist Misty weiterhin auf Wahrheitssuche.",
+  "1.13": "In der Hoffnung, seiner Stadt den nötigen Schutz zu bieten, bestreitet Luke den Kampf seines Lebens, und ganz Harlem ist Zeuge."
+ },
+ "titles": {
+  "1.1": "Moment of Truth",
+  "1.2": "Code of the Streets",
+  "1.3": "Who’s Gonna Take the Weight?",
+  "1.4": "Step in the Arena",
+  "1.5": "Just to Get a Rep",
+  "1.6": "Suckas Need Bodyguards",
+  "1.7": "Manifest",
+  "1.8": "Blowin’ Up the Spot",
+  "1.9": "DWYCK",
+  "1.10": "Take it Personal",
+  "1.11": "Now You’re Mine",
+  "1.12": "Soliloquy of Chaos",
+  "1.13": "You Know My Steez"
+ }
+}

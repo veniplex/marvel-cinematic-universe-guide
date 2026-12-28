@@ -131,13 +131,6 @@
    "hero": "jean-grey"
   },
   {
-   "name": "Adrian Hough",
-   "role": "Nightcrawler",
-   "pic": "58REQAaSAbiAnCptqrhx6bDhTQc",
-   "who": "nightcrawler",
-   "hero": "nightcrawler"
-  },
-  {
    "name": "Cal Dodd",
    "role": "Wolverine",
    "pic": "lnBlxGfIGnXxKkULmQ2bJYYbFNf",
@@ -150,6 +143,23 @@
    "pic": "dQ3auD3785T0o5kJK67HmocMQR2",
    "who": "beast",
    "hero": "beast"
+  },
+  {
+   "name": "Isaac Robinson-Smith",
+   "role": "Bishop",
+   "pic": "ceNxqevAX7c9uAzl8IthjG3slqy"
+  },
+  {
+   "name": "Adrian Hough",
+   "role": "Nightcrawler",
+   "pic": "58REQAaSAbiAnCptqrhx6bDhTQc",
+   "who": "nightcrawler",
+   "hero": "nightcrawler"
+  },
+  {
+   "name": "Chris Potter",
+   "role": "Cable",
+   "pic": "buOqRGFZH26b3E9UnxFBphRg9ON"
   },
   {
    "name": "Alison Sealy-Smith",
@@ -173,6 +183,34 @@
    "hero": "magneto"
   },
   {
+   "name": "Naoko Mori",
+   "role": "Psylocke",
+   "pic": "hUrrFXt0ncgnfX1cjxvjCZa6DHj"
+  },
+  {
+   "name": "Gil Birmingham",
+   "role": "Forge",
+   "pic": "bWYOwtq0zUgpbEhTyiJHo2TmVju"
+  },
+  {
+   "name": "Carolina Ravassa",
+   "role": "Polaris",
+   "pic": "uMSIPlQT8OGdlDTbavjwqy3LV0B"
+  },
+  {
+   "name": "Holly Chou",
+   "role": "Jubilee",
+   "pic": "8sPU4zmJIwHk2qJ63wxOTnEcrS4"
+  },
+  {
+   "name": "Gui Agustini",
+   "role": "Sunspot"
+  },
+  {
+   "name": "Christopher Barger",
+   "role": "Archangel / Wing"
+  },
+  {
    "name": "AJ LoCascio",
    "role": "Gambit / Bobby LeBeau",
    "pic": "pHycR75zn1mnGzDTEbxwXj1728P",
@@ -184,26 +222,6 @@
    "pic": "gt2AbOrJkVsjxztrOfY0eFotypX",
    "who": "mystique",
    "hero": "mystique"
-  },
-  {
-   "name": "Isaac Robinson-Smith",
-   "role": "Bishop",
-   "pic": "ceNxqevAX7c9uAzl8IthjG3slqy"
-  },
-  {
-   "name": "Rachel Kimsey",
-   "role": "Ship / Computer Cube",
-   "pic": "epDyu5dJYkJDisKZpCERzW3EWmw"
-  },
-  {
-   "name": "Catherine Disher",
-   "role": "Val Cooper",
-   "pic": "4KQR1ke8UdW4y0HMUCARIAG4Dwk"
-  },
-  {
-   "name": "Chris Potter",
-   "role": "Cable",
-   "pic": "buOqRGFZH26b3E9UnxFBphRg9ON"
   }
  ],
  "tagline": "New episodes. New era.",

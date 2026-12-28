@@ -1,1 +1,26 @@
-{"overview":"Die berüchtigte Agatha Harkness ist ganz unten und hat keine Kräfte mehr. Ein verdächtiger Gothic-Teenager hilft ihr, sich aus einem verdrehten Zauber zu befreien, und bittet sie, ihn auf die sagenumwobene Straße der Hexen mitzunehmen. Wer deren magische Prüfungen überlebt, bekommt, was ihm fehlt. Agatha und der rätselhafte Teen stellen einen verzweifelten Zirkel zusammen und machen sich auf den Weg, immer tiefer hinab …","tagline":"Rache ist eine Hexe.","episodes":{"1.1":"In der Kleinstadt Westview führt ein Mordfall Detective Agnes auf einen Weg, der alles verändert.","1.2":"Alte Feinde sind Agatha und Teen dicht auf den Fersen. Die beiden stellen einen verzweifelten Zirkel zusammen, um die Straße der Hexen zu beschreiten.","1.3":"Auf der Straße der Hexen steht der Zirkel vor seiner ersten gefährlichen Prüfung.","1.4":"Auf der Straße der Hexen steht der Zirkel vor seiner zweiten Prüfung.","1.5":"Die Feinde kommen näher. Im Licht eines Blutmondes flieht der Zirkel zur nächsten grausigen Prüfung.","1.6":"Teen ist viel mehr, als er scheint, und seine Verbindungen zum Rest des Zirkels werden enthüllt.","1.7":"Wer noch übrig ist, muss in der nächsten Prüfung mit den Karten leben, die das Schicksal austeilt.","1.8":"Das Ende der Straße.","1.9":"Die Wahrheit über Agatha Harkness und die Straße der Hexen."}}
+{
+ "overview": "Die berüchtigte Agatha Harkness findet sich ohne Macht wieder, nachdem ein verdächtiger gothischer Teenager ihr hilft, sich von einem verzerrten Zauber zu befreien. Ihr Interesse wird geweckt, als er sie anfleht, ihn auf den legendären Hexenpfad mitzunehmen, einen magischen Parcours voller Prüfungen, der, wenn man ihn überlebt, einer Hexe das gibt, was ihr fehlt. Gemeinsam ziehen Agatha und dieser mysteriöse Teenager einen verzweifelten Hexenzirkel zusammen und machen sich auf den Weg, immer weiter hinunter, hinunter, hinunter den Pfad entlang...",
+ "tagline": "Rache ist eine Hexe.",
+ "episodes": {
+  "1.1": "In der Kleinstadt Westview führt ein Mordfall Detective Agnes auf einen Weg, der alles verändert.",
+  "1.2": "Agatha und der Teenie versammeln einen Zirkel der Verzweifelten, um den Hexenweg zu beschreiten.",
+  "1.3": "Der Zirkel unterzieht sich der ersten gefährlichen Prüfung des Hexenwegs.",
+  "1.4": "Der Zirkel muss sich einer weiteren Prüfung des Hexenwegs unterziehen.",
+  "1.5": "Der Zirkel flieht vor seinen Verfolgern im Licht des Blutmonds zur nächsten grausigen Prüfung.",
+  "1.6": "Die geheimen Verbindungen des Teenies zum Rest des Zirkels werden enthüllt.",
+  "1.7": "Die Reste des Zirkels ringen mit ihrem Schicksal in der nächsten Prüfung.",
+  "1.8": "Das Ende des Weges.",
+  "1.9": "Die Wahrheit über Agatha Harkness und den Hexenweg."
+ },
+ "titles": {
+  "1.1": "Sucht ihr nach dem Weg",
+  "1.2": "Gib dein Rätsel preis O schicksalshafter Kreis",
+  "1.3": "Und wer sich naht den prüft der Pfad",
+  "1.4": "Kannst du mich hören Mein Lied soll schwören",
+  "1.5": "Dunkle Nacht weck die Macht",
+  "1.6": "Mein Freund, steh mir bereit",
+  "1.7": "Den Tod an meiner Hand",
+  "1.8": "Folge mir, mein Freund bis uns der Ruhm vereint",
+  "1.9": "Jungfrau, Mutter, Weib"
+ }
+}

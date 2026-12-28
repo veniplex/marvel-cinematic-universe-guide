@@ -1,1 +1,24 @@
-{"overview":"Der angehende Hollywood-Schauspieler Simon Williams bekommt seine Karriere nicht in Gang. Zufällig trifft er Trevor Slattery, dessen größte Rollen wohl lange vorbei sind. Von ihm erfährt er, dass der legendäre Regisseur Von Kovak den Superheldenfilm „Wonder Man“ neu verfilmt. Die beiden stehen an entgegengesetzten Enden ihrer Karriere und kämpfen hartnäckig um Rollen, die ihr Leben verändern könnten. Dabei blicken wir hinter die Kulissen der Filmbranche.","tagline":"Diese Rolle ist ihm auf den Leib geschrieben, doch im Rampenlicht bleibt nichts verborgen.","episodes":{"1.1":"Jemand verfilmt wirklich „Wonder Man“ neu?","1.2":"So schwer war ein Bewerbungsvideo noch nie.","1.3":"Geburtstagspartys sind ganz schön stressig.","1.4":"Ding dong.","1.5":"Probier einen Pfirsichring. Dann verstehst du es.","1.6":"Es ist eng, Jake.","1.7":"Die New York Times findet uns faszinierend.","1.8":"Lasst eure Kinder bloß keine Cowboys werden."}}
+{
+ "overview": "Der aufstrebende Hollywood-Schauspieler Simon Williams kämpft darum, seine Karriere in Gang zu bringen. Bei einer zufälligen Begegnung mit Trevor Slattery, einem Schauspieler, dessen größte Rollen wohl schon hinter ihm liegen, erfährt Simon, dass der legendäre Regisseur Von Kovak eine Neuverfilmung des Superheldenfilms „Wonder Man“ plant. Die beiden Schauspieler, die sich an entgegengesetzten Enden ihrer Karriere befinden, streben verbissen nach Rollen in diesem Film, die ihr Leben verändern könnten, während das Publikum einen Blick hinter die Kulissen der Unterhaltungsindustrie werfen kann.",
+ "tagline": "Diese Rolle ist ihm auf den Leib geschrieben, doch im Rampenlicht bleibt nichts verborgen.",
+ "episodes": {
+  "1.1": "Jemand macht ‘n Remake von „Wonder Man“?",
+  "1.2": "Noch nie war es so schwer, ein Self-Tape aufzunehmen.",
+  "1.3": "Geburtstagsfeiern sind ziemlich stressig.",
+  "1.4": "Ding dong.",
+  "1.5": "Versuch‘ ‘nen Pfirsich-Ring, dann wirst du’s verstehen.",
+  "1.6": "Ja, Jake! Das ist cool!",
+  "1.7": "Die New York Times findet uns faszinierend.",
+  "1.8": "Lass deine Babys nicht zu Cowboys werden."
+ },
+ "titles": {
+  "1.1": "Matinee",
+  "1.2": "Self-Tape",
+  "1.3": "Pacoima",
+  "1.4": "Doorman",
+  "1.5": "Found Footage",
+  "1.6": "Callback",
+  "1.7": "Kathy Friedman",
+  "1.8": "Yucca Valley"
+ }
+}

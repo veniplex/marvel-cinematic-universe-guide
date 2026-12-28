@@ -1,1 +1,24 @@
-{"overview":"Bürgermeister Wilson Fisk hält New York in eisernem Griff und jagt den Staatsfeind Nummer eins: Daredevil, den Rächer aus Hell’s Kitchen. Doch hinter der Maske mit den Hörnern schlägt Matt Murdock aus dem Schatten zurück. Er will das korrupte Imperium des Kingpin zu Fall bringen und seine Heimat retten. Widerstand. Aufstand. Wiederaufbau.","tagline":"Die Hölle bricht los.","episodes":{"2.1":"Daredevil versteckt sich, hält aber nicht still. Ein zwielichtiger Strippenzieher aus Washington, D.C. taucht auf.","2.2":"Fisk versucht mit einer neuen Taktik, Daredevil aus dem Versteck zu locken.","2.3":"Matt Murdock und Karen Page finden neue Verbündete.","2.4":"Bullseye hat eine neue Morgenroutine. Fisk steigt in den Ring.","2.5":"Die Anti-Vigilante Task Force sucht noch härter nach Daredevil und Bullseye.","2.6":"Fisks Geschäfte erleiden einen Schlag, von dem sie sich nicht erholen. Der Widerstand geht auf die Straße.","2.7":"Ein Prozess, der Matt Murdock am Herzen liegt, hält die ganze Stadt in Atem.","2.8":"Für die Stadt und ihre Helden beginnt eine Zeit, wie es sie noch nie gab."}}
+{
+ "overview": "Bürgermeister Wilson Fisk hält New York City im Würgegriff, während er den Staatsfeind Nummer eins jagt – den als Daredevil bekannten Selbstjustizler aus Hell’s Kitchen. Doch hinter der Maske mit den Hörnern wird Matt Murdock versuchen, aus dem Schatten heraus zurückzuschlagen, um das korrupte Imperium des Kingpin zu zerstören und seine Heimat zu retten. Widerstand leisten. Rebellieren. Wiederaufbauen.",
+ "tagline": "Die Hölle bricht los.",
+ "episodes": {
+  "2.1": "Daredevil mag untergetaucht sein, untätig ist er aber nicht. Ein unbekannter und geheimnisvoller Akteur aus Washington, D.C. tritt in Erscheinung.",
+  "2.2": "Fiisk versucht mit einer neuen Tatik, Daredevil aus seinem Versteck zu locken.",
+  "2.3": "Matt Murdock und Karen Page finden neue Verbündete.",
+  "2.4": "Bullseye versucht sich an einer neuen Morgenroutine. Fisk steigt in den Ring.",
+  "2.5": "Die Anti-Maskierten-Taskforce verstärkt die Suche nach Daredevil und Bullseye.",
+  "2.6": "Fisks Operation erleidet einen herben Rückschlag. Der Widerstand erreicht die Straßen New Yorks.",
+  "2.7": "Ein Prozess, der Matt Murdock sehr am Herzen liegt, zieht die Aufmerksamkeit der Stadt auf sich.",
+  "2.8": "Die Stadt und ihre Helden treten gemeinsam in eine neue Ära ein."
+ },
+ "titles": {
+  "2.1": "Die Northern Star",
+  "2.2": "Griff nach den Sternen",
+  "2.3": "Die Waage & das Schwert",
+  "2.4": "Ring frei",
+  "2.5": "Der große Entwurf",
+  "2.6": "Requiem",
+  "2.7": "Hasserfüllte Dunkelheit",
+  "2.8": "Das Kreuz des Südens"
+ }
+}

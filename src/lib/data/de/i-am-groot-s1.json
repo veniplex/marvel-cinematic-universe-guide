@@ -1,1 +1,18 @@
-{"overview":"„I Am Groot“ ist eine Sammlung aus fünf eigenen Kurzfilmen der Marvel Studios mit Baby Groot, dem Lieblingsbäumchen aller Fans, und einigen neuen, ungewöhnlichen Figuren.","tagline":"Ein Held weniger Worte kehrt zurück.","episodes":{"1.1":"Baby Groot macht seine ersten Schritte außerhalb des Topfs und lernt, dass man erst gehen muss, bevor man rennen kann.","1.2":"Groot entdeckt eine winzige Zivilisation, die das scheinbar riesige Baumkind für den lang erwarteten Helden hält.","1.3":"Groot geht einem unheimlichen Geräusch nach, das auf der Quadrant spukt. Das endet in einem wilden Tanzduell.","1.4":"Jeder braucht mal Zeit für sich, um sich zu entspannen und zu waschen. Bei einem kleinen Flora Colossus läuft das aber etwas anders.","1.5":"Groot will ein Familienbild von sich und den Guardians malen und merkt, wie viel Unordnung Kunst machen kann."}}
+{
+ "overview": "Die Galaxie kann nicht vor diesem schelmischen Kleinkind geschützt werden! Baby Groot steht im Mittelpunkt seiner eigenen Kurzfilmsammlung, in der er die Hauptrolle spielt und seine glorreichen Tage als Heranwachsender in der Welt der Sterne erlebt – und dabei in Schwierigkeiten gerät. „Ich bin Groot“, fünf Original Kurzfilme mit neuen und höchst ungewöhnlichen Charakteren, in denen jedermanns kleiner Lieblingsbaum Baby Groot die Hauptrolle spielt. Im Original wird Groot, wie auch im „Guardians of the Galaxy“-Franchise, von Vin Diesel gesprochen.",
+ "tagline": "Ein Held weniger Worte kehrt zurück.",
+ "episodes": {
+  "1.1": "Nach den Ereignissen in \"Guardians of the Galaxy Vol. 1\" ist Baby Groot endlich bereit, seine ersten Schritte aus dem Blumentopf zu wagen. Er lernt, dabei, dass man zuerst laufen muss, bevor man rennen kann.",
+  "1.2": "Groot entdeckt eine Miniaturzivilisation, die glaubt, dass der scheinbar riesige Baumjüngling der Held sei, auf den sie gewartet haben.",
+  "1.3": "Groot untersucht ein gespenstisches Geräusch, das ihn im Quadranten heimsucht und zu einem Dance-Battle führt.",
+  "1.4": "Jeder braucht mal ein Bad, um sich zu entspannen und zu waschen, aber bei einem Flora Colossus-Kleinkind läuft das ganz anders. Seine Versuche Badespielzeug, Badekerzen und Badebomben zu benutzen, führen schließlich zu einem blättrigen Chaos von epischem Ausmaß. Nachdem seine Blätter immer buschiger wurden, beschließt Groot, seinen Haarschnitt selbst in die Hand zu nehmen und neue Frisuren auszutesten.",
+  "1.5": "Groot malt ein Familienportrait von sich und den Guardians und bemerkt, wie chaotisch der künstlerische Prozess sein kann."
+ },
+ "titles": {
+  "1.1": "Groots erste Schritte",
+  "1.2": "Der kleine Kerl",
+  "1.3": "Groot ermittelt",
+  "1.4": "Groot nimmt ein Bad",
+  "1.5": "Das Meisterwerk"
+ }
+}

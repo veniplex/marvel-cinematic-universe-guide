@@ -1,1 +1,16 @@
-{"overview":"Mutige Kriegerinnen und Krieger aus Wakanda reisen quer durch die Geschichte und um die ganze Welt. In gefährlichen Missionen holen sie Artefakte aus Vibranium von den Feinden Wakandas zurück. Sie sind die Hatut Zeraze, und das ist ihre Geschichte.","tagline":"Jede Mission prägt ein Vermächtnis.","episodes":{"1.1":"Eine frühere Kriegerin der Dora Milaje soll einen abtrünnigen Wakandaner ausschalten, der nur der Löwe genannt wird.","1.2":"Mitten im Trojanischen Krieg versucht ein Soldat, die Verteidigung der Stadt zu durchbrechen und ein Artefakt zu bergen.","1.3":"Ein mächtiger blinder Passagier dringt in die Goldene Stadt ein und bedroht ihre Geheimnisse.","1.4":"Zwei Wakandaner müssen sich entscheiden: Erfüllen sie ihre Mission, oder widersetzen sie sich ihrer Heimat und retten ihre Welt?"}}
+{
+ "overview": "Wakandische Krieger sind auf gefährlichen historischen Missionen um Vibranium Artefakte zu retten.",
+ "tagline": "Jede Mission prägt ein Vermächtnis.",
+ "episodes": {
+  "1.1": "Ein Ex-Mitglied der Dora Milaje soll den abtrünnigen Wakandaner namens \"Der Löwe\" auffinden.",
+  "1.2": "Im Trojanischen Krieg versucht ein Soldat ein Artefakt zu bergen.",
+  "1.3": "Ein mächtiger blinder Passagier infiltriert die Goldene Stadt und bedroht deren Geheimnisse.",
+  "1.4": "Zwei Wakandaner müssen sich entscheiden, ob sie ihre Mission erfüllen oder ihre Welt retten wollen."
+ },
+ "titles": {
+  "1.1": "In die Höhle des Löwen",
+  "1.2": "Legenden und Lügen",
+  "1.3": "Verloren und Gefunden",
+  "1.4": "Der letzte Panther"
+ }
+}

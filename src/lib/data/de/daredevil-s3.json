@@ -1,1 +1,34 @@
-{"overview":"Nach Monaten taucht Matt Murdock als gebrochener Mann wieder auf. Seine Zukunft als Daredevil und als Anwalt ist ungewiss. Doch als sein Erzfeind Wilson Fisk aus dem Gefängnis kommt, muss Matt sich entscheiden: Versteckt er sich vor der Welt, oder nimmt er sein Schicksal als Held an?","tagline":"Fürchte die Dunkelheit nicht. Werde zu ihr.","episodes":{"3.1":"Körperlich und seelisch gebrochen fragt sich Matt, wozu er da ist und wohin er in Hell’s Kitchen gehört. Fisk setzt aus dem Gefängnis einen Plan in Gang.","3.2":"Matt trauert um das Leben, das er aufgegeben hat, und verliert den Glauben. Fisk schließt mit dem FBI einen Deal, der ihn zur Zielscheibe macht.","3.3":"Unter lautem Protest zieht Fisk in eine schicke neue Bleibe. Matt ringt damit, wie weit er gehen will, um das wiedergutzumachen. Wie gut Dex zielt, wird deutlich.","3.4":"Matt schleicht sich in ein Gefängnis, um etwas über die Albaner zu erfahren. Fisk nimmt Dex ins Visier, und Foggy hat genug und geht in die Offensive.","3.5":"Um den Protest gegen seine Freilassung zu dämpfen, liefert Fisk dem FBI einen Sündenbock. Dex trifft eine Frau aus seiner Vergangenheit und liegt daneben.","3.6":"Dex steht am Abgrund und verliert den Halt, bis Fisk ihm einen Rettungsring zuwirft. Matt bittet Karen um Hilfe. Sie sagt zu, unter einer Bedingung.","3.7":"Nach dem Angriff auf den Bulletin fällt die Presse über Daredevil her. Agent Nadeem vermutet, dass das FBI für Fisks Hilfe zu viel bezahlt hat.","3.8":"Der verzweifelte Dex sucht Hilfe, Matt schließt ein unsicheres Bündnis mit Agent Nadeem, und Karen will Fisk mit einem gefährlichen Plan provozieren.","3.9":"Matts ohnehin wackelige Welt gerät ins Kippen, als er eine schockierende Wahrheit erfährt. Karen läuft um ihr Leben. Nadeem entdeckt, wie weit Fisks Einfluss reicht.","3.10":"Von Fisk gejagt und von alten Fehlern verfolgt sucht Karen Zuflucht in der Kirche. Matt bekommt endlich seine Gelegenheit, und Dex will töten.","3.11":"Dex hetzt seine Beute, Nadeem bekommt Gewissensbisse, und Fisk will ein Geschenk von Vanessa zurück, das während seiner Haft beschlagnahmt wurde.","3.12":"Fisks lang ersehntes Wiedersehen läuft nicht wie geplant. Nelson & Murdock übernehmen einen Mandanten, der Entscheidendes über den Kingpin weiß.","3.13":"Im Staffelfinale ist Matt bereit, die Grenze zu überschreiten. Dex wird gefährlicher denn je, und Fisk macht seinen letzten Zug."}}
+{
+ "overview": "Wilson Fisk gewinnt wieder an Macht. Nun muss sich Matt Murdock trotz seines zerütteten Lebens wieder aufraffen und Hell’s Kitchen mit allen Mitteln beschützen.",
+ "tagline": "Fürchte die Dunkelheit nicht. Werde zu ihr.",
+ "episodes": {
+  "3.1": "Körperlich und seelisch am Ende fragt sich Matt, wo in Hell’s Kitchen sein Platz ist. Fisk setzt unterdessen vom Gefängnis aus einen Plan in Gang.",
+  "3.2": "Matt steckt in einer Glaubenskrise und trauert dem Leben nach, das er hinter sich ließ. Fisk macht mit dem FBI einen Deal, durch den er allerdings selbst zum Ziel wird.",
+  "3.3": "Fisk wird unter dem Aufschrei der Öffentlichkeit in eine protzige Unterkunft verlegt. Matt ist sich unsicher, wie weit er gehen soll. Dex’ Ziel wird deutlich.",
+  "3.4": "Während Matt in ein Gefängnis eindringt, um mehr über die Albaner herauszufinden, nimmt Fisk Dex ins Visier. Foggy hat es derweil satt und geht in die Offensive.",
+  "3.5": "Um die heftigen Reaktionen auf seine Freilassung zu bändigen, dient Fisk dem FBI als Sündenbock. Als Dex eine Frau aus seiner Vergangenheit trifft, verfehlt er sein Ziel.",
+  "3.6": "Dex ist am Ende und völlig aus der Bahn, bis Fisk ihm einen Ausweg anbietet. Matt bittet Karen um Hilfe, die sie ihm zugesteht – unter einer Bedingung.",
+  "3.7": "Nach dem Angriff auf den Bulletin stellt die Presse Daredevil an den Pranger. Agent Nadeem befürchtet, dass das FBI Fisks Kooperation zu teuer erkauft hat.",
+  "3.8": "Ein verzweifelter Dex sucht Hilfe und Matt geht mit mulmigem Gefühl ein Bündnis mit Agent Nadeem ein. Karen will mit einem gefährlichen Plan Fisk provozieren.",
+  "3.9": "Matts bereits brüchige Welt stürzt völlig ein, als er eine schockierende Wahrheit erfährt. Karen läuft um ihr Leben. Nadeem erkennt, wie weit Fisks Einfluss reicht.",
+  "3.10": "Auf der Flucht vor Fisk und Fehlern aus ihrer Vergangenheit sucht Karen bei der Kirche Zuflucht. Matt erhält endlich seine Chance und Dex holt zum tödlichen Schlag aus.",
+  "3.11": "Dex will den längeren Atem haben. Nadeems Gewissen meldet sich. Fisk versucht, an ein Geschenk von Vanessa zu kommen, das bei seiner Inhaftierung beschlagnahmt wurde.",
+  "3.12": "Fisks lang ersehntes Wiedersehen verläuft anders als geplant. Nelson & Murdock übernehmen einen neuen Mandanten, der wichtige Informationen zum Kingpin hat.",
+  "3.13": "Während Dex immer gefährlicher wird und Fisk zum Endspiel ansetzt, muss sich Matt im Staffelfinale darauf einstellen, gewisse Grenzen zu überschreiten."
+ },
+ "titles": {
+  "3.1": "Wiederauferstehung",
+  "3.2": "Bitte",
+  "3.3": "Der Fluch der guten Tat",
+  "3.4": "Überraschungen",
+  "3.5": "Das perfekte Spiel",
+  "3.6": "Ein kalkulierbares Übel",
+  "3.7": "Nachwirkungen",
+  "3.8": "Oben/unten",
+  "3.9": "Offenbarungen",
+  "3.10": "Karen",
+  "3.11": "Wiedersehen",
+  "3.12": "Ein letzter Versuch",
+  "3.13": "Eine neue Serviette"
+ }
+}

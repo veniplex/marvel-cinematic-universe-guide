@@ -1,1 +1,20 @@
-{"overview":"Nach den Ereignissen von Black Panther: Wakanda Forever trifft Technik auf Magie. Die junge, geniale Erfinderin Riri Williams will in der Welt etwas hinterlassen und kehrt in ihre Heimatstadt Chicago zurück. Ihre eigene Art, Rüstungen zu bauen, ist brillant. Doch auf dem Weg zu ihren Zielen lässt sie sich mit dem rätselhaften, aber charmanten Parker Robbins alias The Hood ein.","tagline":"Jeder Traum hat seinen Preis.","episodes":{"1.1":"Riri Williams will unbedingt ihre neueste Rüstung fertigstellen und tut sich mit Parker Robbins zusammen.","1.2":"Vor ihrem ersten Raubzug mit Parker und seiner Crew weckt Riris neue KI schmerzhafte Erinnerungen.","1.3":"Riri fühlt sich in Parkers Crew nicht wohl. Höchstens noch zwei Raubzüge, verspricht sie, dann ist sie raus.","1.4":"Parker verdächtigt Riri, etwas angestellt zu haben. Sie weiß, dass sie herausfinden muss, woher seine Kräfte kommen.","1.5":"Riri will eine Rüstung bauen, wie sie noch nie eine versucht hat. Aber zu welchem Preis?","1.6":"Riri baut ihre bisher stärkste Rüstung, weiß aber nicht, ob sie gegen Parker und The Hood reicht."}}
+{
+ "overview": "Die geniale Erfinderin Riri Williams entwickelt die modernste Rüstung seit Iron Man und wird zu Ironheart.",
+ "tagline": "Jeder Traum hat seinen Preis.",
+ "episodes": {
+  "1.1": "Fest entschlossen ihren Anzug fertigzustellen, schließt sich Riri Williams Parker Robbins an.",
+  "1.2": "Riris neue KI ruft vor dem ersten Job mit Parker und seiner Crew schmerzhafte Erinnerungen hervor.",
+  "1.3": "Riri fühlt sich als Teil von Parkers Crew unwohl. Noch ein bis zwei Überfälle, dann steigt sie aus.",
+  "1.4": "Als Parker Riri Sabotage vorwirft, muss sie herausfinden, woher Parkers Kräfte stammen.",
+  "1.5": "Riri beginnt einen Anzug zu bauen, der alle bisherigen übersteigt, aber zu welchem Preis?",
+  "1.6": "Riri kreiert ihren mächtigsten Anzug und bezweifelt, dass dieser Parker und The Hood bezwingen kann."
+ },
+ "titles": {
+  "1.1": "Nächster Halt: Chicago",
+  "1.2": "Natalie, bist du's?",
+  "1.3": "Süße, wir sind in Gefahr",
+  "1.4": "Schlechte Magie",
+  "1.5": "Karma ist'n Glitch",
+  "1.6": "Die Vergangenheit ist vergangen"
+ }
+}

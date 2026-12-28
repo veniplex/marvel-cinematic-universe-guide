@@ -1,1 +1,18 @@
-{"overview":"In der zweiten Staffel von „I Am Groot“ stellt der freche Zweig wieder Unfug an. Diesmal erkundet Baby Groot an Bord der Schiffe der Guardians das Universum und noch mehr. Dabei begegnet er von Angesicht zu Angesicht, oder von Nase zu Nase, neuen und farbenfrohen Wesen und Welten.","tagline":"Ein Held weniger Worte kehrt zurück.","episodes":{"2.1":"Auf dem fremden Planeten Terma stolpert Groot über ein seltsames Ei in einem Nest. Als das kleine Wesen schlüpft, schließt er es sofort ins Herz und adoptiert es.","2.2":"Groot entdeckt eine bionische Nase, mit der er plötzlich riechen kann. Schnell lernt er, sie nicht überall hineinzustecken.","2.3":"Auf dem Eisplaneten Falligar baut Groot aus Schrott einen Schneemann und erschafft aus Versehen einen unaufhaltsamen Schneeroboter, der ein Chaos anrichtet.","2.4":"Ein intergalaktischer Eiswagen kommt näher. Groot will unbedingt ein Eis und durchwühlt hektisch das ganze Schiff nach Münzen.","2.5":"In diesem vom Watcher erzählten Abenteuer steht Groot mitten in einem uralten Tempel der Drez-Lar und muss eine sagenhafte Prophezeiung erfüllen, um das Universum zu retten."}}
+{
+ "overview": "Der unruhestiftende Zweig kehrt in der zweiten Staffel von „Ich bin Groot“ zurück, um noch mehr Unsinn anzustellen. Diesmal erkundet Baby Groot an Bord des Raumschiffs der Guardians das Universum und lernt von Angesicht zu Angesicht – oder auch mal von Nase zu Nase – neue, bunte Kreaturen und Umgebungen kennen.",
+ "tagline": "Ein Held weniger Worte kehrt zurück.",
+ "episodes": {
+  "2.1": "Groot stößt auf ein seltsames Ei in einem Nest, während er den Alienplaneten Terma erkundet. Er schließt das kleine Wesen, das aus dem Ei schlüpft, sofort ins Herz und nimmt es als Familienmitglied auf.",
+  "2.2": "Als Groot ein bionisches Gerät in Nasenform entdeckt, das ihm die Fähigkeit zum Riechen verleiht, lernt er schnell, dass er seine neue Nase nicht in fremde Angelegenheiten stecken sollte.",
+  "2.3": "Nachdem er auf dem Eisplaneten Falligar gelandet ist, baut Groot einen Schneemann aus Schrott und erschafft so versehentlich einen unaufhaltsamen Schneemann-Roboter, der für großes Chaos sorgt.",
+  "2.4": "Als sich ein intergalaktischer Eiswagen nähert, sucht Groot, der wahnsinnig Lust auf Süßes hat, das Schiff verzweifelt nach Münzen ab.",
+  "2.5": "Auf Drez-Lar findet sich Groot im Innersten eines antiken Tempels wieder — zusammen mit einer mythischen Prophezeiung, die er erfüllen muss, um das Universum zu retten."
+ },
+ "titles": {
+  "2.1": "Bist du mein Groot?",
+  "2.2": "Groot schnüffelt herum",
+  "2.3": "Groots Schneetag",
+  "2.4": "Groots Süßigkeit",
+  "2.5": "Groot und die große Prophezeiung"
+ }
+}

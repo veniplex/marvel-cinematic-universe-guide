@@ -1,1 +1,34 @@
-{"overview":"Ein ehemaliger Marine will die Verbrecher bestrafen, die seine Familie ermordet haben, und gerät dabei in eine Verschwörung des Militärs.","tagline":"Die Wahrheit muss man sich nehmen.","episodes":{"1.1":"Der frühere Marine Frank Castle nimmt das Gesetz selbst in die Hand und kämpft damit, seine traumatische Vergangenheit zu verarbeiten.","1.2":"Ein rätselhafter Anruf zwingt Frank zum Handeln. Madani sucht nach Verdächtigen, und Curtis überbringt eine Nachricht.","1.3":"Frank verhört Micro ohne jede Zurückhaltung. Grausame Erinnerungen an streng geheime Missionen erhellen Franks Vergangenheit.","1.4":"Madani und Sam planen eine heikle Operation, Curtis sucht Zugang zu Lewis, und Frank ermutigt Micro, sich die Hände schmutzig zu machen.","1.5":"Frank und Micro suchen Antworten bei einem widerwilligen Zeugen. Madani und Sam erfahren, dass eine Untersuchung droht. Rawlins sieht einen Geist.","1.6":"Frank geht es schlecht, und Micro bittet Curtis um Hilfe. Madani und Russo vermischen weiter Beruf und Vergnügen. Lewis kämpft für seine Rechte.","1.7":"Lewis ringt mit den Folgen seiner Taten. Frank und Micro verfolgen jemanden aus der Vergangenheit. Madani und Sam suchen nach Wanzen.","1.8":"Russo erzählt Madani von seiner Vergangenheit, Sarah spricht mit Frank über die Sorgen um ihren Sohn, und ein Täuschungsmanöver nimmt eine Wendung.","1.9":"Nach einer tödlichen Explosion gerät Karen ins Visier eines Bombenlegers, und Frank ist darüber gar nicht glücklich. Curtis macht eine grausige Entdeckung.","1.10":"Der Anschlag auf einen bekannten Politiker wird aus verschiedenen Blickwinkeln immer wieder neu gezeigt. Madani muss sich einer schmerzhaften Wahrheit stellen.","1.11":"Die Gefahr steht vor Sarahs Tür. Frank treibt seinen Rachefeldzug weiter, mit Hilfe von unerwarteter Seite.","1.12":"Frank legt ein belastendes Geständnis ab. Nach einer Schießerei weiß Sarah nicht mehr, was sie glauben soll. Rawlins will es endgültig zu Ende bringen.","1.13":"Die Behörden kommen näher. Frank ist erschöpft, aber ungebrochen und will den Krieg beenden, der sein Leben aufgezehrt hat."}}
+{
+ "overview": "Ein ehemaliger Marine befindet sich auf einem Rachefeldzug gegen die Mörder seiner Familie und wird in eine militärische Verschwörung hineingezogen.",
+ "tagline": "Die Wahrheit muss man sich nehmen.",
+ "episodes": {
+  "1.1": "Der Ex-Marine Frank Castle nimmt das Gesetz in seine eigenen Hände, wobei er auch mit seiner traumatischen Vergangenheit ins Reine kommen muss.",
+  "1.2": "Ein geheimnisvoller Anruf zwingt Frank zum Handeln. Derweil begibt sich Madani auf die Suche nach Verdächtigen und Curtis überbringt eine Botschaft.",
+  "1.3": "Bei der Befragung von Micro lässt Frank jegliches Feingefühl außen vor. Erinnerungsbruchstücke an brutale Geheimmissionen bringen Licht in Franks dunkle Vergangenheit.",
+  "1.4": "Madani und Sam planen einen heiklen Einsatz. Curtis versucht, mit Lewis eine Verbindung aufzubauen. Frank ermutigt Micro, sich die Hände schmutzig zu machen.",
+  "1.5": "Frank und Micro suchen Antworten bei einem widerwilligen Zeugen. Madani und Sam erfahren von einer drohenden Untersuchung. Rawlins sieht einen Geist.",
+  "1.6": "Micro bittet Curtis um Hilfe, weil Frank in schlechter Verfassung ist. Madani und Russo vermischen Geschäftliches mit Privatem. Lewis kämpft für seine Rechte.",
+  "1.7": "Lewis kämpft mit den Konsequenzen seiner Handlungen. Frank und Micro verfolgen ein weiteres Gesicht aus der Vergangenheit. Madani und Sam gehen auf Wanzenjagd.",
+  "1.8": "Während Russo Madani von seiner Vergangenheit erzählt, teilt Sara ihre Sorgen über ihren Sohn mit Frank. Derweil nimmt ein Täuschungsmanöver eine Wendung.",
+  "1.9": "Nach einer tödlichen Explosion gerät Karen ins Fadenkreuz eines Bombenlegers – was Frank überhaupt nicht gefällt. Inzwischen macht Curtis eine grauenvolle Entdeckung.",
+  "1.10": "Der Angriff auf einen hochrangigen Politiker wird aus verschiedenen Perspektiven (wiederholt) untersucht. Madani muss sich einer schmerzhaften Wahrheit stellen.",
+  "1.11": "Als die Gefahr vor Sarahs Tür steht, geht Frank mit seiner Rachemission noch einen Schritt weiter, wobei er unerwartete Hilfe erhält.",
+  "1.12": "Frank macht ein vernichtendes Geständnis. Nach einer Schießerei weiß Sarah nicht mehr, was sie glauben soll. Rawlins bereitet sich ein für alle Mal auf den Todesstoß vor.",
+  "1.13": "Mit den Behörden auf den Fersen schwört ein erschöpfter, aber ungebrochener Frank, dem Krieg ein Ende zu setzen, der sein Leben zerstört hat."
+ },
+ "titles": {
+  "1.1": "3 Uhr morgens",
+  "1.2": "Zwei tote Männer",
+  "1.3": "Kandahar",
+  "1.4": "Nachschub",
+  "1.5": "Gunner",
+  "1.6": "Die Judas-Ziege",
+  "1.7": "Im Fadenkreuz",
+  "1.8": "Kalter Stahl",
+  "1.9": "Front Toward Enemy",
+  "1.10": "Die Tugend der Bösartigen",
+  "1.11": "Gefahr",
+  "1.12": "Nach Hause",
+  "1.13": "Memento Mori"
+ }
+}

@@ -1,1 +1,26 @@
-{"overview":"Seit einem Jahr kämpft Matt Murdock nicht mehr als Daredevil gegen das Verbrechen. Wilson Fisk wurde mit einem Wahlkampf gegen Selbstjustiz zum Bürgermeister von New York gewählt. Der Kingpin könnte Daredevil zur Rückkehr zwingen.","tagline":"Die Hölle bricht los.","episodes":{"1.1":"Matt Murdock legt die Maske ab. Wilson Fisk will höher hinaus.","1.2":"Matt Murdock bekommt einen neuen Mandanten, der mehr ist, als er zugibt. Fisk lernt, wie wichtig der äußere Eindruck ist.","1.3":"Der Prozess gegen Hector Ayala beginnt. Fisks alte Geschäftspartner wollen seinen leeren Platz einnehmen.","1.4":"Die dunklen Seiten von Matt Murdock und Wilson Fisk wollen heraus.","1.5":"Ein Tag im Leben von Matt Murdock wird turbulent, und er muss sich mit einem alten Bekannten zusammentun.","1.6":"Ein Serienmörder versetzt New York in Angst, und die Stadt braucht einen Retter.","1.7":"Daredevil ist zurück und will schneller sein als Fisk, um Muse vom nächsten Mord abzuhalten.","1.8":"Bei seinem ersten Schwarz-Weiß-Ball festigt Bürgermeister Fisk seinen Griff um New York.","1.9":"Aus Bürgermeister Fisk wird Bürgermeister Kingpin. Chaos erfasst die Stadt, und Daredevil ist nicht mehr zu halten."}}
+{
+ "overview": "In \"Daredevil: Born Again\" Staffel 1 kehrt Daredevil, alias Matt Murdock, nach seiner Vergangenheit zurück, als der ehemalige Mafiaboss Wilson Fisk wieder in New York auftaucht und politische Macht anstrebt. Murdock, der nun als Anwalt arbeitet, gerät in einen Konflikt mit Fisk, als beide von ihren jeweiligen dunklen Seiten eingeholt werden.",
+ "tagline": "Die Hölle bricht los.",
+ "episodes": {
+  "1.1": "Matt Murdock gibt seine Maske auf. Wilson Fisk hat große Pläne.",
+  "1.2": "Matt bekommt einen neuen Mandanten, der etwas verbirgt. Fisk lernt die Macht der Außenwirkung.",
+  "1.3": "Der Prozess gegen Hector Ayala beginnt. Fisks alte Partner ringen um seine einstige Position.",
+  "1.4": "Matt Murdocks und Wilson Fisks dunklere Seiten drohen, sich an die Oberfläche zu kämpfen.",
+  "1.5": "Ein normaler Tag für Matt Murdock läuft jäh aus dem Ruder.",
+  "1.6": "Als ein Serienmörder New York unsicher macht, steht fest: die Stadt braucht einen Retter.",
+  "1.7": "Daredevil ist zurück und ist im Wettlauf mit Fisk, Muse vor seiner nächsten Tat zu erwischen.",
+  "1.8": "Bei seinem Antrittsball festigt Bürgermeister Fisk seinen Einfluss auf die Stadt.",
+  "1.9": "Bürgermeister Fisk wird Bürgermeister Kingpin. Und Daredevil hält nichts mehr zurück."
+ },
+ "titles": {
+  "1.1": "Eine halbe Stunde im Himmel",
+  "1.2": "Außenwirkung",
+  "1.3": "Seine schützende Hand",
+  "1.4": "Sic Semper Systema",
+  "1.5": "Zinsen",
+  "1.6": "Mit Gewalt",
+  "1.7": "Kunst um der Kunst Willen",
+  "1.8": "Insel des Glücks",
+  "1.9": "Ab in die Hölle"
+ }
+}
