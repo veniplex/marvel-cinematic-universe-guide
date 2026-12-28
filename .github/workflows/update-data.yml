@@ -43,3 +43,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add src/lib/data static/img/on static/img/ep static/img/face
           git diff --cached --quiet || { git commit -m "chore(data): automated data refresh"; git pull --rebase; git push; }
+      # GitHub only moves v2 forward. Work that is only on v2 is never overwritten.
+      - name: v2 follows main
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: gh api -X PATCH "repos/$GITHUB_REPOSITORY/git/refs/heads/v2" -f sha="$(git rev-parse HEAD)" --silent || echo "::warning::v2 has its own commits and was left as it is"
