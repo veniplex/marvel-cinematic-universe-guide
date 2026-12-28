@@ -2,7 +2,7 @@
 
 <h1 align="center">MCU Guide</h1>
 
-"Just watch them in order," they said. Which order? There are two, about 150 titles, several universes and one very angry raccoon.
+"Just watch them in order," they said. Which order? About 150 titles, several universes and one very angry raccoon.
 
 This is the timeline that sorts it out. **[Open mcu.guide](https://www.mcu.guide)**, no account needed.
 
