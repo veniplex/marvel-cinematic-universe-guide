@@ -27,4 +27,6 @@ const files = (kind: string, id: string, a: number, b: number) => ({ src: `/img/
 export const poster = (id: string) => files('poster', id, 300, 600);
 export const still = (id: string) => files('still', id, 640, 1280);
 export const POSTER_BESIDE = '(min-width: 800px) 320px, 100vw', POSTER_BEHIND = '(max-width: 799px) 140vw, 1px', STILL_BEHIND = '(min-width: 800px) 100vw, 220vw';
+/** Round picture to choose for the profile. Browsers keep pictures for a long time: count up when they are made anew. */
+export const facePic = (id: string) => `/img/me/${id}.avif?2`;
 export const heroPic = (c: { id: string; pic?: string; hero?: boolean }) => ({ src: c.hero ? `/img/hero/${c.id}.avif` : `/img/face/${c.pic}.avif` });
