@@ -57,4 +57,4 @@ New title? The steps are in [docs/technical.md](docs/technical.md#data).
 
 AI is welcome, [AGENTS.md](AGENTS.md) has the rules for agents. It is still your pull request: you have read every line and can explain it.
 
-By contributing you agree that your work is published under the [license](LICENSE) of this project.
+By contributing you agree that your work is published under the [license](LICENSE) of this project and the terms in [NOTICE.md](NOTICE.md).

@@ -5,7 +5,7 @@ export const prerender = true;
 const list = (origin: string, order: Order) => ORDERS[order].map((t, i) => `${i + 1}. [${t.label}](${origin}/${t.id}): ${factsOf(t)}`).join('\n');
 export const GET = ({ url: { origin } }: { url: URL }) => new Response(`# MCU Guide
 
-> Every Marvel film, series, special and short in one timeline, in story order and in release order: ${OUT} released titles and ${COMING} announced ones. Free, without ads, and an unofficial fan project.
+> Every Marvel film, series, special and short in one timeline, in story order and in release order: ${OUT} released titles and ${COMING} announced ones. Free, without ads, and a private hobby project, not connected with Marvel or Disney.
 
 The site answers in which order to watch Marvel, what to watch before a title, where a title sits in the story and how long everything takes. Every title links to JustWatch for where it is streaming. Visitors can tick off what they have watched, with or without an account.
 

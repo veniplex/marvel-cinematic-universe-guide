@@ -9,7 +9,7 @@
 <svelte:head><meta name="description" content="No ads, no tracking, no cookies. Without an account, your progress stays in your browser." /></svelte:head>
 <Paper title={{ en: 'Privacy and sources', de: 'Datenschutz und Quellen' }} changed="2026-12-28">
 	{#snippet en()}
-		<p class="lead">No ads, no tracking, no cookies of our own. This is a private hobby project by a fan, free of charge.</p>
+		<p class="lead">No ads, no tracking, no cookies of our own. This is a private hobby project, free of charge.</p>
 		<h2>Privacy</h2>
 		<p><b>On your device:</b> Your progress, ratings and settings, and pages for offline use, are saved in your browser. Without an account they never leave it. You delete them in the settings or in your browser.</p>
 		<p><b>When you open a page:</b> The site is hosted by Vercel Inc., USA. To deliver it and keep it safe, Vercel processes your IP address, the time, the page and details of your browser (Art. 6(1)(f) GDPR). We do not store or evaluate any of it. How long Vercel keeps it is in its {@render to(VERCEL, 'privacy notice')}. Vercel takes part in the EU-US Data Privacy Framework.</p>
@@ -22,7 +22,7 @@
 		<p>This site is not connected with or approved by Marvel, Disney, Sony Pictures, Netflix or any other rights holder. All titles, characters, pictures and logos belong to their owners. If something of yours should not be here, tell us on GitHub and it will be removed.</p>
 	{/snippet}
 	{#snippet de()}
-		<p class="lead">Keine Werbung, kein Tracking, keine eigenen Cookies. Dies ist ein privates, kostenloses Hobbyprojekt von einem Fan.</p>
+		<p class="lead">Keine Werbung, kein Tracking, keine eigenen Cookies. Dies ist ein privates, kostenloses Hobbyprojekt.</p>
 		<h2>Datenschutz</h2>
 		<p><b>Auf deinem Gerät:</b> Fortschritt, Wertungen und Einstellungen sowie Seiten für die Offline-Nutzung werden in deinem Browser gespeichert. Ohne Konto verlassen sie ihn nie. Du löschst sie in den Einstellungen oder in deinem Browser.</p>
 		<p><b>Wenn du eine Seite öffnest:</b> Die Seite liegt bei Vercel Inc., USA. Um sie auszuliefern und zu schützen, verarbeitet Vercel deine IP-Adresse, die Uhrzeit, die aufgerufene Seite und Angaben zu deinem Browser (Art. 6 Abs. 1 lit. f DSGVO). Wir speichern davon nichts und werten nichts aus. Wie lange Vercel die Daten behält, steht in dessen {@render to(VERCEL, 'Datenschutzhinweisen')}. Vercel nimmt am EU-US Data Privacy Framework teil.</p>

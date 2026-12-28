@@ -35,6 +35,6 @@ Want to change something? See [CONTRIBUTING.md](CONTRIBUTING.md) and [how it wor
 
 ## License
 
-Free for [non-commercial use](LICENSE), with a visible link back to this project.
+Free and open source under the [AGPL-3.0](LICENSE). Use it, change it, share it. If you pass on a changed version or run one as a website, its code has to be open under the same license, and it [names MCU Guide as its origin](NOTICE.md). Pictures, texts and ratings belong to others and are not part of this.
 
-<sub>Unofficial fan project, not made, supported or approved by Disney, Marvel, Sony Pictures, Netflix or any other rights holder. All titles, characters and logos belong to their owners. This product uses the TMDB API but is not endorsed or certified by TMDB.</sub>
+<sub>Private hobby project, not made, supported or approved by Disney, Marvel, Sony Pictures, Netflix or any other rights holder. All titles, characters and logos belong to their owners. This product uses the TMDB API but is not endorsed or certified by TMDB.</sub>

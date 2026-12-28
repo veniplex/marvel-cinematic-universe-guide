@@ -46,5 +46,5 @@
 	"overrides": {
 		"tar": "^8.1.0"
 	},
-	"license": "SEE LICENSE IN LICENSE"
+	"license": "AGPL-3.0-only"
 }
