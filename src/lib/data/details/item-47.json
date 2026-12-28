@@ -40,18 +40,8 @@
  "age": {
   "DE": "12"
  },
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/movie/119569-marvel-one-shot-item-47/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/movie/119569-marvel-one-shot-item-47/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Marvel-One-Shot-Objekt-47",
+  "US": "us/movie/marvel-one-shot-item-47"
  }
 }

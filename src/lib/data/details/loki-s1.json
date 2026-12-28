@@ -2,7 +2,6 @@
  "overview": "Loki, the God of Mischief, steps out of his brother's shadow to embark on an adventure that takes place after the events of \"Avengers: Endgame.\"",
  "imdb": "tt9140554",
  "rt": "tv/loki",
- "home": "https://www.disneyplus.com/series/wp/6pARMvILBGzF",
  "ratings": {
   "imdb": "8.2",
   "rt": "92",
@@ -161,18 +160,8 @@
   "US": "TV-14"
  },
  "mc": "tv/loki",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/84958-loki/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/84958-loki/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/Loki/Staffel-1",
+  "US": "us/tv-show/loki/season-1"
  }
 }

@@ -9,7 +9,7 @@ const { clock } = await import('../src/lib/clock.svelte.ts');
 const { ORDERS, get, isSoon } = await import('../src/lib/titles.ts');
 const { view } = await import('../src/lib/view.svelte.ts');
 const { read, restore, write } = await import('../src/lib/backup.ts');
-const { BADGES, badgeAt, builtOn, earned, minutesLeft } = await import('../src/lib/stats.ts');
+const { BADGES, badgeAt, builtOn, earned, minutesLeft, partsIn, seenIn } = await import('../src/lib/stats.ts');
 
 beforeEach(() => { progress.release(); progress.setOrder('story'); view.clear(); });
 describe('progress', () => {
@@ -46,6 +46,19 @@ describe('filters', () => {
 			const f = { status, groups, universes, phases, characters, packs: [] }; view.only(f); expect(view.count({}), JSON.stringify(f)).toBe(view.list.length); expect(view.now.length).toBe(view.list.length);
 		}
 	});
+	it('work the same in both orders', () => {
+		progress.set(ORDERS.story.slice(0, 40).flatMap((t) => t.units), true); progress.skip(['logan', 'thor'], true);
+		for (const hideSeen of [false, true]) for (const hideSkipped of [false, true]) for (const status of ['all', 'open', 'started', 'seen'] as const) for (const characters of [[], ['loki', 'wolverine']]) {
+			view.set('hideSeen', hideSeen); view.set('hideSkipped', hideSkipped); view.only({ status, characters });
+			const ids = (['story', 'release'] as const).map((o) => { progress.setOrder(o); expect(view.list.map((t) => t.id)).toEqual(ORDERS[o].filter((t) => view.list.includes(t)).map((t) => t.id)); expect(view.stale).toBe(false); expect(view.count({})).toBe(view.list.length); expect(view.next).toBe(view.list.find(progress.open) ?? null); return view.list.map((t) => t.id).sort(); });
+			expect(ids[0]).toEqual(ids[1]); if (hideSeen && status !== 'seen') expect(view.list.some(progress.seen)).toBe(false);
+		}
+		view.set('hideSeen', false); view.set('hideSkipped', false);
+	});
+	it('can hide watched titles, but not from the filter that asks for them', () => {
+		progress.toggle(get('thor')); view.set('hideSeen', true); expect(view.list).toHaveLength(148); expect(seenIn(view.scope)).toBe(1); view.setStatus('seen'); expect(view.list.map((t) => t.id)).toEqual(['thor']); view.clear(); view.set('hideSeen', false);
+	});
+	it('keep a skipped title that has been watched', () => { progress.skip(['thor'], true); progress.toggle(get('thor')); view.set('hideSkipped', true); expect(view.list).toContain(get('thor')); view.set('hideSkipped', false); });
 	it('measure progress against everything that fits, watched or not', () => { progress.toggle(get('spider-man')); view.only({ universes: ['raimi'], status: 'open' }); expect(view.list).toHaveLength(3); expect(view.scope).toHaveLength(4); });
 	it('never suggest skipped or coming titles as "To watch"', () => { progress.skip(['thor'], true); view.setStatus('open'); expect(view.list.map((t) => t.id)).not.toContain('thor'); expect(view.list.every(progress.open)).toBe(true); });
 	it('ignore saved choices that no longer exist', () => { store.set('mcu-view-1', JSON.stringify({ filters: { packs: ['quick'], characters: ['nobody'], phases: [9] } })); view.load(); expect(view.active).toBe(0); expect(view.list).toHaveLength(149); });
@@ -65,6 +78,10 @@ describe('overview', () => {
 		progress.set(get('logan').units, false); expect(earned(b)).toBe(false); s3.date = date; clock.today = today;
 	});
 	it('lets nobody finish a phase before its last film is out', () => { progress.set(ORDERS.story.filter((t) => !isSoon(t)).flatMap((t) => t.units), true); expect(earned(BADGES.find((x) => x.id === 'phase-6')!)).toBe(false); expect(earned(BADGES.find((x) => x.id === 'all')!)).toBe(true); });
+	it('counts every episode as one', () => {
+		const s = get('loki-s1'); progress.set(s.units.slice(0, 2), true); progress.toggle(get('thor')); expect(progress.total).toBe(3); expect(seenIn([s, get('thor')])).toBe(3); expect(partsIn([s, get('thor')])).toBe(7);
+		expect(badgeAt(BADGES.find((x) => x.id === '25')!)).toBe(3);
+	});
 	it('counts remaining time by episode', () => { const s = get('loki-s1'); progress.set(s.units.slice(0, 3), true); expect(minutesLeft([s])).toBe(s.mins!.slice(3).reduce((a, b) => a + b)); });
 	it('knows what a title builds on', () => { const l = builtOn('avengers-endgame').map((t) => t.id); expect(l).toContain('avengers-infinity-war'); expect(l).not.toContain('avengers-endgame'); });
 	it('replaces everything with a backup, after a round trip through a file', () => {
@@ -74,8 +91,8 @@ describe('overview', () => {
 	});
 	it('keeps only what it knows from a file', () => {
 		expect(read('{}')).toBe(null); expect(read('no json')).toBe(null);
-		const b = read(JSON.stringify({ app: 'mcu-timeline', units: { 'iron-man': 5, nonsense: 3, thor: 'x' }, stones: { thor: 5, 'iron-man': 99 }, order: 'sideways', settings: { hours: 999, hero: 'nobody', region: 'constructor' } }))!;
-		expect(b).toMatchObject({ units: { 'iron-man': 5 }, stones: { thor: 5 }, order: undefined }); restore(b); expect(view.settings).toMatchObject({ hours: 40, hero: '', region: '' });
+		const b = read(JSON.stringify({ app: 'mcu-timeline', units: { 'iron-man': 5, nonsense: 3, thor: 'x' }, stones: { thor: 5, 'iron-man': 99 }, order: 'sideways', settings: { hours: 999, hero: 'nobody', region: 'DE' } }))!;
+		expect(b).toMatchObject({ units: { 'iron-man': 5 }, stones: { thor: 5 }, order: undefined }); restore(b); expect(view.settings).toMatchObject({ hours: 40, hero: '' }); expect(view.settings).not.toHaveProperty('region');
 		expect(read(JSON.stringify({ app: 'mcu-timeline', ratings: { thor: 10 } }))!.stones).toEqual({ thor: 6 });
 	});
 	it('tells the account what a backup takes away', () => {

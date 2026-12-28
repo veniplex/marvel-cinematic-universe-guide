@@ -2,7 +2,6 @@
  "overview": "In the aftermath of Season 1, Loki finds himself in a battle for the soul of the Time Variance Authority. Along with Mobius, Hunter B-15 and a team of new and returning characters, Loki navigates an ever-expanding and increasingly dangerous multiverse in search of Sylvie, Judge Renslayer, Miss Minutes and the truth of what it means to possess free will and glorious purpose.",
  "imdb": "tt9140554",
  "rt": "tv/loki",
- "home": "https://www.disneyplus.com/series/wp/6pARMvILBGzF",
  "ratings": {
   "imdb": "8.2",
   "rt": "81",
@@ -163,18 +162,8 @@
   "US": "TV-14"
  },
  "mc": "tv/loki",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/84958-loki/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/84958-loki/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/Loki/Staffel-2",
+  "US": "us/tv-show/loki/season-2"
  }
 }

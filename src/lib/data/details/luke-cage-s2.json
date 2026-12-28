@@ -2,7 +2,6 @@
  "overview": "As his fame and responsibility soar, Luke Cage finds his life upended by a mysterious newcomer with powers of his own -- and a plan to take over Harlem.",
  "imdb": "tt3322314",
  "rt": "tv/luke_cage",
- "home": "https://www.disneyplus.com/series/luke-cage/1L458elR85KN",
  "ratings": {
   "imdb": "7.2",
   "rt": "86",
@@ -247,33 +246,9 @@
   "US": "TV-MA"
  },
  "mc": "tv/marvels-luke-cage",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "MagentaTV",
-    "maxdome Store",
-    "Videoload",
-    "Freenet meinVOD"
-   ],
-   "link": "https://www.themoviedb.org/tv/62126-marvel-s-luke-cage/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/tv/62126-marvel-s-luke-cage/watch?locale=US"
-  }
- },
- "trailer": "S1kwJEwHhVM"
+ "trailer": "S1kwJEwHhVM",
+ "jw": {
+  "DE": "de/Serie/Marvels-Luke-Cage/Staffel-2",
+  "US": "us/tv-show/marvels-luke-cage/season-2"
+ }
 }

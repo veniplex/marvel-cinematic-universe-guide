@@ -2,7 +2,6 @@
  "overview": "Daimon and Ana Helstrom are the son and daughter of a mysterious and powerful serial killer. The siblings have a complicated dynamic as they track down the terrorizing worst of humanity — each with their attitude and skills.",
  "imdb": "tt10266874",
  "rt": "tv/marvels_helstrom",
- "home": "https://www.hulu.com/helstrom",
  "ratings": {
   "imdb": "6.7",
   "rt": "27",
@@ -207,24 +206,8 @@
   "US": "TV-MA"
  },
  "mc": "tv/helstrom",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/88987-helstrom/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Hulu"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/tv/88987-helstrom/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/Helstrom",
+  "US": "us/tv-show/helstrom"
  }
 }

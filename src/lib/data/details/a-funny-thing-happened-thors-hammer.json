@@ -41,18 +41,8 @@
  "age": {
   "DE": "12"
  },
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/movie/76535-marvel-one-shot-a-funny-thing-happened-on-the-way-to-thor-s-hammer/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/movie/76535-marvel-one-shot-a-funny-thing-happened-on-the-way-to-thor-s-hammer/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Marvel-Einstellung-Etwas-Lustiges-geschah-auf-dem-Weg-zu-Thors-Hammer",
+  "US": "us/movie/a-funny-thing-happened-on-the-way-to-thors-hammer"
  }
 }

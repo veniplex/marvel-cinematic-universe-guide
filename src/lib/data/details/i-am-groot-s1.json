@@ -2,7 +2,6 @@
  "overview": "Marvel Studios’ “I Am Groot” is a collection of five original shorts starring Baby Groot, everyone’s favorite little tree, and features several new and unusual characters.",
  "imdb": "tt13623148",
  "rt": "tv/i_am_groot",
- "home": "https://www.disneyplus.com/series/i-am-groot/3FfVmffm1ijj",
  "ratings": {
   "imdb": "6.7",
   "rt": "89"
@@ -102,18 +101,8 @@
   "US": "TV-G"
  },
  "mc": "tv/i-am-groot",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/232125-i-am-groot/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/232125-i-am-groot/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/ich-bin-groot/Staffel-1",
+  "US": "us/tv-show/i-am-groot-2022/season-1"
  }
 }

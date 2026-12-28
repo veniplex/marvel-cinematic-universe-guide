@@ -2,7 +2,6 @@
  "overview": "Every teenager thinks their parents are evil. What if you found out they actually were? Six diverse teenagers who can barely stand each other must unite against a common foe – their parents.",
  "imdb": "tt1236246",
  "rt": "tv/marvels_runaways",
- "home": "https://www.hulu.com/marvels-runaways",
  "ratings": {
   "imdb": "6.8",
   "rt": "85",
@@ -223,31 +222,8 @@
   "US": "TV-14"
  },
  "mc": "tv/marvels-runaways",
- "where": {
-  "DE": {
-   "on": [],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "MagentaTV",
-    "maxdome Store",
-    "Videoload",
-    "Freenet meinVOD"
-   ],
-   "link": "https://www.themoviedb.org/tv/67466-marvel-s-runaways/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "The CW",
-    "Tubi TV"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/tv/67466-marvel-s-runaways/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/Marvels-Runaways/Staffel-1",
+  "US": "us/tv-show/marvels-runaways/season-1"
  }
 }

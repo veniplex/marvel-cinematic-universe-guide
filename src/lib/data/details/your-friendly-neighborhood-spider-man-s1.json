@@ -2,7 +2,6 @@
  "overview": "Peter Parker is on his way to becoming a hero, but his path to get there is anything but ordinary.",
  "imdb": "tt16027074",
  "rt": "tv/your_friendly_neighborhood_spider_man",
- "home": "https://www.disneyplus.com/series/your-friendly-neighborhood-spider-man/7e5MeUbivjlO",
  "ratings": {
   "imdb": "7.5",
   "rt": "97",
@@ -220,18 +219,8 @@
   "US": "TV-PG"
  },
  "mc": "tv/your-friendly-neighborhood-spider-man",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/138503-your-friendly-neighborhood-spider-man/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/138503-your-friendly-neighborhood-spider-man/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/Spider-Man-Freshman-Year/Staffel-1",
+  "US": "us/tv-show/spider-man-freshman-year/season-1"
  }
 }

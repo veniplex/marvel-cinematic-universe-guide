@@ -2,7 +2,6 @@
  "overview": "Wanda Maximoff and Vision—two super-powered beings living idealized suburban lives—begin to suspect that everything is not as it seems.",
  "imdb": "tt9140560",
  "rt": "tv/wandavision",
- "home": "https://www.disneyplus.com/series/wandavision/4SrN28ZjDLwH",
  "ratings": {
   "imdb": "7.9",
   "rt": "92",
@@ -204,19 +203,8 @@
   "US": "TV-14"
  },
  "mc": "tv/wandavision",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/85271-wandavision/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus",
-    "Hulu"
-   ],
-   "link": "https://www.themoviedb.org/tv/85271-wandavision/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/WandaVision",
+  "US": "us/tv-show/wandavision"
  }
 }

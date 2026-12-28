@@ -1,7 +1,6 @@
 {
  "overview": "When a cure is found to treat mutations, lines are drawn amongst the X-Men led by Professor Charles Xavier, and Magneto's Brotherhood of Mutants.",
  "imdb": "tt0376994",
- "home": "https://www.20thcenturystudios.com/movies/x-men-the-last-stand",
  "ratings": {
   "imdb": "6.6",
   "rt": "56",
@@ -111,35 +110,8 @@
  },
  "rt": "m/x_men_3_the_last_stand",
  "mc": "movie/x-men-the-last-stand",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/36668-x-men-the-last-stand/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/36668-x-men-the-last-stand/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/X-Men-Der-letzte-Widerstand",
+  "US": "us/movie/x-men-the-last-stand"
  }
 }

@@ -2,7 +2,6 @@
  "overview": "After finding a host body in investigative reporter Eddie Brock, the alien symbiote must face a new enemy, Carnage, the alter ego of serial killer Cletus Kasady.",
  "imdb": "tt7097896",
  "rt": "m/venom_let_there_be_carnage",
- "home": "https://www.venom.movie",
  "ratings": {
   "imdb": "5.9",
   "rt": "58",
@@ -96,41 +95,8 @@
   "US": "PG-13"
  },
  "mc": "movie/venom-let-there-be-carnage",
- "where": {
-  "DE": {
-   "on": [
-    "RTL+",
-    "RTL+ Max Amazon Channel"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/580489-venom-let-there-be-carnage/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus",
-    "fuboTV",
-    "YouTube TV",
-    "FXNow",
-    "Starz Apple TV channel"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home",
-    "FlixFling"
-   ],
-   "link": "https://www.themoviedb.org/movie/580489-venom-let-there-be-carnage/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Venom-2-Let-There-Be-Carnage",
+  "US": "us/movie/venom-let-there-be-carnage"
  }
 }

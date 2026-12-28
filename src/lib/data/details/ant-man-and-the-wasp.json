@@ -2,7 +2,6 @@
  "overview": "Just when his time under house arrest is about to end, Scott Lang once again puts his freedom at risk to help Hope van Dyne and Dr. Hank Pym dive into the quantum realm and try to accomplish, against time and any chance of success, a very dangerous rescue mission.",
  "imdb": "tt5095030",
  "rt": "m/ant_man_and_the_wasp",
- "home": "https://www.marvel.com/movies/ant-man-and-the-wasp",
  "ratings": {
   "imdb": "6.9",
   "rt": "87",
@@ -100,35 +99,8 @@
   "US": "PG-13"
  },
  "mc": "movie/ant-man-and-the-wasp",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videobuster"
-   ],
-   "link": "https://www.themoviedb.org/movie/363088-ant-man-and-the-wasp/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/363088-ant-man-and-the-wasp/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Ant-Man-And-The-Wasp",
+  "US": "us/movie/ant-man-and-the-wasp"
  }
 }

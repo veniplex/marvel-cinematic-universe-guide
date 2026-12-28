@@ -1,7 +1,6 @@
 {
  "overview": "Wolverine faces his ultimate nemesis - and tests of his physical, emotional, and mortal limits - in a life-changing voyage to modern-day Japan.",
  "imdb": "tt1430132",
- "home": "https://www.20thcenturystudios.com/movies/the-wolverine",
  "ratings": {
   "imdb": "6.7",
   "rt": "70",
@@ -104,37 +103,8 @@
  },
  "rt": "m/the_wolverine_2012",
  "mc": "movie/the-wolverine",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/76170-the-wolverine/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus",
-    "HBO Max Amazon Channel",
-    "HBO Max"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/76170-the-wolverine/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Wolverine-Der-Weg-des-Kriegers",
+  "US": "us/movie/x-men-origins-wolverine-2"
  }
 }

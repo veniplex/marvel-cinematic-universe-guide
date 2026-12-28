@@ -2,7 +2,6 @@
  "overview": "Fifteen years after being presumed dead in a plane crash, Danny Rand mysteriously returns to New York City determined to reclaim his birthright and family company. However, when a long-destined enemy rises in New York, this living weapon is forced to choose between his family’s legacy and his duties as the Iron Fist.",
  "imdb": "tt3322310",
  "rt": "tv/marvels_iron_fist",
- "home": "https://www.disneyplus.com/series/iron-fist/24YlE6bSZy6E",
  "ratings": {
   "imdb": "6.4",
   "rt": "20",
@@ -244,32 +243,8 @@
   "US": "TV-MA"
  },
  "mc": "tv/marvels-iron-fist",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "MagentaTV",
-    "maxdome Store",
-    "Videoload",
-    "Freenet meinVOD"
-   ],
-   "link": "https://www.themoviedb.org/tv/62127-marvel-s-iron-fist/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/tv/62127-marvel-s-iron-fist/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/Marvels-Iron-Fist/Staffel-1",
+  "US": "us/tv-show/marvels-iron-fist/season-1"
  }
 }

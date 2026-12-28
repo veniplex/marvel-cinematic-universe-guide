@@ -2,7 +2,6 @@
  "overview": "Peter Parker and his friends go on a summer trip to Europe. However, they will hardly be able to rest - Peter will have to agree to help Nick Fury uncover the mystery of creatures that cause natural disasters and destruction throughout the continent.",
  "imdb": "tt6320628",
  "rt": "m/spider_man_far_from_home",
- "home": "https://www.marvel.com/movies/spider-man-far-from-home",
  "ratings": {
   "imdb": "7.3",
   "rt": "91",
@@ -109,41 +108,8 @@
   "US": "PG-13"
  },
  "mc": "movie/spider-man-far-from-home",
- "where": {
-  "DE": {
-   "on": [
-    "Apple TV",
-    "Disney Plus",
-    "Apple TV Amazon Channel"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videobuster"
-   ],
-   "link": "https://www.themoviedb.org/movie/429617-spider-man-far-from-home/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus",
-    "fuboTV",
-    "YouTube TV",
-    "FXNow"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home",
-    "Plex"
-   ],
-   "link": "https://www.themoviedb.org/movie/429617-spider-man-far-from-home/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Spider-Man-Far-from-Home",
+  "US": "us/movie/spider-man-far-from-home"
  }
 }

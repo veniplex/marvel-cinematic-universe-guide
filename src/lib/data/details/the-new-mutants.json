@@ -1,7 +1,6 @@
 {
  "overview": "Five young mutants, just discovering their abilities while held in a secret facility against their will, fight to escape their past sins and save themselves.",
  "imdb": "tt4682266",
- "home": "https://www.20thcenturystudios.com/movies/the-new-mutants",
  "ratings": {
   "imdb": "5.3",
   "rt": "36",
@@ -80,38 +79,8 @@
  },
  "rt": "m/the_new_mutants",
  "mc": "movie/the-new-mutants",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload",
-    "Freenet meinVOD"
-   ],
-   "link": "https://www.themoviedb.org/movie/340102-the-new-mutants/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus",
-    "fuboTV",
-    "YouTube TV",
-    "FXNow"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/340102-the-new-mutants/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/New-Mutants",
+  "US": "us/movie/the-new-mutants"
  }
 }

@@ -2,7 +2,6 @@
  "overview": "With the world now aware of his dual life as the armored superhero Iron Man, billionaire inventor Tony Stark faces pressure from the government, the press and the public to share his technology with the military. Unwilling to let go of his invention, Stark, with Pepper Potts and James 'Rhodey' Rhodes at his side, must forge new alliances – and confront powerful enemies.",
  "imdb": "tt1228705",
  "rt": "m/iron_man_2",
- "home": "https://www.marvel.com/movies/iron-man-2",
  "ratings": {
   "imdb": "6.9",
   "rt": "72",
@@ -118,38 +117,8 @@
   "US": "PG-13"
  },
  "mc": "movie/iron-man-2",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus",
-    "Joyn Plus",
-    "ProSieben Fun Amazon Channel",
-    "Seven Entertainment Amazon Channel"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/10138-iron-man-2/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/10138-iron-man-2/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Iron-Man-2",
+  "US": "us/movie/iron-man-ii"
  }
 }

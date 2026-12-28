@@ -2,7 +2,6 @@
  "overview": "King T'Challa returns home to the reclusive, technologically advanced African nation of Wakanda to serve as his country's new leader. However, T'Challa soon finds that he is challenged for the throne by factions within his own country as well as without. Using powers reserved to Wakandan kings, T'Challa assumes the Black Panther mantle to join with ex-girlfriend Nakia, the queen-mother, his princess-kid sister, members of the Dora Milaje (the Wakandan 'special forces') and an American secret agent, to prevent Wakanda from being dragged into a world war.",
  "imdb": "tt1825683",
  "rt": "m/black_panther_2018",
- "home": "https://www.marvel.com/movies/black-panther",
  "ratings": {
   "imdb": "7.3",
   "rt": "96",
@@ -109,35 +108,8 @@
   "US": "PG-13"
  },
  "mc": "movie/black-panther",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videobuster"
-   ],
-   "link": "https://www.themoviedb.org/movie/284054-black-panther/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/284054-black-panther/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Black-Panther",
+  "US": "us/movie/black-panther"
  }
 }

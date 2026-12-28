@@ -1,7 +1,6 @@
 {
  "overview": "Wisecracking mercenary Deadpool battles the evil and powerful Cable and other bad guys to save a boy's life.",
  "imdb": "tt5463162",
- "home": "https://www.20thcenturystudios.com/movies/deadpool-2",
  "ratings": {
   "imdb": "7.6",
   "rt": "83",
@@ -133,37 +132,8 @@
  },
  "rt": "m/deadpool_2",
  "mc": "movie/deadpool-2",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/383498-deadpool-2/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus",
-    "HBO Max Amazon Channel",
-    "HBO Max"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/383498-deadpool-2/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Deadpool-2",
+  "US": "us/movie/deadpool-2"
  }
 }

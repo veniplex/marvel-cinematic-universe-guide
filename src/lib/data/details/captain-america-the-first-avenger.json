@@ -2,7 +2,6 @@
  "overview": "During World War II, Steve Rogers is a sickly man from Brooklyn who's transformed into super-soldier Captain America to aid in the war effort. Rogers must stop the Red Skull – Adolf Hitler's ruthless head of weaponry, and the leader of an organization that intends to use a mysterious device of untold powers for world domination.",
  "imdb": "tt0458339",
  "rt": "m/captain_america_the_first_avenger",
- "home": "https://www.marvel.com/movies/captain-america-the-first-avenger",
  "ratings": {
   "imdb": "6.9",
   "rt": "80",
@@ -105,35 +104,8 @@
   "US": "PG-13"
  },
  "mc": "movie/captain-america-the-first-avenger",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videobuster"
-   ],
-   "link": "https://www.themoviedb.org/movie/1771-captain-america-the-first-avenger/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/1771-captain-america-the-first-avenger/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Captain-America-1-The-First-Avenger",
+  "US": "us/movie/captain-america-the-first-avenger"
  }
 }

@@ -2,7 +2,6 @@
  "overview": "Dark forces are tearing Hell's Kitchen apart once again, but this time Daredevil may have to choose between the city and his friends.",
  "imdb": "tt3322312",
  "rt": "tv/daredevil",
- "home": "https://www.disneyplus.com/series/daredevil/5jKSWL7ZMg50",
  "ratings": {
   "imdb": "8.6",
   "rt": "81",
@@ -252,30 +251,8 @@
   "US": "TV-MA"
  },
  "mc": "tv/marvels-daredevil",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "MagentaTV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/tv/61889-marvel-s-daredevil/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/tv/61889-marvel-s-daredevil/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/Marvels-Daredevil/Staffel-2",
+  "US": "us/tv-show/marvels-daredevil/season-2"
  }
 }

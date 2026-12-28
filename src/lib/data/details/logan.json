@@ -1,7 +1,6 @@
 {
  "overview": "In the near future, a weary Logan cares for an ailing Professor X in a hideout on the Mexican border. But Logan's attempts to hide from the world and his legacy are upended when a young mutant arrives, pursued by dark forces.",
  "imdb": "tt3315342",
- "home": "https://www.20thcenturystudios.com/movies/logan",
  "ratings": {
   "imdb": "8.1",
   "rt": "93",
@@ -85,35 +84,8 @@
  },
  "rt": "m/logan_2017",
  "mc": "movie/logan-2017",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/263115-logan/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/263115-logan/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Logan",
+  "US": "us/movie/logan"
  }
 }

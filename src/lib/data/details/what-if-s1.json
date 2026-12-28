@@ -1,7 +1,6 @@
 {
  "overview": "Taking inspiration from the comic books of the same name, each episode of this animated anthology series questions, revisits and twists classic Marvel Cinematic moments.",
  "imdb": "tt10168312",
- "home": "https://www.disneyplus.com/series/what-if/7672ZVj1ZxU9",
  "ratings": {
   "imdb": "7.3",
   "rt": "94",
@@ -356,20 +355,8 @@
   "US": "TV-14"
  },
  "mc": "tv/marvels-what-if",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus",
-    "NFL Game Pass Amazon Channel"
-   ],
-   "link": "https://www.themoviedb.org/tv/91363-what-if/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus",
-    "PBS"
-   ],
-   "link": "https://www.themoviedb.org/tv/91363-what-if/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/What-If-2021/Staffel-1",
+  "US": "us/tv-show/what-if-2021/season-1"
  }
 }

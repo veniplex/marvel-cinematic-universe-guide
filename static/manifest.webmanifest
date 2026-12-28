@@ -1,8 +1,9 @@
 {
-	"name": "MCU Timeline",
-	"short_name": "MCU Timeline",
+	"name": "MCU Guide",
+	"short_name": "MCU Guide",
 	"description": "All Marvel films, series and specials in story order or release order. Track what you have watched and see what to watch first.",
 	"lang": "en",
+	"id": "/",
 	"start_url": "/",
 	"scope": "/",
 	"display": "standalone",

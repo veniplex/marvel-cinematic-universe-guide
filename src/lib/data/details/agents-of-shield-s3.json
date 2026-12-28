@@ -2,7 +2,6 @@
  "overview": "Many months after their war with a rogue group of Inhumans, the team is still reeling. Coulson is again trying to put the pieces of his once revered organization back together while also dealing with the loss of his hand. His confidante and second in command, Agent Melinda May, has yet to return from an impromptu vacation with ex-husband Andrew; deadly superspy Agent Bobbi Morse is recovering from her traumatic torture at the hands of Grant Ward; Fitz is obsessed with discovering the truth behind the mysterious disappearance of Simmons; and all are on high-alert for the next move from Ward and Hydra.",
  "imdb": "tt2364582",
  "rt": "tv/marvels_agents_of_shield",
- "home": "https://www.disneyplus.com/series/agents-of-shield/2UT4VQrwpVgi",
  "ratings": {
   "imdb": "7.5",
   "rt": "100"
@@ -346,32 +345,8 @@
   "US": "TV-14"
  },
  "mc": "tv/marvels-agents-of-shield",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "MagentaTV",
-    "maxdome Store",
-    "Videoload",
-    "Freenet meinVOD"
-   ],
-   "link": "https://www.themoviedb.org/tv/1403-marvel-s-agents-of-s-h-i-e-l-d/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/tv/1403-marvel-s-agents-of-s-h-i-e-l-d/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/Marvels-Agents-of-S-H-I-E-L-D/Staffel-3",
+  "US": "us/tv-show/marvels-agents-of-s-h-i-e-l-d/season-3"
  }
 }

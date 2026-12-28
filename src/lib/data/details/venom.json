@@ -2,7 +2,6 @@
  "overview": "Investigative journalist Eddie Brock attempts a comeback following a scandal, but accidentally becomes the host of Venom, a violent, super powerful alien symbiote. Soon, he must rely on his newfound powers to protect the world from a shadowy organization looking for a symbiote of their own.",
  "imdb": "tt1270797",
  "rt": "m/venom_2018",
- "home": "https://www.sonypictures.com/movies/venom",
  "ratings": {
   "imdb": "6.6",
   "rt": "31",
@@ -82,40 +81,8 @@
   "US": "PG-13"
  },
  "mc": "movie/venom-2018",
- "where": {
-  "DE": {
-   "on": [
-    "RTL+",
-    "RTL+ Max Amazon Channel"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videobuster"
-   ],
-   "link": "https://www.themoviedb.org/movie/335983-venom/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus",
-    "fuboTV",
-    "YouTube TV"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home",
-    "FlixFling",
-    "Plex"
-   ],
-   "link": "https://www.themoviedb.org/movie/335983-venom/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Venom",
+  "US": "us/movie/venom-2018"
  }
 }

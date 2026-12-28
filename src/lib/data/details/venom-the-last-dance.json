@@ -2,7 +2,6 @@
  "overview": "Eddie and Venom are on the run. Hunted by both of their worlds and with the net closing in, the duo are forced into a devastating decision that will bring the curtains down on Venom and Eddie's last dance.",
  "imdb": "tt16366836",
  "rt": "m/venom_the_last_dance",
- "home": "https://www.sonypictures.com/movies/venomthelastdance",
  "ratings": {
   "imdb": "6.0",
   "rt": "40",
@@ -93,41 +92,8 @@
   "US": "PG-13"
  },
  "mc": "movie/venom-the-last-dance",
- "where": {
-  "DE": {
-   "on": [
-    "RTL+",
-    "RTL+ Max Amazon Channel"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/912649-venom-the-last-dance/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus",
-    "fuboTV",
-    "YouTube TV",
-    "Netflix Standard with Ads"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home",
-    "FlixFling",
-    "Plex"
-   ],
-   "link": "https://www.themoviedb.org/movie/912649-venom-the-last-dance/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/venom-the-last-dance",
+  "US": "us/movie/venom-3-2024"
  }
 }

@@ -1,7 +1,6 @@
 {
  "overview": "Scientist Bruce Banner scours the planet for an antidote to the unbridled force of rage within him: the Hulk. But when the military masterminds who dream of exploiting his powers force him back to civilization, he finds himself coming face to face with a new, deadly foe.",
  "imdb": "tt0800080",
- "home": "https://www.marvel.com/movies/the-incredible-hulk",
  "ratings": {
   "imdb": "6.6",
   "rt": "68",
@@ -83,39 +82,9 @@
   "US": "PG-13"
  },
  "mc": "movie/the-incredible-hulk",
- "where": {
-  "DE": {
-   "on": [
-    "Filmtastic Amazon Channel",
-    "Joyn Plus",
-    "Filmtastic",
-    "CineMix+ Amazon Channel"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload",
-    "Freenet meinVOD"
-   ],
-   "link": "https://www.themoviedb.org/movie/1724-the-incredible-hulk/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/1724-the-incredible-hulk/watch?locale=US"
-  }
- },
- "rt": "m/the_incredible_hulk"
+ "rt": "m/the_incredible_hulk",
+ "jw": {
+  "DE": "de/Film/Der-unglaubliche-Hulk",
+  "US": "us/movie/the-incredible-hulk"
+ }
 }

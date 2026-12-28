@@ -2,7 +2,6 @@
  "overview": "A former Marine out to punish the criminals responsible for his family's murder finds himself ensnared in a military conspiracy.",
  "imdb": "tt5675620",
  "rt": "tv/marvels_the_punisher",
- "home": "https://www.disneyplus.com/series/the-punisher/6JOZHgU6cBS3",
  "ratings": {
   "imdb": "8.4",
   "rt": "68",
@@ -244,33 +243,8 @@
   "US": "TV-MA"
  },
  "mc": "tv/marvels-the-punisher",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "MagentaTV",
-    "maxdome Store",
-    "Videoload",
-    "Freenet meinVOD"
-   ],
-   "link": "https://www.themoviedb.org/tv/67178-marvel-s-the-punisher/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus",
-    "Amazon MX Player"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/tv/67178-marvel-s-the-punisher/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/Marvels-The-Punisher/Staffel-1",
+  "US": "us/tv-show/marvels-the-punisher/season-1"
  }
 }

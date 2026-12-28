@@ -2,7 +2,6 @@
  "overview": "Plagued with worry and insomnia since saving New York from destruction, Tony Stark, now, is more dependent on the suits that give him his Iron Man persona—so much so that every aspect of his life is affected, including his relationship with Pepper. After a malevolent enemy known as the Mandarin reduces his personal world to rubble, Tony must rely solely on instinct and ingenuity to avenge his losses and protect the people he loves, as he begins an odyssey of rebuilding and retribution.",
  "imdb": "tt1300854",
  "rt": "m/iron_man_3",
- "home": "https://www.marvel.com/movies/iron-man-3",
  "ratings": {
   "imdb": "7.1",
   "rt": "79",
@@ -111,38 +110,8 @@
   "US": "PG-13"
  },
  "mc": "movie/iron-man-3",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus",
-    "Joyn Plus",
-    "ProSieben Fun Amazon Channel",
-    "Seven Entertainment Amazon Channel"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videobuster",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/68721-iron-man-3/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/68721-iron-man-3/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Iron-Man-3",
+  "US": "us/movie/iron-man-3"
  }
 }

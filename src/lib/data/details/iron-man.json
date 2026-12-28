@@ -2,7 +2,6 @@
  "overview": "After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil.",
  "imdb": "tt0371746",
  "rt": "m/iron_man",
- "home": "https://www.marvel.com/movies/iron-man",
  "ratings": {
   "imdb": "7.9",
   "rt": "94",
@@ -118,38 +117,8 @@
   "US": "PG-13"
  },
  "mc": "movie/iron-man",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus",
-    "Joyn Plus",
-    "ProSieben Fun Amazon Channel",
-    "Seven Entertainment Amazon Channel"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/1726-iron-man/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/1726-iron-man/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Iron-Man",
+  "US": "us/movie/iron-man"
  }
 }

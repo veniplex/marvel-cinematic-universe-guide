@@ -1,7 +1,6 @@
 {
  "overview": "After the re-emergence of the world's first mutant, world-destroyer Apocalypse, the X-Men must unite to defeat his extinction level plan.",
  "imdb": "tt3385516",
- "home": "https://family.20thcenturystudios.com/movies/x-men-apocalypse",
  "ratings": {
   "imdb": "6.8",
   "rt": "47",
@@ -124,35 +123,8 @@
  },
  "rt": "m/x_men_apocalypse",
  "mc": "movie/x-men-apocalypse",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videobuster"
-   ],
-   "link": "https://www.themoviedb.org/movie/246655-x-men-apocalypse/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/246655-x-men-apocalypse/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/X-Men-Apocalypse",
+  "US": "us/movie/x-men-apocalypse"
  }
 }

@@ -1,7 +1,6 @@
 {
  "overview": "The origin story of former Special Forces operative turned mercenary Wade Wilson, who, after being subjected to a rogue experiment that leaves him with accelerated healing powers, adopts the alter ego Deadpool. Armed with his new abilities and a dark, twisted sense of humor, Deadpool hunts down the man who nearly destroyed his life.",
  "imdb": "tt1431045",
- "home": "https://www.20thcenturystudios.com/movies/deadpool",
  "ratings": {
   "imdb": "8.0",
   "rt": "85",
@@ -93,37 +92,8 @@
  },
  "rt": "m/deadpool",
  "mc": "movie/deadpool",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus",
-    "Sky Go"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/293660-deadpool/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home",
-    "Spectrum On Demand"
-   ],
-   "link": "https://www.themoviedb.org/movie/293660-deadpool/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Deadpool",
+  "US": "us/movie/deadpool"
  }
 }

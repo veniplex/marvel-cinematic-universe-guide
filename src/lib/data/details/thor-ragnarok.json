@@ -2,7 +2,6 @@
  "overview": "Thor is imprisoned on the other side of the universe and finds himself in a race against time to get back to Asgard to stop Ragnarok, the destruction of his home-world and the end of Asgardian civilization, at the hands of a powerful new threat, the ruthless Hela.",
  "imdb": "tt3501632",
  "rt": "m/thor_ragnarok",
- "home": "https://www.marvel.com/movies/thor-ragnarok",
  "ratings": {
   "imdb": "7.9",
   "rt": "93",
@@ -106,34 +105,8 @@
   "US": "PG-13"
  },
  "mc": "movie/thor-ragnarok",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "MagentaTV",
-    "maxdome Store",
-    "Rakuten TV",
-    "Videobuster",
-    "Videoload",
-    "Freenet meinVOD"
-   ],
-   "link": "https://www.themoviedb.org/movie/284053-thor-ragnarok/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube"
-   ],
-   "link": "https://www.themoviedb.org/movie/284053-thor-ragnarok/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Thor-Ragnarok",
+  "US": "us/movie/thor-ragnarok"
  }
 }

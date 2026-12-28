@@ -19,10 +19,5 @@
   "Action",
   "Adventure",
   "Fantasy"
- ],
- "where": {
-  "DE": {
-   "on": []
-  }
- }
+ ]
 }

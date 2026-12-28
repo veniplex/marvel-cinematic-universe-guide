@@ -2,7 +2,6 @@
  "overview": "Mayor Wilson Fisk crushes New York City underfoot as he hunts down public enemy number one, the Hell's Kitchen vigilante known as Daredevil. But beneath the horned mask, Matt Murdock will try to fight back from the shadows to tear down the Kingpin's corrupt empire and redeem his home. Resist. Rebel. Rebuild.",
  "imdb": "tt18923754",
  "rt": "tv/daredevil_born_again",
- "home": "https://www.disneyplus.com/series/daredevil-born-again/6Eu8fmI0MaUk",
  "ratings": {
   "imdb": "8.1",
   "rt": "87",
@@ -224,18 +223,8 @@
   "US": "TV-MA"
  },
  "mc": "tv/daredevil-born-again",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/202555-daredevil-born-again/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/202555-daredevil-born-again/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/Daredevil-Born-Again/Staffel-2",
+  "US": "us/tv-show/daredevil-born-again/season-2"
  }
 }

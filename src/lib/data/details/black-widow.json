@@ -2,7 +2,6 @@
  "overview": "Natasha Romanoff, also known as Black Widow, confronts the darker parts of her ledger when a dangerous conspiracy with ties to her past arises. Pursued by a force that will stop at nothing to bring her down, Natasha must deal with her history as a spy and the broken relationships left in her wake long before she became an Avenger.",
  "imdb": "tt3480822",
  "rt": "m/black_widow_2021",
- "home": "https://www.marvel.com/movies/black-widow",
  "ratings": {
   "imdb": "6.6",
   "rt": "79",
@@ -111,35 +110,8 @@
   "US": "PG-13"
  },
  "mc": "movie/black-widow",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/497698-black-widow/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/497698-black-widow/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Black-Widow-2020",
+  "US": "us/movie/black-widow-2020"
  }
 }

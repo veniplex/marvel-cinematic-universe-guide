@@ -2,7 +2,6 @@
  "overview": "Season two turns the heat up on our young heroes as Tyrone and Tandy try to find their place as more active heroes in this world. As they learn and grow emotionally, so will their skills. With enhanced powers and a decision to make about the type of heroes they want to be, they make the choice to run into the danger, head first. They tackle a heartless vigilante and uncover an evil that’s been preying on the young women of the city, as the show takes on more serious topics like gang violence and human trafficking.",
  "imdb": "tt5614844",
  "rt": "tv/marvels_cloak_and_dagger",
- "home": "http://freeform.go.com/shows/marvels-cloak-and-dagger",
  "ratings": {
   "imdb": "6.6",
   "rt": "86"
@@ -204,22 +203,8 @@
   "DE": "12",
   "US": "TV-14"
  },
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/66190-marvel-s-cloak-dagger/watch?locale=DE"
-  },
-  "US": {
-   "on": [],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/tv/66190-marvel-s-cloak-dagger/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/Marvels-Cloak-und-Dagger/Staffel-2",
+  "US": "us/tv-show/marvels-cloak-and-dagger/season-2"
  }
 }

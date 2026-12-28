@@ -2,7 +2,6 @@
  "overview": "Jessica matches wits with a calculating serial killer, and a newly powered Trish goes to extremes to stamp out evil.",
  "imdb": "tt2357547",
  "rt": "tv/marvels_jessica_jones",
- "home": "https://www.disneyplus.com/series/jessica-jones/4LX4rNmINp5y",
  "ratings": {
   "imdb": "7.8",
   "rt": "73",
@@ -243,24 +242,8 @@
   "US": "TV-MA"
  },
  "mc": "tv/marvels-jessica-jones",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/38472-marvel-s-jessica-jones/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/tv/38472-marvel-s-jessica-jones/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/Marvels-Jessica-Jones/Staffel-3",
+  "US": "us/tv-show/marvels-jessica-jones/season-3"
  }
 }

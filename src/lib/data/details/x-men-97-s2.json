@@ -2,7 +2,6 @@
  "overview": "Season 2 continues with the heroic mutant team of X-Men, divided and thrown across different eras in time as they struggle to navigate their return home. Meanwhile, back in the 1990s, suspicious foes and new strains of mutant intolerance are on the rise in the wake of the X-Men's absence.",
  "imdb": "tt16026746",
  "rt": "tv/x_men_97",
- "home": "https://www.disneyplus.com/series/x-men-97/vc1XIz90ZNH5",
  "ratings": {
   "imdb": "8.7",
   "rt": "98",
@@ -219,18 +218,8 @@
   "US": "TV-14"
  },
  "mc": "tv/x-men-97",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/138502-x-men-97/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/138502-x-men-97/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/X-Men-97/Staffel-2",
+  "US": "us/tv-show/x-men-97/season-2"
  }
 }

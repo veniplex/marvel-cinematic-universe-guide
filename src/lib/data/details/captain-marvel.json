@@ -2,7 +2,6 @@
  "overview": "The story follows Carol Danvers as she becomes one of the universe’s most powerful heroes when Earth is caught in the middle of a galactic war between two alien races. Set in the 1990s, Captain Marvel is an all-new adventure from a previously unseen period in the history of the Marvel Cinematic Universe.",
  "imdb": "tt4154664",
  "rt": "m/captain_marvel",
- "home": "https://www.marvel.com/movies/captain-marvel",
  "ratings": {
   "imdb": "6.7",
   "rt": "79",
@@ -132,35 +131,8 @@
   "US": "PG-13"
  },
  "mc": "movie/captain-marvel",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videobuster"
-   ],
-   "link": "https://www.themoviedb.org/movie/299537-captain-marvel/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/299537-captain-marvel/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Captain-Marvel",
+  "US": "us/movie/captain-marvel"
  }
 }

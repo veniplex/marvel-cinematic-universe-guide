@@ -1,7 +1,6 @@
 {
  "overview": "Season two continues the journey as The Watcher guides viewers through the vast multiverse, introducing brand new and familiar faces throughout the MCU.",
  "imdb": "tt10168312",
- "home": "https://www.disneyplus.com/series/what-if/7672ZVj1ZxU9",
  "ratings": {
   "imdb": "7.3",
   "rt": "88",
@@ -285,20 +284,9 @@
   "US": "TV-14"
  },
  "mc": "tv/marvels-what-if",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/91363-what-if/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus",
-    "PBS"
-   ],
-   "link": "https://www.themoviedb.org/tv/91363-what-if/watch?locale=US"
-  }
- },
- "rt": "tv/what_if_"
+ "rt": "tv/what_if_",
+ "jw": {
+  "DE": "de/Serie/What-If-2021/Staffel-2",
+  "US": "us/tv-show/what-if-2021/season-2"
+ }
 }

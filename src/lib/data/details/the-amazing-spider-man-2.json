@@ -1,7 +1,6 @@
 {
  "overview": "For Peter Parker, life is busy. Between taking out the bad guys as Spider-Man and spending time with the person he loves, Gwen Stacy, high school graduation cannot come quickly enough. Peter has not forgotten about the promise he made to Gwen’s father to protect her by staying away, but that is a promise he cannot keep. Things will change for Peter when a new villain, Electro, emerges, an old friend, Harry Osborn, returns, and Peter uncovers new clues about his past.",
  "imdb": "tt1872181",
- "home": "https://www.sonypictures.com/movies/theamazingspiderman2",
  "ratings": {
   "imdb": "6.6",
   "rt": "51",
@@ -97,41 +96,8 @@
  },
  "rt": "m/the_amazing_spider_man_2",
  "mc": "movie/the-amazing-spider-man-2",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videobuster"
-   ],
-   "link": "https://www.themoviedb.org/movie/102382-the-amazing-spider-man-2/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus",
-    "fuboTV",
-    "YouTube TV",
-    "FXNow"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home",
-    "FlixFling",
-    "Spectrum On Demand",
-    "Plex"
-   ],
-   "link": "https://www.themoviedb.org/movie/102382-the-amazing-spider-man-2/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/The-Amazing-Spider-Man-2-Rise-of-Electro",
+  "US": "us/movie/the-amazing-spider-man-2-rise-of-electro"
  }
 }

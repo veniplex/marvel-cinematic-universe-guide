@@ -2,7 +2,6 @@
  "overview": "After his retirement is interrupted by Gorr the God Butcher, a galactic killer who seeks the extinction of the gods, Thor Odinson enlists the help of King Valkyrie, Korg, and ex-girlfriend Jane Foster, who now wields Mjolnir as the Mighty Thor. Together they embark upon a harrowing cosmic adventure to uncover the mystery of the God Butcher’s vengeance and stop him before it’s too late.",
  "imdb": "tt10648342",
  "rt": "m/thor_love_and_thunder",
- "home": "https://www.marvel.com/movies/thor-love-and-thunder",
  "ratings": {
   "imdb": "6.1",
   "rt": "64",
@@ -117,35 +116,8 @@
   "US": "PG-13"
  },
  "mc": "movie/thor-love-and-thunder",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/616037-thor-love-and-thunder/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/616037-thor-love-and-thunder/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Thor-Love-and-Thunder",
+  "US": "us/movie/thor-love-and-thunder"
  }
 }

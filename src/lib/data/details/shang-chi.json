@@ -2,7 +2,6 @@
  "overview": "Shang-Chi must confront the past he thought he left behind when he is drawn into the web of the mysterious Ten Rings organization.",
  "imdb": "tt9376612",
  "rt": "m/shang_chi_and_the_legend_of_the_ten_rings",
- "home": "https://www.marvel.com/movies/shang-chi-and-the-legend-of-the-ten-rings",
  "ratings": {
   "imdb": "7.3",
   "rt": "92",
@@ -121,35 +120,8 @@
   "US": "PG-13"
  },
  "mc": "movie/shang-chi-and-the-legend-of-the-ten-rings",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/566525-shang-chi-and-the-legend-of-the-ten-rings/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/566525-shang-chi-and-the-legend-of-the-ten-rings/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Shang-Chi-and-the-Legend-of-the-Ten-Rings",
+  "US": "us/movie/shang-chi-and-the-legend-of-the-ten-rings"
  }
 }

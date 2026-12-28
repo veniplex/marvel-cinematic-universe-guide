@@ -1,7 +1,6 @@
 {
  "overview": "The X-Men are an elite team of mutants, genetically gifted human beings with superpowers, sworn to fight for mutant rights against hostile Government agencies, whilst at the same time protecting mankind from mutant supremacist Magneto who seeks to destroy the human race in return for the atrocities committed against mutant kind.",
  "imdb": "tt0103584",
- "home": "https://www.disneyplus.com/browse/entity-e9f59c82-de76-4a18-a849-192532ff9b2d",
  "ratings": {
   "imdb": "8.4"
  },
@@ -949,24 +948,8 @@
   "DE": "12",
   "US": "TV-Y7"
  },
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/4574-x-men/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/tv/4574-x-men/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/X-Men-1992",
+  "US": "us/tv-show/x-men"
  }
 }

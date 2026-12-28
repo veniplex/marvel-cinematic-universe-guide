@@ -42,21 +42,11 @@
   "Science Fiction"
  ],
  "trailer": "HXJw9SFSPS8",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/movie/505945-team-darryl/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/movie/505945-team-darryl/watch?locale=US"
-  }
- },
  "age": {
   "US": "PG"
+ },
+ "jw": {
+  "DE": "de/Film/Team-Darryl",
+  "US": "us/movie/team-darryl"
  }
 }

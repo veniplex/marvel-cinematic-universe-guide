@@ -1,7 +1,6 @@
 {
  "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
  "imdb": "tt22084616",
- "home": "https://spidermanbrandnewday.movie",
  "ratings": {
   "imdb": "7.8",
   "rt": "90",
@@ -85,35 +84,8 @@
  },
  "rt": "m/spider_man_brand_new_day",
  "mc": "movie/spider-man-brand-new-day",
- "where": {
-  "DE": {
-   "on": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=DE"
-  },
-  "US": {
-   "on": [],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home",
-    "FlixFling",
-    "Plex"
-   ],
-   "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/spider-man-4",
+  "US": "us/movie/spider-man-brand-new-day"
  }
 }

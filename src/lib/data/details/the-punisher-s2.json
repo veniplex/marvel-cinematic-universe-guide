@@ -2,7 +2,6 @@
  "overview": "Frank strives to protect a teenager caught in a sinister conspiracy while doing whatever it takes -- and then some -- to end Russo once and for all.",
  "imdb": "tt5675620",
  "rt": "tv/marvels_the_punisher",
- "home": "https://www.disneyplus.com/series/the-punisher/6JOZHgU6cBS3",
  "ratings": {
   "imdb": "8.4",
   "rt": "61",
@@ -244,24 +243,8 @@
   "US": "TV-MA"
  },
  "mc": "tv/marvels-the-punisher",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/67178-marvel-s-the-punisher/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/tv/67178-marvel-s-the-punisher/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/Marvels-The-Punisher/Staffel-2",
+  "US": "us/tv-show/marvels-the-punisher/season-2"
  }
 }

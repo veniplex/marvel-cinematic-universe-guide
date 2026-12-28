@@ -1,7 +1,6 @@
 {
  "overview": "The Vision, rebooted and having escaped from those who sought to weaponize him, has been in hiding. Searching for new meaning, he consults the AI personas embedded in his programming, including Friday, Edith, Jarvis, and the infamous Ultron. His discreet existence ends when a bounty placed on his head thrusts him on the run with Thomas Shepherd, a mysterious boy who may be Vision's son reincarnate. As Vision evades capture, he must confront his nature, resist Ultron's influence, and unravel the enigma that is his young companion if he's to survive.",
  "imdb": "tt23112594",
- "home": "https://www.disneyplus.com/browse/entity-8744ec55-8d14-4631-99b4-c889a2d6013f",
  "ratings": {
   "imdb": "7.6",
   "rt": "86",
@@ -166,18 +165,8 @@
   "US": "TV-14"
  },
  "mc": "tv/visionquest",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/213375-visionquest/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/213375-visionquest/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/visionquest-1",
+  "US": "us/tv-show/visionquest-1"
  }
 }

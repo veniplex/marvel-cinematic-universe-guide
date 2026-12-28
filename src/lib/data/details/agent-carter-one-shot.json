@@ -49,18 +49,8 @@
   "DE": "12",
   "US": "PG-13"
  },
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/movie/211387-marvel-one-shot-agent-carter/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/movie/211387-marvel-one-shot-agent-carter/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Marvel-One-Shot-Agent-Carter",
+  "US": "us/movie/marvel-one-shot-agent-carter"
  }
 }

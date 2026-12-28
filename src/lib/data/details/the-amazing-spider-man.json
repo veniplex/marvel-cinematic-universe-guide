@@ -1,7 +1,6 @@
 {
  "overview": "A teenage Peter Parker grapples with both high school and amazing super-human crises as his alter-ego Spider-Man.",
  "imdb": "tt0948470",
- "home": "https://www.sonypictures.com/movies/theamazingspiderman",
  "ratings": {
   "imdb": "7.0",
   "rt": "71",
@@ -100,40 +99,8 @@
  },
  "rt": "m/the_amazing_spider_man",
  "mc": "movie/the-amazing-spider-man",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videobuster"
-   ],
-   "link": "https://www.themoviedb.org/movie/1930-the-amazing-spider-man/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus",
-    "fuboTV",
-    "YouTube TV",
-    "FXNow"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home",
-    "FlixFling",
-    "Spectrum On Demand"
-   ],
-   "link": "https://www.themoviedb.org/movie/1930-the-amazing-spider-man/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/The-Amazing-Spider-Man",
+  "US": "us/movie/the-amazing-spider-man"
  }
 }

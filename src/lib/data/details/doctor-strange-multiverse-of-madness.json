@@ -2,7 +2,6 @@
  "overview": "Doctor Strange, with the help of mystical allies both old and new, traverses the mind-bending and dangerous alternate realities of the Multiverse to confront a mysterious new adversary.",
  "imdb": "tt9419884",
  "rt": "m/doctor_strange_in_the_multiverse_of_madness",
- "home": "https://www.marvel.com/movies/doctor-strange-in-the-multiverse-of-madness",
  "ratings": {
   "imdb": "6.8",
   "rt": "73",
@@ -114,36 +113,8 @@
   "US": "PG-13"
  },
  "mc": "movie/doctor-strange-in-the-multiverse-of-madness",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/453395-doctor-strange-in-the-multiverse-of-madness/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus",
-    "YouTube TV"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/453395-doctor-strange-in-the-multiverse-of-madness/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Doctor-Strange-in-the-Multiverse-of-Madness",
+  "US": "us/movie/doctor-strange-in-the-multiverse-of-madness"
  }
 }

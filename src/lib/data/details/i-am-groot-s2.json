@@ -2,7 +2,6 @@
  "overview": "The troublemaking twig returns to mischief in the second season of “I Am Groot.” This time, Baby Groot finds himself exploring the universe and beyond aboard the Guardians' spaceships, coming face-to-face—or nose-to-nose—with new and colorful creatures and environments.",
  "imdb": "tt13623148",
  "rt": "tv/i_am_groot",
- "home": "https://www.disneyplus.com/series/i-am-groot/3FfVmffm1ijj",
  "ratings": {
   "imdb": "6.7"
  },
@@ -101,18 +100,8 @@
   "US": "TV-G"
  },
  "mc": "tv/i-am-groot",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/232125-i-am-groot/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/232125-i-am-groot/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/ich-bin-groot/Staffel-2",
+  "US": "us/tv-show/i-am-groot-2022/season-2"
  }
 }

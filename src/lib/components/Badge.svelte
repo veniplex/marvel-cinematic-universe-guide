@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { T } from '../lang.svelte.ts';
 	import { badgeAt, type Badge } from '../stats.ts';
 	let { b, bare = false }: { b: Badge; /** Only the medal */ bare?: boolean } = $props();
 	const at = $derived(badgeAt(b)), has = $derived(at >= b.goal);
@@ -20,7 +21,7 @@
 	<svg viewBox="0 0 80 80" aria-hidden="true">
 		<circle class="rail" cx="40" cy="40" r="36" /><circle class="done" cx="40" cy="40" r="36" pathLength="100" stroke-dasharray="{(at / b.goal) * 100} 100" transform="rotate(-90 40 40)" opacity={at ? 1 : 0} />
 		<circle class="coin" cx="40" cy="40" r="29" />
-		{#if b.mark[0] === '@'}<g transform="translate(20.500 20.500) scale(1.625)"><path d={ICON[b.mark.slice(1)]} /></g>{:else}<text x="40" y="41" font-size={b.mark.length > 3 ? 20 : b.mark.length > 2 ? 24 : 31}>{b.mark}</text>{/if}
+		{#if b.mark[0] === '@'}<g transform="translate(20.500 20.500) scale(1.625)"><path d={ICON[b.mark.slice(1)]} /></g>{:else}<text x="40" y="41" font-size={b.mark.length > 3 ? 20 : b.mark.length > 2 ? 24 : 31}>{T(b.mark)}</text>{/if}
 	</svg>
-	{#if !bare}<b>{b.name}</b><small>{b.text}</small><em>{has ? 'Earned' : `${at} of ${b.goal}`}</em>{/if}
+	{#if !bare}<b>{T(b.name)}</b><small>{T(b.text)}</small><em>{has ? T('Earned') : T('{n} of {all}', { n: at, all: b.goal })}</em>{/if}
 </span>

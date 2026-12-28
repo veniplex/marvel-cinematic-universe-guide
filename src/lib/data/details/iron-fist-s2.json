@@ -2,7 +2,6 @@
  "overview": "As a gang war brews in New York's Chinatown, Danny and Colleen strive to protect the innocent while battling fearsome enemies both old and new.",
  "imdb": "tt3322310",
  "rt": "tv/marvels_iron_fist",
- "home": "https://www.disneyplus.com/series/iron-fist/24YlE6bSZy6E",
  "ratings": {
   "imdb": "6.4",
   "rt": "56",
@@ -207,32 +206,8 @@
   "US": "TV-MA"
  },
  "mc": "tv/marvels-iron-fist",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "MagentaTV",
-    "maxdome Store",
-    "Videoload",
-    "Freenet meinVOD"
-   ],
-   "link": "https://www.themoviedb.org/tv/62127-marvel-s-iron-fist/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/tv/62127-marvel-s-iron-fist/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/Marvels-Iron-Fist/Staffel-2",
+  "US": "us/tv-show/marvels-iron-fist/season-2"
  }
 }

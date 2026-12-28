@@ -1,7 +1,6 @@
 {
  "overview": "Professor Charles Xavier and his team of genetically gifted superheroes face a rising tide of anti-mutant sentiment led by Col. William Stryker. Storm, Wolverine and Jean Grey must join Magneto and Mystique to unhinge Stryker's scheme to exterminate all mutants.",
  "imdb": "tt0290334",
- "home": "https://www.20thcenturystudios.com/movies/x2",
  "ratings": {
   "imdb": "7.4",
   "rt": "85",
@@ -116,35 +115,8 @@
   "US": "PG-13"
  },
  "mc": "movie/x2-x-men-united",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/36658-x2/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/36658-x2/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/X-Men-2",
+  "US": "us/movie/x2-x-men-united"
  }
 }

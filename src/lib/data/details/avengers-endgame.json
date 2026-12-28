@@ -2,7 +2,6 @@
  "overview": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store.",
  "imdb": "tt4154796",
  "rt": "m/avengers_endgame",
- "home": "https://www.marvel.com/movies/avengers-endgame",
  "ratings": {
   "imdb": "8.4",
   "rt": "94",
@@ -270,37 +269,8 @@
   "US": "PG-13"
  },
  "mc": "movie/avengers-endgame",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videobuster"
-   ],
-   "link": "https://www.themoviedb.org/movie/299534-avengers-endgame/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus",
-    "fuboTV",
-    "FXNow"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/299534-avengers-endgame/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Avengers-Endgame",
+  "US": "us/movie/avengers-endgame"
  }
 }

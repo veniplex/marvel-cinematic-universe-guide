@@ -2,7 +2,6 @@
  "overview": "Daredevil, Jessica Jones, Luke Cage and Iron Fist join forces to take on common enemies as a sinister conspiracy threatens New York City.",
  "imdb": "tt4230076",
  "rt": "tv/marvels_the_defenders",
- "home": "https://www.disneyplus.com/series/the-defenders/1vLuQyD9nTYk",
  "ratings": {
   "imdb": "7.2",
   "rt": "78",
@@ -204,33 +203,9 @@
   "DE": "16",
   "US": "TV-MA"
  },
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "MagentaTV",
-    "maxdome Store",
-    "Videoload",
-    "Freenet meinVOD"
-   ],
-   "link": "https://www.themoviedb.org/tv/62285-marvel-s-the-defenders/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/tv/62285-marvel-s-the-defenders/watch?locale=US"
-  }
- },
- "mc": "tv/marvels-the-defenders"
+ "mc": "tv/marvels-the-defenders",
+ "jw": {
+  "DE": "de/Serie/Marvels-The-Defenders",
+  "US": "us/tv-show/marvels-the-defenders"
+ }
 }

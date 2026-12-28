@@ -2,7 +2,6 @@
  "overview": "When her duties send her to an anomalous wormhole linked to a Kree revolutionary, Carol's powers become entangled with that of Jersey City super-fan Kamala Khan, aka Ms. Marvel, and Carol's estranged niece, now S.A.B.E.R. astronaut Captain Monica Rambeau. Together, this unlikely trio must team up and learn to work in concert to save the universe.",
  "imdb": "tt10676048",
  "rt": "m/the_marvels",
- "home": "https://www.marvel.com/movies/the-marvels",
  "ratings": {
   "imdb": "5.4",
   "rt": "63",
@@ -119,36 +118,8 @@
   "US": "PG-13"
  },
  "mc": "movie/the-marvels",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/609681-the-marvels/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home",
-    "Spectrum On Demand"
-   ],
-   "link": "https://www.themoviedb.org/movie/609681-the-marvels/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Captain-Marvel-2",
+  "US": "us/movie/captain-marvel-2"
  }
 }

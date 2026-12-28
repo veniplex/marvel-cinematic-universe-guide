@@ -36,18 +36,8 @@
   "DE": "12",
   "US": "PG-13"
  },
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/movie/76122-marvel-one-shot-the-consultant/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/movie/76122-marvel-one-shot-the-consultant/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Marvel-Einstellung-Der-Berater",
+  "US": "us/movie/marvel-one-shot-the-consultant"
  }
 }

@@ -2,7 +2,6 @@
  "overview": "Armed with the astonishing ability to shrink in scale but increase in strength, master thief Scott Lang must embrace his inner-hero and help his mentor, Doctor Hank Pym, protect the secret behind his spectacular Ant-Man suit from a new generation of towering threats. Against seemingly insurmountable obstacles, Pym and Lang must plan and pull off a heist that will save the world.",
  "imdb": "tt0478970",
  "rt": "m/ant_man",
- "home": "https://www.marvel.com/movies/ant-man",
  "ratings": {
   "imdb": "7.2",
   "rt": "83",
@@ -119,40 +118,8 @@
   "US": "PG-13"
  },
  "mc": "movie/ant-man",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videobuster"
-   ],
-   "link": "https://www.themoviedb.org/movie/102899-ant-man/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus",
-    "Philo",
-    "Starz Amazon Channel",
-    "Starz",
-    "Starz Apple TV channel",
-    "Starz Roku Premium Channel"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/102899-ant-man/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Ant-Man",
+  "US": "us/movie/ant-man"
  }
 }

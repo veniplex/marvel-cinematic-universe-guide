@@ -2,7 +2,6 @@
  "overview": "Thor fights to restore order across the cosmos… but an ancient race led by the vengeful Malekith returns to plunge the universe back into darkness. Faced with an enemy that even Odin and Asgard cannot withstand, Thor must embark on his most perilous and personal journey yet, one that will reunite him with Jane Foster and force him to sacrifice everything to save us all.",
  "imdb": "tt1981115",
  "rt": "m/thor_the_dark_world",
- "home": "https://www.marvel.com/movies/thor-the-dark-world",
  "ratings": {
   "imdb": "6.7",
   "rt": "67",
@@ -100,35 +99,8 @@
   "US": "PG-13"
  },
  "mc": "movie/thor-the-dark-world",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videobuster"
-   ],
-   "link": "https://www.themoviedb.org/movie/76338-thor-the-dark-world/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/76338-thor-the-dark-world/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Thor-The-Dark-Kingdom",
+  "US": "us/movie/thor-the-dark-world"
  }
 }

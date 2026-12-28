@@ -56,21 +56,8 @@
   "DE": "12",
   "US": "PG-13"
  },
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/movie/253980-marvel-one-shot-all-hail-the-king/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video"
-   ],
-   "link": "https://www.themoviedb.org/movie/253980-marvel-one-shot-all-hail-the-king/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Marvel-One-Shot-Der-Mandarin",
+  "US": "us/movie/marvel-one-shot-all-hail-the-king"
  }
 }

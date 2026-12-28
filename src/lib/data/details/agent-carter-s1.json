@@ -2,7 +2,6 @@
  "overview": "Years before Agent Phil Coulson and his S.H.I.E.L.D. team swore to protect those who cannot protect themselves from threats they cannot conceive, there was Agent Peggy Carter, who pledged the same oath but lived in a different time, when women weren't recognized as being as smart or as tough as their male counterparts. But no one should ever underestimate Peggy.",
  "imdb": "tt3475734",
  "rt": "tv/marvels_agent_carter",
- "home": "https://www.disneyplus.com/browse/entity-e4cbebda-a890-4e99-9a29-40d2162f7d46",
  "ratings": {
   "imdb": "7.8",
   "rt": "98",
@@ -187,32 +186,8 @@
   "US": "TV-14"
  },
  "mc": "tv/marvels-agent-carter",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "MagentaTV",
-    "maxdome Store",
-    "Videoload",
-    "Freenet meinVOD"
-   ],
-   "link": "https://www.themoviedb.org/tv/61550-marvel-s-agent-carter/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/tv/61550-marvel-s-agent-carter/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/Marvels-Agent-Carter/Staffel-1",
+  "US": "us/tv-show/marvels-agent-carter/season-1"
  }
 }

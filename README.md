@@ -1,4 +1,4 @@
-# MCU Timeline
+# MCU Guide
 
 All 149 Marvel films, series, specials and shorts on one timeline, in story order or release order, with watch tracking. 15 of them are announced and still to come.
 
@@ -43,11 +43,12 @@ This stops automatic collection, not a person who opens the page: the law requir
 ```
 npm run update:trailers  # chooses every trailer again
 npm run update:ratings   # IMDb, Rotten Tomatoes, Metacritic
-npm run update:data      # dates, episodes, running times, age ratings, streaming services, missing and dead trailers
+npm run update:data      # English and German texts, dates, episodes, running times, age ratings, missing and dead trailers
+npm run update:justwatch # JustWatch pages that are still missing (part of update:data)
 npm run check:links      # opens every link and checks that it leads to the right title
 ```
 
-A failed answer never removes a known value, and a finished season never changes its number of episodes. Countries with streaming links are listed in `src/lib/region.ts`.
+A failed answer never removes a known value, and a finished season never changes its number of episodes. Countries with age ratings and JustWatch links are listed in `src/lib/region.ts`.
 
 New title: add a line to `titles.json` in story order, its universe and arcs to `universes.ts`, its poster to `.cache/posters/<id>.jpg`, then `npm run update:data`, `npm run add -- <id>`, `node scripts/characters.ts`, `node scripts/cards.ts`, `python scripts/images.py`, `python scripts/people.py`. A date may be a day, a month (`2027-10`) or a year (`2028`).
 
@@ -70,7 +71,10 @@ Copy `.env.example` to `.env` and fill in the Firebase web config. Without it th
 - `src/lib/stats.ts`: time left, achievements, what a title builds on
 - `src/lib/progress.svelte.ts`, `sync.ts`, `account.svelte.ts`: progress on the device and in the account
 - `src/lib/data/`: titles and one file of details per title
-- `scripts/images.py`: builds pictures and icons
+- `scripts/images.py`: builds pictures
+- `src/lib/de.ts`: German for every text of the site, by its English. In the code a text is written as `T('Next up')`; `tests/lang.test.ts` fails when a translation is missing.
+- `src/lib/data/de`: descriptions, taglines, episode plots and episode names in German, from TMDB with every `update:data`. Texts TMDB does not have in German are translated from the English ones until it does; what is missing altogether shows in English.
+- `scripts/icons.py`: draws the app icons from `scripts/app-icon.svg` (the logo in the header, `Logo.svelte`, is the same drawing) and the small icon for browser tabs, without the letters, from `static/favicon.svg`
 - `scripts/share.py`: builds the preview pictures for shared links (1200 x 630), one per title and one for the timeline. Run it after adding or renaming a title
 - `scripts/tmdb.ts`, then `characters.ts`, then `people.py`: cast, credits, episode texts, characters and their pictures (needs a TMDB key: `npm run add`)
 - `scripts/heroes.json`: which poster each character picture is cut from, picked by hand. `heroes.py` builds the pictures, `cards.ts` links them to the cast and collects what cards and search need (`scripts/heroes.ts` fetches small posters to pick from)

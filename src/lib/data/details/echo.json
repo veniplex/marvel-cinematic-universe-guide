@@ -2,7 +2,6 @@
  "overview": "Pursued by Wilson Fisk's criminal empire, Maya's journey brings her home and she must confront her own family and legacy.",
  "imdb": "tt13966962",
  "rt": "tv/echo",
- "home": "https://www.disneyplus.com/series/echo/4unBxmuv2B8B",
  "ratings": {
   "imdb": "5.9",
   "rt": "71",
@@ -153,18 +152,8 @@
   "US": "TV-MA"
  },
  "mc": "tv/echo",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/122226-echo/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/122226-echo/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/Echo",
+  "US": "us/tv-show/echo"
  }
 }

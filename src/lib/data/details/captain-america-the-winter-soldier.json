@@ -2,7 +2,6 @@
  "overview": "After the cataclysmic events in New York with The Avengers, Steve Rogers, aka Captain America is living quietly in Washington, D.C. and trying to adjust to the modern world. But when a S.H.I.E.L.D. colleague comes under attack, Steve becomes embroiled in a web of intrigue that threatens to put the world at risk. Joining forces with the Black Widow, Captain America struggles to expose the ever-widening conspiracy while fighting off professional assassins sent to silence him at every turn. When the full scope of the villainous plot is revealed, Captain America and the Black Widow enlist the help of a new ally, the Falcon. However, they soon find themselves up against an unexpected and formidable enemy—the Winter Soldier.",
  "imdb": "tt1843866",
  "rt": "m/captain_america_the_winter_soldier",
- "home": "https://www.marvel.com/movies/captain-america-the-winter-soldier",
  "ratings": {
   "imdb": "7.7",
   "rt": "90",
@@ -117,35 +116,8 @@
   "US": "PG-13"
  },
  "mc": "movie/captain-america-the-winter-soldier",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videobuster"
-   ],
-   "link": "https://www.themoviedb.org/movie/100402-captain-america-the-winter-soldier/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/100402-captain-america-the-winter-soldier/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/The-Return-of-the-First-Avenger",
+  "US": "us/movie/captain-america-the-winter-soldier"
  }
 }

@@ -1,7 +1,6 @@
 {
  "overview": "Before Charles Xavier and Erik Lensherr took the names Professor X and Magneto, they were two young men discovering their powers for the first time. Before they were arch-enemies, they were closest of friends, working together with other mutants (some familiar, some new), to stop the greatest threat the world has ever known.",
  "imdb": "tt1270798",
- "home": "https://www.20thcenturystudios.com/movies/x-men-first-class",
  "ratings": {
   "imdb": "7.7",
   "rt": "86",
@@ -111,38 +110,8 @@
  },
  "rt": "m/x_men_first_class",
  "mc": "movie/x-men-first-class",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/49538-x-men-first-class/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus",
-    "HBO Max Amazon Channel",
-    "Cinemax Amazon Channel",
-    "Cinemax Apple TV channel"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/49538-x-men-first-class/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/X-Men-Erste-Entscheidung",
+  "US": "us/movie/x-men-first-class"
  }
 }

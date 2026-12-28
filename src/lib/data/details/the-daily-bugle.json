@@ -41,18 +41,5 @@
   "Comedy",
   "Science Fiction"
  ],
- "where": {
-  "DE": {
-   "on": [
-    "YouTube"
-   ],
-   "link": "https://www.youtube.com/@thedailybugle"
-  },
-  "US": {
-   "on": [
-    "YouTube"
-   ],
-   "link": "https://www.youtube.com/@thedailybugle"
-  }
- }
+ "watch": "https://www.youtube.com/@thedailybugle"
 }

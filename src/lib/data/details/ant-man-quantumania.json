@@ -2,7 +2,6 @@
  "overview": "Super-Hero partners Scott Lang and Hope van Dyne, along with with Hope's parents Janet van Dyne and Hank Pym, and Scott's daughter Cassie Lang, find themselves exploring the Quantum Realm, interacting with strange new creatures and embarking on an adventure that will push them beyond the limits of what they thought possible.",
  "imdb": "tt10954600",
  "rt": "m/ant_man_and_the_wasp_quantumania",
- "home": "https://www.marvel.com/movies/ant-man-and-the-wasp-quantumania",
  "ratings": {
   "imdb": "6.0",
   "rt": "46",
@@ -102,35 +101,8 @@
   "US": "PG-13"
  },
  "mc": "movie/ant-man-and-the-wasp-quantumania",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/640146-ant-man-and-the-wasp-quantumania/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/640146-ant-man-and-the-wasp-quantumania/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Ant-Man-3",
+  "US": "us/movie/ant-man-3"
  }
 }

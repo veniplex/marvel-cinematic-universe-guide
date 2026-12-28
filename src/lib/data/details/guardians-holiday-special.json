@@ -2,7 +2,6 @@
  "overview": "On a mission to make Christmas unforgettable for Quill, the Guardians head to Earth in search of the perfect present.",
  "imdb": "tt13623136",
  "rt": "m/the_guardians_of_the_galaxy_holiday_special",
- "home": "https://www.disneyplus.com/browse/entity-1a15fe60-3236-4242-a699-a4e3392cf112",
  "ratings": {
   "imdb": "6.9",
   "rt": "95",
@@ -95,18 +94,8 @@
   "DE": "12",
   "US": "PG-13"
  },
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/movie/774752-the-guardians-of-the-galaxy-holiday-special/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/movie/774752-the-guardians-of-the-galaxy-holiday-special/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/The-Guardians-of-the-Galaxy-Holiday-Special",
+  "US": "us/movie/the-guardians-of-the-galaxy-holiday-special"
  }
 }

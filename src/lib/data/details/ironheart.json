@@ -2,7 +2,6 @@
  "overview": "After the events of Black Panther: Wakanda Forever, technology is pitted against magic when Riri Williams, a young, genius inventor determined to make her mark on the world, returns to her hometown of Chicago. Her unique take on building iron suits is brilliant, but in pursuit of her ambitions, she finds herself wrapped up with the mysterious yet charming Parker Robbins aka \"The Hood.\"",
  "imdb": "tt13623126",
  "rt": "tv/ironheart",
- "home": "https://www.disneyplus.com/browse/entity-b2b50b9a-a055-4b31-a609-8ec46f3add98",
  "ratings": {
   "imdb": "4.5",
   "rt": "77",
@@ -177,18 +176,8 @@
   "US": "TV-14"
  },
  "mc": "tv/ironheart",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/114471-ironheart/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/114471-ironheart/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/Ironheart",
+  "US": "us/tv-show/ironheart"
  }
 }

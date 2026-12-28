@@ -2,7 +2,6 @@
  "overview": "After the Avengers are overtaken by a zombie plague, a desperate group of survivors discover the key to bringing an end to the super-powered undead, racing across a dystopian landscape and risking life and limb to save their world.",
  "imdb": "tt16027014",
  "rt": "tv/marvel_zombies",
- "home": "https://www.disneyplus.com/browse/entity-d274138a-7c29-4ddf-9ea2-2f9d3c1a24a0",
  "ratings": {
   "imdb": "7.0",
   "rt": "66",
@@ -211,18 +210,8 @@
   "US": "TV-MA"
  },
  "mc": "tv/marvel-zombies",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/138505-marvel-zombies/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/138505-marvel-zombies/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/Marvel-Zombies",
+  "US": "us/tv-show/marvel-zombies"
  }
 }

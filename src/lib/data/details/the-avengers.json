@@ -2,7 +2,6 @@
  "overview": "When an unexpected enemy emerges and threatens global safety and security, Nick Fury, director of the international peacekeeping agency known as S.H.I.E.L.D., finds himself in need of a team to pull the world back from the brink of disaster. Spanning the globe, a daring recruitment effort begins!",
  "imdb": "tt0848228",
  "rt": "m/marvels_the_avengers",
- "home": "https://www.marvel.com/movies/the-avengers",
  "ratings": {
   "imdb": "8.0",
   "rt": "91",
@@ -117,35 +116,8 @@
   "US": "PG-13"
  },
  "mc": "movie/the-avengers-2012",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videobuster"
-   ],
-   "link": "https://www.themoviedb.org/movie/24428-the-avengers/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/24428-the-avengers/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Marvels-The-Avengers",
+  "US": "us/movie/avengers-assemble"
  }
 }

@@ -2,7 +2,6 @@
  "overview": "The Guardians must fight to keep their newfound family together as they unravel the mysteries of Peter Quill's true parentage.",
  "imdb": "tt3896198",
  "rt": "m/guardians_of_the_galaxy_vol_2",
- "home": "https://www.marvel.com/movies/guardians-of-the-galaxy-vol-2",
  "ratings": {
   "imdb": "7.6",
   "rt": "85",
@@ -112,35 +111,8 @@
   "US": "PG-13"
  },
  "mc": "movie/guardians-of-the-galaxy-vol-2",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videobuster"
-   ],
-   "link": "https://www.themoviedb.org/movie/283995-guardians-of-the-galaxy-vol-2/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/283995-guardians-of-the-galaxy-vol-2/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Guardians-of-the-Galaxy-Vol-2",
+  "US": "us/movie/guardians-of-the-galaxy-vol-2"
  }
 }

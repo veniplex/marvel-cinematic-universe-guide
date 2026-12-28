@@ -53,7 +53,8 @@ export class Progress {
 	seenAt = (t: Title) => Math.max(...t.units.map((u) => this.units[u] ?? 0));
 	/** Released, not watched and not skipped */
 	open = (t: Title) => !isSoon(t) && !this.skipped[t.id] && !this.seen(t);
-	total = $derived.by(() => TITLES.filter((t) => this.seen(t)).length);
+	/** Every film and every single episode counts as one */
+	total = $derived.by(() => TITLES.reduce((n, t) => n + this.count(t), 0));
 
 	set(units: string[], on: boolean) {
 		const now = Date.now();

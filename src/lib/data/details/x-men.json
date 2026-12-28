@@ -1,7 +1,6 @@
 {
  "overview": "Two mutants, Rogue and Wolverine, come to a private academy for their kind whose resident superhero team, the X-Men, must oppose a terrorist organization with similar powers.",
  "imdb": "tt0120903",
- "home": "https://www.20thcenturystudios.com/movies/x-men",
  "ratings": {
   "imdb": "7.3",
   "rt": "82",
@@ -111,35 +110,8 @@
  },
  "rt": "m/xmen",
  "mc": "movie/x-men",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/36657-x-men/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/36657-x-men/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/X-Men-Der-Film",
+  "US": "us/movie/x-men"
  }
 }

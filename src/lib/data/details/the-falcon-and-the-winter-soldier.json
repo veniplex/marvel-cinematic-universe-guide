@@ -2,7 +2,6 @@
  "overview": "Following the events of “Avengers: Endgame”, the Falcon, Sam Wilson and the Winter Soldier, Bucky Barnes team up in a global adventure that tests their abilities, and their patience.",
  "imdb": "tt9208876",
  "rt": "tv/the_falcon_and_the_winter_soldier",
- "home": "https://www.disneyplus.com/series/the-falcon-and-the-winter-soldier/4gglDBMx8icA",
  "ratings": {
   "imdb": "7.1",
   "rt": "85",
@@ -172,18 +171,8 @@
   "US": "TV-14"
  },
  "mc": "tv/the-falcon-and-the-winter-soldier",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/88396-the-falcon-and-the-winter-soldier/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/88396-the-falcon-and-the-winter-soldier/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/The-Falcon-and-The-Winter-Soldier",
+  "US": "us/tv-show/untitled-falcon-and-the-winter-soldier-tv-series"
  }
 }

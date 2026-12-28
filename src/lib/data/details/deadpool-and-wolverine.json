@@ -2,7 +2,6 @@
  "overview": "A listless Wade Wilson toils away in civilian life with his days as the morally flexible mercenary, Deadpool, behind him. But when his homeworld faces an existential threat, Wade must reluctantly suit-up again with an even more reluctant Wolverine.",
  "imdb": "tt6263850",
  "rt": "m/deadpool_and_wolverine",
- "home": "https://www.marvel.com/movies/deadpool-and-wolverine",
  "ratings": {
   "imdb": "7.5",
   "rt": "77",
@@ -108,36 +107,8 @@
   "DE": "16",
   "US": "R"
  },
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/533535-deadpool-wolverine/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus",
-    "fuboTV"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/533535-deadpool-wolverine/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/deadpool-und-wolverine",
+  "US": "us/movie/deadpool-3"
  }
 }

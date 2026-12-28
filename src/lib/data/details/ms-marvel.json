@@ -2,7 +2,6 @@
  "overview": "A great student, avid gamer, and voracious fan-fic scribe, Kamala Khan has a special affinity for superheroes, particularly Captain Marvel. However, she struggles to fit in at home and at school — that is, until she gets superpowers like the heroes she’s always looked up to. Life is easier with superpowers, right?",
  "imdb": "tt10857164",
  "rt": "tv/ms_marvel",
- "home": "https://disneyplus.com/series/ms-marvel/45BsikoMcOOo",
  "ratings": {
   "imdb": "6.2",
   "rt": "98",
@@ -202,18 +201,8 @@
   "US": "TV-14"
  },
  "mc": "tv/ms-marvel",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/92782-ms-marvel/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/92782-ms-marvel/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/Ms-Marvel",
+  "US": "us/tv-show/ms-marvel"
  }
 }

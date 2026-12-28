@@ -60,7 +60,6 @@
   }
  ],
  "imdb": "tt16027074",
- "home": "https://www.disneyplus.com/series/your-friendly-neighborhood-spider-man/7e5MeUbivjlO",
  "trailer": "vRq5f75XuyU",
  "cast": [
   {
@@ -93,10 +92,5 @@
  "age": {
   "DE": "6",
   "US": "TV-PG"
- },
- "where": {
-  "DE": {
-   "on": []
-  }
  }
 }

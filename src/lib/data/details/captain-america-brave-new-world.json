@@ -2,7 +2,6 @@
  "overview": "After meeting with newly elected U.S. President Thaddeus Ross, Sam finds himself in the middle of an international incident. He must discover the reason behind a nefarious global plot before the true mastermind has the entire world seeing red.",
  "imdb": "tt14513804",
  "rt": "m/captain_america_brave_new_world",
- "home": "https://www.marvel.com/movies/captain-america-brave-new-world",
  "ratings": {
   "imdb": "5.6",
   "rt": "47",
@@ -105,35 +104,8 @@
   "US": "PG-13"
  },
  "mc": "movie/captain-america-brave-new-world",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/822119-captain-america-brave-new-world/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/822119-captain-america-brave-new-world/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Captain-America-New-World-Order",
+  "US": "us/movie/captain-america-new-world-order"
  }
 }

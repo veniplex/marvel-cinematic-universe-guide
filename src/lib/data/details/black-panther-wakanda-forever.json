@@ -2,7 +2,6 @@
  "overview": "Queen Ramonda, Shuri, M’Baku, Okoye and the Dora Milaje fight to protect their nation from intervening world powers in the wake of King T’Challa’s death.  As the Wakandans strive to embrace their next chapter, the heroes must band together with the help of War Dog Nakia and Everett Ross and forge a new path for the kingdom of Wakanda.",
  "imdb": "tt9114286",
  "rt": "m/black_panther_wakanda_forever",
- "home": "https://wakandaforevertickets.com",
  "ratings": {
   "imdb": "6.6",
   "rt": "84",
@@ -101,35 +100,8 @@
   "US": "PG-13"
  },
  "mc": "movie/black-panther-wakanda-forever",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload",
-    "Freenet meinVOD"
-   ],
-   "link": "https://www.themoviedb.org/movie/505642-black-panther-wakanda-forever/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/505642-black-panther-wakanda-forever/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Black-Panther-2",
+  "US": "us/movie/black-panther-ii"
  }
 }

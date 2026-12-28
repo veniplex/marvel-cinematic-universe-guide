@@ -34,21 +34,11 @@
   "Science Fiction"
  ],
  "trailer": "bPNBKT6JLSU",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/movie/413279-team-thor/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/movie/413279-team-thor/watch?locale=US"
-  }
- },
  "age": {
   "US": "PG"
+ },
+ "jw": {
+  "DE": "de/Film/Team-Thor",
+  "US": "us/movie/team-thor"
  }
 }

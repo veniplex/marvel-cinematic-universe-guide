@@ -1,7 +1,6 @@
 {
  "overview": "As Frank Castle searches for meaning beyond revenge, an unexpected force pulls him back into the fight.",
  "imdb": "tt36042156",
- "home": "https://www.disneyplus.com/browse/entity-c5b69f75-f159-4749-873d-9a1d1a4eb878",
  "ratings": {
   "rt": "74",
   "mc": "63",
@@ -95,18 +94,8 @@
   "US": "R"
  },
  "rt": "m/the_punisher_one_last_kill",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/movie/1439930-the-punisher-one-last-kill/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/movie/1439930-the-punisher-one-last-kill/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/the-punisher-one-last-kill",
+  "US": "us/movie/the-punisher-one-last-kill"
  }
 }

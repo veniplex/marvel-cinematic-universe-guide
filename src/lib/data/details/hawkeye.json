@@ -2,7 +2,6 @@
  "overview": "Former Avenger Clint Barton has a seemingly simple mission: get back to his family for Christmas. Possible? Maybe with the help of Kate Bishop, a 22-year-old archer with dreams of becoming a superhero. The two are forced to work together when a presence from Barton’s past threatens to derail far more than the festive spirit.",
  "imdb": "tt10160804",
  "rt": "tv/hawkeye",
- "home": "https://www.disneyplus.com/series/hawkeye/11Zy8m9Dkj5l",
  "ratings": {
   "imdb": "7.4",
   "rt": "92",
@@ -170,18 +169,8 @@
   "DE": "12",
   "US": "TV-14"
  },
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/88329-hawkeye/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/88329-hawkeye/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/Hawkeye",
+  "US": "us/tv-show/hawkeye-2021"
  }
 }

@@ -2,7 +2,6 @@
  "overview": "Dangerously ill with a rare blood disorder, and determined to save others suffering his same fate, Dr. Michael Morbius attempts a desperate gamble. What at first appears to be a radical success soon reveals itself to be a remedy potentially worse than the disease.",
  "imdb": "tt5108870",
  "rt": "m/morbius",
- "home": "https://www.sonypictures.com/movies/morbius",
  "ratings": {
   "imdb": "5.1",
   "rt": "15",
@@ -76,39 +75,8 @@
   "US": "PG-13"
  },
  "mc": "movie/morbius",
- "where": {
-  "DE": {
-   "on": [],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/526896-morbius/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus",
-    "fuboTV",
-    "YouTube TV",
-    "FXNow"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home",
-    "FlixFling",
-    "Spectrum On Demand",
-    "Plex"
-   ],
-   "link": "https://www.themoviedb.org/movie/526896-morbius/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Morbius",
+  "US": "us/movie/morbius"
  }
 }

@@ -1,3 +1,4 @@
+import { T } from './lang.svelte.ts';
 import { progress } from './progress.svelte.ts';
 import { TITLES, isSoon, plural, type Title } from './titles.ts';
 import { UNIVERSES } from './universes.ts';
@@ -21,10 +22,10 @@ export function tick(t: Title) {
 	if (open.length < 3 || passed >= 3) { toast.hide(); return on; }
 	passed++;
 	toast.show({
-		text: `${plural(open.length, 'earlier title')} still open`, action: 'Mark as watched',
+		text: T('{titles} still open', { titles: plural(open.length, 'earlier title') }), action: T('Mark as watched'),
 		run: () => {
 			passed = 0; const units = open.flatMap((e) => e.units).filter((u) => !progress.units[u]); progress.set(units, true);
-			toast.show({ text: `${plural(open.length, 'title')} marked as watched`, action: 'Undo', run: () => { progress.set(units, false); toast.hide(); } });
+			toast.show({ text: T('{titles} marked as watched', { titles: plural(open.length, 'title') }), action: T('Undo'), run: () => { progress.set(units, false); toast.hide(); } });
 		}
 	});
 	return on;
@@ -35,5 +36,5 @@ export function skip(t: Title) {
 	const on = !progress.skipped[t.id]; progress.skip([t.id], on); toast.hide();
 	const u = t.universes[0]; if (u === 'mcu') return;
 	const rest = TITLES.filter((e) => e.universes[0] === u && !isSoon(e) && !progress.seen(e) && !!progress.skipped[e.id] !== on).map((e) => e.id);
-	if (rest.length) toast.show({ text: `${rest.length} more from ${UNIVERSES[u].name}`, action: on ? 'Skip too' : 'Bring back', run: () => { progress.skip(rest, on); toast.hide(); } });
+	if (rest.length) toast.show({ text: T('{n} more from {name}', { n: rest.length, name: T(UNIVERSES[u].name) }), action: T(on ? 'Skip too' : 'Bring back'), run: () => { progress.skip(rest, on); toast.hide(); } });
 }

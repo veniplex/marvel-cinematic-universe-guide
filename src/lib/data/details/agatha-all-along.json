@@ -2,7 +2,6 @@
  "overview": "The infamous Agatha Harkness finds herself down and out of power after a suspicious goth Teen helps break her free from a distorted spell. Her interest is piqued when he begs her to take him on the legendary Witches' Road, a magical gauntlet of trials that, if survived, rewards a witch with what they're missing. Together, Agatha and this mysterious Teen pull together a desperate coven, and set off down, down, down the Road...",
  "imdb": "tt15571732",
  "rt": "tv/agatha_all_along",
- "home": "https://www.disneyplus.com/series/agatha-all-along/6Nf0RIVHbJnh",
  "ratings": {
   "imdb": "7.1",
   "rt": "84",
@@ -197,18 +196,8 @@
   "US": "TV-14"
  },
  "mc": "tv/agatha-all-along",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/138501-agatha-all-along/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/138501-agatha-all-along/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/Untitled-WandaVision-Spinoff",
+  "US": "us/tv-show/agatha-house-of-harkness"
  }
 }

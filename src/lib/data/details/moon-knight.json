@@ -2,7 +2,6 @@
  "overview": "When Steven Grant, a mild-mannered gift-shop employee, becomes plagued with blackouts and memories of another life, he discovers he has dissociative identity disorder and shares a body with mercenary Marc Spector. As Steven/Marc’s enemies converge upon them, they must navigate their complex identities while thrust into a deadly mystery among the powerful gods of Egypt.",
  "imdb": "tt10234724",
  "rt": "tv/moon_knight",
- "home": "https://www.disneyplus.com/series/moon-knight/4S3oOF1knocS",
  "ratings": {
   "imdb": "7.3",
   "rt": "86",
@@ -165,18 +164,8 @@
   "US": "TV-14"
  },
  "mc": "tv/moon-knight",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/92749-moon-knight/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/92749-moon-knight/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/Moon-Knight",
+  "US": "us/tv-show/moon-knight"
  }
 }

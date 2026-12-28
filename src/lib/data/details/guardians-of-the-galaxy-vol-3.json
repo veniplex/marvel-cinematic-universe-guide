@@ -2,7 +2,6 @@
  "overview": "Peter Quill, still reeling from the loss of Gamora, must rally his team around him to defend the universe along with protecting one of their own. A mission that, if not completed successfully, could quite possibly lead to the end of the Guardians as we know them.",
  "imdb": "tt6791350",
  "rt": "m/guardians_of_the_galaxy_vol_3",
- "home": "https://www.marvel.com/movies/guardians-of-the-galaxy-volume-3",
  "ratings": {
   "imdb": "7.9",
   "rt": "82",
@@ -122,35 +121,8 @@
   "US": "PG-13"
  },
  "mc": "movie/guardians-of-the-galaxy-vol-3",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/447365-guardians-of-the-galaxy-vol-3/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/447365-guardians-of-the-galaxy-vol-3/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Guardians-of-the-Galaxy-Vol-3",
+  "US": "us/movie/guardians-of-the-galaxy-vol-3"
  }
 }

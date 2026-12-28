@@ -2,7 +2,6 @@
  "overview": "Jennifer Walters navigates the complicated life of a single, 30-something attorney who also happens to be a green 6-foot-7-inch superpowered hulk.",
  "imdb": "tt10857160",
  "rt": "tv/she_hulk_attorney_at_law",
- "home": "https://www.disneyplus.com/series/she-hulk-attorney-at-law/gPwaYusKqRQh",
  "ratings": {
   "imdb": "5.2",
   "rt": "77",
@@ -223,18 +222,8 @@
   "US": "TV-14"
  },
  "mc": "tv/she-hulk-attorney-at-law",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/92783-she-hulk-attorney-at-law/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/92783-she-hulk-attorney-at-law/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/She-Hulk",
+  "US": "us/tv-show/she-hulk"
  }
 }

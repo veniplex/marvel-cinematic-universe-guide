@@ -2,7 +2,6 @@
  "overview": "Follow the adventures of brave Wakandan warriors throughout history in this globe-trotting adventure, where they must carry out dangerous missions to retrieve Vibranium artifacts from the enemies of Wakanda. They are the Hatut Zaraze and this is their story.",
  "imdb": "tt13968252",
  "rt": "tv/eyes_of_wakanda",
- "home": "https://www.disneyplus.com/browse/entity-8d16eb3d-b7e5-4c43-abda-a281be4d284a",
  "ratings": {
   "imdb": "6.2",
   "rt": "92",
@@ -133,18 +132,8 @@
   "US": "TV-14"
  },
  "mc": "tv/eyes-of-wakanda",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/241388-eyes-of-wakanda/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/241388-eyes-of-wakanda/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/eyes-of-wakanda",
+  "US": "us/tv-show/eyes-of-wakanda"
  }
 }

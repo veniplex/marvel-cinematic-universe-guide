@@ -2,7 +2,6 @@
  "overview": "After his career is destroyed, a brilliant but arrogant surgeon gets a new lease on life when a sorcerer takes him under her wing and trains him to defend the world against evil.",
  "imdb": "tt1211837",
  "rt": "m/doctor_strange_2016",
- "home": "https://www.marvel.com/movies/doctor-strange",
  "ratings": {
   "imdb": "7.5",
   "rt": "89",
@@ -92,36 +91,8 @@
   "US": "PG-13"
  },
  "mc": "movie/doctor-strange",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videobuster"
-   ],
-   "link": "https://www.themoviedb.org/movie/284052-doctor-strange/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus",
-    "YouTube TV"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/284052-doctor-strange/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Doctor-Strange-2016",
+  "US": "us/movie/doctor-strange"
  }
 }

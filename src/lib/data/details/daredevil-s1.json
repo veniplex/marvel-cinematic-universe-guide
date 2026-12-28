@@ -2,7 +2,6 @@
  "overview": "Blinded as a young boy, Matt Murdock fights injustice by day as a lawyer and by night as the superhero Daredevil in Hell's Kitchen, New York City.",
  "imdb": "tt3322312",
  "rt": "tv/daredevil",
- "home": "https://www.disneyplus.com/series/daredevil/5jKSWL7ZMg50",
  "ratings": {
   "imdb": "8.6",
   "rt": "99",
@@ -250,30 +249,8 @@
   "US": "TV-MA"
  },
  "mc": "tv/marvels-daredevil",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "MagentaTV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/tv/61889-marvel-s-daredevil/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/tv/61889-marvel-s-daredevil/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/Marvels-Daredevil/Staffel-1",
+  "US": "us/tv-show/marvels-daredevil/season-1"
  }
 }

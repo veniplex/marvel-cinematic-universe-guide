@@ -1,4 +1,4 @@
-/** Countries with streaming links. To add one: put it here and run `npm run update:data`. */
+/** Countries with age ratings and JustWatch links. To add one: put it here and run `npm run update:data`. */
 export const REGIONS = { DE: 'Germany', US: 'United States' } as const;
 export type Region = keyof typeof REGIONS;
 

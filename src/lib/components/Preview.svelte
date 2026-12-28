@@ -11,5 +11,5 @@
 	<meta property="og:image:type" content="image/jpeg" />
 	<meta property="og:image:width" content="1200" />
 	<meta property="og:image:height" content="630" />
-	<meta property="og:image:alt" content="{title}, MCU Timeline" />
+	<meta property="og:image:alt" content="{title}, MCU Guide" />
 </svelte:head>

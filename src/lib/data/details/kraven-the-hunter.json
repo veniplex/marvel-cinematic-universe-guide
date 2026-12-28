@@ -2,7 +2,6 @@
  "overview": "Kraven Kravinoff's complex relationship with his ruthless gangster father, Nikolai, starts him down a path of vengeance with brutal consequences, motivating him to become not only the greatest hunter in the world, but also one of its most feared.",
  "imdb": "tt8790086",
  "rt": "m/kraven_the_hunter",
- "home": "https://www.sonypictures.com/movies/kraventhehunter",
  "ratings": {
   "imdb": "5.5",
   "rt": "15",
@@ -86,39 +85,8 @@
   "US": "R"
  },
  "mc": "movie/kraven-the-hunter",
- "where": {
-  "DE": {
-   "on": [
-    "RTL+ Max Amazon Channel",
-    "Joyn Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/539972-kraven-the-hunter/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus",
-    "fuboTV"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home",
-    "FlixFling",
-    "Plex"
-   ],
-   "link": "https://www.themoviedb.org/movie/539972-kraven-the-hunter/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Kraven-the-Hunter",
+  "US": "us/movie/kraven-the-hunter"
  }
 }

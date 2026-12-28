@@ -1,6 +1,6 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { BY_ID, CHARACTERS, ORDERS, ROWS, TITLES, day, episodeKey, get, isSoon, leadsTo, phaseTitles, search, typeLabel, worldLabel, type Details } from '../src/lib/titles.ts';
+import { BY_ID, CHARACTERS, ORDERS, ROWS, TITLES, day, episodeKey, get, isSoon, leadsTo, lengthShare, named, nearest, phaseTitles, search, typeLabel, worldLabel, type Details } from '../src/lib/titles.ts';
 import { guessRegion } from '../src/lib/region.ts';
 import { scoreOf } from '../src/lib/score.ts';
 import { TEAMS } from '../src/lib/teams.ts';
@@ -64,8 +64,8 @@ describe('coming titles', () => {
 	it('are not out as long as the day is unknown', () => { for (const t of TITLES) if ((t.date ?? '').length < 10) expect(isSoon(t), t.id).toBe(true); });
 	it('show their date as exactly as it is known', () => { expect(day('2028')).toBe('2028'); expect(day('2027-10')).toBe('October 2027'); expect(day('2028-05-05')).toBe('5 May 2028'); expect(day(undefined)).toBe(''); });
 });
-describe('streaming', () => {
-	it('has an icon for every service in both countries', () => { for (const t of TITLES) for (const w of Object.values(details(t.id).where ?? {})) for (const s of [...w.on, ...(w.buy ?? [])]) expect(existsSync(`static/img/on/${s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}.webp`), s).toBe(true); });
+describe('where to watch', () => {
+	it('leads somewhere for every title that is out', () => { for (const t of TITLES) if (!isSoon(t)) expect(t.tmdb || details(t.id).watch, t.id).toBeTruthy(); });
 	it('guesses the country without asking', () => {
 		expect(guessRegion('Europe/Berlin', ['en-US'])).toBe('DE'); expect(guessRegion('America/Los_Angeles', ['de-DE'])).toBe('US'); expect(guessRegion('Europe/Vienna', ['de-AT', 'en'])).toBe('DE'); expect(guessRegion('Europe/London', ['en-GB'])).toBe('US'); expect(guessRegion()).toBe('US');
 	});
@@ -86,4 +86,19 @@ describe('cards', () => {
 		expect(['iron-man', 'item-47', 'loki-s2', 'werewolf-by-night', 'team-thor', 'whih-newsfront', 'marvel-zombies-the-winter-soldier'].map((id) => typeLabel(get(id)))).toEqual(['Film', 'One-Shot', 'Series, Season 2', 'Special', 'Short film', 'Web series, Season 1', 'Special']);
 		expect(['logan', 'x-men-97-s1', 'deadpool-and-wolverine'].map((id) => worldLabel(get(id)))).toEqual(['X-Men universe', 'Animated X-Men universe', '2 universes meet']);
 	});
+});
+
+describe('search finds what is meant', () => {
+	const ids = (q: string, order: 'story' | 'release' = 'story') => search(q, order).map((t) => t.id);
+	it('by whole short numbers', () => { expect(ids('loki 2')[0]).toBe('loki-s2'); expect(ids('loki season 1')[0]).toBe('loki-s1'); expect(ids('loki staffel 1')[0]).toBe('loki-s1'); expect(ids('phase 2')).toHaveLength(6); expect(ids('iron man 2')[0]).toBe('iron-man-2'); });
+	it('written as one word', () => { expect(ids('xmen')[0]).toMatch(/^x-men/); expect(ids('spiderman').filter((x) => /spider-man/.test(x)).length).toBeGreaterThan(8); expect(ids('antman').slice(0, 3).every((x) => x.startsWith('ant-man'))).toBe(true); });
+	it('only where words begin', () => { expect(ids('ant')).not.toContain('the-fantastic-four-first-steps'); expect(ids('ant')[0]).toBe('ant-man'); });
+	it('the same in both orders, each in its own', () => { for (const q of ['thor', 'hulk', '2012', 'spider']) { expect(ids(q).sort()).toEqual(ids(q, 'release').sort()); expect(ids(q).length).toBeGreaterThan(0); } });
+	it('characters too', () => { expect(named('Spider-Man', 'spiderman')).toBe(true); expect(named('Iron Man', 'man')).toBe(true); expect(named('Mantis', 'ant')).toBe(false); });
+	it('and the nearest place for what is hidden', () => { const l = ORDERS.release.filter((t) => t.id !== 'thor'); expect(l[nearest('release', l, 'thor')]).toBe(ORDERS.release[ORDERS.release.findIndex((t) => t.id === 'thor') + 1]); });
+});
+
+describe('bars of the strip', () => {
+	it('are as high as titles are long', () => { const known = TITLES.filter((t) => t.min).sort((a, b) => a.min! - b.min!); known.forEach((t, i) => i && expect(lengthShare(t)).toBeGreaterThanOrEqual(lengthShare(known[i - 1]))); expect(lengthShare(known.at(-1)!)).toBe(1); expect(lengthShare(get('avengers-endgame'))).toBeGreaterThan(lengthShare(get('thor'))); });
+	it('take a fitting length where none is known yet', () => { expect(lengthShare(get('x-men-97-s4'))).toBe(lengthShare(get('x-men-97-s2'))); for (const t of TITLES) expect(lengthShare(t)).toBeGreaterThan(0); });
 });

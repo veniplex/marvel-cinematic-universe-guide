@@ -3,7 +3,6 @@
  "ratings": {},
  "episodes": [],
  "imdb": "tt43711959",
- "home": "https://www.marvel.com/movies/ghost-rider",
  "cast": [
   {
    "name": "Ryan Gosling",
@@ -16,10 +15,5 @@
  ],
  "genres": [
   "Fantasy"
- ],
- "where": {
-  "DE": {
-   "on": []
-  }
- }
+ ]
 }

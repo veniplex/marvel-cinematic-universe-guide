@@ -1,7 +1,6 @@
 {
  "overview": "Peter Parker is going through a major identity crisis. Burned out from being Spider-Man, he decides to shelve his superhero alter ego, which leaves the city suffering in the wake of carnage left by the evil Doc Ock. In the meantime, Parker still can't act on his feelings for Mary Jane Watson, a girl he's loved since childhood. A certain anger begins to brew in his best friend Harry Osborn as well...",
  "imdb": "tt0316654",
- "home": "https://www.sonypictures.com/movies/spiderman2",
  "ratings": {
   "imdb": "7.5",
   "rt": "93",
@@ -103,40 +102,8 @@
  },
  "rt": "m/spiderman_2",
  "mc": "movie/spider-man-2",
- "where": {
-  "DE": {
-   "on": [
-    "Sony Pictures Core Amazon Channel"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/558-spider-man-2/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus",
-    "fuboTV",
-    "YouTube TV",
-    "FXNow"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home",
-    "Spectrum On Demand",
-    "Plex"
-   ],
-   "link": "https://www.themoviedb.org/movie/558-spider-man-2/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Spider-Man-2",
+  "US": "us/movie/spiderman-2"
  }
 }

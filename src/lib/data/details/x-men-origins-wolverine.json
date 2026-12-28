@@ -1,7 +1,6 @@
 {
  "overview": "After seeking to live a normal life after 200 years, Logan sets out to avenge a death by undergoing the mutant Weapon X program and becoming Wolverine.",
  "imdb": "tt0458525",
- "home": "https://www.20thcenturystudios.com/movies/x-men-origins-wolverine",
  "ratings": {
   "imdb": "6.5",
   "rt": "37",
@@ -109,35 +108,8 @@
  },
  "rt": "m/wolverine",
  "mc": "movie/x-men-origins-wolverine",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/2080-x-men-origins-wolverine/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/2080-x-men-origins-wolverine/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/X-Men-Origins-Wolverine",
+  "US": "us/movie/x-men-origins-wolverine"
  }
 }

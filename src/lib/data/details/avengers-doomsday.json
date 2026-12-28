@@ -1,7 +1,6 @@
 {
  "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
  "imdb": "tt21357150",
- "home": "https://movies.disney.com/avengers-doomsday",
  "ratings": {
   "imdb": "6.6",
   "mc": "38",
@@ -183,12 +182,8 @@
  },
  "rt": "m/avengers_doomsday",
  "mc": "movie/avengers-doomsday",
- "where": {
-  "DE": {
-   "on": []
-  },
-  "US": {
-   "on": []
-  }
+ "jw": {
+  "DE": "de/Film/Avengers-The-Kang-Dynasty",
+  "US": "us/movie/avengers-the-kang-dynasty"
  }
 }

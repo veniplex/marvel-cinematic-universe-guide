@@ -52,15 +52,15 @@ def title(t):
     if t.get('season'): g.text((x, y), f"Season {t['season']}", font=small, fill='#d3d9e6', anchor='lm')
     y -= 62
     for l in reversed(lines): g.text((62, y), l, font=f, fill='#f3f5fa', anchor='ls'); y -= size * .87
-    if not right: g.text((W - 64, H - 62), 'MCU Timeline', font=font(42, 850), fill='#f3f5fa', anchor='rm')
-    else: g.text((64, 84), 'MCU Timeline', font=font(42, 850), fill='#f3f5fa', anchor='lm')
+    if not right: g.text((W - 64, H - 62), 'MCU Guide', font=font(42, 850), fill='#f3f5fa', anchor='rm')
+    else: g.text((64, 84), 'MCU Guide', font=font(42, 850), fill='#f3f5fa', anchor='lm')
     im.save(f'{O}/og/{n}.jpg', quality=80, optimize=True, progressive=True)
 def home():
     im = weave(Image.new('RGB', (W, H), BG), 600, 26, 210, 3); rows = [('iron-man', -1), ('avengers-endgame', 1), ('spider-man', -1), ('x-men', 1)]
     for i, (n, side) in enumerate(rows):
         p = Image.open(f'{O}/poster/{n}-600.avif').convert('RGB').resize((250, 375), Image.LANCZOS); x = (600 + side * 130 - (250 if side < 0 else 0)) + side * (270 if i > 1 else 0); im.paste(p, (x, 40))
     shade(im, lambda x, y: (y - .42) / .4 * .98)
-    g = ImageDraw.Draw(im); g.text((600, 520), 'MCU Timeline', font=font(150, 880), fill='#f3f5fa', anchor='ms'); g.text((600, 578), 'Every Marvel film and series in order', font=font(36, 600, 'sofia-sans'), fill='#d3d9e6', anchor='ms')
+    g = ImageDraw.Draw(im); g.text((600, 520), 'MCU Guide', font=font(150, 880), fill='#f3f5fa', anchor='ms'); g.text((600, 578), 'Every Marvel film and series in order', font=font(36, 600, 'sofia-sans'), fill='#d3d9e6', anchor='ms')
     im.save('static/og.jpg', quality=84, optimize=True, progressive=True)
 if __name__ == '__main__':
     os.makedirs(f'{O}/og', exist_ok=True); want = sys.argv[1:]; todo = [t for t in info['titles'] if not want or t['id'] in want]

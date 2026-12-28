@@ -2,7 +2,6 @@
  "overview": "Drowning in anger, Jessica Jones is forced to reckon with her past, her powers and her newfound fame as she dishes out her own messy form of justice. Finally ready to face her past, Jessica hunts down the source of her powers and uncovers a link to a shadowy killer who's terrorizing the city.",
  "imdb": "tt2357547",
  "rt": "tv/marvels_jessica_jones",
- "home": "https://www.disneyplus.com/series/jessica-jones/4LX4rNmINp5y",
  "ratings": {
   "imdb": "7.8",
   "rt": "82",
@@ -243,32 +242,8 @@
   "US": "TV-MA"
  },
  "mc": "tv/marvels-jessica-jones",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "MagentaTV",
-    "maxdome Store",
-    "Videoload",
-    "Freenet meinVOD"
-   ],
-   "link": "https://www.themoviedb.org/tv/38472-marvel-s-jessica-jones/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/tv/38472-marvel-s-jessica-jones/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/Marvels-Jessica-Jones/Staffel-2",
+  "US": "us/tv-show/marvels-jessica-jones/season-2"
  }
 }

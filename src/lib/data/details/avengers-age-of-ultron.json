@@ -2,7 +2,6 @@
  "overview": "When Tony Stark tries to jumpstart a dormant peacekeeping program, things go awry and Earth’s Mightiest Heroes are put to the ultimate test as the fate of the planet hangs in the balance. As the villainous Ultron emerges, it is up to The Avengers to stop him from enacting his terrible plans, and soon uneasy alliances and unexpected action pave the way for an epic and unique global adventure.",
  "imdb": "tt2395427",
  "rt": "m/avengers_age_of_ultron",
- "home": "https://www.marvel.com/movies/avengers-age-of-ultron",
  "ratings": {
   "imdb": "7.3",
   "rt": "75",
@@ -150,40 +149,8 @@
   "US": "PG-13"
  },
  "mc": "movie/avengers-age-of-ultron",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videobuster"
-   ],
-   "link": "https://www.themoviedb.org/movie/99861-avengers-age-of-ultron/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus",
-    "Philo",
-    "Starz Amazon Channel",
-    "Starz",
-    "Starz Apple TV channel",
-    "Starz Roku Premium Channel"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/99861-avengers-age-of-ultron/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Marvels-The-Avengers-2-Age-of-Ultron",
+  "US": "us/movie/avengers-age-of-ultron"
  }
 }

@@ -2,7 +2,6 @@
  "overview": "Forced to confront revelations about her past, paramedic Cassandra Webb forges a relationship with three young women destined for powerful futures...if they can all survive a deadly present.",
  "imdb": "tt11057302",
  "rt": "m/madame_web",
- "home": "https://www.sonypictures.com/movies/madameweb",
  "ratings": {
   "imdb": "4.1",
   "rt": "10",
@@ -85,41 +84,8 @@
   "US": "PG-13"
  },
  "mc": "movie/madame-web",
- "where": {
-  "DE": {
-   "on": [
-    "RTL+",
-    "RTL+ Max Amazon Channel"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/634492-madame-web/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus",
-    "HBO Max Amazon Channel",
-    "YouTube TV",
-    "HBO Max"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home",
-    "Spectrum On Demand",
-    "Plex"
-   ],
-   "link": "https://www.themoviedb.org/movie/634492-madame-web/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Madame-Web",
+  "US": "us/movie/madame-web"
  }
 }

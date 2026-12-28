@@ -2,7 +2,6 @@
  "overview": "Peter Parker is unmasked and no longer able to separate his normal life from the high-stakes of being a super-hero. When he asks for help from Doctor Strange the stakes become even more dangerous, forcing him to discover what it truly means to be Spider-Man.",
  "imdb": "tt10872600",
  "rt": "m/spider_man_no_way_home",
- "home": "https://www.sonypictures.com/movies/spidermannowayhome",
  "ratings": {
   "imdb": "8.1",
   "rt": "93",
@@ -132,41 +131,8 @@
   "US": "PG-13"
  },
  "mc": "movie/spider-man-no-way-home",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload"
-   ],
-   "link": "https://www.themoviedb.org/movie/634649-spider-man-no-way-home/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus",
-    "fuboTV",
-    "YouTube TV",
-    "FXNow",
-    "Starz Apple TV channel"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home",
-    "Spectrum On Demand",
-    "Plex"
-   ],
-   "link": "https://www.themoviedb.org/movie/634649-spider-man-no-way-home/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Spider-Man-No-Way-Home",
+  "US": "us/movie/spider-man-no-way-home"
  }
 }

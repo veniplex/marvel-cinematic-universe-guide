@@ -2,7 +2,6 @@
  "overview": "It has been a year since Matt Murdock retired from crime fighting as Daredevil. Wilson Fisk has been elected mayor of New York City after running on an anti-vigilante platform. The Kingpin may force Daredevil to come out of retirement.",
  "imdb": "tt18923754",
  "rt": "tv/daredevil_born_again",
- "home": "https://www.disneyplus.com/series/daredevil-born-again/6Eu8fmI0MaUk",
  "ratings": {
   "imdb": "8.1",
   "rt": "87",
@@ -223,18 +222,8 @@
   "US": "TV-MA"
  },
  "mc": "tv/daredevil-born-again",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/202555-daredevil-born-again/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/202555-daredevil-born-again/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/Daredevil-Born-Again/Staffel-1",
+  "US": "us/tv-show/daredevil-born-again/season-1"
  }
 }

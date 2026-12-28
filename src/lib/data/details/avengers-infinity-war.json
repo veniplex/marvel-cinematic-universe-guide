@@ -2,7 +2,6 @@
  "overview": "As the Avengers and their allies have continued to protect the world from threats too large for any one hero to handle, a new danger has emerged from the cosmic shadows: Thanos. A despot of intergalactic infamy, his goal is to collect all six Infinity Stones, artifacts of unimaginable power, and use them to inflict his twisted will on all of reality. Everything the Avengers have fought for has led up to this moment - the fate of Earth and existence itself has never been more uncertain.",
  "imdb": "tt4154756",
  "rt": "m/avengers_infinity_war",
- "home": "https://www.marvel.com/movies/avengers-infinity-war",
  "ratings": {
   "imdb": "8.4",
   "rt": "85",
@@ -222,37 +221,8 @@
   "US": "PG-13"
  },
  "mc": "movie/avengers-infinity-war",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "YouTube",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videobuster"
-   ],
-   "link": "https://www.themoviedb.org/movie/299536-avengers-infinity-war/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus",
-    "fuboTV",
-    "FXNow"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/299536-avengers-infinity-war/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Avengers-Infinity-War",
+  "US": "us/movie/avengers-infinity-war"
  }
 }

@@ -2,7 +2,6 @@
  "overview": "Aspiring Hollywood actor Simon Williams is struggling to get his career off the ground. During a chance meeting with Trevor Slattery, an actor whose biggest roles may be well behind him, Simon learns that legendary director Von Kovak is remaking the superhero film \"Wonder Man.\" These two actors at opposite ends of their careers doggedly pursue life-changing roles in this film as audiences get a peek behind the curtain of the entertainment industry.",
  "imdb": "tt21066182",
  "rt": "tv/wonder_man",
- "home": "https://www.disneyplus.com/browse/entity-555c5896-02e4-4873-8fa9-ce090dcd874b",
  "ratings": {
   "imdb": "7.4",
   "rt": "91",
@@ -185,18 +184,8 @@
   "US": "TV-14"
  },
  "mc": "tv/wonder-man",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/198178-wonder-man/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/198178-wonder-man/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/wonder-man-0",
+  "US": "us/tv-show/wonder-man-0"
  }
 }

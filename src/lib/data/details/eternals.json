@@ -2,7 +2,6 @@
  "overview": "The Eternals are a team of ancient aliens who have been living on Earth in secret for thousands of years. When an unexpected tragedy forces them out of the shadows, they are forced to reunite against mankind’s most ancient enemy, the Deviants.",
  "imdb": "tt9032400",
  "rt": "m/eternals",
- "home": "https://www.marvel.com/movies/eternals",
  "ratings": {
   "imdb": "6.2",
   "rt": "48",
@@ -96,35 +95,8 @@
   "US": "PG-13"
  },
  "mc": "movie/eternals",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Apple TV Store",
-    "Amazon Video",
-    "MagentaTV",
-    "maxdome Store",
-    "Sky Store",
-    "Rakuten TV",
-    "Videoload",
-    "Freenet meinVOD"
-   ],
-   "link": "https://www.themoviedb.org/movie/524434-eternals/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "buy": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Google Play Movies",
-    "YouTube",
-    "Fandango At Home"
-   ],
-   "link": "https://www.themoviedb.org/movie/524434-eternals/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Film/Eternals",
+  "US": "us/movie/eternals"
  }
 }

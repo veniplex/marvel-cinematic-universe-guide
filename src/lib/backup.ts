@@ -1,3 +1,4 @@
+import { T } from './lang.svelte.ts';
 import { progress } from './progress.svelte.ts';
 import { MOST, allFromTen } from './stones.ts';
 import { TITLES, plural, type Order } from './titles.ts';
@@ -25,9 +26,9 @@ export function read(text: string): Backup | null {
 }
 export const isEmpty = (b: Backup) => !Object.keys(b.units).length && !Object.keys(b.stones).length && !Object.keys(b.skipped).length;
 /** Takes the place of everything that is here */
-export function restore(b: Backup) { progress.replace(b); if (b.settings) view.restore(b.settings); }
+export function restore(b: Backup) { progress.replace(b); if (b.settings) view.restore(b.settings); view.refresh(); }
 /** "12 titles watched, 4 single episodes, 3 rated" */
 export function sum(b: Backup) {
 	const whole = TITLES.filter((t) => t.units.every((u) => b.units[u])), single = Object.keys(b.units).length - new Set(whole.flatMap((t) => t.units)).size, rated = Object.keys(b.stones).length, skipped = Object.keys(b.skipped).length;
-	return [`${plural(whole.length, 'title')} watched`, single > 0 && plural(single, 'single episode'), rated && `${rated} rated`, skipped && `${skipped} skipped`].filter(Boolean).join(', ');
+	return [T('{titles} watched', { titles: plural(whole.length, 'title') }), single > 0 && plural(single, 'single episode'), rated && T('{n} rated', { n: rated }), skipped && T('{n} skipped', { n: skipped })].filter(Boolean).join(', ');
 }

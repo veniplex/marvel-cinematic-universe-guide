@@ -2,7 +2,6 @@
  "overview": "Picking up where 'X-Men' left off, the X-Men are in a period of transition, struggling with the loss of Professor X. And while their world is in a strained state of calm when it comes to mutant-human relations—everyone knows that's likely temporary.",
  "imdb": "tt16026746",
  "rt": "tv/x_men_97",
- "home": "https://www.disneyplus.com/series/x-men-97/vc1XIz90ZNH5",
  "ratings": {
   "imdb": "8.7",
   "rt": "99",
@@ -227,18 +226,8 @@
   "US": "TV-14"
  },
  "mc": "tv/x-men-97",
- "where": {
-  "DE": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/138502-x-men-97/watch?locale=DE"
-  },
-  "US": {
-   "on": [
-    "Disney Plus"
-   ],
-   "link": "https://www.themoviedb.org/tv/138502-x-men-97/watch?locale=US"
-  }
+ "jw": {
+  "DE": "de/Serie/X-Men-97/Staffel-1",
+  "US": "us/tv-show/x-men-97/season-1"
  }
 }
