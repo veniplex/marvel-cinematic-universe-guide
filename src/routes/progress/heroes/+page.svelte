@@ -45,7 +45,7 @@
 			<img {...heroPic(c)} {@attach soft} alt="" width="320" height="400" />
 			<div><h2>{c.name}</h2>{#if c.by?.length}<p>{c.by.join(', ')}</p>{/if}<p class="sum"><b>{seen}</b> {T('of {titles} watched', { titles: plural(titles.length, 'title') })}</p><i style:--part={seen / titles.length}></i></div>
 		</header>
-		<div class="row2"><button onclick={() => { view.only({ characters: [c.id] }); goto('/'); }}>{T('Show on the timeline')}</button><button aria-pressed={view.settings.hero === c.id} onclick={() => view.set('hero', view.settings.hero === c.id ? '' : c.id)}>{T(view.settings.hero === c.id ? 'Your picture' : 'Use as my picture')}</button></div>
+		<div class="row2"><button onclick={() => { view.only({ characters: [c.id] }); goto('/'); }}>{T('Show on the timeline')}</button><button aria-pressed={view.settings.hero === c.id} onclick={() => view.pick(view.settings.hero === c.id ? '' : c.id)}>{T(view.settings.hero === c.id ? 'Your picture' : 'Use as my picture')}</button></div>
 		<ul class="minis">{#each titles as t (t.id)}<li class={{ got: progress.seen(t) }}><a href="/{t.id}"><span class="mini"><Poster {t} sizes="44px" /></span><span>{t.label}<small>{isSoon(t) ? T('Coming') : ''} {t.date?.slice(0, 4) ?? ''}</small></span>{#if progress.seen(t)}<Check />{/if}</a></li>{/each}</ul>
 	{/if}
 </dialog>

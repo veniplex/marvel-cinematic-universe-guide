@@ -13,7 +13,7 @@
 <div class="acc">
 	{#if accountsEnabled}
 		{#if signedIn}
-			<div class="who">{#if account.user?.photo}<img src={account.user.photo} alt="" referrerpolicy="no-referrer" width="44" height="44" />{/if}<p>{#if account.user}<b>{account.user.name}</b>{T('Your progress is saved to your account.')}{:else}<b>{T('Signed in')}</b>{T('Connecting to your account')}{/if}</p></div>
+			<div class="who">{#if account.photo}<img src={account.photo} alt="" referrerpolicy="no-referrer" width="44" height="44" />{/if}<p>{#if account.user}<b>{account.user.name}</b>{T('Your progress is saved to your account.')}{:else}<b>{T('Signed in')}</b>{T('Connecting to your account')}{/if}</p></div>
 		{:else}
 			<p>{T('Everything works without an account, your progress is saved on this device. Sign in only if you want it on other devices too.')}</p>
 			<SignIn />

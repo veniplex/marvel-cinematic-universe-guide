@@ -2,10 +2,17 @@ import { PUBLIC_FIREBASE_API_KEY, PUBLIC_FIREBASE_APP_ID, PUBLIC_FIREBASE_AUTH_D
 import { T } from './lang.svelte.ts';
 import { progress } from './progress.svelte.ts';
 import type { Order } from './titles.ts';
+import { view } from './view.svelte.ts';
 
 export const accountsEnabled = !!(PUBLIC_FIREBASE_API_KEY && PUBLIC_FIREBASE_PROJECT_ID && PUBLIC_FIREBASE_APP_ID);
 export type Provider = 'google' | 'github';
 type Sync = typeof import('./sync.ts');
+const PHOTO = 'mcu-photo', AWAY = 'mcu-away';
+/**
+ * On phones and tablets the page itself goes to Google or GitHub, there a window on top is often blocked or lost.
+ * Browsers only let the sign-in come back if it runs under this address, see vercel.json. Otherwise the window it is.
+ */
+const direct = () => PUBLIC_FIREBASE_AUTH_DOMAIN === location.host && matchMedia('(hover: none) and (pointer: coarse)').matches;
 
 const ERRORS: Record<string, string> = {
 	'auth/popup-blocked': 'Your browser blocked the sign-in window. Press the button once more, or allow pop-ups for this site.',
@@ -22,6 +29,8 @@ function before() {
 /** Sign-in state. Firebase is only loaded for people who use an account. */
 class Account {
 	user = $state<{ name: string; photo: string | null } | null>(null);
+	/** Photo of the Google or GitHub account. Remembered, so that it is there at once and not only after Firebase has loaded. */
+	photo = $state('');
 	busy = $state(false);
 	loaded = $state(false);
 	error = $state('');
@@ -36,23 +45,33 @@ class Account {
 		return (this.sync ??= this.fetch()!.then((s) => {
 			s.start(
 				{ apiKey: PUBLIC_FIREBASE_API_KEY, authDomain: PUBLIC_FIREBASE_AUTH_DOMAIN, projectId: PUBLIC_FIREBASE_PROJECT_ID, storageBucket: PUBLIC_FIREBASE_STORAGE_BUCKET, messagingSenderId: PUBLIC_FIREBASE_MESSAGING_SENDER_ID, appId: PUBLIC_FIREBASE_APP_ID },
-				{ user: (u) => { this.user = u; this.loaded = true; }, error: (m) => (this.error = m && T(m)), order: (o: Order) => { if (!progress.orderPicked && o !== progress.order) { progress.order = o; progress.save(); } } }
+				{ user: (u) => { this.user = u; this.loaded = true; this.remember(u?.photo ?? ''); }, hero: (id) => { if (id !== undefined) view.take(id); else if (view.settings.hero) view.pick(view.settings.hero); }, error: (m) => (this.error = m && T(m)), order: (o: Order) => { if (!progress.orderPicked && o !== progress.order) { progress.order = o; progress.save(); } } }
 			);
 			return s;
 		}).catch((e) => { this.sync = null; this.error = T(ERRORS['auth/network-request-failed']); throw e; }));
 	}
 	/** On start: only if this browser is signed in, here or still from the earlier version of mcu.guide. Firebase keeps that sign-in under the same address. */
-	resume() { if (progress.owner || before()) this.prepare()?.catch(() => {}); }
+	resume() { if (progress.owner) try { this.photo = localStorage.getItem(PHOTO) ?? ''; } catch { /* no photo until Firebase answers */ } const back = this.away(); if (back) this.back(back); else if (progress.owner || before()) this.prepare()?.catch(() => {}); }
+	/** What the page left for, asked once */
+	private away() { try { const w = sessionStorage.getItem(AWAY); sessionStorage.removeItem(AWAY); return w; } catch { return null; } }
+	private leave(what: 'in' | 'remove') { try { sessionStorage.setItem(AWAY, what); } catch { /* only an error message would be missing */ } addEventListener('pageshow', () => (this.busy = false), { once: true }); }
+	private async back(what: string) {
+		this.busy = true;
+		try { await (await this.prepare())?.returned(); if (what === 'remove') this.error = T('Thank you, that is confirmed. Now delete your account once more.'); }
+		catch (e) { this.error = T(ERRORS[(e as { code?: string }).code ?? ''] ?? 'Sign-in did not work. Please try again.'); }
+		finally { this.busy = false; }
+	}
+	private remember(url: string) { this.photo = url; try { if (url) localStorage.setItem(PHOTO, url); else localStorage.removeItem(PHOTO); } catch { /* private mode */ } }
 	async signIn(provider: Provider) {
 		this.error = ''; this.busy = true;
-		try { await (await this.prepare())?.signIn(provider); }
+		try { const s = await this.prepare(), here = direct(); if (here) this.leave('in'); await s?.signIn(provider, here); }
 		catch (e) { const code = (e as { code?: string }).code ?? ''; if (!/popup-closed|cancelled-popup/.test(code)) this.error = T(ERRORS[code] ?? 'Sign-in did not work. Please try again.'); }
 		finally { this.busy = false; }
 	}
 	/** Deletes the account and its data for good */
 	async remove() {
 		this.error = ''; this.busy = true;
-		try { await (await this.prepare())?.remove(); return true; }
+		try { const s = await this.prepare(), here = direct(); if (here) this.leave('remove'); await s?.remove(here); this.away(); return true; }
 		catch (e) { const code = (e as { code?: string }).code ?? ''; this.error = /popup-closed|cancelled-popup/.test(code) ? '' : T(ERRORS[code] ?? 'The account could not be deleted. Please try again.'); return false; }
 		finally { this.busy = false; }
 	}

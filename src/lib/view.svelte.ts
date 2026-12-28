@@ -13,7 +13,7 @@ interface Settings { hideSpoilers: boolean; hideSkipped: boolean; /** Watched ti
 type List = 'groups' | 'universes' | 'phases' | 'characters' | 'packs';
 const none = (): Filters => ({ status: 'all', groups: [], universes: [], phases: [], characters: [], packs: [] });
 
-/** What the timeline shows: filters and personal settings. Both stay on this device. */
+/** What the timeline shows: filters and personal settings. Both stay on this device, except for the picture, which goes along with an account. */
 class View {
 	filters = $state<Filters>(none());
 	settings = $state<Settings>({ hideSpoilers: false, hideSkipped: false, hideSeen: false, hours: 5, hero: '' });
@@ -54,8 +54,12 @@ class View {
 	only(f: Partial<Filters>) { this.filters = { ...none(), ...f }; this.save(); }
 	clear() { this.only({}); }
 	set<K extends keyof Settings>(key: K, value: Settings[K]) { this.settings[key] = value; this.save(); }
+	/** The person's picture, on their other devices too */
+	pick(hero: string) { this.set('hero', hero); progress.queueHero(hero); }
 	/** Settings from a backup */
-	restore(s: Record<string, unknown>) { this.settings = valid({ ...this.settings, ...s }); this.save(); }
+	restore(s: Record<string, unknown>) { const before = this.settings.hero; this.settings = valid({ ...this.settings, ...s }); this.save(); if (this.settings.hero !== before) progress.queueHero(this.settings.hero); }
+	/** The picture chosen on another device */
+	take(hero: string) { if (hero !== this.settings.hero) { this.settings = valid({ ...this.settings, hero }); this.save(); } }
 	/** Released, still open titles before this one, among those on screen */
 	earlier(t: Title) { const i = this.list.indexOf(t); return i < 0 ? [] : this.list.slice(0, i).filter(progress.open); }
 }

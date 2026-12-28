@@ -5,7 +5,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 const cloud = vi.hoisted(() => ({ doc: {} as Record<string, any>, watched: new Map<string, any>(), online: true, commits: 0, listeners: [] as ((cached?: boolean) => void)[], user: { uid: 'me', metadata: { lastSignInTime: new Date().toUTCString() }, providerData: [] }, auth: null as null | ((u: unknown) => void) }));
 const REMOVE = vi.hoisted(() => Symbol('remove'));
 vi.mock('firebase/app', () => ({ initializeApp: () => ({}) }));
-vi.mock('firebase/auth', () => ({ getAuth: () => ({ get currentUser() { return cloud.user; } }), deleteUser: async () => cloud.auth!(null), reauthenticateWithPopup: async () => {}, onAuthStateChanged: (_: unknown, f: (u: unknown) => void) => { cloud.auth = f; }, signOut: async () => cloud.auth!(null), signInWithPopup: async () => {}, GoogleAuthProvider: class {}, GithubAuthProvider: class {} }));
+vi.mock('firebase/auth', () => ({ getAuth: () => ({ get currentUser() { return cloud.user; } }), deleteUser: async () => cloud.auth!(null), reauthenticateWithPopup: async () => {}, reauthenticateWithRedirect: async () => {}, getRedirectResult: async () => null, signInWithRedirect: async () => {}, onAuthStateChanged: (_: unknown, f: (u: unknown) => void) => { cloud.auth = f; }, signOut: async () => cloud.auth!(null), signInWithPopup: async () => {}, GoogleAuthProvider: class {}, GithubAuthProvider: class {} }));
 vi.mock('firebase/firestore', () => {
 	const merge = (into: any, from: any) => { for (const [k, v] of Object.entries(from)) if (v === REMOVE) delete into[k]; else if (v && typeof v === 'object') merge((into[k] ??= {}), v); else into[k] = v; };
 	return {
@@ -25,12 +25,12 @@ const { progress } = await import('../src/lib/progress.svelte.ts');
 const { TITLES, get } = await import('../src/lib/titles.ts');
 const { BADGES, earned } = await import('../src/lib/stats.ts');
 const sync = await import('../src/lib/sync.ts');
-const errors: string[] = [], orders: string[] = [];
-sync.start({}, { user: () => {}, error: (m) => errors.push(m), order: (o) => orders.push(o) });
+const errors: string[] = [], orders: string[] = [], heroes: (string | undefined)[] = [];
+sync.start({}, { user: () => {}, error: (m) => errors.push(m), order: (o) => orders.push(o), hero: (h) => heroes.push(h) });
 const settle = () => new Promise((r) => setTimeout(r, 5)), push = (cached = false) => cloud.listeners.forEach((l) => l(cached));
 const signIn = async (uid = 'me') => { cloud.auth!({ uid, displayName: 'A', photoURL: null }); push(); await settle(); };
 
-beforeEach(async () => { cloud.online = true; cloud.auth!(null); progress.release(); progress.setOrder('story'); cloud.doc = {}; cloud.watched.clear(); cloud.commits = 0; errors.length = orders.length = 0; await settle(); });
+beforeEach(async () => { cloud.online = true; cloud.auth!(null); progress.release(); progress.setOrder('story'); cloud.doc = {}; cloud.watched.clear(); cloud.commits = 0; errors.length = orders.length = heroes.length = 0; await settle(); });
 describe('account sync', () => {
 	it('uploads what was ticked before signing in and keeps the account data', async () => {
 		cloud.watched.set('iron-man', { watchedAt: { toMillis: () => 7 } }); cloud.doc = { locale: 'de', sortMode: 'release', ratings: { 'iron-man': 9 }, stones: { hulk: 2 } };
@@ -60,6 +60,11 @@ describe('account sync', () => {
 	it('keeps changes made offline and sends them later', async () => {
 		await signIn(); cloud.online = false; progress.toggle(get('thor')); await settle(); expect(errors.at(-1)).toMatch(/kept on this device/); expect(progress.pending).toHaveProperty('thor');
 		push(); expect(progress.seen(get('thor'))).toBe(true); cloud.online = true; push(); await settle(); expect(cloud.watched.has('thor')).toBe(true); expect(progress.pending).toEqual({});
+	});
+	it('keeps the chosen picture in the account', async () => {
+		await signIn(); expect(heroes.at(-1)).toBeUndefined(); progress.queueHero('thor'); await settle(); expect(cloud.doc.hero).toBe('thor'); expect(progress.pendingHero).toBeNull();
+		cloud.doc.hero = 'loki'; push(); expect(heroes.at(-1)).toBe('loki'); cloud.online = false; progress.queueHero(''); await settle(); const n = heroes.length; push(); expect(heroes).toHaveLength(n); expect(progress.pendingHero).toBe('');
+		cloud.online = true; push(); await settle(); expect(cloud.doc.hero).toBe(''); await sync.signOut(); expect(heroes.at(-1)).toBe(''); expect(cloud.doc.hero).toBe('');
 	});
 	it('signing out forgets the progress on this device only', async () => { await signIn(); progress.toggle(get('thor')); await settle(); await sync.signOut(); expect(progress.units).toEqual({}); expect(cloud.watched.has('thor')).toBe(true); });
 	it('saves a changed order under the name mcu.guide uses', async () => { await signIn(); progress.setOrder('release'); await settle(); expect(cloud.doc.sortMode).toBe('release'); });

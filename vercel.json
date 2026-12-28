@@ -1,8 +1,9 @@
 {
 	"$schema": "https://openapi.vercel.sh/vercel.json",
+	"rewrites": [{ "source": "/__/auth/:path*", "destination": "https://mcu-timeline-d4838.firebaseapp.com/__/auth/:path*" }],
 	"headers": [
 		{
-			"source": "/(.*)",
+			"source": "/((?!__/auth/).*)",
 			"headers": [
 				{ "key": "X-Content-Type-Options", "value": "nosniff" },
 				{ "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },

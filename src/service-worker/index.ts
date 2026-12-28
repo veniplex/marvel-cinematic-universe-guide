@@ -27,7 +27,7 @@ async function fresh(request: Request) {
 	catch (e) { const hit = (await c.match(request, { ignoreSearch: true })) ?? (request.mode === 'navigate' ? await c.match('/') : undefined); if (hit) return hit; throw e; }
 }
 self.addEventListener('fetch', (e) => {
-	const url = new URL(e.request.url); if (dev || e.request.method !== 'GET' || url.origin !== self.location.origin || e.request.headers.has('range')) return;
+	const url = new URL(e.request.url); if (dev || e.request.method !== 'GET' || url.origin !== self.location.origin || url.pathname.startsWith('/__/') || e.request.headers.has('range')) return;
 	if (built.has(url.pathname)) e.respondWith(kept(e.request, FILES));
 	else if (url.pathname.startsWith('/img/')) e.respondWith(kept(e.request, PICTURES));
 	else e.respondWith(fresh(e.request));

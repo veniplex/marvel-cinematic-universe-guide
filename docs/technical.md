@@ -8,6 +8,7 @@ Built with SvelteKit 3, Svelte 5, Vite 8, TypeScript 7 and Firebase 13. Every pa
 2. `npm run release:check` says what is still missing.
 3. Add the TMDB and OMDb keys as GitHub secrets `TMDB_API_KEY` and `OMDB_API_KEY` for the automatic updates.
 4. Firebase console: the address must be under Authentication > Settings > Authorized domains.
+- On phones the page itself goes to Google or GitHub instead of opening a window. That needs `PUBLIC_FIREBASE_AUTH_DOMAIN` to be the address of the site: `vercel.json` passes `/__/auth/` on to Firebase, and `https://<address>/__/auth/handler` has to be an allowed return address at Google and GitHub. With any other value everybody gets the window.
 
 Put it online under the address of the earlier version and nobody notices the change: accounts, sign-ins and the chosen order carry over, and the new service worker replaces the old one.
 
@@ -41,7 +42,7 @@ Copy `.env.example` to `.env` and fill in the Firebase web config. Without it th
 
 - Sign-in: Google and GitHub. New hosts must be added in the Firebase console under Authentication > Settings > Authorized domains.
 - `users/{uid}/watched/{unit}`: one document per watched title or episode, same keys as mcu.guide.
-- `users/{uid}`: `sortMode`, `stones` (own rating, one to six Infinity Stones, see `src/lib/stones.ts`), `skipped`; accounts of the earlier version also hold `locale`, `theme` and `filters`, which stay untouched. Rules: `firestore.rules`.
+- `users/{uid}`: `sortMode`, `stones` (own rating, one to six Infinity Stones, see `src/lib/stones.ts`), `skipped`, `hero` (chosen profile picture, empty for the photo of the account); accounts of the earlier version also hold `locale`, `theme` and `filters`, which stay untouched. Rules: `firestore.rules`.
 
 `SITE_URL` sets the address used in share images (on Vercel the production address is used).
 

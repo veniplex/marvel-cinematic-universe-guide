@@ -3,7 +3,7 @@ import { TITLES, isSoon, type Order, type Title } from './titles.ts';
 
 const KEY = 'mcu-timeline-1';
 type Units = Record<string, number>;
-interface Saved { units: Units; stones: Record<string, number>; order: Order; owner: string | null; skipped: Record<string, number>; pending: Units; pendingStones: Record<string, number>; pendingSkipped: Record<string, number> }
+interface Saved { units: Units; stones: Record<string, number>; order: Order; owner: string | null; skipped: Record<string, number>; pending: Units; pendingStones: Record<string, number>; pendingSkipped: Record<string, number>; pendingHero: string | null }
 /** Written before ratings were given in stones */
 interface Older { ratings?: Record<string, number>; pendingRatings?: Record<string, number> }
 
@@ -27,6 +27,8 @@ export class Progress {
 	pending: Units = {};
 	pendingRatings: Record<string, number> = {};
 	pendingSkipped: Record<string, number> = {};
+	/** Profile picture the account does not know yet: a character, or '' for the person's own photo */
+	pendingHero: string | null = null;
 	onchange: (() => void) | null = null;
 
 	load() {
@@ -38,13 +40,13 @@ export class Progress {
 	private read() {
 		try {
 			const s = JSON.parse(localStorage.getItem(KEY) ?? '{}') as Partial<Saved> & Older;
-			this.units = s.units ?? {}; this.ratings = s.stones ?? allFromTen(s.ratings); this.owner = s.owner ?? null; this.pending = s.pending ?? {}; this.pendingRatings = s.pendingStones ?? allFromTen(s.pendingRatings); this.skipped = s.skipped ?? {}; this.pendingSkipped = s.pendingSkipped ?? {};
+			this.units = s.units ?? {}; this.ratings = s.stones ?? allFromTen(s.ratings); this.owner = s.owner ?? null; this.pending = s.pending ?? {}; this.pendingRatings = s.pendingStones ?? allFromTen(s.pendingRatings); this.skipped = s.skipped ?? {}; this.pendingSkipped = s.pendingSkipped ?? {}; this.pendingHero = s.pendingHero ?? null;
 			if (s.order === 'release' || s.order === 'story') this.order = s.order;
 			else if (localStorage.getItem('sortMode') === 'release') this.order = 'release'; // chosen in the earlier version of mcu.guide
 		} catch { /* unreadable or blocked storage: start empty */ }
 	}
 	save() {
-		try { localStorage.setItem(KEY, JSON.stringify({ units: this.units, stones: this.ratings, order: this.order, owner: this.owner, pending: this.pending, pendingStones: this.pendingRatings, skipped: this.skipped, pendingSkipped: this.pendingSkipped } satisfies Saved)); } catch { /* private mode */ }
+		try { localStorage.setItem(KEY, JSON.stringify({ units: this.units, stones: this.ratings, order: this.order, owner: this.owner, pending: this.pending, pendingStones: this.pendingRatings, skipped: this.skipped, pendingSkipped: this.pendingSkipped, pendingHero: this.pendingHero } satisfies Saved)); } catch { /* private mode */ }
 	}
 	private changed() { this.save(); if (this.owner) this.onchange?.(); }
 
@@ -75,6 +77,8 @@ export class Progress {
 		for (const id of ids) { if (on) this.skipped[id] = 1; else delete this.skipped[id]; if (this.owner) this.pendingSkipped[id] = on ? 1 : 0; }
 		this.changed();
 	}
+	/** The picture itself is one of the settings in view.svelte.ts */
+	queueHero(id: string) { if (this.owner) { this.pendingHero = id; this.changed(); } }
 	setOrder(order: Order) { this.orderPicked = true; this.order = order; this.changed(); }
 	/** Takes the place of everything that is here, also in the account */
 	replace(b: { units: Units; stones: Record<string, number>; skipped: Record<string, number>; order?: Order }) {
@@ -91,13 +95,13 @@ export class Progress {
 			for (const [u, at] of Object.entries(this.units)) if (!units[u]) this.pending[u] = at;
 			for (const [id, v] of Object.entries(this.ratings)) if (!ratings[id]) this.pendingRatings[id] = v;
 			for (const id of Object.keys(this.skipped)) if (!skipped[id]) this.pendingSkipped[id] = 1;
-		} else if (this.owner !== uid) { this.pending = {}; this.pendingRatings = {}; this.pendingSkipped = {}; }
+		} else if (this.owner !== uid) { this.pending = {}; this.pendingRatings = {}; this.pendingSkipped = {}; this.pendingHero = null; }
 		this.owner = uid;
 		this.units = overlay(units, this.pending); this.ratings = overlay(ratings, this.pendingRatings); this.skipped = overlay(skipped, this.pendingSkipped);
 		this.save();
 	}
 	/** Signed out: the progress stays in the account, this device forgets it */
-	release() { this.owner = null; this.units = {}; this.ratings = {}; this.pending = {}; this.pendingRatings = {}; this.skipped = {}; this.pendingSkipped = {}; this.save(); }
+	release() { this.owner = null; this.units = {}; this.ratings = {}; this.pending = {}; this.pendingRatings = {}; this.skipped = {}; this.pendingSkipped = {}; this.pendingHero = null; this.save(); }
 }
 export function overlay(base: Record<string, number>, changes: Record<string, number>) {
 	const out = { ...base };
