@@ -14,7 +14,7 @@ export interface Character { id: string; name: string; pic?: string; /** There i
 export const CHARACTERS: Character[] = [...(people as Character[])].sort((a, b) => b.in.length - a.in.length);
 interface RawTitle { id: string; name: string; season?: number; setting: string; phase?: number; /** Year, month or day, as exactly as it is announced */ date?: string; /** Television special */ special?: boolean; /** Whole length, and for series that of each episode, in the order of `units` */ min?: number; mins?: number[]; need: string[]; seasons?: number[][]; tmdb?: string; still: boolean; focus?: number[] }
 export interface Title extends RawTitle {
-	/** Everything that can be ticked off: one key per episode, or the title itself. Same keys as mcu.guide, so accounts carry over. */
+	/** Everything that can be ticked off: one key per episode, or the title itself. These keys are people's saved progress. */
 	units: string[];
 	universes: Universe[];
 	label: string;

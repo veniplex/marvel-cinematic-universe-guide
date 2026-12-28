@@ -4,7 +4,7 @@
 
 "Just watch them in order," they said. Which order? There are two, about 150 titles, several universes and one very angry raccoon.
 
-This is the timeline that sorts it out. **[Open mcu.guide](https://www.mcu.guide)**, no account needed.
+This is the timeline that sorts it out. **[Open mcu.guide](https://www.mcu.guide)**.
 
 - **Story order and release order**, one tap apart.
 - **Every universe is a strand.** Fox's X-Men and Sony's Spider-Men run next to the MCU.
@@ -12,7 +12,7 @@ This is the timeline that sorts it out. **[Open mcu.guide](https://www.mcu.guide
 - **Progress down to the episode**, with the hours you have left. Sorry.
 - **Ratings in Infinity Stones.** Perfectly balanced.
 - **Spoiler protection**, trailers, casts, achievements and a diary.
-- **No ads, no tracking.** Progress stays in your browser, or on all your devices if you sign in.
+- **No ads, no tracking.** No accounts either, your progress stays in your browser.
 
 In English and German.
 

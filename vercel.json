@@ -12,7 +12,6 @@
 				{ "key": "Strict-Transport-Security", "value": "max-age=31536000" }
 			]
 		},
-		{ "source": "/(legal|privacy|operator)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive, nosnippet, noimageindex, noai, noimageai" }] },
 		{ "source": "/img/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000, stale-while-revalidate=31536000" }] }
 	]
 }

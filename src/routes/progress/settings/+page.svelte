@@ -1,9 +1,6 @@
 <script lang="ts">
-	import { onMount } from 'svelte';
-	import { account } from '#lib/account.svelte.ts';
 	import { toast } from '#lib/actions.svelte.ts';
 	import { current, isEmpty, read, restore, sum, write, type Backup } from '#lib/backup.ts';
-	import Account from '#lib/components/Account.svelte';
 	import Legal from '#lib/components/Legal.svelte';
 	import Tongue from '#lib/components/Tongue.svelte';
 	import { T, lang } from '#lib/lang.svelte.ts';
@@ -14,7 +11,7 @@
 	let file: HTMLInputElement, dialog: HTMLDialogElement;
 	/** What the dialog asks about: a backup that would replace what is here, or clearing it */
 	let ask = $state.raw<{ kind: 'import'; b: Backup } | { kind: 'clear' } | null>(null);
-	const here = $derived.by(() => current()), any = $derived(!isEmpty(here)), signedIn = $derived(!!progress.owner || !!account.user);
+	const here = $derived.by(() => current()), any = $derived(!isEmpty(here));
 	const left = $derived(Object.keys(progress.skipped).filter((id) => BY_ID.has(id) && !progress.seen(get(id))).length);
 	const day = (iso: string) => new Date(iso).toLocaleDateString(lang.locale, { day: 'numeric', month: 'long', year: 'numeric' });
 
@@ -34,7 +31,6 @@
 		const before = current(), had = any; restore(b); dialog.close();
 		toast.show({ text, ...(had ? { action: T('Undo'), run: () => { restore(before); toast.hide(); } } : {}) }, 12_000);
 	}
-	onMount(() => { if (location.hash) document.querySelector(location.hash)?.scrollIntoView(); });
 </script>
 
 <svelte:head><title>{T('Settings')} | MCU Guide</title></svelte:head>
@@ -59,7 +55,6 @@
 		<input bind:this={file} type="file" accept="application/json,.json" aria-label={T('Backup file')} hidden onchange={choose} />
 	</section>
 	<section class="wide"><h2>{T('Language')}</h2><div class="set pad"><Tongue /></div></section>
-	<section class="wide" id="account"><h2>{T(signedIn ? 'Your account' : 'Use it on all your devices')}</h2><div class="set pad"><Account /></div></section>
 </div>
 <Legal slim />
 
@@ -67,12 +62,12 @@
 	{#if ask?.kind === 'import'}
 		{const b = $derived(ask.b)}
 		<h2 id="ask-title">{T('Replace your progress?')}</h2>
-		<p>{T(signedIn ? 'There is already progress in this browser. The backup takes its place, in your account too.' : 'There is already progress in this browser. The backup takes its place.')}</p>
+		<p>{T('There is already progress in this browser. The backup takes its place.')}</p>
 		<dl><div><dt>{T('Now in this browser')}</dt><dd>{sum(here)}</dd></div><div><dt>{b.saved ? T('In the backup from {date}', { date: day(b.saved) }) : T('In the backup')}</dt><dd>{sum(b)}</dd></div></dl>
 		<div class="row2"><button class="bad" onclick={() => put(b, T('Backup imported: {what}', { what: sum(b) }))}>{T('Replace')}</button><button onclick={() => dialog.close()}>{T('Cancel')}</button></div>
 	{:else if ask}
 		<h2 id="ask-title">{T('Clear all progress?')}</h2>
-		<p>{T(signedIn ? 'This removes {what}, from your account too. Your settings stay.' : 'This removes {what}. Your settings stay.', { what: sum(here) })}</p>
+		<p>{T('This removes {what}. Your settings stay.', { what: sum(here) })}</p>
 		<div class="row2"><button class="bad" onclick={() => put({ units: {}, stones: {}, skipped: {} }, T('Everything is cleared'))}>{T('Clear everything')}</button><button onclick={() => dialog.close()}>{T('Cancel')}</button></div>
 	{/if}
 </dialog>

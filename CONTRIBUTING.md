@@ -27,7 +27,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:4190. No keys are needed. Without the Firebase values the sign-in is hidden, everything else works.
+Open http://localhost:4190. No keys are needed.
 
 ## Your change
 

@@ -8,7 +8,6 @@
 	import { page } from '$app/state';
 	import { PUBLIC_BING_SITE_VERIFICATION, PUBLIC_GOOGLE_SITE_VERIFICATION } from '$app/env/public';
 	import { onMount, setContext, untrack } from 'svelte';
-	import { account } from '#lib/account.svelte.ts';
 	import { toast } from '#lib/actions.svelte.ts';
 	import { clock } from '#lib/clock.svelte.ts';
 	import { T, lang } from '#lib/lang.svelte.ts';
@@ -36,20 +35,17 @@
 
 	onMount(() => {
 		clock.start(); progress.load(); view.load();
-		/* The account can wait until the page stands: its code is larger than all the rest */
-		if ('requestIdleCallback' in window) requestIdleCallback(() => account.resume(), { timeout: 2000 }); else setTimeout(() => account.resume(), 300);
 	});
 
-	/* A badge just earned here on this device: say so. When an account brings its progress along, one greeting for all of it. */
-	let had: string[] | null = null, whose: string | null = null;
+	/* A badge just earned here on this device: say so. */
+	let had: string[] | null = null;
 	$effect(() => {
 		if (!progress.ready) return;
 		void progress.units; void progress.ratings;
 		const now = BADGES.filter(earned), fresh = now.filter((b) => !had?.includes(b.id));
 		const quiet = progress.replaced; progress.replaced = false;
-		if (had && !quiet && whose === progress.owner && fresh.length && fresh.length < 6) untrack(() => toast.show({ text: fresh.length > 1 ? T('{n} achievements unlocked', { n: fresh.length }) : T('Achievement unlocked: {name}', { name: T(fresh[0].name) }), action: T('Show'), run: () => { toast.hide(); goto('/progress/achievements'); } }));
-		if (had && progress.owner && whose !== progress.owner && progress.total) { const n = now.length; untrack(() => toast.show({ text: T('Welcome back: {n} of {all} watched, {badges} unlocked', { n: progress.total, all: ALL(), badges: plural(n, 'achievement') }), action: T('Show'), run: () => { toast.hide(); goto('/progress/achievements'); } }, 12000)); }
-		had = now.map((b) => b.id); whose = progress.owner;
+		if (had && !quiet && fresh.length && fresh.length < 6) untrack(() => toast.show({ text: fresh.length > 1 ? T('{n} achievements unlocked', { n: fresh.length }) : T('Achievement unlocked: {name}', { name: T(fresh[0].name) }), action: T('Show'), run: () => { toast.hide(); goto('/progress/achievements'); } }));
+		had = now.map((b) => b.id);
 	});
 
 	/* What no longer fits the filter or the setting leaves the timeline a moment after it has been ticked, not under the finger. It can be brought back. */

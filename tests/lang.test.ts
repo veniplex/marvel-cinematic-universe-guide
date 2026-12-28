@@ -30,8 +30,7 @@ describe('German', () => {
 	it('has every text that comes from lists', () => {
 		const genres = new Set(globSync('src/lib/data/details/*.json').flatMap((f) => JSON.parse(readFileSync(f, 'utf8')).genres ?? []));
 		const all = [...BADGES.flatMap((b) => [b.name, b.text]), ...PACKS.flatMap((p) => [p.name, p.text]), ...SAGAS.map((s) => s.name), NEXT_SAGA.name, ...TEAMS.map((t) => t.name), ...WORDS.slice(1), ...genres, ...Object.values(UNIVERSES).map((u) => u.name).filter((n) => n !== 'MCU'), ...TITLES.flatMap((t) => t.universes.map((u) => nameIn(t.id, u))).filter((n) => n !== 'MCU'), ...TITLES.map((t) => t.setting).filter((s) => /^\D+$/.test(s))];
-		const errors = [...readFileSync('src/lib/account.svelte.ts', 'utf8').matchAll(/'auth\/[\w-]+': '([^']+)'/g), ...readFileSync('src/lib/sync.ts', 'utf8').matchAll(/on\.error\('([^']+)'\)/g)].map((m) => m[1]);
-		expect(errors.length).toBeGreaterThan(5); expect([...new Set([...all, ...errors])].filter((t) => !(t in de))).toEqual([]);
+		expect([...new Set(all)].filter((t) => !(t in de))).toEqual([]);
 	});
 	/* How much is there is up to TMDB, so gaps must not hold up the daily update */
 	it('has German texts only for titles and episodes there are', () => {

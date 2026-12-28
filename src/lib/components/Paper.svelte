@@ -9,8 +9,7 @@
 	const lang = $derived(site.now === 'de' ? 'de' : 'en');
 </script>
 
-<!-- Holds personal data: not for search results, copies or AI training -->
-<svelte:head><title>{title[lang]} | MCU Guide</title><meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex, noai, noimageai" /></svelte:head>
+<svelte:head><title>{title[lang]} | MCU Guide</title><meta name="robots" content="noindex" /></svelte:head>
 <main id="paper">
 	<nav class="top"><a href="/" onclick={(e) => { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); back(); }}><i></i>{T('Timeline')}</a></nav>
 	<Tongue />

@@ -1,18 +1,18 @@
 # Instructions for AI agents
 
-MCU Guide is a timeline of all Marvel films and series: SvelteKit 3 with Svelte 5 runes, TypeScript, prerendered pages, Firebase only for people who sign in. Small, fast and easy to read matters more than the number of features.
+MCU Guide is a timeline of all Marvel films and series: SvelteKit 3 with Svelte 5 runes, TypeScript, prerendered pages, no accounts and no server code. Small, fast and easy to read matters more than the number of features.
 
 Read before you change something:
 
 - [CONTRIBUTING.md](CONTRIBUTING.md): the way from an issue to a pull request, and the rules for code
-- [docs/technical.md](docs/technical.md): where things are, where the data comes from, how accounts work
+- [docs/technical.md](docs/technical.md): where things are, where the data comes from
 
 ## Commands
 
 ```bash
 npm run dev      # http://localhost:4190
 npm run check    # types, has to pass without errors and warnings
-npm test         # data, progress, account sync, translations
+npm test         # data, progress, translations
 npm run build
 ```
 
@@ -31,15 +31,14 @@ npm run build
 ## Data
 
 - `src/lib/data` is written by `scripts/update.ts` every day. Change the script or the source, not the result.
-- Ids of titles and episodes are keys of people's saved progress, on their devices and in their accounts. Never change or reuse one.
+- Ids of titles and episodes are keys of people's saved progress, on their devices. Never change or reuse one.
 - The keys in `localStorage` that begin with `mcu-timeline` are from the first version and stay.
 
 ## Security
 
 - Never write secrets, real names or addresses into code, tests, pictures or commits. Never read or print `.env`.
-- The operator's name and address must not end up in a page or a public file, see `src/routes/operator`.
 - Backups, stored data and answers of other services are untrusted. Check them where they come in.
 - `{@html}` only for text the code itself has built and escaped.
-- `firestore.rules`: every account reaches only its own data.
+- Nothing about visitors is collected, and pages load nothing from other sites. `src/routes/privacy` promises that.
 
 Never push to `main`, publish, or start the data update on GitHub without being asked.
