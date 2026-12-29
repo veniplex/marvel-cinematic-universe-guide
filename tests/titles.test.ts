@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { BY_ID, CHARACTERS, ORDERS, ROWS, TITLES, day, episodeKey, get, isSoon, leadsTo, lengthShare, named, nearest, phaseTitles, search, typeLabel, worldLabel, type Details } from '../src/lib/titles.ts';
 import { guessRegion } from '../src/lib/region.ts';
 import { scoreOf } from '../src/lib/score.ts';
+import { STONES } from '../src/lib/stones.ts';
 import { TEAMS } from '../src/lib/teams.ts';
 import { ARCS, SHORTS, EVENTS } from '../src/lib/universes.ts';
 
@@ -82,6 +83,7 @@ describe('cards', () => {
 		expect(scoreOf({ imdb: '6.6', rt: '86' })).toBe(76); expect(scoreOf({ imdb: '7.3' })).toBe(73); expect(scoreOf({})).toBeUndefined();
 		for (const t of TITLES) { const r = details(t.id).ratings; expect(t.score, t.id).toBe(scoreOf(r)); expect(r.mc, t.id).not.toBe('0'); }
 	});
+	it('bring in one Infinity Stone each, all in the Infinity Saga', () => { expect(new Set(STONES.map((s) => s.film)).size).toBe(STONES.length); for (const s of STONES) expect(get(s.film).ownPhase, s.id).toBeLessThan(4); });
 	it('name type and universe', () => {
 		expect(['iron-man', 'item-47', 'loki-s2', 'werewolf-by-night', 'team-thor', 'whih-newsfront', 'marvel-zombies-the-winter-soldier'].map((id) => typeLabel(get(id)))).toEqual(['Film', 'One-Shot', 'Series, Season 2', 'Special', 'Short film', 'Web series, Season 1', 'Special']);
 		expect(['logan', 'x-men-97-s1', 'deadpool-and-wolverine'].map((id) => worldLabel(get(id)))).toEqual(['X-Men universe', 'Animated X-Men universe', '2 universes meet']);

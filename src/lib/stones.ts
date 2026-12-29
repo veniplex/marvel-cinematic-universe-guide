@@ -1,14 +1,15 @@
 /**
  * Your own rating is given in Infinity Stones, from one to all six. They light up in the order Thanos collects them in Avengers: Infinity War.
+ * `film`: the first one whose story it plays a part in.
  * `cut`: corners, half width, half height and turn of the gem, so each one can be told apart without its colour.
  */
 export const STONES = [
-	{ id: 'power', name: 'Power', color: '#a44df0', cut: [6, 15, 19, 0] },
-	{ id: 'space', name: 'Space', color: '#2f7dff', cut: [8, 17, 18, 0.5] },
-	{ id: 'reality', name: 'Reality', color: '#ee2536', cut: [4, 17, 21, 0] },
-	{ id: 'soul', name: 'Soul', color: '#ff8a1f', cut: [10, 14, 20, 0] },
-	{ id: 'time', name: 'Time', color: '#1fc16b', cut: [5, 18, 19, 0] },
-	{ id: 'mind', name: 'Mind', color: '#ffd21f', cut: [12, 17, 17, 0.5] }
+	{ id: 'power', name: 'Power Stone', film: 'guardians-of-the-galaxy', color: '#a44df0', cut: [6, 15, 19, 0] },
+	{ id: 'space', name: 'Space Stone', film: 'captain-america-the-first-avenger', color: '#2f7dff', cut: [8, 17, 18, 0.5] },
+	{ id: 'reality', name: 'Reality Stone', film: 'thor-the-dark-world', color: '#ee2536', cut: [4, 17, 21, 0] },
+	{ id: 'soul', name: 'Soul Stone', film: 'avengers-infinity-war', color: '#ff8a1f', cut: [10, 14, 20, 0] },
+	{ id: 'time', name: 'Time Stone', film: 'doctor-strange', color: '#1fc16b', cut: [5, 18, 19, 0] },
+	{ id: 'mind', name: 'Mind Stone', film: 'the-avengers', color: '#ffd21f', cut: [12, 17, 17, 0.5] }
 ] as const;
 export type Stone = (typeof STONES)[number];
 export const MOST = STONES.length;

@@ -148,7 +148,7 @@
 					<section class="rate" id="rate">
 						<h2>{T('Ratings')}</h2>
 						{#if !soon}<Stones value={mine} note={verdict} onrate={(n) => progress.rate(t.id, n)} />{/if}
-						{#if scores.length || t.score}<ul class="scores">{#if t.score}<li class="all"><Gem stone={STONES[crowd - 1]} /><b>{t.score}</b><span>{T('Average')}<small>{T('of 100')}</small></span></li>{/if}{#each scores as s (s.name)}<li><a href={s.href} target="_blank" rel="noopener"><img src="/img/by/{s.logo}.svg" alt="" width={s.logo === 'imdb' ? 48 : 24} height="24" /><b>{s.value}</b><span>{s.name}<small>{s.of}</small></span></a></li>{/each}</ul>{/if}
+						{#if scores.length || t.score}<ul class="scores">{#if t.score}<li class="all"><Gem stone={STONES[crowd - 1]} label={t.score} /><b class="sr">{t.score}</b><span>{T('Average')}<small>{T('of 100')}</small></span></li>{/if}{#each scores as s (s.name)}<li><a href={s.href} target="_blank" rel="noopener"><img src="/img/by/{s.logo}.svg" alt="" width={s.logo === 'imdb' ? 48 : 24} height="24" /><b>{s.value}</b><span>{s.name}<small>{s.of}</small></span></a></li>{/each}</ul>{/if}
 					</section>
 				{/if}
 

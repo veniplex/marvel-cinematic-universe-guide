@@ -6,11 +6,13 @@
 	import { draw, type Drawing } from '../strands.ts';
 	import { nav } from '../nav.svelte.ts';
 	import { partsIn, seenIn } from '../stats.ts';
-	import { PHASE_COLOR, nearest, phaseTitles, rowsOf, yearName, type Row, type Title } from '../titles.ts';
+	import { STONES } from '../stones.ts';
+	import { ORDERS, PHASE_COLOR, SAGAS, nearest, phaseTitles, rowsOf, yearName, type Row, type Title } from '../titles.ts';
 	import { STRANDS, UNIVERSES } from '../universes.ts';
 	import { view } from '../view.svelte.ts';
 	import Card from './Card.svelte';
 	import Flow from './Flow.svelte';
+	import Gem from './Gem.svelte';
 	import Legal from './Legal.svelte';
 	import Strip from './Strip.svelte';
 
@@ -20,6 +22,8 @@
 	const order = $derived(progress.order), list = $derived(view.list), rows = $derived(rowsOf(order, list)), titles = $derived(rows.filter((r): r is TitleRow => r.type === 'title'));
 	const nextIndex = $derived(view.next ? place(view.next.id) : -1);
 	const inPhase = [1, 2, 3, 4, 5, 6].map(phaseTitles), strands = $derived(STRANDS.filter((s) => list.some((t) => t.universes.includes(s.universe))));
+	/** The Infinity Stones in the order the films bring them in */
+	const found = ORDERS.release.flatMap((film) => STONES.filter((s) => s.film === film.id).map((stone) => ({ stone, film })));
 	const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 	let box: HTMLElement, foot: HTMLElement, bar = 0;
@@ -157,7 +161,7 @@
 			{:else if r.type === 'year'}<li class={['yr', { gap: r.gap, odd: r.odd }]} style:--gap={r.gap}><h2 class="flow">{yearName(r.text)}</h2></li>
 			{:else if r.type === 'saga'}<li class="phase next"><h2 class="flow"><b>{T(r.name)}</b></h2></li>
 			{:else}
-				<li class="phase" data-phase={r.phase}><h2 class="flow" style:--p={PHASE_COLOR[r.phase]} style:--part={seenIn(inPhase[r.phase - 1]) / partsIn(inPhase[r.phase - 1])}>{#if r.saga}<b>{T(r.saga)}</b>{/if}<span>Phase {r.phase}</span><small>{T('{n} of {all} watched', { n: seenIn(inPhase[r.phase - 1]), all: partsIn(inPhase[r.phase - 1]) })}</small></h2></li>
+				<li class="phase" data-phase={r.phase}><h2 class="flow" style:--p={PHASE_COLOR[r.phase]} style:--part={seenIn(inPhase[r.phase - 1]) / partsIn(inPhase[r.phase - 1])}>{#if r.saga}<b>{T(r.saga)}</b>{/if}{#if r.saga === SAGAS[0].name}<i class="found">{#each found as { stone, film } (stone.id)}{const name = $derived(`${T(stone.name)}: ${film.label}`)}<button title={name} aria-label={name} onclick={() => goTo(film.id, true)}><Gem {stone} lit={progress.seen(film)} /></button>{/each}</i>{/if}<span>Phase {r.phase}</span><small>{T('{n} of {all} watched', { n: seenIn(inPhase[r.phase - 1]), all: partsIn(inPhase[r.phase - 1]) })}</small></h2></li>
 			{/if}
 		{/each}
 	</ol>
