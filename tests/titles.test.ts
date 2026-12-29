@@ -1,6 +1,6 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { BY_ID, CHARACTERS, ORDERS, ROWS, TITLES, day, episodeKey, get, isSoon, leadsTo, lengthShare, named, nearest, phaseTitles, search, typeLabel, worldLabel, type Details } from '../src/lib/titles.ts';
+import { BY_ID, CHARACTERS, ORDERS, ROWS, TITLES, day, episodeKey, get, isSoon, leadsTo, lengthShare, named, nearest, phaseTitles, rowsOf, search, typeLabel, worldLabel, type Details } from '../src/lib/titles.ts';
 import { guessRegion } from '../src/lib/region.ts';
 import { scoreOf } from '../src/lib/score.ts';
 import { STONES } from '../src/lib/stones.ts';
@@ -43,6 +43,11 @@ describe('lengths and characters', () => {
 });
 describe('orders', () => {
 	it('hold every title once', () => { for (const o of ['story', 'release'] as const) { expect(new Set(ORDERS[o]).size).toBe(149); expect(ROWS[o].filter((r) => r.type === 'title')).toHaveLength(149); } });
+	it('titles beside the line change sides every time, filtered or not', () => {
+		for (const o of ['story', 'release'] as const) for (const list of [ORDERS[o], ORDERS[o].filter((t) => !t.universes.includes('mcu'))]) {
+			const sides = rowsOf(o, list).flatMap((r) => (r.type === 'title' && r.side ? [r.side] : [])); expect(sides.every((s, i) => !i || s === -sides[i - 1])).toBe(true);
+		}
+	});
 	it('release goes by date and through all six phases, the story has none', () => {
 		const d = ORDERS.release.map((t) => (t.date ?? '9').padEnd(10, '~')); expect(d).toEqual([...d].sort());
 		expect(ROWS.story.some((r) => r.type === 'phase')).toBe(false);

@@ -5,7 +5,7 @@ import raw from './data/titles.json';
 import { T, lang, plural } from './lang.svelte.ts';
 import type { Region } from './region.ts';
 import type { Ratings } from './score.ts';
-import { ARCS, EVENTS, ONE_SHOTS, PHASE_COLOR, SHORTS, SORT_YEAR, STRANDS, UNIVERSES, WEB_SERIES, nameIn, phaseOf, universesOf, type Universe } from './universes.ts';
+import { ARCS, EVENTS, ONE_SHOTS, PHASE_COLOR, SHORTS, SORT_YEAR, UNIVERSES, WEB_SERIES, nameIn, phaseOf, universesOf, type Universe } from './universes.ts';
 
 export type Order = 'story' | 'release';
 export type Group = 'film' | 'series' | 'special';
@@ -128,8 +128,7 @@ export function rowsOf(order: Order, list: Title[]): Row[] {
 			const n = parseInt(y), before = rows.findLast((r) => r.type === 'title')?.year, b = before === undefined ? NaN : parseInt(before);
 			rows.push({ type: 'year', key: `year-${y}-${i}`, text: y || (order === 'story' ? 'Year unknown' : 'No date yet'), gap: i && n > 1900 && rows.at(-1)?.type === 'title' ? Math.min(14, Math.max(0, b > 1900 ? n - b - 1 : 8)) : 0, odd: !/^\d+$/.test(y) }); year = y;
 		}
-		const u = t.universes[0], side = t.kind === 'event' ? 0 : u === 'mcu' ? (-last as -1 | 1) : STRANDS.find((s) => s.universe === u)!.side;
-		if (side) last = side;
+		const side = t.kind === 'event' ? 0 : (-last as -1 | 1); if (side) last = side;
 		rows.push({ type: 'title', key: t.id, title: t, index: i, side, year: y });
 	});
 	return rows;

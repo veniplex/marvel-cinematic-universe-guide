@@ -47,13 +47,13 @@ export function draw(box: HTMLElement, titles: TitleRow[]): Drawing {
 		titles.forEach((t, i) => {
 			if (!t.title.universes.includes(s.universe)) return;
 			if (!t.side || !big) touch.push({ i, z: (cards[i].t + cards[i].b) / 2 });
-			else if (mcu || t.side === s.side) touch.push({ i, z: dots[i], x: t.side < 0 ? cards[i].r : cards[i].l });
+			else touch.push({ i, z: dots[i], x: t.side < 0 ? cards[i].r : cards[i].l });
 		});
-		/* Out to a title and back. Two titles of the middle line that face each other are joined by one long curve instead of two hooks. On the same side it always comes back to the middle in between. */
+		/* Out to a title and back. Two titles of a strand that face each other are joined by one long curve instead of two hooks. On the same side it always comes back to its place in between. */
 		const outs = touch.filter((t) => t.x !== undefined).map((t) => ({ z: t.z, d: t.x! - base })), bends: { a: number; z: number; d: number; f: (y: number) => number }[] = [];
 		const free = (a: number, z: number) => !heads.some((h) => h.b > a && h.t < z) && !touch.some((t) => t.x === undefined && t.z > a && t.z < z);
 		outs.forEach((t, n) => {
-			const p = outs[n - 1], q = outs[n + 1], joined = (a: typeof t, c: typeof t) => mcu && a.d * c.d < 0 && c.z - a.z < link && free(a.z, c.z);
+			const p = outs[n - 1], q = outs[n + 1], joined = (a: typeof t, c: typeof t) => a.d * c.d < 0 && c.z - a.z < link && free(a.z, c.z);
 			if (p && joined(p, t)) bends.push({ a: p.z, z: t.z, d: 1, f: (y) => p.d + (t.d - p.d) * ease((y - p.z) / (t.z - p.z)) });
 			else { const l = p ? Math.min(bend, (t.z - p.z) / 2) : bend; bends.push({ a: t.z - l, z: t.z, d: t.d, f: (y) => ease((y - t.z + l) / l) }); }
 			if (!q || !joined(t, q)) { const l = q ? Math.min(bend, (q.z - t.z) / 2) : bend; bends.push({ a: t.z, z: t.z + l, d: t.d, f: (y) => ease((t.z + l - y) / l) }); }
@@ -123,10 +123,8 @@ export function draw(box: HTMLElement, titles: TitleRow[]): Drawing {
 			if (first(t.i)) nodes.push({ x: t.x, y: t.z, color: s.color, i: t.i }); into[t.i].push(() => ({ d: line(Math.max(start, t.z - glow), t.z), color: s.color }));
 		}
 		// where it leaves its place it passes over the strands between it and its titles
-		if (s.rank < 2) {
-			const away: [number, number][] = []; for (const e of bends) { const p = away.at(-1); if (p && e.a <= p[1] + 1) p[1] = e.z; else away.push([e.a, e.z]); }
-			for (const [a, z] of away) lit.push({ a, z, make: () => `<path d="${line(a + 6, z - 6)}" stroke="var(--bg)" stroke-width="${reach * 2 + 5}"/>` }, ...[2, 0, 1].flatMap((k) => weave(k, a, z, `stroke="${tones[k]}" stroke-width="${fine + 0.2}"`)));
-		}
+		const away: [number, number][] = []; for (const e of bends) { const p = away.at(-1); if (p && e.a <= p[1] + 1) p[1] = e.z; else away.push([e.a, e.z]); }
+		for (const [a, z] of away) lit.push({ a, z, make: () => `<path d="${line(a + 6, z - 6)}" stroke="var(--bg)" stroke-width="${reach * 2 + 5}"/>` }, ...[2, 0, 1].flatMap((k) => weave(k, a, z, `stroke="${tones[k]}" stroke-width="${fine + 0.2}"`)));
 		const near = (all: Piece[], from: number, to: number) => all.reduce((text, p) => (p.a < to && p.z > from ? text + (p.made ??= p.make()) : text), ''), over = [...dim, ...lit, ...out];
 		return { universe: s.universe, color: s.color, paint: (from, to) => `<defs>${near(defs, from, to)}</defs>${near(over, from, to)}`, start, thread, tones };
 	});
