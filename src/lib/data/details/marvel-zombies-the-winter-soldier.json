@@ -2,6 +2,14 @@
  "overview": "The first of three animated Halloween specials that continue the world of Marvel Zombies. It follows Bucky Barnes.",
  "ratings": {},
  "episodes": [],
- "cast": [],
+ "cast": [
+  {
+   "name": "Sebastian Stan",
+   "role": "James Buchanan 'Bucky' Barnes",
+   "pic": "v20RLWst39klatsqUgSrwHxhwee",
+   "who": "bucky-barnes",
+   "hero": "bucky-barnes"
+  }
+ ],
  "genres": []
 }
